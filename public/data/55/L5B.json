@@ -2103,18 +2103,18 @@
    "scorers": [
     {
      "name": "Susán Henrik",
-     "goals": 3,
-     "teamId": "1533"
+     "teamId": "1533",
+     "goals": 3
     },
     {
      "name": "Szász Gergely Gábor",
-     "goals": 2,
-     "teamId": "1533"
+     "teamId": "1533",
+     "goals": 2
     },
     {
      "name": "Felszner Márk",
-     "goals": 2,
-     "teamId": "1533"
+     "teamId": "1533",
+     "goals": 2
     }
    ],
    "detailFetchedAt": "2026-11-28T22:43:47.371Z"
@@ -2443,7 +2443,7 @@
    "teamId": "1564",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Hodánics Márton Péter",
+    "name": "Biró Tamás",
     "goals": 3
    },
    "seasonsCount": 1,

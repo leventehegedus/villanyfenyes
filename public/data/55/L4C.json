@@ -2071,7 +2071,7 @@
      "teamId": "131"
     }
    ],
-   "detailFetchedAt": "2026-11-28T17:32:47.333Z"
+   "detailFetchedAt": "2026-11-28T23:40:39.293Z"
   },
   {
    "id": "57346",
@@ -2179,26 +2179,26 @@
    "scorers": [
     {
      "name": "Nagy Kristóf",
-     "teamId": "147",
-     "goals": 3
+     "goals": 3,
+     "teamId": "147"
     },
     {
      "name": "Nagy Gábor",
-     "teamId": "147",
-     "goals": 2
+     "goals": 2,
+     "teamId": "147"
     },
     {
      "name": "Szabó Szilárd",
-     "teamId": "1513",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1513"
     },
     {
      "name": "Péter Németh",
-     "teamId": "1513",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1513"
     }
    ],
-   "detailFetchedAt": "2026-11-27T23:27:32.755Z"
+   "detailFetchedAt": "2026-11-28T23:40:39.293Z"
   },
   {
    "id": "57370",
@@ -2242,7 +2242,7 @@
      "teamId": "86"
     }
    ],
-   "detailFetchedAt": "2026-11-28T17:32:47.333Z"
+   "detailFetchedAt": "2026-11-28T23:40:39.293Z"
   },
   {
    "id": "x-55-L4C-202612011700-team-miller-roby-bacsi-bunbandaja",
@@ -2459,7 +2459,7 @@
    "teamId": "1512",
    "bestLeague": "L4C",
    "topScorer": {
-    "name": "Kis Ádám",
+    "name": "Tóth Domonkos",
     "goals": 4
    },
    "seasonsCount": 2,

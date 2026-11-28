@@ -2107,7 +2107,7 @@
      "teamId": "29"
     }
    ],
-   "detailFetchedAt": "2026-11-28T17:32:47.333Z"
+   "detailFetchedAt": "2026-11-28T23:40:39.293Z"
   },
   {
    "id": "57320",
@@ -2209,7 +2209,7 @@
      "teamId": "154"
     }
    ],
-   "detailFetchedAt": "2026-11-28T17:32:47.333Z"
+   "detailFetchedAt": "2026-11-28T23:40:39.293Z"
   },
   {
    "id": "57353",
@@ -2222,7 +2222,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-11-28T17:32:47.333Z"
+   "detailFetchedAt": "2026-11-28T23:40:39.293Z"
   },
   {
    "id": "57413",
@@ -2310,7 +2310,7 @@
      "teamId": "154"
     }
    ],
-   "detailFetchedAt": "2026-11-28T17:32:47.333Z"
+   "detailFetchedAt": "2026-11-28T23:40:39.293Z"
   },
   {
    "id": "57402",
@@ -2323,7 +2323,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-11-28T17:32:47.333Z"
+   "detailFetchedAt": "2026-11-28T23:40:39.293Z"
   },
   {
    "id": "57385",
@@ -2338,21 +2338,21 @@
    "scorers": [
     {
      "name": "Mészáros László",
-     "teamId": "116",
-     "goals": 1
+     "goals": 1,
+     "teamId": "116"
     },
     {
      "name": "Petőfi Zsombor Pál",
-     "teamId": "116",
-     "goals": 1
+     "goals": 1,
+     "teamId": "116"
     },
     {
      "name": "Rádi Kristóf",
-     "teamId": "182",
-     "goals": 1
+     "goals": 1,
+     "teamId": "182"
     }
    ],
-   "detailFetchedAt": "2026-11-27T23:27:32.755Z"
+   "detailFetchedAt": "2026-11-28T23:40:39.293Z"
   },
   {
    "id": "x-55-L2B-202611301700-tunyacsap-cefre-town",

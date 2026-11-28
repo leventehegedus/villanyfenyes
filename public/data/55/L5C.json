@@ -2081,33 +2081,33 @@
    "scorers": [
     {
      "name": "Péntek Péter",
-     "goals": 6,
-     "teamId": "241"
+     "teamId": "241",
+     "goals": 6
     },
     {
      "name": "Elekes Dániel",
-     "goals": 6,
-     "teamId": "241"
+     "teamId": "241",
+     "goals": 6
     },
     {
      "name": "Centgraf András",
-     "goals": 2,
-     "teamId": "241"
+     "teamId": "241",
+     "goals": 2
     },
     {
      "name": "Horog Zalán",
-     "goals": 2,
-     "teamId": "241"
+     "teamId": "241",
+     "goals": 2
     },
     {
      "name": "Alvári Botond Zétény",
-     "goals": 1,
-     "teamId": "241"
+     "teamId": "241",
+     "goals": 1
     },
     {
      "name": "Szerencsi Márton",
-     "goals": 1,
-     "teamId": "241"
+     "teamId": "241",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-11-28T22:43:47.371Z"
@@ -2125,23 +2125,23 @@
    "scorers": [
     {
      "name": "Varga Bálint",
-     "goals": 1,
-     "teamId": "132"
+     "teamId": "132",
+     "goals": 1
     },
     {
      "name": "Kelemen Ábel",
-     "goals": 1,
-     "teamId": "132"
+     "teamId": "132",
+     "goals": 1
     },
     {
      "name": "dr. Filipszki Gábor",
-     "goals": 5,
-     "teamId": "181"
+     "teamId": "181",
+     "goals": 5
     },
     {
      "name": "Dr. Bebesi Ákos László",
-     "goals": 3,
-     "teamId": "181"
+     "teamId": "181",
+     "goals": 3
     }
    ],
    "detailFetchedAt": "2026-11-28T22:43:47.371Z"
@@ -2237,23 +2237,23 @@
    "scorers": [
     {
      "name": "Kelemen Ábel",
-     "goals": 4,
-     "teamId": "132"
+     "teamId": "132",
+     "goals": 4
     },
     {
      "name": "Schneider Dávid",
-     "goals": 3,
-     "teamId": "132"
+     "teamId": "132",
+     "goals": 3
     },
     {
      "name": "Könye Nátán",
-     "goals": 2,
-     "teamId": "132"
+     "teamId": "132",
+     "goals": 2
     },
     {
      "name": "Czika Zoltán",
-     "goals": 1,
-     "teamId": "132"
+     "teamId": "132",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-11-28T22:43:47.371Z"
@@ -2271,31 +2271,31 @@
    "scorers": [
     {
      "name": "Könye Nátán",
-     "teamId": "132",
-     "goals": 2
+     "goals": 2,
+     "teamId": "132"
     },
     {
      "name": "Varga Bálint",
-     "teamId": "132",
-     "goals": 1
+     "goals": 1,
+     "teamId": "132"
     },
     {
      "name": "Fátyol Balázs",
-     "teamId": "132",
-     "goals": 1
+     "goals": 1,
+     "teamId": "132"
     },
     {
      "name": "Száller Dániel",
-     "teamId": "132",
-     "goals": 1
+     "goals": 1,
+     "teamId": "132"
     },
     {
      "name": "Teklits Vince",
-     "teamId": "1509",
-     "goals": 4
+     "goals": 4,
+     "teamId": "1509"
     }
    ],
-   "detailFetchedAt": "2026-11-27T23:27:32.755Z"
+   "detailFetchedAt": "2026-11-28T23:40:39.293Z"
   },
   {
    "id": "57395",
@@ -2336,18 +2336,18 @@
    "scorers": [
     {
      "name": "Pálffy Tamás",
-     "goals": 4,
-     "teamId": "1544"
+     "teamId": "1544",
+     "goals": 4
     },
     {
      "name": "Pados Szilárd Marcell",
-     "goals": 1,
-     "teamId": "1544"
+     "teamId": "1544",
+     "goals": 1
     },
     {
      "name": "Karsai Áron",
-     "goals": 1,
-     "teamId": "1544"
+     "teamId": "1544",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-11-28T22:43:47.371Z"
@@ -2591,7 +2591,7 @@
    "teamId": "1473",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Szekeres Kornél",
+    "name": "Tóth Martin",
     "goals": 3
    },
    "seasonsCount": 4,
@@ -2601,7 +2601,7 @@
    "teamId": "75",
    "bestLeague": "L5A",
    "topScorer": {
-    "name": "Paksi Ábel",
+    "name": "Barnabás Ilosvai",
     "goals": 3
    },
    "seasonsCount": 3,
