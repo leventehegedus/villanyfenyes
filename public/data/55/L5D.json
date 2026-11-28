@@ -1994,7 +1994,7 @@
      "teamId": "1560"
     }
    ],
-   "detailFetchedAt": "2026-11-28T17:32:47.333Z"
+   "detailFetchedAt": "2026-11-28T22:43:47.371Z"
   },
   {
    "id": "57354",
@@ -2038,7 +2038,7 @@
      "teamId": "156"
     }
    ],
-   "detailFetchedAt": "2026-11-28T17:32:47.333Z"
+   "detailFetchedAt": "2026-11-28T22:43:47.371Z"
   },
   {
    "id": "57306",
@@ -2067,7 +2067,7 @@
      "teamId": "138"
     }
    ],
-   "detailFetchedAt": "2026-11-28T17:32:47.333Z"
+   "detailFetchedAt": "2026-11-28T22:43:47.371Z"
   },
   {
    "id": "57409",
@@ -2106,7 +2106,7 @@
      "teamId": "1575"
     }
    ],
-   "detailFetchedAt": "2026-11-28T17:32:47.333Z"
+   "detailFetchedAt": "2026-11-28T22:43:47.371Z"
   },
   {
    "id": "57379",
@@ -2135,7 +2135,7 @@
      "teamId": "156"
     }
    ],
-   "detailFetchedAt": "2026-11-28T17:32:47.333Z"
+   "detailFetchedAt": "2026-11-28T22:43:47.371Z"
   },
   {
    "id": "57417",
@@ -2150,38 +2150,38 @@
    "scorers": [
     {
      "name": "Juhász Gábor",
-     "goals": 3,
-     "teamId": "138"
+     "teamId": "138",
+     "goals": 3
     },
     {
      "name": "Zagyva Mátyás",
-     "goals": 1,
-     "teamId": "138"
+     "teamId": "138",
+     "goals": 1
     },
     {
      "name": "Takács Ábel",
-     "goals": 3,
-     "teamId": "1560"
+     "teamId": "1560",
+     "goals": 3
     },
     {
      "name": "Páll Donát Domonkos",
-     "goals": 2,
-     "teamId": "1560"
+     "teamId": "1560",
+     "goals": 2
     },
     {
      "name": "Vigano Mario",
-     "goals": 1,
-     "teamId": "1560"
+     "teamId": "1560",
+     "goals": 1
     },
     {
      "name": "Lenti Bulcsú",
-     "goals": 1,
-     "teamId": "1560"
+     "teamId": "1560",
+     "goals": 1
     },
     {
      "name": "Bognár Milán",
-     "goals": 1,
-     "teamId": "1560"
+     "teamId": "1560",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-11-28T17:32:47.333Z"
@@ -2208,7 +2208,7 @@
      "teamId": "51"
     }
    ],
-   "detailFetchedAt": "2026-11-28T17:32:47.333Z"
+   "detailFetchedAt": "2026-11-28T22:43:47.371Z"
   },
   {
    "id": "x-55-L5D-202611302000-inflazio-toki-taka-fc",
@@ -2482,7 +2482,7 @@
    "teamId": "1495",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Tóth Botond",
+    "name": "Erdős Péter Zsombot",
     "goals": 2
    },
    "seasonsCount": 3,

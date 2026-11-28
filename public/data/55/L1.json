@@ -2117,7 +2117,7 @@
      "teamId": "199"
     }
    ],
-   "detailFetchedAt": "2026-11-28T17:32:47.333Z"
+   "detailFetchedAt": "2026-11-28T22:43:47.371Z"
   },
   {
    "id": "48352",
@@ -2224,7 +2224,7 @@
      "teamId": "69"
     }
    ],
-   "detailFetchedAt": "2026-11-28T17:32:47.333Z"
+   "detailFetchedAt": "2026-11-28T22:43:47.371Z"
   },
   {
    "id": "48355",
@@ -2237,7 +2237,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-11-28T17:32:47.333Z"
+   "detailFetchedAt": "2026-11-28T22:43:47.371Z"
   },
   {
    "id": "48356",
@@ -2304,7 +2304,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-11-28T17:32:47.333Z"
+   "detailFetchedAt": "2026-11-28T22:43:47.371Z"
   },
   {
    "id": "48358",
@@ -2319,33 +2319,33 @@
    "scorers": [
     {
      "name": "Füle András",
-     "goals": 2,
-     "teamId": "100"
+     "teamId": "100",
+     "goals": 2
     },
     {
      "name": "Horváth Zalán",
-     "goals": 2,
-     "teamId": "100"
+     "teamId": "100",
+     "goals": 2
     },
     {
      "name": "Horváth Bálint",
-     "goals": 1,
-     "teamId": "100"
+     "teamId": "100",
+     "goals": 1
     },
     {
      "name": "Raport Dániel",
-     "goals": 3,
-     "teamId": "199"
+     "teamId": "199",
+     "goals": 3
     },
     {
      "name": "Stranyóczky László",
-     "goals": 1,
-     "teamId": "199"
+     "teamId": "199",
+     "goals": 1
     },
     {
      "name": "Alt Ákos",
-     "goals": 1,
-     "teamId": "199"
+     "teamId": "199",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-11-28T17:32:47.333Z"
