@@ -1943,7 +1943,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-11-28T22:43:47.371Z"
+   "detailFetchedAt": "2026-11-29T07:27:09.564Z"
   },
   {
    "id": "57297",
@@ -2044,7 +2044,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-11-28T22:43:47.371Z"
+   "detailFetchedAt": "2026-11-29T07:27:09.564Z"
   },
   {
    "id": "57391",
@@ -2103,21 +2103,21 @@
    "scorers": [
     {
      "name": "Susán Henrik",
-     "teamId": "1533",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1533"
     },
     {
      "name": "Szász Gergely Gábor",
-     "teamId": "1533",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1533"
     },
     {
      "name": "Felszner Márk",
-     "teamId": "1533",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1533"
     }
    ],
-   "detailFetchedAt": "2026-11-28T22:43:47.371Z"
+   "detailFetchedAt": "2026-11-29T07:27:09.564Z"
   },
   {
    "id": "57384",
@@ -2413,7 +2413,7 @@
    "teamId": "1559",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Hudi Martin",
+    "name": "Budai Bálint",
     "goals": 3
    },
    "seasonsCount": 1,

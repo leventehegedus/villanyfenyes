@@ -2069,7 +2069,7 @@
      "teamId": "1562"
     }
    ],
-   "detailFetchedAt": "2026-11-28T23:40:39.293Z"
+   "detailFetchedAt": "2026-11-29T07:27:09.564Z"
   },
   {
    "id": "57315",
@@ -2108,7 +2108,7 @@
      "teamId": "1526"
     }
    ],
-   "detailFetchedAt": "2026-11-28T23:40:39.293Z"
+   "detailFetchedAt": "2026-11-29T07:27:09.564Z"
   },
   {
    "id": "57303",
@@ -2132,7 +2132,7 @@
      "teamId": "19"
     }
    ],
-   "detailFetchedAt": "2026-11-28T23:40:39.293Z"
+   "detailFetchedAt": "2026-11-29T07:27:09.564Z"
   },
   {
    "id": "57345",
@@ -2145,7 +2145,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-11-28T23:40:39.293Z"
+   "detailFetchedAt": "2026-11-29T07:27:09.564Z"
   },
   {
    "id": "57412",
@@ -2253,53 +2253,53 @@
    "scorers": [
     {
      "name": "Bodroghy Kristóf",
-     "goals": 3,
-     "teamId": "151"
+     "teamId": "151",
+     "goals": 3
     },
     {
      "name": "Dobos-Kovács Mihály",
-     "goals": 1,
-     "teamId": "151"
+     "teamId": "151",
+     "goals": 1
     },
     {
      "name": "Kardos Gábor",
-     "goals": 1,
-     "teamId": "151"
+     "teamId": "151",
+     "goals": 1
     },
     {
      "name": "Daniel Soós",
-     "goals": 1,
-     "teamId": "151"
+     "teamId": "151",
+     "goals": 1
     },
     {
      "name": "Andor Levente",
-     "goals": 3,
-     "teamId": "1526"
+     "teamId": "1526",
+     "goals": 3
     },
     {
      "name": "Szakály Máté",
-     "goals": 2,
-     "teamId": "1526"
+     "teamId": "1526",
+     "goals": 2
     },
     {
      "name": "Ujfaludi Gábor",
-     "goals": 1,
-     "teamId": "1526"
+     "teamId": "1526",
+     "goals": 1
     },
     {
      "name": "Szakonyi Bence Csongor",
-     "goals": 1,
-     "teamId": "1526"
+     "teamId": "1526",
+     "goals": 1
     },
     {
      "name": "Ötvös Zsombor Kálmán",
-     "goals": 1,
-     "teamId": "1526"
+     "teamId": "1526",
+     "goals": 1
     },
     {
      "name": "Beke Dániel",
-     "goals": 1,
-     "teamId": "1526"
+     "teamId": "1526",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-11-28T23:40:39.293Z"
@@ -2315,7 +2315,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-11-28T23:40:39.293Z"
+   "detailFetchedAt": "2026-11-29T07:27:09.564Z"
   },
   {
    "id": "56520",
@@ -2339,7 +2339,7 @@
      "teamId": "151"
     }
    ],
-   "detailFetchedAt": "2026-11-28T23:40:39.293Z"
+   "detailFetchedAt": "2026-11-29T07:27:09.564Z"
   },
   {
    "id": "x-55-L5A-202611301900-a-kispad-legjobbjai-elmarad-fc",
