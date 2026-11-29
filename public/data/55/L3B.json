@@ -2067,7 +2067,7 @@
      "teamId": "27"
     }
    ],
-   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
+   "detailFetchedAt": "2026-11-29T23:03:54.876Z"
   },
   {
    "id": "56640",
@@ -2121,7 +2121,7 @@
      "teamId": "146"
     }
    ],
-   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
+   "detailFetchedAt": "2026-11-29T23:03:54.876Z"
   },
   {
    "id": "57328",
@@ -2140,7 +2140,7 @@
      "teamId": "98"
     }
    ],
-   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
+   "detailFetchedAt": "2026-11-29T23:03:54.876Z"
   },
   {
    "id": "57357",
@@ -2223,7 +2223,7 @@
      "teamId": "233"
     }
    ],
-   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
+   "detailFetchedAt": "2026-11-29T23:03:54.876Z"
   },
   {
    "id": "57389",
@@ -2282,7 +2282,7 @@
      "teamId": "98"
     }
    ],
-   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
+   "detailFetchedAt": "2026-11-29T23:03:54.876Z"
   },
   {
    "id": "57399",
@@ -2294,8 +2294,19 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
+   "scorers": [
+    {
+     "name": "Cservenák Csaba",
+     "goals": 3,
+     "teamId": "64"
+    },
+    {
+     "name": "Juhász László",
+     "goals": 2,
+     "teamId": "64"
+    }
+   ],
+   "detailFetchedAt": "2026-11-29T23:03:54.876Z"
   },
   {
    "id": "57405",
@@ -2324,7 +2335,7 @@
      "teamId": "146"
     }
    ],
-   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
+   "detailFetchedAt": "2026-11-29T23:03:54.876Z"
   },
   {
    "id": "x-55-L3B-202611302000-vizes-zsomle-relazio",

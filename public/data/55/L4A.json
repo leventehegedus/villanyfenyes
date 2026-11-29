@@ -2007,7 +2007,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
+   "detailFetchedAt": "2026-11-29T23:03:54.876Z"
   },
   {
    "id": "57323",
@@ -2075,7 +2075,7 @@
      "teamId": "1523"
     }
    ],
-   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
+   "detailFetchedAt": "2026-11-29T23:03:54.876Z"
   },
   {
    "id": "57378",
@@ -2114,7 +2114,7 @@
      "teamId": "126"
     }
    ],
-   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
+   "detailFetchedAt": "2026-11-29T23:03:54.876Z"
   },
   {
    "id": "57360",
@@ -2187,7 +2187,7 @@
      "teamId": "1520"
     }
    ],
-   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
+   "detailFetchedAt": "2026-11-29T23:03:54.876Z"
   },
   {
    "id": "57414",
@@ -2202,28 +2202,28 @@
    "scorers": [
     {
      "name": "Leposa Péter",
-     "goals": 1,
-     "teamId": "20"
+     "teamId": "20",
+     "goals": 1
     },
     {
      "name": "Kiss Ádám",
-     "goals": 1,
-     "teamId": "20"
+     "teamId": "20",
+     "goals": 1
     },
     {
      "name": "Beke PÉter",
-     "goals": 1,
-     "teamId": "20"
+     "teamId": "20",
+     "goals": 1
     },
     {
      "name": "Horváth Gergő",
-     "goals": 1,
-     "teamId": "20"
+     "teamId": "20",
+     "goals": 1
     },
     {
      "name": "Beke Gábor",
-     "goals": 1,
-     "teamId": "20"
+     "teamId": "20",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-11-29T17:51:03.041Z"
@@ -2397,7 +2397,7 @@
    "teamId": "126",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Nagy Ádám",
+    "name": "Himics Dávid",
     "goals": 6
    },
    "seasonsCount": 10,

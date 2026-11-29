@@ -2055,7 +2055,7 @@
      "teamId": "54"
     }
    ],
-   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
+   "detailFetchedAt": "2026-11-29T23:03:54.876Z"
   },
   {
    "id": "57350",
@@ -2153,18 +2153,18 @@
    "scorers": [
     {
      "name": "Szöllősi Bálint",
-     "goals": 1,
-     "teamId": "80"
+     "teamId": "80",
+     "goals": 1
     },
     {
      "name": "Szegedi Levente",
-     "goals": 2,
-     "teamId": "1508"
+     "teamId": "1508",
+     "goals": 2
     },
     {
      "name": "Révész Levente",
-     "goals": 1,
-     "teamId": "1508"
+     "teamId": "1508",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-11-29T17:51:03.041Z"
@@ -2191,7 +2191,7 @@
      "teamId": "62"
     }
    ],
-   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
+   "detailFetchedAt": "2026-11-29T23:03:54.876Z"
   },
   {
    "id": "x-55-L4B-202612011800-felizgatott-makaronik-twisters",
@@ -2408,7 +2408,7 @@
    "teamId": "62",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Pusztai Bertalan",
+    "name": "Rafael Moreira de Souza",
     "goals": 5
    },
    "seasonsCount": 5,

@@ -1943,7 +1943,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
+   "detailFetchedAt": "2026-11-29T23:03:54.876Z"
   },
   {
    "id": "57297",
@@ -2044,7 +2044,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
+   "detailFetchedAt": "2026-11-29T23:03:54.876Z"
   },
   {
    "id": "57391",
@@ -2059,33 +2059,33 @@
    "scorers": [
     {
      "name": "Tóth Ákos",
-     "goals": 1,
-     "teamId": "58"
+     "teamId": "58",
+     "goals": 1
     },
     {
      "name": "Sudár Roland",
-     "goals": 1,
-     "teamId": "58"
+     "teamId": "58",
+     "goals": 1
     },
     {
      "name": "Németh Bence",
-     "goals": 1,
-     "teamId": "58"
+     "teamId": "58",
+     "goals": 1
     },
     {
      "name": "Bácskai Zoltán",
-     "goals": 1,
-     "teamId": "143"
+     "teamId": "143",
+     "goals": 1
     },
     {
      "name": "Tóth Gergely",
-     "goals": 1,
-     "teamId": "143"
+     "teamId": "143",
+     "goals": 1
     },
     {
      "name": "Fukker Norbert",
-     "goals": 1,
-     "teamId": "143"
+     "teamId": "143",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-11-29T17:51:03.041Z"
@@ -2117,7 +2117,7 @@
      "teamId": "1533"
     }
    ],
-   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
+   "detailFetchedAt": "2026-11-29T23:03:54.876Z"
   },
   {
    "id": "57384",
@@ -2132,28 +2132,28 @@
    "scorers": [
     {
      "name": "Hódi Péter",
-     "goals": 1,
-     "teamId": "215"
+     "teamId": "215",
+     "goals": 1
     },
     {
      "name": "Adrien Morin",
-     "goals": 1,
-     "teamId": "215"
+     "teamId": "215",
+     "goals": 1
     },
     {
      "name": "Matyi Bálint",
-     "goals": 1,
-     "teamId": "215"
+     "teamId": "215",
+     "goals": 1
     },
     {
      "name": "Budai Bálint",
-     "goals": 3,
-     "teamId": "1559"
+     "teamId": "1559",
+     "goals": 3
     },
     {
      "name": "Székely István",
-     "goals": 1,
-     "teamId": "1559"
+     "teamId": "1559",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-11-29T17:51:03.041Z"
@@ -2413,7 +2413,7 @@
    "teamId": "1559",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Hudi Martin",
+    "name": "Budai Bálint",
     "goals": 3
    },
    "seasonsCount": 1,

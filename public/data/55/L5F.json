@@ -1515,7 +1515,7 @@
      "teamId": "122"
     }
    ],
-   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
+   "detailFetchedAt": "2026-11-29T23:03:54.876Z"
   },
   {
    "id": "57308",
@@ -1528,7 +1528,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
+   "detailFetchedAt": "2026-11-29T23:03:54.876Z"
   },
   {
    "id": "57287",
@@ -1580,7 +1580,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
+   "detailFetchedAt": "2026-11-29T23:03:54.876Z"
   },
   {
    "id": "57377",
@@ -1639,38 +1639,38 @@
    "scorers": [
     {
      "name": "Szabó Dávid",
-     "goals": 2,
-     "teamId": "1527"
+     "teamId": "1527",
+     "goals": 2
     },
     {
      "name": "Erdősi Márk",
-     "goals": 2,
-     "teamId": "1527"
+     "teamId": "1527",
+     "goals": 2
     },
     {
      "name": "Fábián Bence",
-     "goals": 1,
-     "teamId": "1527"
+     "teamId": "1527",
+     "goals": 1
     },
     {
      "name": "Németh Botond Mór",
-     "goals": 1,
-     "teamId": "1527"
+     "teamId": "1527",
+     "goals": 1
     },
     {
      "name": "Fejes Olivér",
-     "goals": 1,
-     "teamId": "1527"
+     "teamId": "1527",
+     "goals": 1
     },
     {
      "name": "Blaskó Zoltán",
-     "goals": 1,
-     "teamId": "1527"
+     "teamId": "1527",
+     "goals": 1
     },
     {
      "name": "Pál Mihály",
-     "goals": 3,
-     "teamId": "1549"
+     "teamId": "1549",
+     "goals": 3
     }
    ],
    "detailFetchedAt": "2026-11-29T17:51:03.041Z"
@@ -1707,7 +1707,7 @@
      "teamId": "55"
     }
    ],
-   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
+   "detailFetchedAt": "2026-11-29T23:03:54.876Z"
   },
   {
    "id": "57367",
@@ -1741,7 +1741,7 @@
      "teamId": "89"
     }
    ],
-   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
+   "detailFetchedAt": "2026-11-29T23:03:54.876Z"
   },
   {
    "id": "57502",
@@ -1754,7 +1754,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
+   "detailFetchedAt": "2026-11-29T23:03:54.876Z"
   },
   {
    "id": "57420",
@@ -1783,7 +1783,7 @@
      "teamId": "1552"
     }
    ],
-   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
+   "detailFetchedAt": "2026-11-29T23:03:54.876Z"
   },
   {
    "id": "57368",
@@ -1812,7 +1812,7 @@
      "teamId": "1549"
     }
    ],
-   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
+   "detailFetchedAt": "2026-11-29T23:03:54.876Z"
   },
   {
    "id": "x-55-L5F-202612012000-fontolva-harapok-john-pork-s-eleven",
@@ -1973,7 +1973,7 @@
    "teamId": "1552",
    "bestLeague": "L5F",
    "topScorer": {
-    "name": "Varga Bálint",
+    "name": "Kocsis Mátyás",
     "goals": 4
    },
    "seasonsCount": 1,

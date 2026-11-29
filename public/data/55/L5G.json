@@ -2133,7 +2133,7 @@
      "teamId": "1469"
     }
    ],
-   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
+   "detailFetchedAt": "2026-11-29T23:03:54.876Z"
   },
   {
    "id": "57619",
@@ -2167,7 +2167,7 @@
      "teamId": "1518"
     }
    ],
-   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
+   "detailFetchedAt": "2026-11-29T23:03:54.876Z"
   },
   {
    "id": "57326",
@@ -2206,7 +2206,7 @@
      "teamId": "1534"
     }
    ],
-   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
+   "detailFetchedAt": "2026-11-29T23:03:54.876Z"
   },
   {
    "id": "57339",
@@ -2260,48 +2260,48 @@
    "scorers": [
     {
      "name": "Balogh Marcell János",
-     "goals": 3,
-     "teamId": "212"
+     "teamId": "212",
+     "goals": 3
     },
     {
      "name": "Borbély Balázs",
-     "goals": 1,
-     "teamId": "212"
+     "teamId": "212",
+     "goals": 1
     },
     {
      "name": "Vasbányai Vince",
-     "goals": 3,
-     "teamId": "1488"
+     "teamId": "1488",
+     "goals": 3
     },
     {
      "name": "Heffner Attila Hunor",
-     "goals": 2,
-     "teamId": "1488"
+     "teamId": "1488",
+     "goals": 2
     },
     {
      "name": "Dékány Péter",
-     "goals": 2,
-     "teamId": "1488"
+     "teamId": "1488",
+     "goals": 2
     },
     {
      "name": "Lukács Ákos",
-     "goals": 2,
-     "teamId": "1488"
+     "teamId": "1488",
+     "goals": 2
     },
     {
      "name": "Kovács Barna",
-     "goals": 1,
-     "teamId": "1488"
+     "teamId": "1488",
+     "goals": 1
     },
     {
      "name": "Péteri Bendegúz",
-     "goals": 1,
-     "teamId": "1488"
+     "teamId": "1488",
+     "goals": 1
     },
     {
      "name": "Lukács Ádám",
-     "goals": 1,
-     "teamId": "1488"
+     "teamId": "1488",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-11-29T17:51:03.041Z"
@@ -2355,8 +2355,24 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
+   "scorers": [
+    {
+     "name": "Gecsei Bendegúz István",
+     "goals": 4,
+     "teamId": "212"
+    },
+    {
+     "name": "Balogh Marcell János",
+     "goals": 1,
+     "teamId": "212"
+    },
+    {
+     "name": "Borbély Balázs",
+     "goals": 1,
+     "teamId": "212"
+    }
+   ],
+   "detailFetchedAt": "2026-11-29T23:03:54.876Z"
   },
   {
    "id": "57373",
@@ -2385,7 +2401,7 @@
      "teamId": "1572"
     }
    ],
-   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
+   "detailFetchedAt": "2026-11-29T23:03:54.876Z"
   },
   {
    "id": "57423",
@@ -2414,7 +2430,7 @@
      "teamId": "1557"
     }
    ],
-   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
+   "detailFetchedAt": "2026-11-29T23:03:54.876Z"
   },
   {
    "id": "57394",
@@ -2443,7 +2459,7 @@
      "teamId": "1567"
     }
    ],
-   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
+   "detailFetchedAt": "2026-11-29T23:03:54.876Z"
   },
   {
    "id": "x-55-L5G-202611301900-asc-legends-george-fc",
@@ -2684,7 +2700,7 @@
    "teamId": "1518",
    "bestLeague": "L5G",
    "topScorer": {
-    "name": "Székács Kristóf",
+    "name": "Hegedűs András",
     "goals": 4
    },
    "seasonsCount": 2,
