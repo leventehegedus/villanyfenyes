@@ -160,3 +160,28 @@ test('all-time rankings page lists the four boards with links to team pages', as
   await page.getByRole('link', { name: 'Lokomotív MFC' }).first().click()
   await expect(page).toHaveURL(/\/t\/69\/osszes/)
 })
+
+test('team search ignores accents and opens the team page', async ({ page }) => {
+  await page.goto('/?s=55&l=L1')
+  await page.getByRole('button', { name: 'Csapat keresése' }).click()
+  await page.getByRole('searchbox').fill('lokomotiv')
+  await page.getByRole('dialog').getByRole('link', { name: /Lokomotív MFC/ }).click()
+  await expect(page).toHaveURL(/\/t\/69\?s=55&l=L1/)
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+})
+
+test('schedule: a team name opens the team page, the score only opens the popup', async ({ page }) => {
+  await page.goto('/menetrend?s=55')
+  const score = page.getByRole('link', { name: /Mérkőzés részletei: / }).first()
+  await expect(score).toBeVisible()
+  const day = await page.getByRole('heading', { level: 2 }).first().innerText()
+  await score.click()
+  await expect(page.getByRole('dialog')).toBeVisible()
+  await expect(page).toHaveURL(/\/m\//)
+  await page.getByRole('dialog').getByRole('button', { name: 'Bezár' }).click()
+  await expect(page).toHaveURL(/\/menetrend\?s=55$/)
+  await expect(page.getByRole('heading', { level: 2 }).first()).toHaveText(day, { ignoreCase: true })
+  await page.getByRole('main').locator('li a[href^="/t/"]').first().click()
+  await expect(page).toHaveURL(/\/t\//)
+  await expect(page.getByRole('dialog')).toHaveCount(0)
+})

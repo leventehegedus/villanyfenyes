@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 import type { ReactNode } from 'react'
-import { Link } from 'react-router'
+import { Link, useLocation } from 'react-router'
 import { usePrefs, useT } from '@/hooks/prefs'
 import { formatDay, formatKickoffShort } from '@/lib/format'
 import { groupByWeek, weekStart } from '@/lib/schedule'
@@ -17,28 +17,34 @@ export function MatchRow({ match: m, teamName, keep, now }: RowProps) {
   const played = isPlayed(m)
   const when = formatKickoffShort(m.kickoff, prefs.locale, prefs.timeZone) ?? t('noKickoff')
   const future = m.kickoff !== null && Date.parse(m.kickoff) > now.getTime()
+  // The page stays behind the match popup (see App): the link carries where it was opened from.
+  const location = useLocation()
   const side = (id: string, align: string) => (
-    <span className={cn('line-clamp-2 min-w-0 hyphens-auto', align)}>{teamName(id)}</span>
+    <Link
+      to={`/t/${encodeURIComponent(id)}${keep}`}
+      className={cn('flex min-w-0 items-center self-stretch rounded-lg px-2 py-2 hover:bg-accent focus-visible:bg-accent', align)}
+    >
+      <span className="line-clamp-2 min-w-0 hyphens-auto">{teamName(id)}</span>
+    </Link>
   )
+  const score = played ? `${m.homeGoals}:${m.awayGoals}` : future ? t('scheduled') : t('noResult')
   return (
-    <li>
+    <li className="grid grid-cols-[1fr_auto_1fr] items-center gap-1 text-sm">
+      {side(m.homeTeamId, 'justify-end text-right')}
       <Link
         to={`/m/${encodeURIComponent(m.id)}${keep}`}
-        className="grid grid-cols-[1fr_auto_1fr] items-center gap-2 rounded-lg px-2 py-2 text-sm hover:bg-accent focus-visible:bg-accent"
+        state={{ background: location }}
+        aria-label={t('openMatch', { match: `${teamName(m.homeTeamId)} – ${teamName(m.awayTeamId)}, ${score}, ${when}` })}
+        className="flex min-w-24 flex-col items-center rounded-lg px-1 py-2 hover:bg-accent focus-visible:bg-accent"
       >
-        {side(m.homeTeamId, 'text-right')}
-        <span className="flex min-w-16 flex-col items-center">
-          {played ? (
-            <span className="tabular rounded-md bg-secondary px-2 font-mono font-semibold">
-              {m.homeGoals}:{m.awayGoals}
-            </span>
-          ) : (
-            <span className="text-xs text-muted-foreground">{future ? t('scheduled') : t('noResult')}</span>
-          )}
-          <span className="text-[11px] whitespace-nowrap text-muted-foreground">{when}</span>
-        </span>
-        {side(m.awayTeamId, 'text-left')}
+        {played ? (
+          <span className="tabular rounded-md bg-secondary px-2 font-mono font-semibold">{score}</span>
+        ) : (
+          <span className="text-xs text-muted-foreground">{score}</span>
+        )}
+        <span className="text-[11px] whitespace-nowrap text-muted-foreground">{when}</span>
       </Link>
+      {side(m.awayTeamId, 'justify-start text-left')}
     </li>
   )
 }
