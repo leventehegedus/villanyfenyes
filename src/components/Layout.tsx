@@ -6,6 +6,7 @@ import { Button } from '@/components/ui/button'
 import { DropdownMenu, DropdownMenuContent, DropdownMenuRadioGroup, DropdownMenuRadioItem, DropdownMenuTrigger } from '@/components/ui/dropdown-menu'
 import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle } from '@/components/ui/sheet'
 import { DataStatus } from '@/components/DataStatus'
+import { TeamSearch } from '@/components/TeamSearch'
 import { ListSkeleton } from '@/components/QueryBoundary'
 import { usePrefs, useT } from '@/hooks/prefs'
 import type { Prefs } from '@/hooks/prefs'
@@ -73,6 +74,7 @@ function HeaderControls({ keep }: { keep: string }) {
   const ThemeIcon = THEME_ICON[prefs.theme]
   return (
     <div className="flex items-center gap-1">
+      <TeamSearch className={ON_DARK} />
       <NavLink
         to={`${SETTINGS.to}${keep}`}
         aria-label={t(SETTINGS.label)}

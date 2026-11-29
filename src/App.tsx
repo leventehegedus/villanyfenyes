@@ -1,5 +1,6 @@
-import { lazy } from 'react'
-import { BrowserRouter, Route, Routes } from 'react-router'
+import { lazy, Suspense } from 'react'
+import { BrowserRouter, Route, Routes, useLocation } from 'react-router'
+import type { Location } from 'react-router'
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import { Layout } from '@/components/Layout'
 import { PrefsProvider } from '@/components/PrefsProvider'
@@ -31,35 +32,57 @@ const queryClient = new QueryClient({
   },
 })
 
+/**
+ * A match opened from a list keeps that page rendered underneath and only adds the popup.
+ * A direct /m/:matchId link has no background and shows the schedule behind it.
+ */
+function AppRoutes() {
+  const location = useLocation()
+  const state = location.state as { background?: Location } | null
+  const background = state?.background
+  return (
+    <>
+      <Routes location={background ?? location}>
+        <Route element={<Layout />}>
+          <Route index element={<StandingsPage />} />
+          <Route path="menetrend" element={<SchedulePage />} />
+          <Route
+            path="m/:matchId"
+            element={
+              <>
+                <SchedulePage />
+                <MatchDialog />
+              </>
+            }
+          />
+          <Route path="t/:teamId/osszes" element={<TeamAllTimePage />} />
+          <Route path="t/:teamId" element={<TeamPage />} />
+          <Route path="j/:teamId/:name" element={<PlayerPage />} />
+          <Route path="golok" element={<ScorersPage />} />
+          <Route path="statisztika" element={<StatsPage />} />
+          <Route path="orokranglista" element={<LeaderboardPage />} />
+          <Route path="beallitasok" element={<SettingsPage />} />
+          <Route path="*" element={<NotFoundPage />} />
+        </Route>
+      </Routes>
+      {background && (
+        <Suspense fallback={null}>
+          <Routes>
+            <Route path="m/:matchId" element={<MatchDialog />} />
+          </Routes>
+        </Suspense>
+      )}
+    </>
+  )
+}
+
 export default function App() {
   return (
     <QueryClientProvider client={queryClient}>
       <PrefsProvider>
         <TooltipProvider disableHoverableContent>
           <BrowserRouter>
-            <Routes>
-              <Route element={<Layout />}>
-                <Route index element={<StandingsPage />} />
-                <Route path="menetrend" element={<SchedulePage />} />
-                <Route
-                  path="m/:matchId"
-                  element={
-                    <>
-                      <SchedulePage />
-                      <MatchDialog />
-                    </>
-                  }
-                />
-                <Route path="t/:teamId/osszes" element={<TeamAllTimePage />} />
-                <Route path="t/:teamId" element={<TeamPage />} />
-                <Route path="j/:teamId/:name" element={<PlayerPage />} />
-                <Route path="golok" element={<ScorersPage />} />
-                <Route path="statisztika" element={<StatsPage />} />
-                <Route path="orokranglista" element={<LeaderboardPage />} />
-                <Route path="beallitasok" element={<SettingsPage />} />
-                <Route path="*" element={<NotFoundPage />} />
-              </Route>
-            </Routes>
+            <AppRoutes />
           </BrowserRouter>
           <Toaster />
         </TooltipProvider>
