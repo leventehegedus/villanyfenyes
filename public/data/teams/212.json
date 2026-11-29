@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
+    "played": 9,
     "won": 3,
     "drawn": 2,
-    "lost": 3,
-    "goalsFor": 35,
-    "goalsAgainst": 49,
+    "lost": 4,
+    "goalsFor": 39,
+    "goalsAgainst": 61,
     "points": 11
    }
   }
@@ -128,6 +128,19 @@
     "goalsAgainst": 6,
     "points": 1
    }
+  },
+  {
+   "teamId": "1488",
+   "name": "she said she was 5+1",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 4,
+    "goalsAgainst": 12,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -227,8 +240,8 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Németh Norbert",
@@ -237,9 +250,15 @@
     "hatTricks": 1
    },
    {
+    "name": "Balogh Marcell János",
+    "goals": 7,
+    "matches": 5,
+    "hatTricks": 1
+   },
+   {
     "name": "Borbély Balázs",
-    "goals": 6,
-    "matches": 3,
+    "goals": 7,
+    "matches": 4,
     "hatTricks": 1
    },
    {
@@ -253,12 +272,6 @@
     "goals": 5,
     "matches": 3,
     "hatTricks": 1
-   },
-   {
-    "name": "Balogh Marcell János",
-    "goals": 4,
-    "matches": 4,
-    "hatTricks": 0
    },
    {
     "name": "Mészár Ádám",

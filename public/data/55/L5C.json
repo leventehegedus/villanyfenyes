@@ -40,14 +40,14 @@
    "name": "DEG(eneráltak)"
   },
   {
-   "id": "1565",
-   "siteId": 1565,
-   "name": "szopókás póverád"
-  },
-  {
    "id": "181",
    "siteId": 181,
    "name": "Brazilok"
+  },
+  {
+   "id": "1565",
+   "siteId": 1565,
+   "name": "szopókás póverád"
   },
   {
    "id": "1473",
@@ -177,28 +177,30 @@
   },
   {
    "position": 8,
-   "teamId": "1565",
+   "teamId": "181",
    "played": 8,
-   "won": 3,
-   "drawn": 1,
+   "won": 4,
+   "drawn": 0,
    "lost": 4,
-   "goalsFor": 44,
-   "goalsAgainst": 49,
-   "goalDiff": -5,
-   "points": 10,
-   "markers": []
+   "goalsFor": 35,
+   "goalsAgainst": 34,
+   "goalDiff": 1,
+   "points": 12,
+   "markers": [
+    "winStreak"
+   ]
   },
   {
    "position": 9,
-   "teamId": "181",
-   "played": 7,
+   "teamId": "1565",
+   "played": 9,
    "won": 3,
-   "drawn": 0,
-   "lost": 4,
-   "goalsFor": 30,
-   "goalsAgainst": 34,
-   "goalDiff": -4,
-   "points": 9,
+   "drawn": 1,
+   "lost": 5,
+   "goalsFor": 44,
+   "goalsAgainst": 54,
+   "goalDiff": -10,
+   "points": 10,
    "markers": []
   },
   {
@@ -2110,7 +2112,7 @@
      "teamId": "241"
     }
    ],
-   "detailFetchedAt": "2026-11-29T07:27:09.564Z"
+   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
   },
   {
    "id": "57294",
@@ -2144,7 +2146,7 @@
      "teamId": "181"
     }
    ],
-   "detailFetchedAt": "2026-11-29T07:27:09.564Z"
+   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
   },
   {
    "id": "57292",
@@ -2256,7 +2258,7 @@
      "teamId": "132"
     }
    ],
-   "detailFetchedAt": "2026-11-29T07:27:09.564Z"
+   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
   },
   {
    "id": "57374",
@@ -2304,11 +2306,11 @@
    "awayTeamId": "1565",
    "kickoff": "2026-11-26T17:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 5,
+   "awayGoals": 0,
+   "status": "played",
    "scorers": [],
-   "detailFetchedAt": "2026-11-29T07:27:09.564Z"
+   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
   },
   {
    "id": "57390",
@@ -2320,8 +2322,34 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-11-29T07:27:09.564Z"
+   "scorers": [
+    {
+     "name": "Péntek Péter",
+     "goals": 5,
+     "teamId": "241"
+    },
+    {
+     "name": "Elekes Dániel",
+     "goals": 5,
+     "teamId": "241"
+    },
+    {
+     "name": "Szerencsi Márton",
+     "goals": 2,
+     "teamId": "241"
+    },
+    {
+     "name": "Centgraf András",
+     "goals": 1,
+     "teamId": "241"
+    },
+    {
+     "name": "Horog Zalán",
+     "goals": 1,
+     "teamId": "241"
+    }
+   ],
+   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
   },
   {
    "id": "57387",
@@ -2350,7 +2378,7 @@
      "teamId": "1544"
     }
    ],
-   "detailFetchedAt": "2026-11-29T07:27:09.564Z"
+   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
   },
   {
    "id": "x-55-L5C-202612021900-el-westham-united-stoczek-wanderers-fc",
@@ -2568,16 +2596,6 @@
    "matchesPlayed": 7
   },
   {
-   "teamId": "1565",
-   "bestLeague": "L5C",
-   "topScorer": {
-    "name": "Maradi Bene",
-    "goals": 4
-   },
-   "seasonsCount": 1,
-   "matchesPlayed": 8
-  },
-  {
    "teamId": "181",
    "bestLeague": "L3B",
    "topScorer": {
@@ -2585,13 +2603,23 @@
     "goals": 5
    },
    "seasonsCount": 9,
-   "matchesPlayed": 7
+   "matchesPlayed": 8
+  },
+  {
+   "teamId": "1565",
+   "bestLeague": "L5C",
+   "topScorer": {
+    "name": "Maradi Bene",
+    "goals": 4
+   },
+   "seasonsCount": 1,
+   "matchesPlayed": 9
   },
   {
    "teamId": "1473",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Szekeres Kornél",
+    "name": "Tóth Martin",
     "goals": 3
    },
    "seasonsCount": 4,
@@ -2601,7 +2629,7 @@
    "teamId": "75",
    "bestLeague": "L5A",
    "topScorer": {
-    "name": "Paksi Ábel",
+    "name": "Barnabás Ilosvai",
     "goals": 3
    },
    "seasonsCount": 3,

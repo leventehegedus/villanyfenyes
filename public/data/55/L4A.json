@@ -194,29 +194,28 @@
   {
    "position": 9,
    "teamId": "20",
-   "played": 9,
-   "won": 2,
+   "played": 10,
+   "won": 3,
    "drawn": 1,
    "lost": 6,
-   "goalsFor": 23,
+   "goalsFor": 28,
    "goalsAgainst": 46,
-   "goalDiff": -23,
-   "points": 7,
+   "goalDiff": -18,
+   "points": 10,
    "markers": [
-    "lossStreak",
     "relegation"
    ]
   },
   {
    "position": 10,
    "teamId": "205",
-   "played": 7,
+   "played": 8,
    "won": 2,
    "drawn": 0,
-   "lost": 5,
+   "lost": 6,
    "goalsFor": 20,
-   "goalsAgainst": 33,
-   "goalDiff": -13,
+   "goalsAgainst": 38,
+   "goalDiff": -18,
    "points": 6,
    "markers": [
     "lossStreak",
@@ -2008,7 +2007,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-11-29T07:27:09.564Z"
+   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
   },
   {
    "id": "57323",
@@ -2076,7 +2075,7 @@
      "teamId": "1523"
     }
    ],
-   "detailFetchedAt": "2026-11-29T07:27:09.564Z"
+   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
   },
   {
    "id": "57378",
@@ -2115,7 +2114,7 @@
      "teamId": "126"
     }
    ],
-   "detailFetchedAt": "2026-11-29T07:27:09.564Z"
+   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
   },
   {
    "id": "57360",
@@ -2188,7 +2187,7 @@
      "teamId": "1520"
     }
    ],
-   "detailFetchedAt": "2026-11-29T07:27:09.564Z"
+   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
   },
   {
    "id": "57414",
@@ -2197,11 +2196,37 @@
    "awayTeamId": "205",
    "kickoff": "2026-11-27T20:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-11-29T07:27:09.564Z"
+   "homeGoals": 5,
+   "awayGoals": 0,
+   "status": "played",
+   "scorers": [
+    {
+     "name": "Leposa Péter",
+     "goals": 1,
+     "teamId": "20"
+    },
+    {
+     "name": "Kiss Ádám",
+     "goals": 1,
+     "teamId": "20"
+    },
+    {
+     "name": "Beke PÉter",
+     "goals": 1,
+     "teamId": "20"
+    },
+    {
+     "name": "Horváth Gergő",
+     "goals": 1,
+     "teamId": "20"
+    },
+    {
+     "name": "Beke Gábor",
+     "goals": 1,
+     "teamId": "20"
+    }
+   ],
+   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
   },
   {
    "id": "x-55-L4A-202612021800-buda-ballers-ibiza",
@@ -2372,7 +2397,7 @@
    "teamId": "126",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Himics Dávid",
+    "name": "Nagy Ádám",
     "goals": 6
    },
    "seasonsCount": 10,
@@ -2436,7 +2461,7 @@
     "goals": 6
    },
    "seasonsCount": 25,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "205",
@@ -2446,7 +2471,7 @@
     "goals": 5
    },
    "seasonsCount": 6,
-   "matchesPlayed": 7
+   "matchesPlayed": 8
   },
   {
    "teamId": "1523",

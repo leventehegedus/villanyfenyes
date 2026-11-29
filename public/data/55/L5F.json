@@ -1515,7 +1515,7 @@
      "teamId": "122"
     }
    ],
-   "detailFetchedAt": "2026-11-29T07:27:09.564Z"
+   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
   },
   {
    "id": "57308",
@@ -1528,7 +1528,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-11-29T07:27:09.564Z"
+   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
   },
   {
    "id": "57287",
@@ -1580,7 +1580,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-11-29T07:27:09.564Z"
+   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
   },
   {
    "id": "57377",
@@ -1639,41 +1639,41 @@
    "scorers": [
     {
      "name": "Szabó Dávid",
-     "teamId": "1527",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1527"
     },
     {
      "name": "Erdősi Márk",
-     "teamId": "1527",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1527"
     },
     {
      "name": "Fábián Bence",
-     "teamId": "1527",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1527"
     },
     {
      "name": "Németh Botond Mór",
-     "teamId": "1527",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1527"
     },
     {
      "name": "Fejes Olivér",
-     "teamId": "1527",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1527"
     },
     {
      "name": "Blaskó Zoltán",
-     "teamId": "1527",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1527"
     },
     {
      "name": "Pál Mihály",
-     "teamId": "1549",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1549"
     }
    ],
-   "detailFetchedAt": "2026-11-28T07:48:17.691Z"
+   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
   },
   {
    "id": "57362",
@@ -1707,7 +1707,7 @@
      "teamId": "55"
     }
    ],
-   "detailFetchedAt": "2026-11-29T07:27:09.564Z"
+   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
   },
   {
    "id": "57367",
@@ -1741,7 +1741,7 @@
      "teamId": "89"
     }
    ],
-   "detailFetchedAt": "2026-11-29T07:27:09.564Z"
+   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
   },
   {
    "id": "57502",
@@ -1754,7 +1754,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-11-29T07:27:09.564Z"
+   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
   },
   {
    "id": "57420",
@@ -1783,7 +1783,7 @@
      "teamId": "1552"
     }
    ],
-   "detailFetchedAt": "2026-11-29T07:27:09.564Z"
+   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
   },
   {
    "id": "57368",
@@ -1812,7 +1812,7 @@
      "teamId": "1549"
     }
    ],
-   "detailFetchedAt": "2026-11-29T07:27:09.564Z"
+   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
   },
   {
    "id": "x-55-L5F-202612012000-fontolva-harapok-john-pork-s-eleven",

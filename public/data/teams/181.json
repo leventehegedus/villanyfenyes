@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L5C",
    "finished": false,
-   "position": 9,
+   "position": 8,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 7,
-    "won": 3,
+    "played": 8,
+    "won": 4,
     "drawn": 0,
     "lost": 4,
-    "goalsFor": 30,
+    "goalsFor": 35,
     "goalsAgainst": 34,
-    "points": 9
+    "points": 12
    }
   }
  ],
@@ -115,6 +115,19 @@
     "goalsAgainst": 0,
     "points": 3
    }
+  },
+  {
+   "teamId": "1565",
+   "name": "szopókás póverád",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 0,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -148,7 +161,7 @@
  },
  "streaks": {
   "win": {
-   "length": 1,
+   "length": 2,
    "from": {
     "seasonId": 55,
     "league": "L5C",
@@ -161,15 +174,15 @@
    "to": {
     "seasonId": 55,
     "league": "L5C",
-    "matchId": "57204",
-    "kickoff": "2026-11-02T17:00:00.000Z",
-    "opponentId": "113",
+    "matchId": "57395",
+    "kickoff": "2026-11-26T17:00:00.000Z",
+    "opponentId": "1565",
     "goalsFor": 5,
     "goalsAgainst": 0
    }
   },
   "unbeaten": {
-   "length": 1,
+   "length": 2,
    "from": {
     "seasonId": 55,
     "league": "L5C",
@@ -182,9 +195,9 @@
    "to": {
     "seasonId": 55,
     "league": "L5C",
-    "matchId": "57204",
-    "kickoff": "2026-11-02T17:00:00.000Z",
-    "opponentId": "113",
+    "matchId": "57395",
+    "kickoff": "2026-11-26T17:00:00.000Z",
+    "opponentId": "1565",
     "goalsFor": 5,
     "goalsAgainst": 0
    }
@@ -211,11 +224,11 @@
    }
   }
  },
- "cleanSheets": 1,
+ "cleanSheets": 2,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
+  "playedMatches": 8,
+  "coveredMatches": 8,
   "rows": [
    {
     "name": "Hajdu Dominik",

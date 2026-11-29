@@ -119,14 +119,14 @@
   {
    "position": 4,
    "teamId": "1508",
-   "played": 8,
-   "won": 5,
+   "played": 9,
+   "won": 6,
    "drawn": 1,
    "lost": 2,
-   "goalsFor": 50,
-   "goalsAgainst": 38,
-   "goalDiff": 12,
-   "points": 16,
+   "goalsFor": 53,
+   "goalsAgainst": 39,
+   "goalDiff": 14,
+   "points": 19,
    "markers": [
     "manyGoals"
    ]
@@ -164,15 +164,17 @@
   {
    "position": 7,
    "teamId": "80",
-   "played": 7,
+   "played": 8,
    "won": 3,
    "drawn": 1,
-   "lost": 3,
-   "goalsFor": 25,
-   "goalsAgainst": 32,
-   "goalDiff": -7,
+   "lost": 4,
+   "goalsFor": 26,
+   "goalsAgainst": 35,
+   "goalDiff": -9,
    "points": 10,
-   "markers": []
+   "markers": [
+    "lossStreak"
+   ]
   },
   {
    "position": 8,
@@ -2053,7 +2055,7 @@
      "teamId": "54"
     }
    ],
-   "detailFetchedAt": "2026-11-29T07:27:09.564Z"
+   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
   },
   {
    "id": "57350",
@@ -2145,17 +2147,27 @@
    "awayTeamId": "1508",
    "kickoff": "2026-11-25T20:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 1,
+   "awayGoals": 3,
+   "status": "played",
    "scorers": [
     {
      "name": "Szöllősi Bálint",
      "goals": 1,
      "teamId": "80"
+    },
+    {
+     "name": "Szegedi Levente",
+     "goals": 2,
+     "teamId": "1508"
+    },
+    {
+     "name": "Révész Levente",
+     "goals": 1,
+     "teamId": "1508"
     }
    ],
-   "detailFetchedAt": "2026-11-29T07:27:09.564Z"
+   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
   },
   {
    "id": "57398",
@@ -2179,7 +2191,7 @@
      "teamId": "62"
     }
    ],
-   "detailFetchedAt": "2026-11-29T07:27:09.564Z"
+   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
   },
   {
    "id": "x-55-L4B-202612011800-felizgatott-makaronik-twisters",
@@ -2390,13 +2402,13 @@
     "goals": 7
    },
    "seasonsCount": 3,
-   "matchesPlayed": 8
+   "matchesPlayed": 9
   },
   {
    "teamId": "62",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Rafael Moreira de Souza",
+    "name": "Pusztai Bertalan",
     "goals": 5
    },
    "seasonsCount": 5,
@@ -2420,7 +2432,7 @@
     "goals": 5
    },
    "seasonsCount": 9,
-   "matchesPlayed": 7
+   "matchesPlayed": 8
   },
   {
    "teamId": "106",

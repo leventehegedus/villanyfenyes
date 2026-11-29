@@ -10,16 +10,16 @@
    "label": "2026 - Ősz",
    "league": "L5C",
    "finished": false,
-   "position": 8,
+   "position": 9,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
+    "played": 9,
     "won": 3,
     "drawn": 1,
-    "lost": 4,
+    "lost": 5,
     "goalsFor": 44,
-    "goalsAgainst": 49,
+    "goalsAgainst": 54,
     "points": 10
    }
   }
@@ -128,6 +128,19 @@
     "goalsAgainst": 6,
     "points": 3
    }
+  },
+  {
+   "teamId": "181",
+   "name": "Brazilok",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 0,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -225,10 +238,10 @@
   }
  },
  "cleanSheets": 1,
- "failedToScore": 0,
+ "failedToScore": 1,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Berhes Istvan Botond",

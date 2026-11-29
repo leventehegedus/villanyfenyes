@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 9,
-    "won": 2,
+    "played": 10,
+    "won": 3,
     "drawn": 1,
     "lost": 6,
-    "goalsFor": 23,
+    "goalsFor": 28,
     "goalsAgainst": 46,
-    "points": 7
+    "points": 10
    }
   }
  ],
@@ -141,17 +141,30 @@
     "goalsAgainst": 6,
     "points": 0
    }
+  },
+  {
+   "teamId": "205",
+   "name": "KFC Light",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 0,
+    "points": 3
+   }
   }
  ],
  "records": {
   "biggestWin": {
    "seasonId": 55,
    "league": "L4A",
-   "matchId": "56822",
-   "kickoff": "2026-09-28T18:00:00.000Z",
-   "opponentId": "1523",
+   "matchId": "57414",
+   "kickoff": "2026-11-27T20:00:00.000Z",
+   "opponentId": "205",
    "goalsFor": 5,
-   "goalsAgainst": 2
+   "goalsAgainst": 0
   },
   "biggestDefeat": {
    "seasonId": 55,
@@ -178,20 +191,20 @@
    "from": {
     "seasonId": 55,
     "league": "L4A",
-    "matchId": "57062",
-    "kickoff": "2026-10-21T16:00:00.000Z",
-    "opponentId": "172",
+    "matchId": "57414",
+    "kickoff": "2026-11-27T20:00:00.000Z",
+    "opponentId": "205",
     "goalsFor": 5,
-    "goalsAgainst": 4
+    "goalsAgainst": 0
    },
    "to": {
     "seasonId": 55,
     "league": "L4A",
-    "matchId": "57062",
-    "kickoff": "2026-10-21T16:00:00.000Z",
-    "opponentId": "172",
+    "matchId": "57414",
+    "kickoff": "2026-11-27T20:00:00.000Z",
+    "opponentId": "205",
     "goalsFor": 5,
-    "goalsAgainst": 4
+    "goalsAgainst": 0
    }
   },
   "unbeaten": {
@@ -199,20 +212,20 @@
    "from": {
     "seasonId": 55,
     "league": "L4A",
-    "matchId": "57062",
-    "kickoff": "2026-10-21T16:00:00.000Z",
-    "opponentId": "172",
+    "matchId": "57414",
+    "kickoff": "2026-11-27T20:00:00.000Z",
+    "opponentId": "205",
     "goalsFor": 5,
-    "goalsAgainst": 4
+    "goalsAgainst": 0
    },
    "to": {
     "seasonId": 55,
     "league": "L4A",
-    "matchId": "57062",
-    "kickoff": "2026-10-21T16:00:00.000Z",
-    "opponentId": "172",
+    "matchId": "57414",
+    "kickoff": "2026-11-27T20:00:00.000Z",
+    "opponentId": "205",
     "goalsFor": 5,
-    "goalsAgainst": 4
+    "goalsAgainst": 0
    }
   },
   "loss": {
@@ -237,22 +250,22 @@
    }
   }
  },
- "cleanSheets": 0,
+ "cleanSheets": 1,
  "failedToScore": 2,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Beke Gábor",
-    "goals": 6,
-    "matches": 4,
+    "goals": 7,
+    "matches": 5,
     "hatTricks": 0
    },
    {
     "name": "Horváth Gergő",
-    "goals": 4,
-    "matches": 4,
+    "goals": 5,
+    "matches": 5,
     "hatTricks": 0
    },
    {
@@ -262,20 +275,26 @@
     "hatTricks": 1
    },
    {
+    "name": "Kiss Ádám",
+    "goals": 4,
+    "matches": 3,
+    "hatTricks": 0
+   },
+   {
     "name": "Balázsi Gáspár",
     "goals": 3,
     "matches": 1,
     "hatTricks": 1
    },
    {
-    "name": "Kiss Ádám",
+    "name": "Beke PÉter",
     "goals": 3,
     "matches": 2,
     "hatTricks": 0
    },
    {
-    "name": "Beke PÉter",
-    "goals": 2,
+    "name": "Leposa Péter",
+    "goals": 1,
     "matches": 1,
     "hatTricks": 0
    }

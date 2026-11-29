@@ -1398,8 +1398,8 @@
    "name": "Kispályások",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 2,
-   "goalsFor": 23
+   "won": 3,
+   "goalsFor": 28
   },
   {
    "teamId": "205",
@@ -1454,8 +1454,8 @@
    "name": "Haver FC",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 5,
-   "goalsFor": 50
+   "won": 6,
+   "goalsFor": 53
   },
   {
    "teamId": "62",
@@ -1479,7 +1479,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 3,
-   "goalsFor": 25
+   "goalsFor": 26
   },
   {
    "teamId": "106",
@@ -1946,20 +1946,20 @@
    "goalsFor": 33
   },
   {
+   "teamId": "181",
+   "name": "Brazilok",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 4,
+   "goalsFor": 35
+  },
+  {
    "teamId": "1565",
    "name": "szopókás póverád",
    "titles": 0,
    "l1Seasons": 0,
    "won": 3,
    "goalsFor": 44
-  },
-  {
-   "teamId": "181",
-   "name": "Brazilok",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 3,
-   "goalsFor": 30
   },
   {
    "teamId": "1473",
@@ -2311,7 +2311,15 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 3,
-   "goalsFor": 35
+   "goalsFor": 39
+  },
+  {
+   "teamId": "1488",
+   "name": "she said she was 5+1",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 3,
+   "goalsFor": 39
   },
   {
    "teamId": "1529",
@@ -2344,14 +2352,6 @@
    "l1Seasons": 0,
    "won": 2,
    "goalsFor": 36
-  },
-  {
-   "teamId": "1488",
-   "name": "she said she was 5+1",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 2,
-   "goalsFor": 27
   },
   {
    "teamId": "135",
