@@ -13,8 +13,16 @@ describe('searchTeams', () => {
     expect(searchTeams(teams, 'LANCFURESZ').map((t) => t.id)).toEqual(['1'])
   })
 
-  it('puts names starting with the query first', () => {
-    expect(searchTeams(teams, 'loko').map((t) => t.id)).toEqual(['2', '3'])
+  it('orders hits from the top league down, whatever the input order', () => {
+    expect(searchTeams([...teams].reverse(), 'loko').map((t) => t.league)).toEqual(['L1', 'L2A'])
+  })
+
+  it('puts names starting with the query first within a league', () => {
+    const sameLeague = [
+      { id: 'a', name: 'AC Lokomotív', league: 'L1' },
+      { id: 'b', name: 'Lokomotív MFC', league: 'L1' },
+    ]
+    expect(searchTeams(sameLeague, 'loko').map((t) => t.id)).toEqual(['b', 'a'])
   })
 
   it('requires every word, in any order', () => {

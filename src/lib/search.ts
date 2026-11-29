@@ -3,7 +3,10 @@ export type TeamHit = { id: string; name: string; league: string }
 /** Lower case without accents, so "gyermeklancfu" finds "Gyermekláncfű". */
 export const foldText = (s: string) => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().trim()
 
-/** Teams whose name contains every word of the query; names starting with the query come first. */
+/**
+ * Teams whose name contains every word of the query, ordered from the top league down (L1, L2A … L5H).
+ * Within a league, names starting with the query come first.
+ */
 export function searchTeams(teams: readonly TeamHit[], query: string): TeamHit[] {
   const q = foldText(query)
   if (!q) return []
@@ -14,5 +17,5 @@ export function searchTeams(teams: readonly TeamHit[], query: string): TeamHit[]
       const name = foldText(t.name)
       return words.every((w) => name.includes(w))
     })
-    .sort((a, b) => rank(a) - rank(b) || a.name.localeCompare(b.name, 'hu') || a.league.localeCompare(b.league))
+    .sort((a, b) => a.league.localeCompare(b.league) || rank(a) - rank(b) || a.name.localeCompare(b.name, 'hu'))
 }

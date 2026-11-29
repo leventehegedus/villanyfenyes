@@ -22,20 +22,21 @@ export function MatchRow({ match: m, teamName, keep, now }: RowProps) {
   const side = (id: string, align: string) => (
     <Link
       to={`/t/${encodeURIComponent(id)}${keep}`}
-      className={cn('flex min-w-0 items-center self-stretch rounded-lg px-2 py-2 hover:bg-accent focus-visible:bg-accent', align)}
+      className={cn('group/team flex min-w-0 items-center self-stretch py-2', align)}
     >
-      <span className="line-clamp-2 min-w-0 hyphens-auto">{teamName(id)}</span>
+      <span className="line-clamp-2 min-w-0 underline-offset-2 group-hover/team:underline group-focus-visible/team:underline hyphens-auto">{teamName(id)}</span>
     </Link>
   )
   const score = played ? `${m.homeGoals}:${m.awayGoals}` : future ? t('scheduled') : t('noResult')
   return (
-    <li className="grid grid-cols-[1fr_auto_1fr] items-center gap-1 text-sm">
+    // The whole row highlights; "!" beats the stripe background that the list sets on even rows.
+    <li className="grid grid-cols-[1fr_auto_1fr] items-center gap-2 rounded-lg px-2 text-sm hover:bg-accent! has-focus-visible:bg-accent!">
       {side(m.homeTeamId, 'justify-end text-right')}
       <Link
         to={`/m/${encodeURIComponent(m.id)}${keep}`}
         state={{ background: location }}
         aria-label={t('openMatch', { match: `${teamName(m.homeTeamId)} – ${teamName(m.awayTeamId)}, ${score}, ${when}` })}
-        className="flex min-w-24 flex-col items-center rounded-lg px-1 py-2 hover:bg-accent focus-visible:bg-accent"
+        className="flex min-w-16 flex-col items-center py-2"
       >
         {played ? (
           <span className="tabular rounded-md bg-secondary px-2 font-mono font-semibold">{score}</span>

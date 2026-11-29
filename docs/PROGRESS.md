@@ -76,5 +76,5 @@ The mobile bottom nav is no longer floating: it is docked to the bottom edge, fu
 
 ## 2026-11-29 team search, schedule click targets (branch `feat/team-search`)
 
-Header search button opens `TeamSearch`: accent-insensitive search (`src/lib/search.ts`) over every league of the selected season; league files load when the dialog first opens. Enter opens the first hit.
-`MatchRow` (schedule, standings, team page): team names link to the team page, the score/kickoff cell opens the match popup. The popup keeps the originating page underneath (`state.background` in `App.tsx`); direct `/m/:id` links still show the schedule behind it. Checked in Chromium, mobile and desktop, both themes; e2e green. Next: merge to `main`.
+Header search button opens `TeamSearch`: accent-insensitive search (`src/lib/search.ts`) over every league of the selected season; league files load when the dialog first opens. Hits are ordered from the top league down; Enter opens the first one.
+`MatchRow` (schedule, standings, team page): the whole row highlights on hover; team names underline and link to the team page, the score/kickoff cell opens the match popup. The popup keeps the originating page underneath (`state.background` in `App.tsx`); direct `/m/:id` links still show the schedule behind it. Checked in Chromium, mobile and desktop, both themes; e2e green. Next: merge to `main`.
