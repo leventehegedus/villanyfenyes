@@ -2112,7 +2112,7 @@
      "teamId": "241"
     }
    ],
-   "detailFetchedAt": "2026-11-30T00:15:06.931Z"
+   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
   },
   {
    "id": "57294",
@@ -2146,7 +2146,7 @@
      "teamId": "181"
     }
    ],
-   "detailFetchedAt": "2026-11-30T00:15:06.931Z"
+   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
   },
   {
    "id": "57292",
@@ -2258,7 +2258,7 @@
      "teamId": "132"
     }
    ],
-   "detailFetchedAt": "2026-11-30T00:15:06.931Z"
+   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
   },
   {
    "id": "57374",
@@ -2273,28 +2273,28 @@
    "scorers": [
     {
      "name": "Könye Nátán",
-     "goals": 2,
-     "teamId": "132"
+     "teamId": "132",
+     "goals": 2
     },
     {
      "name": "Varga Bálint",
-     "goals": 1,
-     "teamId": "132"
+     "teamId": "132",
+     "goals": 1
     },
     {
      "name": "Fátyol Balázs",
-     "goals": 1,
-     "teamId": "132"
+     "teamId": "132",
+     "goals": 1
     },
     {
      "name": "Száller Dániel",
-     "goals": 1,
-     "teamId": "132"
+     "teamId": "132",
+     "goals": 1
     },
     {
      "name": "Teklits Vince",
-     "goals": 4,
-     "teamId": "1509"
+     "teamId": "1509",
+     "goals": 4
     }
    ],
    "detailFetchedAt": "2026-11-30T00:15:06.931Z"
@@ -2349,7 +2349,7 @@
      "teamId": "241"
     }
    ],
-   "detailFetchedAt": "2026-11-30T00:15:06.931Z"
+   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
   },
   {
    "id": "57387",
@@ -2378,7 +2378,7 @@
      "teamId": "1544"
     }
    ],
-   "detailFetchedAt": "2026-11-30T00:15:06.931Z"
+   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
   },
   {
    "id": "x-55-L5C-202612021900-el-westham-united-stoczek-wanderers-fc",
@@ -2569,7 +2569,7 @@
    "teamId": "241",
    "bestLeague": "L5A",
    "topScorer": {
-    "name": "Péntek Péter",
+    "name": "Elekes Dániel",
     "goals": 6
    },
    "seasonsCount": 3,
@@ -2619,7 +2619,7 @@
    "teamId": "1473",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Szekeres Kornél",
+    "name": "Tóth Martin",
     "goals": 3
    },
    "seasonsCount": 4,
@@ -2629,7 +2629,7 @@
    "teamId": "75",
    "bestLeague": "L5A",
    "topScorer": {
-    "name": "Paksi Ábel",
+    "name": "Nagy Álmos Sámuel",
     "goals": 3
    },
    "seasonsCount": 3,
