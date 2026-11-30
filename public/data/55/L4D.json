@@ -69,14 +69,14 @@
   {
    "position": 1,
    "teamId": "1515",
-   "played": 8,
-   "won": 5,
+   "played": 9,
+   "won": 6,
    "drawn": 1,
    "lost": 2,
-   "goalsFor": 51,
-   "goalsAgainst": 37,
-   "goalDiff": 14,
-   "points": 16,
+   "goalsFor": 61,
+   "goalsAgainst": 40,
+   "goalDiff": 21,
+   "points": 19,
    "markers": [
     "winStreak",
     "manyGoals",
@@ -117,17 +117,15 @@
   {
    "position": 4,
    "teamId": "221",
-   "played": 7,
+   "played": 8,
    "won": 4,
    "drawn": 1,
-   "lost": 2,
-   "goalsFor": 29,
-   "goalsAgainst": 25,
-   "goalDiff": 4,
+   "lost": 3,
+   "goalsFor": 32,
+   "goalsAgainst": 35,
+   "goalDiff": -3,
    "points": 13,
-   "markers": [
-    "fewConceded"
-   ]
+   "markers": []
   },
   {
    "position": 5,
@@ -2023,33 +2021,33 @@
    "scorers": [
     {
      "name": "Verbovszky Bence",
-     "goals": 1,
-     "teamId": "65"
+     "teamId": "65",
+     "goals": 1
     },
     {
      "name": "Juhász Tamás",
-     "goals": 1,
-     "teamId": "65"
+     "teamId": "65",
+     "goals": 1
     },
     {
      "name": "Maukner Botond",
-     "goals": 2,
-     "teamId": "1537"
+     "teamId": "1537",
+     "goals": 2
     },
     {
      "name": "Lukács Gergő",
-     "goals": 2,
-     "teamId": "1537"
+     "teamId": "1537",
+     "goals": 2
     },
     {
      "name": "Tóth András Kevin",
-     "goals": 1,
-     "teamId": "1537"
+     "teamId": "1537",
+     "goals": 1
     },
     {
      "name": "Pótz-Nagy Ábel",
-     "goals": 1,
-     "teamId": "1537"
+     "teamId": "1537",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-11-30T08:32:54.539Z"
@@ -2091,7 +2089,7 @@
      "teamId": "1530"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57289",
@@ -2140,7 +2138,7 @@
      "teamId": "1530"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57330",
@@ -2184,7 +2182,7 @@
      "teamId": "96"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57319",
@@ -2248,7 +2246,7 @@
      "teamId": "189"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57421",
@@ -2282,7 +2280,7 @@
      "teamId": "50"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57359",
@@ -2296,6 +2294,21 @@
    "status": "unknown",
    "scorers": [
     {
+     "name": "Stranyóczky László",
+     "goals": 1,
+     "teamId": "33"
+    },
+    {
+     "name": "Bacsó Krisztián",
+     "goals": 1,
+     "teamId": "33"
+    },
+    {
+     "name": "Breier Péter",
+     "goals": 1,
+     "teamId": "33"
+    },
+    {
      "name": "Dancsik Barnabás",
      "goals": 4,
      "teamId": "1528"
@@ -2306,7 +2319,7 @@
      "teamId": "1528"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57406",
@@ -2330,7 +2343,7 @@
      "teamId": "1530"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57426",
@@ -2339,10 +2352,20 @@
    "awayTeamId": "1515",
    "kickoff": "2026-11-27T18:00:00.000Z",
    "venue": "Bogdánfy_2",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 3,
+   "awayGoals": 10,
+   "status": "played",
    "scorers": [
+    {
+     "name": "Bangó-Fi Domonkos",
+     "goals": 2,
+     "teamId": "221"
+    },
+    {
+     "name": "Mátyus Attila",
+     "goals": 1,
+     "teamId": "221"
+    },
     {
      "name": "Könye Nátán",
      "goals": 3,
@@ -2374,20 +2397,20 @@
      "teamId": "1515"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
-   "id": "x-55-L4D-202611301700-hoferovonat-goats-fc",
-   "siteId": null,
+   "id": "57491",
+   "siteId": 57491,
    "homeTeamId": "33",
    "awayTeamId": "50",
    "kickoff": "2026-11-30T17:00:00.000Z",
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "x-55-L4D-202612012000-pasaref-fleo-rc",
@@ -2568,7 +2591,7 @@
     "goals": 5
    },
    "seasonsCount": 2,
-   "matchesPlayed": 8
+   "matchesPlayed": 9
   },
   {
    "teamId": "65",
@@ -2598,7 +2621,7 @@
     "goals": 6
    },
    "seasonsCount": 4,
-   "matchesPlayed": 7
+   "matchesPlayed": 8
   },
   {
    "teamId": "1494",

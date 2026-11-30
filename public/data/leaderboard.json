@@ -495,7 +495,7 @@
    "titles": 0,
    "l1Seasons": 7,
    "won": 35,
-   "goalsFor": 321
+   "goalsFor": 326
   },
   {
    "teamId": "298",
@@ -1310,8 +1310,8 @@
    "name": "Töretlen FC",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 2,
-   "goalsFor": 34
+   "won": 3,
+   "goalsFor": 41
   },
   {
    "teamId": "194",
@@ -1546,20 +1546,20 @@
    "goalsFor": 39
   },
   {
-   "teamId": "86",
-   "name": "Sörfoci",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 4,
-   "goalsFor": 33
-  },
-  {
    "teamId": "47",
    "name": "team miller",
    "titles": 0,
    "l1Seasons": 0,
    "won": 3,
    "goalsFor": 40
+  },
+  {
+   "teamId": "86",
+   "name": "Sörfoci",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 4,
+   "goalsFor": 33
   },
   {
    "teamId": "1513",
@@ -1606,8 +1606,8 @@
    "name": "Seskoffender",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 5,
-   "goalsFor": 51
+   "won": 6,
+   "goalsFor": 61
   },
   {
    "teamId": "65",
@@ -1631,7 +1631,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
-   "goalsFor": 29
+   "goalsFor": 32
   },
   {
    "teamId": "1494",
@@ -1746,6 +1746,14 @@
    "goalsFor": 33
   },
   {
+   "teamId": "1562",
+   "name": "CF Calma",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 1,
+   "goalsFor": 24
+  },
+  {
    "teamId": "56",
    "name": "ZártOsztály",
    "titles": 0,
@@ -1768,14 +1776,6 @@
    "l1Seasons": 0,
    "won": 2,
    "goalsFor": 38
-  },
-  {
-   "teamId": "1562",
-   "name": "CF Calma",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 1,
-   "goalsFor": 24
   },
   {
    "teamId": "169",
@@ -2114,6 +2114,14 @@
    "goalsFor": 39
   },
   {
+   "teamId": "21",
+   "name": "Mégnemveszíthetek",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 4,
+   "goalsFor": 49
+  },
+  {
    "teamId": "193",
    "name": "Boccs-boccs",
    "titles": 0,
@@ -2130,20 +2138,12 @@
    "goalsFor": 20
   },
   {
-   "teamId": "21",
-   "name": "Mégnemveszíthetek",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 3,
-   "goalsFor": 38
-  },
-  {
    "teamId": "1532",
    "name": "Team 5",
    "titles": 0,
    "l1Seasons": 0,
    "won": 3,
-   "goalsFor": 32
+   "goalsFor": 36
   },
   {
    "teamId": "63",
@@ -2255,6 +2255,14 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 2,
+   "goalsFor": 28
+  },
+  {
+   "teamId": "1549",
+   "name": "Kecsap",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 1,
    "goalsFor": 24
   },
   {
@@ -2264,14 +2272,6 @@
    "l1Seasons": 0,
    "won": 1,
    "goalsFor": 8
-  },
-  {
-   "teamId": "1549",
-   "name": "Kecsap",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 0,
-   "goalsFor": 15
   },
   {
    "teamId": "1534",

@@ -2107,7 +2107,7 @@
      "teamId": "29"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57320",
@@ -2209,7 +2209,7 @@
      "teamId": "154"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57353",
@@ -2221,8 +2221,14 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "scorers": [
+    {
+     "name": "Dányi Péter",
+     "goals": 1,
+     "teamId": "182"
+    }
+   ],
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57413",
@@ -2310,7 +2316,7 @@
      "teamId": "154"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57402",
@@ -2323,7 +2329,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57385",
@@ -2355,30 +2361,30 @@
    "detailFetchedAt": "2026-11-30T00:15:06.931Z"
   },
   {
-   "id": "x-55-L2B-202611301700-tunyacsap-cefre-town",
-   "siteId": null,
+   "id": "57513",
+   "siteId": 57513,
    "homeTeamId": "29",
    "awayTeamId": "154",
    "kickoff": "2026-11-30T17:00:00.000Z",
    "venue": "Bogdánfy_3",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
-   "id": "x-55-L2B-202611301700-szikertelem-jo-loves-bedobas",
-   "siteId": null,
+   "id": "57496",
+   "siteId": 57496,
    "homeTeamId": "31",
    "awayTeamId": "220",
    "kickoff": "2026-11-30T17:00:00.000Z",
    "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "x-55-L2B-202612011700-balldogs-toilet-time",
@@ -2573,7 +2579,7 @@
    "teamId": "220",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Vörös László",
+    "name": "Bertold Pék",
     "goals": 5
    },
    "seasonsCount": 16,
@@ -2613,7 +2619,7 @@
    "teamId": "31",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Hencsei Zsombor",
+    "name": "Szabó Gergely",
     "goals": 3
    },
    "seasonsCount": 16,

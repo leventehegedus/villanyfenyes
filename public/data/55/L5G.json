@@ -2109,28 +2109,28 @@
    "scorers": [
     {
      "name": "Kunkli László",
-     "goals": 2,
-     "teamId": "1469"
+     "teamId": "1469",
+     "goals": 2
     },
     {
      "name": "Novozánszki Zsombor",
-     "goals": 2,
-     "teamId": "1469"
+     "teamId": "1469",
+     "goals": 2
     },
     {
      "name": "Vágó Ádám",
-     "goals": 1,
-     "teamId": "1469"
+     "teamId": "1469",
+     "goals": 1
     },
     {
      "name": "Fülöp Máté",
-     "goals": 1,
-     "teamId": "1469"
+     "teamId": "1469",
+     "goals": 1
     },
     {
      "name": "Kristóf Noel Garami",
-     "goals": 1,
-     "teamId": "1469"
+     "teamId": "1469",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-11-30T08:32:54.539Z"
@@ -2167,7 +2167,7 @@
      "teamId": "1518"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57326",
@@ -2206,7 +2206,7 @@
      "teamId": "1534"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57339",
@@ -2372,7 +2372,7 @@
      "teamId": "212"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57373",
@@ -2401,7 +2401,7 @@
      "teamId": "1572"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57423",
@@ -2430,7 +2430,7 @@
      "teamId": "1557"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57394",
@@ -2443,6 +2443,11 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [
+    {
+     "name": "Harnos Zoltán",
+     "goals": 2,
+     "teamId": "59"
+    },
     {
      "name": "Mester András",
      "goals": 7,
@@ -2459,20 +2464,20 @@
      "teamId": "1567"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
-   "id": "x-55-L5G-202611301900-asc-legends-george-fc",
-   "siteId": null,
+   "id": "57462",
+   "siteId": 57462,
    "homeTeamId": "1529",
    "awayTeamId": "1534",
    "kickoff": "2026-11-30T19:00:00.000Z",
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "x-55-L5G-202612021800-szakik-she-said-she-was-5-1",
@@ -2650,7 +2655,7 @@
    "teamId": "212",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Németh Norbert",
+    "name": "Gecsei Bendegúz István",
     "goals": 4
    },
    "seasonsCount": 8,
@@ -2700,7 +2705,7 @@
    "teamId": "1518",
    "bestLeague": "L5G",
    "topScorer": {
-    "name": "Hegedűs András",
+    "name": "Székács Kristóf",
     "goals": 4
    },
    "seasonsCount": 2,
@@ -2720,7 +2725,7 @@
    "teamId": "1572",
    "bestLeague": "L5G",
    "topScorer": {
-    "name": "Sabáli Soma",
+    "name": "Radics Bendegúz Ádám",
     "goals": 2
    },
    "seasonsCount": 1,

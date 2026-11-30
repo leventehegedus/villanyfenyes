@@ -1993,8 +1993,8 @@
    "scorers": [
     {
      "name": "Tátrai Brúnó",
-     "goals": 4,
-     "teamId": "1479"
+     "teamId": "1479",
+     "goals": 4
     }
    ],
    "detailFetchedAt": "2026-11-30T08:32:54.539Z"
@@ -2036,7 +2036,7 @@
      "teamId": "26"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57288",
@@ -2090,7 +2090,7 @@
      "teamId": "198"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57627",
@@ -2220,7 +2220,7 @@
      "teamId": "198"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57361",
@@ -2259,46 +2259,46 @@
      "teamId": "161"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
-   "id": "x-55-L3A-202611301800-berug-fc-penisz-land",
-   "siteId": null,
+   "id": "57451",
+   "siteId": 57451,
    "homeTeamId": "82",
    "awayTeamId": "208",
    "kickoff": "2026-11-30T18:00:00.000Z",
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
-   "id": "x-55-L3A-202611301800-100-as-odds-kungfuci",
-   "siteId": null,
+   "id": "57439",
+   "siteId": 57439,
    "homeTeamId": "165",
    "awayTeamId": "198",
    "kickoff": "2026-11-30T18:00:00.000Z",
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
-   "id": "x-55-L3A-202611302000-fc-akarmi-krumplivanelado",
-   "siteId": null,
+   "id": "57470",
+   "siteId": 57470,
    "homeTeamId": "95",
    "awayTeamId": "176",
    "kickoff": "2026-11-30T20:00:00.000Z",
    "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "x-55-L3A-202612012000-light-os-a-polgar-jeno",
@@ -2446,7 +2446,7 @@
    "teamId": "26",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Zsoldos Áron",
+    "name": "Orosz Dávid",
     "goals": 5
    },
    "seasonsCount": 9,

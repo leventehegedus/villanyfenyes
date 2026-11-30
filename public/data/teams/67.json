@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 7,
+    "played": 8,
     "won": 4,
     "drawn": 1,
-    "lost": 2,
-    "goalsFor": 26,
-    "goalsAgainst": 26,
+    "lost": 3,
+    "goalsFor": 31,
+    "goalsAgainst": 33,
     "points": 13
    }
   },
@@ -605,6 +605,19 @@
     "goalsAgainst": 0,
     "points": 3
    }
+  },
+  {
+   "teamId": "84",
+   "name": "Töretlen FC",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 5,
+    "goalsAgainst": 7,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -704,17 +717,29 @@
  "cleanSheets": 2,
  "failedToScore": 2,
  "scorers": {
-  "playedMatches": 76,
-  "coveredMatches": 76,
+  "playedMatches": 77,
+  "coveredMatches": 77,
   "rows": [
    {
     "name": "Bankó Balázs",
-    "goals": 8,
-    "matches": 6,
+    "goals": 9,
+    "matches": 7,
     "hatTricks": 0
    },
    {
     "name": "Dr. Csillag Gergely",
+    "goals": 3,
+    "matches": 3,
+    "hatTricks": 0
+   },
+   {
+    "name": "Fodor Kristóf",
+    "goals": 3,
+    "matches": 3,
+    "hatTricks": 0
+   },
+   {
+    "name": "Horvath Karoly Zamanbek",
     "goals": 3,
     "matches": 3,
     "hatTricks": 0
@@ -726,27 +751,21 @@
     "hatTricks": 0
    },
    {
+    "name": "Kovács Olivér",
+    "goals": 3,
+    "matches": 3,
+    "hatTricks": 0
+   },
+   {
     "name": "Szalai Ádám",
     "goals": 3,
     "matches": 3,
     "hatTricks": 0
    },
    {
-    "name": "Fodor Kristóf",
-    "goals": 2,
-    "matches": 2,
-    "hatTricks": 0
-   },
-   {
-    "name": "Horvath Karoly Zamanbek",
-    "goals": 2,
-    "matches": 2,
-    "hatTricks": 0
-   },
-   {
-    "name": "Kovács Olivér",
-    "goals": 2,
-    "matches": 2,
+    "name": "Baranya Gábor",
+    "goals": 1,
+    "matches": 1,
     "hatTricks": 0
    },
    {

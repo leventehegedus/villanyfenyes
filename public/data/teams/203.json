@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 6,
+    "played": 7,
     "won": 2,
     "drawn": 0,
-    "lost": 4,
-    "goalsFor": 24,
-    "goalsAgainst": 49,
+    "lost": 5,
+    "goalsFor": 28,
+    "goalsAgainst": 58,
     "points": 6
    }
   }
@@ -102,6 +102,19 @@
     "goalsAgainst": 11,
     "points": 0
    }
+  },
+  {
+   "teamId": "1549",
+   "name": "Kecsap",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 4,
+    "goalsAgainst": 9,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -177,7 +190,7 @@
    }
   },
   "loss": {
-   "length": 3,
+   "length": 4,
    "from": {
     "seasonId": 55,
     "league": "L5F",
@@ -190,19 +203,19 @@
    "to": {
     "seasonId": 55,
     "league": "L5F",
-    "matchId": "57170",
-    "kickoff": "2026-11-06T19:00:00.000Z",
-    "opponentId": "1527",
-    "goalsFor": 6,
-    "goalsAgainst": 11
+    "matchId": "57368",
+    "kickoff": "2026-11-27T20:00:00.000Z",
+    "opponentId": "1549",
+    "goalsFor": 4,
+    "goalsAgainst": 9
    }
   }
  },
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 6,
-  "coveredMatches": 6,
+  "playedMatches": 7,
+  "coveredMatches": 7,
   "rows": [
    {
     "name": "Oszlányi Zsolt",
@@ -211,28 +224,34 @@
     "hatTricks": 1
    },
    {
+    "name": "Fodor András",
+    "goals": 4,
+    "matches": 3,
+    "hatTricks": 0
+   },
+   {
     "name": "Fülöp Bence",
     "goals": 4,
     "matches": 4,
     "hatTricks": 0
    },
    {
-    "name": "Fodor András",
-    "goals": 3,
-    "matches": 2,
-    "hatTricks": 0
-   },
-   {
     "name": "Prezsnyák Péter",
-    "goals": 3,
-    "matches": 2,
+    "goals": 4,
+    "matches": 3,
     "hatTricks": 0
    },
    {
     "name": "Román Dávid",
-    "goals": 3,
-    "matches": 1,
+    "goals": 4,
+    "matches": 2,
     "hatTricks": 1
+   },
+   {
+    "name": "Kovács Attila",
+    "goals": 1,
+    "matches": 1,
+    "hatTricks": 0
    },
    {
     "name": "Kovács Gergely",

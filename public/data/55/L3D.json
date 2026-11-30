@@ -45,14 +45,14 @@
    "name": "Élő Ige"
   },
   {
-   "id": "196",
-   "siteId": 196,
-   "name": "Koma Sutra"
-  },
-  {
    "id": "84",
    "siteId": 84,
    "name": "Töretlen FC"
+  },
+  {
+   "id": "196",
+   "siteId": 196,
+   "name": "Koma Sutra"
   },
   {
    "id": "194",
@@ -132,18 +132,15 @@
   {
    "position": 5,
    "teamId": "67",
-   "played": 7,
+   "played": 8,
    "won": 4,
    "drawn": 1,
-   "lost": 2,
-   "goalsFor": 26,
-   "goalsAgainst": 26,
-   "goalDiff": 0,
+   "lost": 3,
+   "goalsFor": 31,
+   "goalsAgainst": 33,
+   "goalDiff": -2,
    "points": 13,
-   "markers": [
-    "winStreak",
-    "fewConceded"
-   ]
+   "markers": []
   },
   {
    "position": 6,
@@ -188,6 +185,19 @@
   },
   {
    "position": 9,
+   "teamId": "84",
+   "played": 9,
+   "won": 3,
+   "drawn": 2,
+   "lost": 4,
+   "goalsFor": 41,
+   "goalsAgainst": 48,
+   "goalDiff": -7,
+   "points": 11,
+   "markers": []
+  },
+  {
+   "position": 10,
    "teamId": "196",
    "played": 9,
    "won": 3,
@@ -197,19 +207,6 @@
    "goalsAgainst": 51,
    "goalDiff": -14,
    "points": 10,
-   "markers": []
-  },
-  {
-   "position": 10,
-   "teamId": "84",
-   "played": 8,
-   "won": 2,
-   "drawn": 2,
-   "lost": 4,
-   "goalsFor": 34,
-   "goalsAgainst": 43,
-   "goalDiff": -9,
-   "points": 8,
    "markers": []
   },
   {
@@ -2190,7 +2187,7 @@
      "teamId": "85"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57304",
@@ -2312,7 +2309,7 @@
      "teamId": "1489"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57404",
@@ -2325,7 +2322,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57382",
@@ -2379,7 +2376,7 @@
      "teamId": "85"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57366",
@@ -2388,10 +2385,35 @@
    "awayTeamId": "84",
    "kickoff": "2026-11-26T19:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 5,
+   "awayGoals": 7,
+   "status": "played",
    "scorers": [
+    {
+     "name": "Fodor Kristóf",
+     "goals": 1,
+     "teamId": "67"
+    },
+    {
+     "name": "Bankó Balázs",
+     "goals": 1,
+     "teamId": "67"
+    },
+    {
+     "name": "Baranya Gábor",
+     "goals": 1,
+     "teamId": "67"
+    },
+    {
+     "name": "Kovács Olivér",
+     "goals": 1,
+     "teamId": "67"
+    },
+    {
+     "name": "Horvath Karoly Zamanbek",
+     "goals": 1,
+     "teamId": "67"
+    },
     {
      "name": "Tóth Artúr Benedek",
      "goals": 4,
@@ -2403,7 +2425,7 @@
      "teamId": "84"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57400",
@@ -2416,7 +2438,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "x-55-L3D-202612011700-nagykiralyok-elo-ige",
@@ -2611,13 +2633,13 @@
     "goals": 8
    },
    "seasonsCount": 28,
-   "matchesPlayed": 7
+   "matchesPlayed": 8
   },
   {
    "teamId": "39",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Frcska Döme Ákos",
+    "name": "Tóth Ádám",
     "goals": 5
    },
    "seasonsCount": 10,
@@ -2644,6 +2666,16 @@
    "matchesPlayed": 7
   },
   {
+   "teamId": "84",
+   "bestLeague": "L3C",
+   "topScorer": {
+    "name": "Grósz Bence",
+    "goals": 5
+   },
+   "seasonsCount": 7,
+   "matchesPlayed": 9
+  },
+  {
    "teamId": "196",
    "bestLeague": "L1",
    "topScorer": {
@@ -2652,16 +2684,6 @@
    },
    "seasonsCount": 51,
    "matchesPlayed": 9
-  },
-  {
-   "teamId": "84",
-   "bestLeague": "L3C",
-   "topScorer": {
-    "name": "Grósz Bence",
-    "goals": 5
-   },
-   "seasonsCount": 7,
-   "matchesPlayed": 8
   },
   {
    "teamId": "194",

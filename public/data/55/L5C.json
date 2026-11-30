@@ -2083,33 +2083,33 @@
    "scorers": [
     {
      "name": "Péntek Péter",
-     "goals": 6,
-     "teamId": "241"
+     "teamId": "241",
+     "goals": 6
     },
     {
      "name": "Elekes Dániel",
-     "goals": 6,
-     "teamId": "241"
+     "teamId": "241",
+     "goals": 6
     },
     {
      "name": "Centgraf András",
-     "goals": 2,
-     "teamId": "241"
+     "teamId": "241",
+     "goals": 2
     },
     {
      "name": "Horog Zalán",
-     "goals": 2,
-     "teamId": "241"
+     "teamId": "241",
+     "goals": 2
     },
     {
      "name": "Alvári Botond Zétény",
-     "goals": 1,
-     "teamId": "241"
+     "teamId": "241",
+     "goals": 1
     },
     {
      "name": "Szerencsi Márton",
-     "goals": 1,
-     "teamId": "241"
+     "teamId": "241",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-11-30T08:32:54.539Z"
@@ -2146,7 +2146,7 @@
      "teamId": "181"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57292",
@@ -2258,7 +2258,7 @@
      "teamId": "132"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57374",
@@ -2310,7 +2310,7 @@
    "awayGoals": 0,
    "status": "played",
    "scorers": [],
-   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57390",
@@ -2349,7 +2349,7 @@
      "teamId": "241"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57387",
@@ -2378,7 +2378,7 @@
      "teamId": "1544"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "x-55-L5C-202612021900-el-westham-united-stoczek-wanderers-fc",
@@ -2629,7 +2629,7 @@
    "teamId": "75",
    "bestLeague": "L5A",
    "topScorer": {
-    "name": "Nagy Álmos Sámuel",
+    "name": "Barnabás Ilosvai",
     "goals": 3
    },
    "seasonsCount": 3,

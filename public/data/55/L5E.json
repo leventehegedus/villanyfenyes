@@ -25,6 +25,11 @@
    "name": "EKSCHÖN TÍM"
   },
   {
+   "id": "21",
+   "siteId": 21,
+   "name": "Mégnemveszíthetek"
+  },
+  {
    "id": "193",
    "siteId": 193,
    "name": "Boccs-boccs"
@@ -33,11 +38,6 @@
    "id": "1571",
    "siteId": 1571,
    "name": "FÉK FC"
-  },
-  {
-   "id": "21",
-   "siteId": 21,
-   "name": "Mégnemveszíthetek"
   },
   {
    "id": "1532",
@@ -69,14 +69,14 @@
   {
    "position": 1,
    "teamId": "1486",
-   "played": 6,
-   "won": 6,
+   "played": 7,
+   "won": 7,
    "drawn": 0,
    "lost": 0,
-   "goalsFor": 38,
-   "goalsAgainst": 9,
-   "goalDiff": 29,
-   "points": 18,
+   "goalsFor": 43,
+   "goalsAgainst": 11,
+   "goalDiff": 32,
+   "points": 21,
    "markers": [
     "winStreak",
     "fewConceded",
@@ -133,6 +133,22 @@
   },
   {
    "position": 5,
+   "teamId": "21",
+   "played": 9,
+   "won": 4,
+   "drawn": 2,
+   "lost": 3,
+   "goalsFor": 49,
+   "goalsAgainst": 49,
+   "goalDiff": 0,
+   "points": 14,
+   "markers": [
+    "winStreak",
+    "manyGoals"
+   ]
+  },
+  {
+   "position": 6,
    "teamId": "193",
    "played": 9,
    "won": 4,
@@ -145,7 +161,7 @@
    "markers": []
   },
   {
-   "position": 6,
+   "position": 7,
    "teamId": "1571",
    "played": 7,
    "won": 4,
@@ -161,30 +177,19 @@
    ]
   },
   {
-   "position": 7,
-   "teamId": "21",
-   "played": 8,
-   "won": 3,
-   "drawn": 2,
-   "lost": 3,
-   "goalsFor": 38,
-   "goalsAgainst": 45,
-   "goalDiff": -7,
-   "points": 11,
-   "markers": []
-  },
-  {
    "position": 8,
    "teamId": "1532",
-   "played": 7,
+   "played": 9,
    "won": 3,
    "drawn": 1,
-   "lost": 3,
-   "goalsFor": 32,
-   "goalsAgainst": 37,
-   "goalDiff": -5,
+   "lost": 5,
+   "goalsFor": 38,
+   "goalsAgainst": 53,
+   "goalDiff": -15,
    "points": 10,
-   "markers": []
+   "markers": [
+    "lossStreak"
+   ]
   },
   {
    "position": 9,
@@ -1838,23 +1843,23 @@
    "scorers": [
     {
      "name": "Iker Előd Sebestyén",
-     "goals": 1,
-     "teamId": "1571"
+     "teamId": "1571",
+     "goals": 1
     },
     {
      "name": "Kis Hunor",
-     "goals": 1,
-     "teamId": "1571"
+     "teamId": "1571",
+     "goals": 1
     },
     {
      "name": "Varga Áron Gábor",
-     "goals": 1,
-     "teamId": "1571"
+     "teamId": "1571",
+     "goals": 1
     },
     {
      "name": "Benczik-Hrncsár Áron",
-     "goals": 1,
-     "teamId": "1571"
+     "teamId": "1571",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-11-30T08:32:54.539Z"
@@ -1872,13 +1877,13 @@
    "scorers": [
     {
      "name": "Józsa István Roland",
-     "goals": 3,
-     "teamId": "1486"
+     "teamId": "1486",
+     "goals": 3
     },
     {
      "name": "Farkas Zsombor",
-     "goals": 2,
-     "teamId": "1486"
+     "teamId": "1486",
+     "goals": 2
     }
    ],
    "detailFetchedAt": "2026-11-30T08:32:54.539Z"
@@ -1894,7 +1899,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57343",
@@ -1981,9 +1986,9 @@
    "awayTeamId": "1532",
    "kickoff": "2026-11-23T19:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 11,
+   "awayGoals": 4,
+   "status": "played",
    "scorers": [
     {
      "name": "Veréb Balázs",
@@ -2009,9 +2014,24 @@
      "name": "Szomolai Bálint Tibor",
      "goals": 1,
      "teamId": "21"
+    },
+    {
+     "name": "Kalapos Titusz",
+     "goals": 2,
+     "teamId": "1532"
+    },
+    {
+     "name": "Czencz Balázs Ádám",
+     "goals": 1,
+     "teamId": "1532"
+    },
+    {
+     "name": "Homoki András",
+     "goals": 1,
+     "teamId": "1532"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57364",
@@ -2045,7 +2065,7 @@
      "teamId": "1476"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57410",
@@ -2074,59 +2094,80 @@
      "teamId": "1561"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
-   "id": "x-55-L5E-202611301700-los-galacticos-oso-fc",
-   "siteId": null,
+   "id": "57460",
+   "siteId": 57460,
    "homeTeamId": "1476",
    "awayTeamId": "1486",
    "kickoff": "2026-11-30T17:00:00.000Z",
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [
+    {
+     "name": "Olgyay Benjámin",
+     "goals": 4,
+     "teamId": "1486"
+    },
+    {
+     "name": "Józsa István Roland",
+     "goals": 2,
+     "teamId": "1486"
+    },
+    {
+     "name": "Farkas Zsombor",
+     "goals": 2,
+     "teamId": "1486"
+    },
+    {
+     "name": "Török Gergő",
+     "goals": 1,
+     "teamId": "1486"
+    }
+   ],
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
-   "id": "x-55-L5E-202611301800-ekschon-tim-stoplis-tilos",
-   "siteId": null,
+   "id": "57454",
+   "siteId": 57454,
    "homeTeamId": "171",
    "awayTeamId": "1569",
    "kickoff": "2026-11-30T18:00:00.000Z",
    "venue": "Bogdánfy_3",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
-   "id": "x-55-L5E-202611301900-balo-fc-langolo-traktorok",
-   "siteId": null,
+   "id": "57437",
+   "siteId": 57437,
    "homeTeamId": "63",
    "awayTeamId": "163",
    "kickoff": "2026-11-30T19:00:00.000Z",
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
-   "id": "x-55-L5E-202611302000-team-5-fek-fc",
-   "siteId": null,
+   "id": "57440",
+   "siteId": 57440,
    "homeTeamId": "1532",
    "awayTeamId": "1571",
    "kickoff": "2026-11-30T20:00:00.000Z",
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "x-55-L5E-202612071800-ekschon-tim-boccs-boccs",
@@ -2281,7 +2322,7 @@
     "goals": 6
    },
    "seasonsCount": 3,
-   "matchesPlayed": 6
+   "matchesPlayed": 7
   },
   {
    "teamId": "163",
@@ -2314,6 +2355,16 @@
    "matchesPlayed": 8
   },
   {
+   "teamId": "21",
+   "bestLeague": "L5C",
+   "topScorer": {
+    "name": "Veréb Balázs",
+    "goals": 7
+   },
+   "seasonsCount": 7,
+   "matchesPlayed": 9
+  },
+  {
    "teamId": "193",
    "bestLeague": "L3A",
    "topScorer": {
@@ -2334,24 +2385,14 @@
    "matchesPlayed": 7
   },
   {
-   "teamId": "21",
-   "bestLeague": "L5C",
-   "topScorer": {
-    "name": "Veréb Balázs",
-    "goals": 7
-   },
-   "seasonsCount": 7,
-   "matchesPlayed": 8
-  },
-  {
    "teamId": "1532",
    "bestLeague": "L5A",
    "topScorer": {
-    "name": "Czibula Márk Milán",
+    "name": "Kalapos Titusz",
     "goals": 3
    },
    "seasonsCount": 2,
-   "matchesPlayed": 7
+   "matchesPlayed": 9
   },
   {
    "teamId": "63",
@@ -2377,7 +2418,7 @@
    "teamId": "1561",
    "bestLeague": "L5E",
    "topScorer": {
-    "name": "Kozák Márton",
+    "name": "Gergely Szilárd",
     "goals": 3
    },
    "seasonsCount": 1,

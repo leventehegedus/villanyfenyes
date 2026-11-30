@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L5E",
    "finished": false,
-   "position": 7,
+   "position": 5,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
-    "won": 3,
+    "played": 9,
+    "won": 4,
     "drawn": 2,
     "lost": 3,
-    "goalsFor": 38,
-    "goalsAgainst": 45,
-    "points": 11
+    "goalsFor": 49,
+    "goalsAgainst": 49,
+    "points": 14
    }
   }
  ],
@@ -128,17 +128,30 @@
     "goalsAgainst": 2,
     "points": 3
    }
+  },
+  {
+   "teamId": "1532",
+   "name": "Team 5",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 11,
+    "goalsAgainst": 4,
+    "points": 3
+   }
   }
  ],
  "records": {
   "biggestWin": {
    "seasonId": 55,
    "league": "L5E",
-   "matchId": "56860",
-   "kickoff": "2026-09-28T18:00:00.000Z",
-   "opponentId": "63",
-   "goalsFor": 4,
-   "goalsAgainst": 1
+   "matchId": "57388",
+   "kickoff": "2026-11-23T19:00:00.000Z",
+   "opponentId": "1532",
+   "goalsFor": 11,
+   "goalsAgainst": 4
   },
   "biggestDefeat": {
    "seasonId": 55,
@@ -161,7 +174,7 @@
  },
  "streaks": {
   "win": {
-   "length": 1,
+   "length": 2,
    "from": {
     "seasonId": 55,
     "league": "L5E",
@@ -174,15 +187,15 @@
    "to": {
     "seasonId": 55,
     "league": "L5E",
-    "matchId": "56764",
-    "kickoff": "2026-11-20T17:00:00.000Z",
-    "opponentId": "1571",
-    "goalsFor": 4,
-    "goalsAgainst": 2
+    "matchId": "57388",
+    "kickoff": "2026-11-23T19:00:00.000Z",
+    "opponentId": "1532",
+    "goalsFor": 11,
+    "goalsAgainst": 4
    }
   },
   "unbeaten": {
-   "length": 2,
+   "length": 3,
    "from": {
     "seasonId": 55,
     "league": "L5E",
@@ -195,11 +208,11 @@
    "to": {
     "seasonId": 55,
     "league": "L5E",
-    "matchId": "56764",
-    "kickoff": "2026-11-20T17:00:00.000Z",
-    "opponentId": "1571",
-    "goalsFor": 4,
-    "goalsAgainst": 2
+    "matchId": "57388",
+    "kickoff": "2026-11-23T19:00:00.000Z",
+    "opponentId": "1532",
+    "goalsFor": 11,
+    "goalsAgainst": 4
    }
   },
   "loss": {
@@ -227,14 +240,14 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Veréb Balázs",
-    "goals": 9,
-    "matches": 4,
-    "hatTricks": 2
+    "goals": 16,
+    "matches": 5,
+    "hatTricks": 3
    },
    {
     "name": "Gedeon András",
@@ -244,7 +257,13 @@
    },
    {
     "name": "Juhász Ákos Zoltán",
-    "goals": 7,
+    "goals": 8,
+    "matches": 5,
+    "hatTricks": 0
+   },
+   {
+    "name": "Pákozdi Máté Márk",
+    "goals": 4,
     "matches": 4,
     "hatTricks": 0
    },
@@ -255,19 +274,25 @@
     "hatTricks": 0
    },
    {
-    "name": "Pákozdi Máté Márk",
-    "goals": 3,
-    "matches": 3,
-    "hatTricks": 0
-   },
-   {
     "name": "Feczkó Botond",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0
    },
    {
+    "name": "Limbek Soma",
+    "goals": 1,
+    "matches": 1,
+    "hatTricks": 0
+   },
+   {
     "name": "Nyeste-Ambrus Pál",
+    "goals": 1,
+    "matches": 1,
+    "hatTricks": 0
+   },
+   {
+    "name": "Szomolai Bálint Tibor",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0

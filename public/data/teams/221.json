@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 7,
+    "played": 8,
     "won": 4,
     "drawn": 1,
-    "lost": 2,
-    "goalsFor": 29,
-    "goalsAgainst": 25,
+    "lost": 3,
+    "goalsFor": 32,
+    "goalsAgainst": 35,
     "points": 13
    }
   }
@@ -115,6 +115,19 @@
     "goalsAgainst": 2,
     "points": 3
    }
+  },
+  {
+   "teamId": "1515",
+   "name": "Seskoffender",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 3,
+    "goalsAgainst": 10,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -130,20 +143,20 @@
   "biggestDefeat": {
    "seasonId": 55,
    "league": "L4D",
-   "matchId": "57063",
-   "kickoff": "2026-10-22T16:00:00.000Z",
-   "opponentId": "1494",
+   "matchId": "57426",
+   "kickoff": "2026-11-27T18:00:00.000Z",
+   "opponentId": "1515",
    "goalsFor": 3,
-   "goalsAgainst": 9
+   "goalsAgainst": 10
   },
   "highestScoring": {
    "seasonId": 55,
    "league": "L4D",
-   "matchId": "56488",
-   "kickoff": "2026-11-04T17:00:00.000Z",
-   "opponentId": "65",
-   "goalsFor": 5,
-   "goalsAgainst": 7
+   "matchId": "57426",
+   "kickoff": "2026-11-27T18:00:00.000Z",
+   "opponentId": "1515",
+   "goalsFor": 3,
+   "goalsAgainst": 10
   }
  },
  "streaks": {
@@ -214,13 +227,13 @@
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
+  "playedMatches": 8,
+  "coveredMatches": 8,
   "rows": [
    {
     "name": "Bangó-Fi Domonkos",
-    "goals": 8,
-    "matches": 3,
+    "goals": 10,
+    "matches": 4,
     "hatTricks": 1
    },
    {
@@ -230,15 +243,15 @@
     "hatTricks": 0
    },
    {
-    "name": "Horváth Péter Máté",
-    "goals": 3,
+    "name": "Mátyus Attila",
+    "goals": 4,
     "matches": 3,
     "hatTricks": 0
    },
    {
-    "name": "Mátyus Attila",
+    "name": "Horváth Péter Máté",
     "goals": 3,
-    "matches": 2,
+    "matches": 3,
     "hatTricks": 0
    },
    {

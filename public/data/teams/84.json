@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L3D",
    "finished": false,
-   "position": 10,
+   "position": 9,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
-    "won": 2,
+    "played": 9,
+    "won": 3,
     "drawn": 2,
     "lost": 4,
-    "goalsFor": 34,
-    "goalsAgainst": 43,
-    "points": 8
+    "goalsFor": 41,
+    "goalsAgainst": 48,
+    "points": 11
    }
   }
  ],
@@ -128,6 +128,19 @@
     "goalsAgainst": 5,
     "points": 0
    }
+  },
+  {
+   "teamId": "67",
+   "name": "Kráken",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 7,
+    "goalsAgainst": 5,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -165,20 +178,20 @@
    "from": {
     "seasonId": 55,
     "league": "L3D",
-    "matchId": "57009",
-    "kickoff": "2026-10-16T16:00:00.000Z",
-    "opponentId": "175",
-    "goalsFor": 8,
-    "goalsAgainst": 4
+    "matchId": "57366",
+    "kickoff": "2026-11-26T19:00:00.000Z",
+    "opponentId": "67",
+    "goalsFor": 7,
+    "goalsAgainst": 5
    },
    "to": {
     "seasonId": 55,
     "league": "L3D",
-    "matchId": "57009",
-    "kickoff": "2026-10-16T16:00:00.000Z",
-    "opponentId": "175",
-    "goalsFor": 8,
-    "goalsAgainst": 4
+    "matchId": "57366",
+    "kickoff": "2026-11-26T19:00:00.000Z",
+    "opponentId": "67",
+    "goalsFor": 7,
+    "goalsAgainst": 5
    }
   },
   "unbeaten": {
@@ -227,8 +240,8 @@
  "cleanSheets": 1,
  "failedToScore": 2,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Rieger Ádám",
@@ -238,15 +251,21 @@
    },
    {
     "name": "Tóth Artúr Benedek",
-    "goals": 5,
-    "matches": 2,
-    "hatTricks": 1
+    "goals": 9,
+    "matches": 3,
+    "hatTricks": 2
    },
    {
     "name": "Pálfay András",
     "goals": 4,
     "matches": 3,
     "hatTricks": 0
+   },
+   {
+    "name": "Grósz Mátyás",
+    "goals": 3,
+    "matches": 1,
+    "hatTricks": 1
    },
    {
     "name": "Endrekovics Kristóf",

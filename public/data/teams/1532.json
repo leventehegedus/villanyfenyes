@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 7,
+    "played": 8,
     "won": 3,
     "drawn": 1,
-    "lost": 3,
-    "goalsFor": 32,
-    "goalsAgainst": 37,
+    "lost": 4,
+    "goalsFor": 36,
+    "goalsAgainst": 48,
     "points": 10
    }
   }
@@ -115,6 +115,19 @@
     "goalsAgainst": 10,
     "points": 1
    }
+  },
+  {
+   "teamId": "21",
+   "name": "Mégnemveszíthetek",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 4,
+    "goalsAgainst": 11,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -130,11 +143,11 @@
   "biggestDefeat": {
    "seasonId": 55,
    "league": "L5E",
-   "matchId": "56499",
-   "kickoff": "2026-09-01T17:00:00.000Z",
-   "opponentId": "163",
-   "goalsFor": 1,
-   "goalsAgainst": 6
+   "matchId": "57388",
+   "kickoff": "2026-11-23T19:00:00.000Z",
+   "opponentId": "21",
+   "goalsFor": 4,
+   "goalsAgainst": 11
   },
   "highestScoring": {
    "seasonId": 55,
@@ -214,20 +227,20 @@
  "cleanSheets": 0,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
+  "playedMatches": 8,
+  "coveredMatches": 8,
   "rows": [
    {
-    "name": "Czencz Balázs Ádám",
-    "goals": 4,
-    "matches": 2,
-    "hatTricks": 0
+    "name": "Kalapos Titusz",
+    "goals": 6,
+    "matches": 3,
+    "hatTricks": 1
    },
    {
-    "name": "Kalapos Titusz",
-    "goals": 4,
-    "matches": 2,
-    "hatTricks": 1
+    "name": "Czencz Balázs Ádám",
+    "goals": 5,
+    "matches": 3,
+    "hatTricks": 0
    },
    {
     "name": "Kolos Gábriel",
@@ -243,6 +256,12 @@
    },
    {
     "name": "Czibula Márk Milán",
+    "goals": 1,
+    "matches": 1,
+    "hatTricks": 0
+   },
+   {
+    "name": "Homoki András",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0

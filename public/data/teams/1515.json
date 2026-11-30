@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": "promotion",
    "totals": {
-    "played": 8,
-    "won": 5,
+    "played": 9,
+    "won": 6,
     "drawn": 1,
     "lost": 2,
-    "goalsFor": 51,
-    "goalsAgainst": 37,
-    "points": 16
+    "goalsFor": 61,
+    "goalsAgainst": 40,
+    "points": 19
    }
   }
  ],
@@ -128,17 +128,30 @@
     "goalsAgainst": 3,
     "points": 3
    }
+  },
+  {
+   "teamId": "221",
+   "name": "Káptalan",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 10,
+    "goalsAgainst": 3,
+    "points": 3
+   }
   }
  ],
  "records": {
   "biggestWin": {
    "seasonId": 55,
    "league": "L4D",
-   "matchId": "57188",
-   "kickoff": "2026-11-02T17:00:00.000Z",
-   "opponentId": "1530",
-   "goalsFor": 8,
-   "goalsAgainst": 2
+   "matchId": "57426",
+   "kickoff": "2026-11-27T18:00:00.000Z",
+   "opponentId": "221",
+   "goalsFor": 10,
+   "goalsAgainst": 3
   },
   "biggestDefeat": {
    "seasonId": 55,
@@ -161,7 +174,7 @@
  },
  "streaks": {
   "win": {
-   "length": 3,
+   "length": 4,
    "from": {
     "seasonId": 55,
     "league": "L4D",
@@ -174,15 +187,15 @@
    "to": {
     "seasonId": 55,
     "league": "L4D",
-    "matchId": "56830",
-    "kickoff": "2026-11-10T19:00:00.000Z",
-    "opponentId": "96",
-    "goalsFor": 4,
+    "matchId": "57426",
+    "kickoff": "2026-11-27T18:00:00.000Z",
+    "opponentId": "221",
+    "goalsFor": 10,
     "goalsAgainst": 3
    }
   },
   "unbeaten": {
-   "length": 3,
+   "length": 4,
    "from": {
     "seasonId": 55,
     "league": "L4D",
@@ -195,10 +208,10 @@
    "to": {
     "seasonId": 55,
     "league": "L4D",
-    "matchId": "56830",
-    "kickoff": "2026-11-10T19:00:00.000Z",
-    "opponentId": "96",
-    "goalsFor": 4,
+    "matchId": "57426",
+    "kickoff": "2026-11-27T18:00:00.000Z",
+    "opponentId": "221",
+    "goalsFor": 10,
     "goalsAgainst": 3
    }
   },
@@ -227,32 +240,32 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
+   {
+    "name": "Könye Nátán",
+    "goals": 12,
+    "matches": 5,
+    "hatTricks": 2
+   },
+   {
+    "name": "Makkos Gergely",
+    "goals": 10,
+    "matches": 4,
+    "hatTricks": 2
+   },
+   {
+    "name": "Czövek Soma Attila",
+    "goals": 9,
+    "matches": 5,
+    "hatTricks": 1
+   },
    {
     "name": "Kelemen Ábel",
     "goals": 9,
     "matches": 3,
     "hatTricks": 2
-   },
-   {
-    "name": "Könye Nátán",
-    "goals": 9,
-    "matches": 4,
-    "hatTricks": 1
-   },
-   {
-    "name": "Czövek Soma Attila",
-    "goals": 8,
-    "matches": 4,
-    "hatTricks": 1
-   },
-   {
-    "name": "Makkos Gergely",
-    "goals": 7,
-    "matches": 3,
-    "hatTricks": 1
    },
    {
     "name": "Scheibert Márton",
@@ -262,25 +275,25 @@
    },
    {
     "name": "Susán Dániel József",
-    "goals": 5,
-    "matches": 4,
+    "goals": 6,
+    "matches": 5,
     "hatTricks": 0
    },
    {
-    "name": "Szabó Zsombor",
+    "name": "Bitz Attila",
     "goals": 3,
     "matches": 2,
     "hatTricks": 0
    },
    {
-    "name": "Bitz Attila",
-    "goals": 2,
-    "matches": 1,
+    "name": "Jakus Jusztin",
+    "goals": 3,
+    "matches": 3,
     "hatTricks": 0
    },
    {
-    "name": "Jakus Jusztin",
-    "goals": 2,
+    "name": "Szabó Zsombor",
+    "goals": 3,
     "matches": 2,
     "hatTricks": 0
    },

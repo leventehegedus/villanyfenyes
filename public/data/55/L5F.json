@@ -55,14 +55,14 @@
    "name": "Gólvágóhíd"
   },
   {
-   "id": "122",
-   "siteId": 122,
-   "name": "Törtető Maszkos Búzák"
-  },
-  {
    "id": "1549",
    "siteId": 1549,
    "name": "Kecsap"
+  },
+  {
+   "id": "122",
+   "siteId": 122,
+   "name": "Törtető Maszkos Búzák"
   }
  ],
  "standings": [
@@ -204,13 +204,13 @@
   {
    "position": 10,
    "teamId": "203",
-   "played": 6,
+   "played": 7,
    "won": 2,
    "drawn": 0,
-   "lost": 4,
-   "goalsFor": 24,
-   "goalsAgainst": 49,
-   "goalDiff": -25,
+   "lost": 5,
+   "goalsFor": 28,
+   "goalsAgainst": 58,
+   "goalDiff": -30,
    "points": 6,
    "markers": [
     "lossStreak"
@@ -218,6 +218,19 @@
   },
   {
    "position": 11,
+   "teamId": "1549",
+   "played": 8,
+   "won": 1,
+   "drawn": 1,
+   "lost": 6,
+   "goalsFor": 24,
+   "goalsAgainst": 48,
+   "goalDiff": -24,
+   "points": 4,
+   "markers": []
+  },
+  {
+   "position": 12,
    "teamId": "122",
    "played": 5,
    "won": 1,
@@ -229,21 +242,6 @@
    "points": 3,
    "markers": [
     "fewConceded"
-   ]
-  },
-  {
-   "position": 12,
-   "teamId": "1549",
-   "played": 7,
-   "won": 0,
-   "drawn": 1,
-   "lost": 6,
-   "goalsFor": 15,
-   "goalsAgainst": 44,
-   "goalDiff": -29,
-   "points": 1,
-   "markers": [
-    "lossStreak"
    ]
   }
  ],
@@ -1515,7 +1513,7 @@
      "teamId": "122"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57308",
@@ -1527,8 +1525,24 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "scorers": [
+    {
+     "name": "Fülöp Bence",
+     "goals": 2,
+     "teamId": "203"
+    },
+    {
+     "name": "Fodor András",
+     "goals": 2,
+     "teamId": "203"
+    },
+    {
+     "name": "Prezsnyák Péter",
+     "goals": 2,
+     "teamId": "203"
+    }
+   ],
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57287",
@@ -1580,7 +1594,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57377",
@@ -1707,7 +1721,7 @@
      "teamId": "55"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57367",
@@ -1741,7 +1755,7 @@
      "teamId": "89"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57502",
@@ -1754,7 +1768,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57420",
@@ -1783,7 +1797,7 @@
      "teamId": "1552"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57368",
@@ -1792,10 +1806,30 @@
    "awayTeamId": "1549",
    "kickoff": "2026-11-27T20:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 4,
+   "awayGoals": 9,
+   "status": "played",
    "scorers": [
+    {
+     "name": "Román Dávid",
+     "goals": 1,
+     "teamId": "203"
+    },
+    {
+     "name": "Kovács Attila",
+     "goals": 1,
+     "teamId": "203"
+    },
+    {
+     "name": "Fodor András",
+     "goals": 1,
+     "teamId": "203"
+    },
+    {
+     "name": "Prezsnyák Péter",
+     "goals": 1,
+     "teamId": "203"
+    },
     {
      "name": "Purda Soma",
      "goals": 5,
@@ -1812,7 +1846,7 @@
      "teamId": "1549"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "x-55-L5F-202612012000-fontolva-harapok-john-pork-s-eleven",
@@ -2054,7 +2088,17 @@
     "goals": 3
    },
    "seasonsCount": 8,
-   "matchesPlayed": 6
+   "matchesPlayed": 7
+  },
+  {
+   "teamId": "1549",
+   "bestLeague": "L5F",
+   "topScorer": {
+    "name": "Purda Soma",
+    "goals": 5
+   },
+   "seasonsCount": 1,
+   "matchesPlayed": 8
   },
   {
    "teamId": "122",
@@ -2065,16 +2109,6 @@
    },
    "seasonsCount": 29,
    "matchesPlayed": 5
-  },
-  {
-   "teamId": "1549",
-   "bestLeague": "L5F",
-   "topScorer": {
-    "name": "Purda Soma",
-    "goals": 5
-   },
-   "seasonsCount": 1,
-   "matchesPlayed": 7
   }
  ]
 }

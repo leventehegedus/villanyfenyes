@@ -1970,28 +1970,28 @@
    "scorers": [
     {
      "name": "Vigano Mario",
-     "goals": 2,
-     "teamId": "1560"
+     "teamId": "1560",
+     "goals": 2
     },
     {
      "name": "Páll Donát Domonkos",
-     "goals": 2,
-     "teamId": "1560"
+     "teamId": "1560",
+     "goals": 2
     },
     {
      "name": "Takács Ábel",
-     "goals": 1,
-     "teamId": "1560"
+     "teamId": "1560",
+     "goals": 1
     },
     {
      "name": "Bognár Milán",
-     "goals": 1,
-     "teamId": "1560"
+     "teamId": "1560",
+     "goals": 1
     },
     {
      "name": "B. Tóth Milan",
-     "goals": 1,
-     "teamId": "1560"
+     "teamId": "1560",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-11-30T08:32:54.539Z"
@@ -2038,7 +2038,7 @@
      "teamId": "156"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57306",
@@ -2067,7 +2067,7 @@
      "teamId": "138"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57409",
@@ -2106,7 +2106,7 @@
      "teamId": "1575"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57379",
@@ -2135,7 +2135,7 @@
      "teamId": "156"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57417",
@@ -2150,41 +2150,41 @@
    "scorers": [
     {
      "name": "Juhász Gábor",
-     "teamId": "138",
-     "goals": 3
+     "goals": 3,
+     "teamId": "138"
     },
     {
      "name": "Zagyva Mátyás",
-     "teamId": "138",
-     "goals": 1
+     "goals": 1,
+     "teamId": "138"
     },
     {
      "name": "Takács Ábel",
-     "teamId": "1560",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1560"
     },
     {
      "name": "Páll Donát Domonkos",
-     "teamId": "1560",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1560"
     },
     {
      "name": "Vigano Mario",
-     "teamId": "1560",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1560"
     },
     {
      "name": "Lenti Bulcsú",
-     "teamId": "1560",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1560"
     },
     {
      "name": "Bognár Milán",
-     "teamId": "1560",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1560"
     }
    ],
-   "detailFetchedAt": "2026-11-29T17:51:03.041Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "57418",
@@ -2208,20 +2208,20 @@
      "teamId": "51"
     }
    ],
-   "detailFetchedAt": "2026-11-30T08:32:54.539Z"
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
-   "id": "x-55-L5D-202611302000-inflazio-toki-taka-fc",
-   "siteId": null,
+   "id": "57483",
+   "siteId": 57483,
    "homeTeamId": "144",
    "awayTeamId": "1495",
    "kickoff": "2026-11-30T20:00:00.000Z",
    "venue": "Bogdánfy_3",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
   },
   {
    "id": "x-55-L5D-202612011900-beton-fc-baratok-fc",
@@ -2482,7 +2482,7 @@
    "teamId": "1495",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Tóth Botond",
+    "name": "Erdős Péter Zsombot",
     "goals": 2
    },
    "seasonsCount": 3,
