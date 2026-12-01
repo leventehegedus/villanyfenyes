@@ -2036,7 +2036,7 @@
      "teamId": "26"
     }
    ],
-   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
+   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
   },
   {
    "id": "57288",
@@ -2090,7 +2090,7 @@
      "teamId": "198"
     }
    ],
-   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
+   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
   },
   {
    "id": "57627",
@@ -2220,7 +2220,7 @@
      "teamId": "198"
     }
    ],
-   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
+   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
   },
   {
    "id": "57361",
@@ -2259,7 +2259,7 @@
      "teamId": "161"
     }
    ],
-   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
+   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
   },
   {
    "id": "57451",
@@ -2272,7 +2272,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
+   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
   },
   {
    "id": "57439",
@@ -2284,8 +2284,24 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
+   "scorers": [
+    {
+     "name": "Pap Zsombor",
+     "goals": 3,
+     "teamId": "165"
+    },
+    {
+     "name": "Bartha Gyula Gergely",
+     "goals": 2,
+     "teamId": "165"
+    },
+    {
+     "name": "Krisztián Dávid",
+     "goals": 1,
+     "teamId": "165"
+    }
+   ],
+   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
   },
   {
    "id": "57470",
@@ -2298,7 +2314,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
+   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
   },
   {
    "id": "x-55-L3A-202612012000-light-os-a-polgar-jeno",

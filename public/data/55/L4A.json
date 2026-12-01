@@ -110,9 +110,7 @@
    "goalsAgainst": 31,
    "goalDiff": 15,
    "points": 19,
-   "markers": [
-    "manyGoals"
-   ]
+   "markers": []
   },
   {
    "position": 4,
@@ -2075,7 +2073,7 @@
      "teamId": "1523"
     }
    ],
-   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
+   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
   },
   {
    "id": "57378",
@@ -2114,7 +2112,7 @@
      "teamId": "126"
     }
    ],
-   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
+   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
   },
   {
    "id": "57360",
@@ -2187,7 +2185,7 @@
      "teamId": "1520"
     }
    ],
-   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
+   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
   },
   {
    "id": "57414",
@@ -2202,28 +2200,28 @@
    "scorers": [
     {
      "name": "Leposa Péter",
-     "goals": 1,
-     "teamId": "20"
+     "teamId": "20",
+     "goals": 1
     },
     {
      "name": "Kiss Ádám",
-     "goals": 1,
-     "teamId": "20"
+     "teamId": "20",
+     "goals": 1
     },
     {
      "name": "Beke PÉter",
-     "goals": 1,
-     "teamId": "20"
+     "teamId": "20",
+     "goals": 1
     },
     {
      "name": "Horváth Gergő",
-     "goals": 1,
-     "teamId": "20"
+     "teamId": "20",
+     "goals": 1
     },
     {
      "name": "Beke Gábor",
-     "goals": 1,
-     "teamId": "20"
+     "teamId": "20",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-11-30T22:34:46.869Z"
@@ -2397,7 +2395,7 @@
    "teamId": "126",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Ádám Zsuga",
+    "name": "Himics Dávid",
     "goals": 6
    },
    "seasonsCount": 10,
@@ -2427,7 +2425,7 @@
    "teamId": "36",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Sziráki Tamás",
+    "name": "Fazakas Csaba",
     "goals": 5
    },
    "seasonsCount": 5,
@@ -2437,7 +2435,7 @@
    "teamId": "1471",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Szabó Tamás",
+    "name": "Daróczi Péter",
     "goals": 3
    },
    "seasonsCount": 4,

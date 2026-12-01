@@ -103,17 +103,16 @@
   {
    "position": 3,
    "teamId": "45",
-   "played": 7,
+   "played": 8,
    "won": 5,
    "drawn": 1,
-   "lost": 1,
-   "goalsFor": 54,
-   "goalsAgainst": 30,
-   "goalDiff": 24,
+   "lost": 2,
+   "goalsFor": 61,
+   "goalsAgainst": 40,
+   "goalDiff": 21,
    "points": 16,
    "markers": [
-    "manyGoals",
-    "fewConceded"
+    "manyGoals"
    ]
   },
   {
@@ -222,16 +221,15 @@
   {
    "position": 11,
    "teamId": "188",
-   "played": 6,
-   "won": 1,
+   "played": 7,
+   "won": 2,
    "drawn": 0,
    "lost": 5,
-   "goalsFor": 16,
-   "goalsAgainst": 40,
-   "goalDiff": -24,
-   "points": 3,
+   "goalsFor": 26,
+   "goalsAgainst": 47,
+   "goalDiff": -21,
+   "points": 6,
    "markers": [
-    "lossStreak",
     "relegation"
    ]
   },
@@ -1976,7 +1974,7 @@
      "teamId": "70"
     }
    ],
-   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
+   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
   },
   {
    "id": "57318",
@@ -2064,7 +2062,7 @@
      "teamId": "45"
     }
    ],
-   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
+   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
   },
   {
    "id": "57380",
@@ -2123,7 +2121,7 @@
      "teamId": "170"
     }
    ],
-   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
+   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
   },
   {
    "id": "57411",
@@ -2147,7 +2145,7 @@
      "teamId": "109"
     }
    ],
-   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
+   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
   },
   {
    "id": "57386",
@@ -2176,7 +2174,7 @@
      "teamId": "139"
     }
    ],
-   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
+   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
   },
   {
    "id": "57372",
@@ -2189,7 +2187,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
+   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
   },
   {
    "id": "57471",
@@ -2198,10 +2196,25 @@
    "awayTeamId": "188",
    "kickoff": "2026-11-30T19:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 7,
+   "awayGoals": 10,
+   "status": "played",
    "scorers": [
+    {
+     "name": "Török Tamás",
+     "goals": 3,
+     "teamId": "45"
+    },
+    {
+     "name": "Pintér Richárd",
+     "goals": 2,
+     "teamId": "45"
+    },
+    {
+     "name": "Csorba Adrián",
+     "goals": 1,
+     "teamId": "45"
+    },
     {
      "name": "Sali Roland",
      "goals": 6,
@@ -2218,7 +2231,7 @@
      "teamId": "188"
     }
    ],
-   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
+   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
   },
   {
    "id": "x-55-L2A-202612032000-apacza-fc-botladozo-fiuk",
@@ -2406,7 +2419,7 @@
     "goals": 6
    },
    "seasonsCount": 19,
-   "matchesPlayed": 7
+   "matchesPlayed": 8
   },
   {
    "teamId": "38",
@@ -2486,13 +2499,13 @@
     "goals": 6
    },
    "seasonsCount": 4,
-   "matchesPlayed": 6
+   "matchesPlayed": 7
   },
   {
    "teamId": "70",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Schütz Ádám",
+    "name": "Markóczy Márk",
     "goals": 6
    },
    "seasonsCount": 5,
