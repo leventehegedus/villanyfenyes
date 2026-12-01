@@ -2117,7 +2117,7 @@
      "teamId": "199"
     }
    ],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "48352",
@@ -2224,7 +2224,7 @@
      "teamId": "69"
     }
    ],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "48355",
@@ -2237,7 +2237,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "48356",
@@ -2303,8 +2303,14 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "scorers": [
+    {
+     "name": "Markó Péter Dániel",
+     "goals": 4,
+     "teamId": "149"
+    }
+   ],
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "48358",
@@ -2363,23 +2369,23 @@
    "scorers": [
     {
      "name": "Szabo Andras",
-     "goals": 1,
-     "teamId": "107"
+     "teamId": "107",
+     "goals": 1
     },
     {
      "name": "Novák Dániel",
-     "goals": 1,
-     "teamId": "107"
+     "teamId": "107",
+     "goals": 1
     },
     {
      "name": "Szigeti Balázs",
-     "goals": 2,
-     "teamId": "142"
+     "teamId": "142",
+     "goals": 2
     },
     {
      "name": "Palásthy István",
-     "goals": 1,
-     "teamId": "142"
+     "teamId": "142",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-01T07:38:30.947Z"
@@ -2548,7 +2554,7 @@
    "teamId": "149",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Markó Péter Dániel",
+    "name": "Szabó Koppány",
     "goals": 5
    },
    "seasonsCount": 9,

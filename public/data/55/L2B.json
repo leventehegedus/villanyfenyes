@@ -103,15 +103,16 @@
   {
    "position": 3,
    "teamId": "123",
-   "played": 6,
-   "won": 4,
+   "played": 7,
+   "won": 5,
    "drawn": 1,
    "lost": 1,
-   "goalsFor": 42,
-   "goalsAgainst": 27,
-   "goalDiff": 15,
-   "points": 13,
+   "goalsFor": 45,
+   "goalsAgainst": 28,
+   "goalDiff": 17,
+   "points": 16,
    "markers": [
+    "winStreak",
     "fewConceded"
    ]
   },
@@ -221,13 +222,13 @@
   {
    "position": 11,
    "teamId": "182",
-   "played": 8,
+   "played": 9,
    "won": 1,
    "drawn": 1,
-   "lost": 6,
-   "goalsFor": 23,
-   "goalsAgainst": 44,
-   "goalDiff": -21,
+   "lost": 7,
+   "goalsFor": 24,
+   "goalsAgainst": 47,
+   "goalDiff": -23,
    "points": 4,
    "markers": [
     "lossStreak",
@@ -2107,7 +2108,7 @@
      "teamId": "29"
     }
    ],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "57320",
@@ -2209,7 +2210,7 @@
      "teamId": "154"
     }
    ],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "57353",
@@ -2218,17 +2219,32 @@
    "awayTeamId": "182",
    "kickoff": "2026-11-20T19:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 3,
+   "awayGoals": 1,
+   "status": "played",
    "scorers": [
+    {
+     "name": "Demeter Ádám",
+     "goals": 1,
+     "teamId": "123"
+    },
+    {
+     "name": "Dr. Kincses András",
+     "goals": 1,
+     "teamId": "123"
+    },
+    {
+     "name": "Bolyós Erik",
+     "goals": 1,
+     "teamId": "123"
+    },
     {
      "name": "Dányi Péter",
      "goals": 1,
      "teamId": "182"
     }
    ],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "57413",
@@ -2316,7 +2332,7 @@
      "teamId": "154"
     }
    ],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "57402",
@@ -2328,8 +2344,34 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "scorers": [
+    {
+     "name": "Albrecht Armand",
+     "goals": 2,
+     "teamId": "123"
+    },
+    {
+     "name": "Kecskeméti Róbert Zoltán",
+     "goals": 2,
+     "teamId": "123"
+    },
+    {
+     "name": "Mendebaba Szásá",
+     "goals": 2,
+     "teamId": "123"
+    },
+    {
+     "name": "Dr. Kincses András",
+     "goals": 1,
+     "teamId": "123"
+    },
+    {
+     "name": "Bolyós Erik",
+     "goals": 1,
+     "teamId": "123"
+    }
+   ],
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "57385",
@@ -2370,8 +2412,34 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "scorers": [
+    {
+     "name": "Pallaghy József Barnabás",
+     "goals": 1,
+     "teamId": "154"
+    },
+    {
+     "name": "Hornyák Krisztofer",
+     "goals": 1,
+     "teamId": "154"
+    },
+    {
+     "name": "Hegedüs Dániel",
+     "goals": 1,
+     "teamId": "154"
+    },
+    {
+     "name": "Gergely Juhasz",
+     "goals": 1,
+     "teamId": "154"
+    },
+    {
+     "name": "Juhász Csongor",
+     "goals": 1,
+     "teamId": "154"
+    }
+   ],
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "57496",
@@ -2383,8 +2451,19 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "scorers": [
+    {
+     "name": "Horváth Kristóf",
+     "goals": 1,
+     "teamId": "31"
+    },
+    {
+     "name": "Szabó Gergely",
+     "goals": 1,
+     "teamId": "31"
+    }
+   ],
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "x-55-L2B-202612011700-balldogs-toilet-time",
@@ -2533,7 +2612,7 @@
     "goals": 16
    },
    "seasonsCount": 10,
-   "matchesPlayed": 6
+   "matchesPlayed": 7
   },
   {
    "teamId": "28",
@@ -2579,7 +2658,7 @@
    "teamId": "220",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Bertold Pék",
+    "name": "Lontai Bendegúz",
     "goals": 5
    },
    "seasonsCount": 16,
@@ -2613,13 +2692,13 @@
     "goals": 5
    },
    "seasonsCount": 13,
-   "matchesPlayed": 8
+   "matchesPlayed": 9
   },
   {
    "teamId": "31",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Kovács Bence",
+    "name": "Hencsei Zsombor",
     "goals": 3
    },
    "seasonsCount": 16,

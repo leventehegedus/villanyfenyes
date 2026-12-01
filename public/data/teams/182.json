@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 8,
+    "played": 9,
     "won": 1,
     "drawn": 1,
-    "lost": 6,
-    "goalsFor": 23,
-    "goalsAgainst": 44,
+    "lost": 7,
+    "goalsFor": 24,
+    "goalsAgainst": 47,
     "points": 4
    }
   },
@@ -265,6 +265,19 @@
    }
   },
   {
+   "teamId": "123",
+   "name": "Dzsum Dzsum",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 1,
+    "goalsAgainst": 3,
+    "points": 0
+   }
+  },
+  {
    "teamId": "116",
    "name": "Toilet Time",
    "totals": {
@@ -375,13 +388,13 @@
  "cleanSheets": 1,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 19,
-  "coveredMatches": 19,
+  "playedMatches": 20,
+  "coveredMatches": 20,
   "rows": [
    {
     "name": "Dányi Péter",
-    "goals": 10,
-    "matches": 6,
+    "goals": 11,
+    "matches": 7,
     "hatTricks": 1
    },
    {

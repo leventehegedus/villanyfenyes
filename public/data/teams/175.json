@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L3D",
    "finished": false,
-   "position": 12,
+   "position": 11,
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 8,
-    "won": 1,
+    "played": 9,
+    "won": 2,
     "drawn": 0,
     "lost": 7,
-    "goalsFor": 24,
-    "goalsAgainst": 47,
-    "points": 3
+    "goalsFor": 34,
+    "goalsAgainst": 48,
+    "points": 6
    }
   }
  ],
@@ -128,17 +128,30 @@
     "goalsAgainst": 5,
     "points": 0
    }
+  },
+  {
+   "teamId": "39",
+   "name": "Veresiktas FC",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 10,
+    "goalsAgainst": 1,
+    "points": 3
+   }
   }
  ],
  "records": {
   "biggestWin": {
    "seasonId": 55,
    "league": "L3D",
-   "matchId": "56737",
-   "kickoff": "2026-09-04T17:00:00.000Z",
-   "opponentId": "85",
-   "goalsFor": 5,
-   "goalsAgainst": 2
+   "matchId": "57400",
+   "kickoff": "2026-11-27T19:00:00.000Z",
+   "opponentId": "39",
+   "goalsFor": 10,
+   "goalsAgainst": 1
   },
   "biggestDefeat": {
    "seasonId": 55,
@@ -165,20 +178,20 @@
    "from": {
     "seasonId": 55,
     "league": "L3D",
-    "matchId": "56737",
-    "kickoff": "2026-09-04T17:00:00.000Z",
-    "opponentId": "85",
-    "goalsFor": 5,
-    "goalsAgainst": 2
+    "matchId": "57400",
+    "kickoff": "2026-11-27T19:00:00.000Z",
+    "opponentId": "39",
+    "goalsFor": 10,
+    "goalsAgainst": 1
    },
    "to": {
     "seasonId": 55,
     "league": "L3D",
-    "matchId": "56737",
-    "kickoff": "2026-09-04T17:00:00.000Z",
-    "opponentId": "85",
-    "goalsFor": 5,
-    "goalsAgainst": 2
+    "matchId": "57400",
+    "kickoff": "2026-11-27T19:00:00.000Z",
+    "opponentId": "39",
+    "goalsFor": 10,
+    "goalsAgainst": 1
    }
   },
   "unbeaten": {
@@ -186,20 +199,20 @@
    "from": {
     "seasonId": 55,
     "league": "L3D",
-    "matchId": "56737",
-    "kickoff": "2026-09-04T17:00:00.000Z",
-    "opponentId": "85",
-    "goalsFor": 5,
-    "goalsAgainst": 2
+    "matchId": "57400",
+    "kickoff": "2026-11-27T19:00:00.000Z",
+    "opponentId": "39",
+    "goalsFor": 10,
+    "goalsAgainst": 1
    },
    "to": {
     "seasonId": 55,
     "league": "L3D",
-    "matchId": "56737",
-    "kickoff": "2026-09-04T17:00:00.000Z",
-    "opponentId": "85",
-    "goalsFor": 5,
-    "goalsAgainst": 2
+    "matchId": "57400",
+    "kickoff": "2026-11-27T19:00:00.000Z",
+    "opponentId": "39",
+    "goalsFor": 10,
+    "goalsAgainst": 1
    }
   },
   "loss": {
@@ -227,11 +240,29 @@
  "cleanSheets": 0,
  "failedToScore": 2,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "dr. Nyulasi Dániel Martin",
+    "goals": 5,
+    "matches": 2,
+    "hatTricks": 1
+   },
+   {
+    "name": "Zsida László",
+    "goals": 4,
+    "matches": 2,
+    "hatTricks": 1
+   },
+   {
+    "name": "Palkó Bálint",
+    "goals": 2,
+    "matches": 1,
+    "hatTricks": 0
+   },
+   {
+    "name": "Pelikán Balázs",
     "goals": 2,
     "matches": 1,
     "hatTricks": 0
@@ -244,12 +275,6 @@
    },
    {
     "name": "Ullrich Dénes",
-    "goals": 1,
-    "matches": 1,
-    "hatTricks": 0
-   },
-   {
-    "name": "Zsida László",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0

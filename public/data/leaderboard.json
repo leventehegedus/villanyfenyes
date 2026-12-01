@@ -895,7 +895,7 @@
    "titles": 0,
    "l1Seasons": 1,
    "won": 3,
-   "goalsFor": 52
+   "goalsFor": 53
   },
   {
    "teamId": "154",
@@ -1014,8 +1014,8 @@
    "name": "Dzsum Dzsum",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 4,
-   "goalsFor": 42
+   "won": 5,
+   "goalsFor": 45
   },
   {
    "teamId": "81",
@@ -1287,7 +1287,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 3,
-   "goalsFor": 37
+   "goalsFor": 38
   },
   {
    "teamId": "40",
@@ -1314,20 +1314,20 @@
    "goalsFor": 41
   },
   {
+   "teamId": "175",
+   "name": "Nagykirályok",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 2,
+   "goalsFor": 34
+  },
+  {
    "teamId": "194",
    "name": "Alacsony Elvárások",
    "titles": 0,
    "l1Seasons": 0,
    "won": 1,
    "goalsFor": 26
-  },
-  {
-   "teamId": "175",
-   "name": "Nagykirályok",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 1,
-   "goalsFor": 24
   },
   {
    "teamId": "1521",
@@ -1634,6 +1634,14 @@
    "goalsFor": 32
   },
   {
+   "teamId": "33",
+   "name": "hoferővonat",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 3,
+   "goalsFor": 25
+  },
+  {
    "teamId": "1494",
    "name": "FCB",
    "titles": 0,
@@ -1650,6 +1658,14 @@
    "goalsFor": 40
   },
   {
+   "teamId": "50",
+   "name": "Goats FC",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 2,
+   "goalsFor": 49
+  },
+  {
    "teamId": "1528",
    "name": "A Focicsapat",
    "titles": 0,
@@ -1658,28 +1674,12 @@
    "goalsFor": 23
   },
   {
-   "teamId": "33",
-   "name": "hoferővonat",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 3,
-   "goalsFor": 19
-  },
-  {
    "teamId": "71",
    "name": "Pasaref",
    "titles": 0,
    "l1Seasons": 0,
    "won": 2,
    "goalsFor": 37
-  },
-  {
-   "teamId": "50",
-   "name": "Goats FC",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 2,
-   "goalsFor": 43
   },
   {
    "teamId": "189",

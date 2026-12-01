@@ -2036,7 +2036,7 @@
      "teamId": "26"
     }
    ],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "57288",
@@ -2090,7 +2090,7 @@
      "teamId": "198"
     }
    ],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "57627",
@@ -2220,7 +2220,7 @@
      "teamId": "198"
     }
    ],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "57361",
@@ -2259,7 +2259,7 @@
      "teamId": "161"
     }
    ],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "57451",
@@ -2271,8 +2271,29 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "scorers": [
+    {
+     "name": "Rácz József",
+     "goals": 4,
+     "teamId": "82"
+    },
+    {
+     "name": "Forró Jonatán",
+     "goals": 3,
+     "teamId": "82"
+    },
+    {
+     "name": "Fauszt József",
+     "goals": 2,
+     "teamId": "82"
+    },
+    {
+     "name": "Viczián Ákos",
+     "goals": 1,
+     "teamId": "82"
+    }
+   ],
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "57439",
@@ -2299,9 +2320,29 @@
      "name": "Krisztián Dávid",
      "goals": 1,
      "teamId": "165"
+    },
+    {
+     "name": "Rékasy Zoltán",
+     "goals": 3,
+     "teamId": "198"
+    },
+    {
+     "name": "Kovács Dominik",
+     "goals": 2,
+     "teamId": "198"
+    },
+    {
+     "name": "Richlik Róbert Kristóf",
+     "goals": 1,
+     "teamId": "198"
+    },
+    {
+     "name": "Tihanyi Márton",
+     "goals": 1,
+     "teamId": "198"
     }
    ],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "57470",
@@ -2313,8 +2354,29 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "scorers": [
+    {
+     "name": "Szabó Balázs",
+     "goals": 2,
+     "teamId": "95"
+    },
+    {
+     "name": "Mayer Emil",
+     "goals": 2,
+     "teamId": "95"
+    },
+    {
+     "name": "Vőneki Péter",
+     "goals": 1,
+     "teamId": "95"
+    },
+    {
+     "name": "Bozsik Márton",
+     "goals": 1,
+     "teamId": "95"
+    }
+   ],
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "x-55-L3A-202612012000-light-os-a-polgar-jeno",
@@ -2472,7 +2534,7 @@
    "teamId": "82",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Anka Vince",
+    "name": "Forró Jonatán",
     "goals": 6
    },
    "seasonsCount": 31,
@@ -2552,7 +2614,7 @@
    "teamId": "95",
    "bestLeague": null,
    "topScorer": {
-    "name": "Mayer Emil",
+    "name": "Szabó Balázs",
     "goals": 4
    },
    "seasonsCount": 17,

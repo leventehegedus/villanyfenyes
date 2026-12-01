@@ -1943,7 +1943,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "57297",
@@ -2043,8 +2043,29 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "scorers": [
+    {
+     "name": "Isó Gábor",
+     "goals": 2,
+     "teamId": "105"
+    },
+    {
+     "name": "Luter Alfonz Balázs",
+     "goals": 2,
+     "teamId": "105"
+    },
+    {
+     "name": "Szabó Viktor",
+     "goals": 1,
+     "teamId": "105"
+    },
+    {
+     "name": "Sárvári Tamás",
+     "goals": 1,
+     "teamId": "105"
+    }
+   ],
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "57391",
@@ -2117,7 +2138,7 @@
      "teamId": "1533"
     }
    ],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "57384",

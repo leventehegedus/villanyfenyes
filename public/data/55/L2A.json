@@ -1974,7 +1974,7 @@
      "teamId": "70"
     }
    ],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "57318",
@@ -2062,7 +2062,7 @@
      "teamId": "45"
     }
    ],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "57380",
@@ -2121,7 +2121,7 @@
      "teamId": "170"
     }
    ],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "57411",
@@ -2145,7 +2145,7 @@
      "teamId": "109"
     }
    ],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "57386",
@@ -2174,7 +2174,7 @@
      "teamId": "139"
     }
    ],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "57372",
@@ -2187,7 +2187,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "57471",
@@ -2202,33 +2202,33 @@
    "scorers": [
     {
      "name": "Török Tamás",
-     "goals": 3,
-     "teamId": "45"
+     "teamId": "45",
+     "goals": 3
     },
     {
      "name": "Pintér Richárd",
-     "goals": 2,
-     "teamId": "45"
+     "teamId": "45",
+     "goals": 2
     },
     {
      "name": "Csorba Adrián",
-     "goals": 1,
-     "teamId": "45"
+     "teamId": "45",
+     "goals": 1
     },
     {
      "name": "Sali Roland",
-     "goals": 6,
-     "teamId": "188"
+     "teamId": "188",
+     "goals": 6
     },
     {
      "name": "Varga Olivér",
-     "goals": 3,
-     "teamId": "188"
+     "teamId": "188",
+     "goals": 3
     },
     {
      "name": "Nagy Balázs Ákos",
-     "goals": 1,
-     "teamId": "188"
+     "teamId": "188",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-01T07:38:30.947Z"

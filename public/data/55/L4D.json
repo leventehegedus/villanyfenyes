@@ -25,6 +25,11 @@
    "name": "Káptalan"
   },
   {
+   "id": "33",
+   "siteId": 33,
+   "name": "hoferővonat"
+  },
+  {
    "id": "1494",
    "siteId": 1494,
    "name": "FCB"
@@ -35,24 +40,19 @@
    "name": "Egyenlők"
   },
   {
+   "id": "50",
+   "siteId": 50,
+   "name": "Goats FC"
+  },
+  {
    "id": "1528",
    "siteId": 1528,
    "name": "A Focicsapat"
   },
   {
-   "id": "33",
-   "siteId": 33,
-   "name": "hoferővonat"
-  },
-  {
    "id": "71",
    "siteId": 71,
    "name": "Pasaref"
-  },
-  {
-   "id": "50",
-   "siteId": 50,
-   "name": "Goats FC"
   },
   {
    "id": "189",
@@ -69,14 +69,14 @@
   {
    "position": 1,
    "teamId": "1515",
-   "played": 9,
-   "won": 6,
+   "played": 10,
+   "won": 7,
    "drawn": 1,
    "lost": 2,
-   "goalsFor": 61,
+   "goalsFor": 66,
    "goalsAgainst": 40,
-   "goalDiff": 21,
-   "points": 19,
+   "goalDiff": 26,
+   "points": 22,
    "markers": [
     "winStreak",
     "manyGoals",
@@ -129,6 +129,19 @@
   },
   {
    "position": 5,
+   "teamId": "33",
+   "played": 7,
+   "won": 3,
+   "drawn": 1,
+   "lost": 3,
+   "goalsFor": 25,
+   "goalsAgainst": 44,
+   "goalDiff": -19,
+   "points": 10,
+   "markers": []
+  },
+  {
+   "position": 6,
    "teamId": "1494",
    "played": 8,
    "won": 3,
@@ -143,7 +156,7 @@
    ]
   },
   {
-   "position": 6,
+   "position": 7,
    "teamId": "96",
    "played": 7,
    "won": 2,
@@ -158,7 +171,22 @@
    ]
   },
   {
-   "position": 7,
+   "position": 8,
+   "teamId": "50",
+   "played": 9,
+   "won": 2,
+   "drawn": 3,
+   "lost": 4,
+   "goalsFor": 49,
+   "goalsAgainst": 54,
+   "goalDiff": -5,
+   "points": 9,
+   "markers": [
+    "manyGoals"
+   ]
+  },
+  {
+   "position": 9,
    "teamId": "1528",
    "played": 6,
    "won": 3,
@@ -169,24 +197,12 @@
    "goalDiff": -9,
    "points": 9,
    "markers": [
-    "lossStreak"
+    "lossStreak",
+    "relegation"
    ]
   },
   {
-   "position": 8,
-   "teamId": "33",
-   "played": 5,
-   "won": 3,
-   "drawn": 0,
-   "lost": 2,
-   "goalsFor": 19,
-   "goalsAgainst": 33,
-   "goalDiff": -14,
-   "points": 9,
-   "markers": []
-  },
-  {
-   "position": 9,
+   "position": 10,
    "teamId": "71",
    "played": 7,
    "won": 2,
@@ -195,21 +211,6 @@
    "goalsFor": 37,
    "goalsAgainst": 33,
    "goalDiff": 4,
-   "points": 8,
-   "markers": [
-    "relegation"
-   ]
-  },
-  {
-   "position": 10,
-   "teamId": "50",
-   "played": 8,
-   "won": 2,
-   "drawn": 2,
-   "lost": 4,
-   "goalsFor": 43,
-   "goalsAgainst": 48,
-   "goalDiff": -5,
    "points": 8,
    "markers": [
     "relegation"
@@ -2089,7 +2090,7 @@
      "teamId": "1530"
     }
    ],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "57289",
@@ -2138,7 +2139,7 @@
      "teamId": "1530"
     }
    ],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "57330",
@@ -2182,7 +2183,7 @@
      "teamId": "96"
     }
    ],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "57319",
@@ -2246,7 +2247,7 @@
      "teamId": "189"
     }
    ],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "57421",
@@ -2280,7 +2281,7 @@
      "teamId": "50"
     }
    ],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "57359",
@@ -2319,7 +2320,7 @@
      "teamId": "1528"
     }
    ],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "57406",
@@ -2343,7 +2344,7 @@
      "teamId": "1530"
     }
    ],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "57426",
@@ -2406,10 +2407,30 @@
    "awayTeamId": "50",
    "kickoff": "2026-11-30T17:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 6,
+   "awayGoals": 6,
+   "status": "played",
    "scorers": [
+    {
+     "name": "Stranyóczky László",
+     "goals": 3,
+     "teamId": "33"
+    },
+    {
+     "name": "Csávás Bálint",
+     "goals": 1,
+     "teamId": "33"
+    },
+    {
+     "name": "Marosi Marcell",
+     "goals": 1,
+     "teamId": "33"
+    },
+    {
+     "name": "Bacsó Krisztián",
+     "goals": 1,
+     "teamId": "33"
+    },
     {
      "name": "Szabó Bátor László",
      "goals": 5,
@@ -2421,7 +2442,7 @@
      "teamId": "50"
     }
    ],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "x-55-L4D-202612012000-pasaref-fleo-rc",
@@ -2602,7 +2623,7 @@
     "goals": 5
    },
    "seasonsCount": 2,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "65",
@@ -2628,11 +2649,21 @@
    "teamId": "221",
    "bestLeague": "L4D",
    "topScorer": {
-    "name": "Marton Lázár",
+    "name": "Bangó-Fi Domonkos",
     "goals": 6
    },
    "seasonsCount": 4,
    "matchesPlayed": 8
+  },
+  {
+   "teamId": "33",
+   "bestLeague": "L3A",
+   "topScorer": {
+    "name": "Stranyóczky László",
+    "goals": 6
+   },
+   "seasonsCount": 10,
+   "matchesPlayed": 7
   },
   {
    "teamId": "1494",
@@ -2655,6 +2686,16 @@
    "matchesPlayed": 7
   },
   {
+   "teamId": "50",
+   "bestLeague": "L2A",
+   "topScorer": {
+    "name": "Bakó Dávid",
+    "goals": 7
+   },
+   "seasonsCount": 7,
+   "matchesPlayed": 9
+  },
+  {
    "teamId": "1528",
    "bestLeague": "L4D",
    "topScorer": {
@@ -2665,16 +2706,6 @@
    "matchesPlayed": 6
   },
   {
-   "teamId": "33",
-   "bestLeague": "L3A",
-   "topScorer": {
-    "name": "Stranyóczky László",
-    "goals": 6
-   },
-   "seasonsCount": 10,
-   "matchesPlayed": 5
-  },
-  {
    "teamId": "71",
    "bestLeague": "L3A",
    "topScorer": {
@@ -2683,16 +2714,6 @@
    },
    "seasonsCount": 15,
    "matchesPlayed": 7
-  },
-  {
-   "teamId": "50",
-   "bestLeague": "L2A",
-   "topScorer": {
-    "name": "Kálóczi István",
-    "goals": 7
-   },
-   "seasonsCount": 7,
-   "matchesPlayed": 8
   },
   {
    "teamId": "189",
@@ -2708,7 +2729,7 @@
    "teamId": "1537",
    "bestLeague": "L4D",
    "topScorer": {
-    "name": "Szilágyi Bálint Zsolt",
+    "name": "Lukács Gergő",
     "goals": 5
    },
    "seasonsCount": 2,

@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 6,
-    "won": 4,
+    "played": 7,
+    "won": 5,
     "drawn": 1,
     "lost": 1,
-    "goalsFor": 42,
-    "goalsAgainst": 27,
-    "points": 13
+    "goalsFor": 45,
+    "goalsAgainst": 28,
+    "points": 16
    }
   }
  ],
@@ -102,6 +102,19 @@
     "goalsAgainst": 2,
     "points": 3
    }
+  },
+  {
+   "teamId": "182",
+   "name": "Vergewalti GANG",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 3,
+    "goalsAgainst": 1,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -139,24 +152,24 @@
    "from": {
     "seasonId": 55,
     "league": "L2B",
-    "matchId": "56514",
-    "kickoff": "2026-09-01T16:00:00.000Z",
-    "opponentId": "29",
+    "matchId": "57239",
+    "kickoff": "2026-11-11T17:00:00.000Z",
+    "opponentId": "197",
     "goalsFor": 7,
-    "goalsAgainst": 3
+    "goalsAgainst": 2
    },
    "to": {
     "seasonId": 55,
     "league": "L2B",
-    "matchId": "56582",
-    "kickoff": "2026-09-09T16:00:00.000Z",
-    "opponentId": "220",
-    "goalsFor": 8,
-    "goalsAgainst": 2
+    "matchId": "57353",
+    "kickoff": "2026-11-20T19:00:00.000Z",
+    "opponentId": "182",
+    "goalsFor": 3,
+    "goalsAgainst": 1
    }
   },
   "unbeaten": {
-   "length": 3,
+   "length": 4,
    "from": {
     "seasonId": 55,
     "league": "L2B",
@@ -169,11 +182,11 @@
    "to": {
     "seasonId": 55,
     "league": "L2B",
-    "matchId": "57239",
-    "kickoff": "2026-11-11T17:00:00.000Z",
-    "opponentId": "197",
-    "goalsFor": 7,
-    "goalsAgainst": 2
+    "matchId": "57353",
+    "kickoff": "2026-11-20T19:00:00.000Z",
+    "opponentId": "182",
+    "goalsFor": 3,
+    "goalsAgainst": 1
    }
   },
   "loss": {
@@ -201,8 +214,8 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 6,
-  "coveredMatches": 6,
+  "playedMatches": 7,
+  "coveredMatches": 7,
   "rows": [
    {
     "name": "Mendebaba Szásá",
@@ -217,14 +230,14 @@
     "hatTricks": 0
    },
    {
-    "name": "Kecskeméti Róbert Zoltán",
+    "name": "Dr. Kincses András",
     "goals": 4,
-    "matches": 3,
+    "matches": 4,
     "hatTricks": 0
    },
    {
-    "name": "Dr. Kincses András",
-    "goals": 3,
+    "name": "Kecskeméti Róbert Zoltán",
+    "goals": 4,
     "matches": 3,
     "hatTricks": 0
    },
@@ -242,6 +255,12 @@
    },
    {
     "name": "Bolyós Erik",
+    "goals": 2,
+    "matches": 2,
+    "hatTricks": 0
+   },
+   {
+    "name": "Demeter Ádám",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0

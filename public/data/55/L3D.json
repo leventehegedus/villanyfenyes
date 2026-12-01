@@ -55,14 +55,14 @@
    "name": "Koma Sutra"
   },
   {
-   "id": "194",
-   "siteId": 194,
-   "name": "Alacsony Elvárások"
-  },
-  {
    "id": "175",
    "siteId": 175,
    "name": "Nagykirályok"
+  },
+  {
+   "id": "194",
+   "siteId": 194,
+   "name": "Alacsony Elvárások"
   }
  ],
  "standings": [
@@ -145,13 +145,13 @@
   {
    "position": 6,
    "teamId": "39",
-   "played": 8,
+   "played": 9,
    "won": 3,
    "drawn": 3,
-   "lost": 2,
-   "goalsFor": 37,
-   "goalsAgainst": 39,
-   "goalDiff": -2,
+   "lost": 3,
+   "goalsFor": 38,
+   "goalsAgainst": 49,
+   "goalDiff": -11,
    "points": 12,
    "markers": []
   },
@@ -211,6 +211,21 @@
   },
   {
    "position": 11,
+   "teamId": "175",
+   "played": 9,
+   "won": 2,
+   "drawn": 0,
+   "lost": 7,
+   "goalsFor": 34,
+   "goalsAgainst": 48,
+   "goalDiff": -14,
+   "points": 6,
+   "markers": [
+    "relegation"
+   ]
+  },
+  {
+   "position": 12,
    "teamId": "194",
    "played": 8,
    "won": 1,
@@ -219,22 +234,6 @@
    "goalsFor": 26,
    "goalsAgainst": 38,
    "goalDiff": -12,
-   "points": 3,
-   "markers": [
-    "lossStreak",
-    "relegation"
-   ]
-  },
-  {
-   "position": 12,
-   "teamId": "175",
-   "played": 8,
-   "won": 1,
-   "drawn": 0,
-   "lost": 7,
-   "goalsFor": 24,
-   "goalsAgainst": 47,
-   "goalDiff": -23,
    "points": 3,
    "markers": [
     "lossStreak",
@@ -2187,7 +2186,7 @@
      "teamId": "85"
     }
    ],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "57304",
@@ -2309,7 +2308,7 @@
      "teamId": "1489"
     }
    ],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "57404",
@@ -2322,7 +2321,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "57382",
@@ -2376,7 +2375,7 @@
      "teamId": "85"
     }
    ],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "57366",
@@ -2434,10 +2433,15 @@
    "awayTeamId": "175",
    "kickoff": "2026-11-27T19:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 1,
+   "awayGoals": 10,
+   "status": "played",
    "scorers": [
+    {
+     "name": "Fekete Balázs Imre",
+     "goals": 1,
+     "teamId": "39"
+    },
     {
      "name": "dr. Nyulasi Dániel Martin",
      "goals": 3,
@@ -2459,7 +2463,7 @@
      "teamId": "175"
     }
    ],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
    "id": "x-55-L3D-202612011700-nagykiralyok-elo-ige",
@@ -2664,7 +2668,7 @@
     "goals": 5
    },
    "seasonsCount": 10,
-   "matchesPlayed": 8
+   "matchesPlayed": 9
   },
   {
    "teamId": "40",
@@ -2707,16 +2711,6 @@
    "matchesPlayed": 9
   },
   {
-   "teamId": "194",
-   "bestLeague": "L3D",
-   "topScorer": {
-    "name": "Rózsavölgyi Erik Zsolt",
-    "goals": 5
-   },
-   "seasonsCount": 4,
-   "matchesPlayed": 8
-  },
-  {
    "teamId": "175",
    "bestLeague": "L3A",
    "topScorer": {
@@ -2724,6 +2718,16 @@
     "goals": 5
    },
    "seasonsCount": 9,
+   "matchesPlayed": 9
+  },
+  {
+   "teamId": "194",
+   "bestLeague": "L3D",
+   "topScorer": {
+    "name": "Rózsavölgyi Erik Zsolt",
+    "goals": 5
+   },
+   "seasonsCount": 4,
    "matchesPlayed": 8
   }
  ]

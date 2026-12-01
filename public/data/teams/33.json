@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L4D",
    "finished": false,
-   "position": 8,
+   "position": 5,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 5,
+    "played": 6,
     "won": 3,
-    "drawn": 0,
+    "drawn": 1,
     "lost": 2,
-    "goalsFor": 19,
-    "goalsAgainst": 33,
-    "points": 9
+    "goalsFor": 25,
+    "goalsAgainst": 39,
+    "points": 10
    }
   }
  ],
@@ -89,6 +89,19 @@
     "goalsAgainst": 2,
     "points": 3
    }
+  },
+  {
+   "teamId": "50",
+   "name": "Goats FC",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 1,
+    "lost": 0,
+    "goalsFor": 6,
+    "goalsAgainst": 6,
+    "points": 1
+   }
   }
  ],
  "records": {
@@ -143,7 +156,7 @@
    }
   },
   "unbeaten": {
-   "length": 1,
+   "length": 2,
    "from": {
     "seasonId": 55,
     "league": "L4D",
@@ -156,11 +169,11 @@
    "to": {
     "seasonId": 55,
     "league": "L4D",
-    "matchId": "57150",
-    "kickoff": "2026-11-05T17:00:00.000Z",
-    "opponentId": "1494",
-    "goalsFor": 3,
-    "goalsAgainst": 2
+    "matchId": "57491",
+    "kickoff": "2026-11-30T17:00:00.000Z",
+    "opponentId": "50",
+    "goalsFor": 6,
+    "goalsAgainst": 6
    }
   },
   "loss": {
@@ -188,13 +201,25 @@
  "cleanSheets": 0,
  "failedToScore": 2,
  "scorers": {
-  "playedMatches": 5,
-  "coveredMatches": 5,
+  "playedMatches": 6,
+  "coveredMatches": 6,
   "rows": [
    {
-    "name": "Bacsó Krisztián",
-    "goals": 3,
+    "name": "Stranyóczky László",
+    "goals": 6,
     "matches": 2,
+    "hatTricks": 2
+   },
+   {
+    "name": "Bacsó Krisztián",
+    "goals": 4,
+    "matches": 3,
+    "hatTricks": 0
+   },
+   {
+    "name": "Csávás Bálint",
+    "goals": 4,
+    "matches": 3,
     "hatTricks": 0
    },
    {
@@ -204,21 +229,9 @@
     "hatTricks": 0
    },
    {
-    "name": "Csávás Bálint",
+    "name": "Marosi Marcell",
     "goals": 3,
     "matches": 2,
-    "hatTricks": 0
-   },
-   {
-    "name": "Stranyóczky László",
-    "goals": 3,
-    "matches": 1,
-    "hatTricks": 1
-   },
-   {
-    "name": "Marosi Marcell",
-    "goals": 2,
-    "matches": 1,
     "hatTricks": 0
    },
    {
