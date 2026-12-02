@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 6,
+    "played": 7,
     "won": 0,
     "drawn": 1,
-    "lost": 5,
-    "goalsFor": 16,
-    "goalsAgainst": 27,
+    "lost": 6,
+    "goalsFor": 21,
+    "goalsAgainst": 33,
     "points": 1
    }
   }
@@ -102,6 +102,19 @@
     "goalsAgainst": 3,
     "points": 1
    }
+  },
+  {
+   "teamId": "62",
+   "name": "Whiskey Tango Foxtrot",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 5,
+    "goalsAgainst": 6,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -118,11 +131,11 @@
   "highestScoring": {
    "seasonId": 55,
    "league": "L4B",
-   "matchId": "56872",
-   "kickoff": "2026-09-28T20:00:00.000Z",
-   "opponentId": "1482",
-   "goalsFor": 4,
-   "goalsAgainst": 5
+   "matchId": "57490",
+   "kickoff": "2026-12-01T18:00:00.000Z",
+   "opponentId": "62",
+   "goalsFor": 5,
+   "goalsAgainst": 6
   }
  },
  "streaks": {
@@ -173,25 +186,25 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 6,
-  "coveredMatches": 6,
+  "playedMatches": 7,
+  "coveredMatches": 7,
   "rows": [
    {
     "name": "Morvai Gábor",
-    "goals": 5,
-    "matches": 3,
+    "goals": 6,
+    "matches": 4,
     "hatTricks": 1
    },
    {
     "name": "Szita Dávid László",
-    "goals": 4,
-    "matches": 3,
+    "goals": 6,
+    "matches": 4,
     "hatTricks": 0
    },
    {
     "name": "Boa Benjámin Péter",
-    "goals": 2,
-    "matches": 2,
+    "goals": 3,
+    "matches": 3,
     "hatTricks": 0
    },
    {
@@ -208,8 +221,8 @@
    },
    {
     "name": "Szemes Péter",
-    "goals": 1,
-    "matches": 1,
+    "goals": 2,
+    "matches": 2,
     "hatTricks": 0
    }
   ]

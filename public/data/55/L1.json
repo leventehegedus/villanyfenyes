@@ -15,14 +15,14 @@
    "name": "Lokomotív MFC"
   },
   {
-   "id": "100",
-   "siteId": 100,
-   "name": "Gyermekláncfűrész"
-  },
-  {
    "id": "199",
    "siteId": 199,
    "name": "2 zenész"
+  },
+  {
+   "id": "100",
+   "siteId": 100,
+   "name": "Gyermekláncfűrész"
   },
   {
    "id": "90",
@@ -101,6 +101,21 @@
   },
   {
    "position": 3,
+   "teamId": "199",
+   "played": 10,
+   "won": 6,
+   "drawn": 1,
+   "lost": 3,
+   "goalsFor": 43,
+   "goalsAgainst": 28,
+   "goalDiff": 15,
+   "points": 19,
+   "markers": [
+    "fewConceded"
+   ]
+  },
+  {
+   "position": 4,
    "teamId": "100",
    "played": 10,
    "won": 6,
@@ -110,21 +125,6 @@
    "goalsAgainst": 30,
    "goalDiff": 8,
    "points": 19,
-   "markers": [
-    "fewConceded"
-   ]
-  },
-  {
-   "position": 4,
-   "teamId": "199",
-   "played": 9,
-   "won": 5,
-   "drawn": 1,
-   "lost": 3,
-   "goalsFor": 35,
-   "goalsAgainst": 21,
-   "goalDiff": 14,
-   "points": 16,
    "markers": [
     "fewConceded"
    ]
@@ -147,13 +147,13 @@
   {
    "position": 6,
    "teamId": "93",
-   "played": 8,
+   "played": 9,
    "won": 4,
    "drawn": 1,
-   "lost": 3,
-   "goalsFor": 32,
-   "goalsAgainst": 32,
-   "goalDiff": 0,
+   "lost": 4,
+   "goalsFor": 39,
+   "goalsAgainst": 40,
+   "goalDiff": -1,
    "points": 13,
    "markers": [
     "lossStreak"
@@ -2092,10 +2092,15 @@
    "awayTeamId": "199",
    "kickoff": "2026-11-19T18:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 7,
+   "awayGoals": 8,
+   "status": "played",
    "scorers": [
+    {
+     "name": "Horváth Olivér",
+     "goals": 7,
+     "teamId": "93"
+    },
     {
      "name": "Fröhlich Tamás",
      "goals": 2,
@@ -2117,7 +2122,7 @@
      "teamId": "199"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "48352",
@@ -2224,7 +2229,7 @@
      "teamId": "69"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "48355",
@@ -2237,7 +2242,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "48356",
@@ -2310,7 +2315,7 @@
      "teamId": "149"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "48358",
@@ -2491,6 +2496,16 @@
    "matchesPlayed": 9
   },
   {
+   "teamId": "199",
+   "bestLeague": "L1",
+   "topScorer": {
+    "name": "Stranyóczky László",
+    "goals": 5
+   },
+   "seasonsCount": 24,
+   "matchesPlayed": 10
+  },
+  {
    "teamId": "100",
    "bestLeague": "L1",
    "topScorer": {
@@ -2499,16 +2514,6 @@
    },
    "seasonsCount": 21,
    "matchesPlayed": 10
-  },
-  {
-   "teamId": "199",
-   "bestLeague": "L1",
-   "topScorer": {
-    "name": "Stranyóczky László",
-    "goals": 5
-   },
-   "seasonsCount": 24,
-   "matchesPlayed": 9
   },
   {
    "teamId": "90",
@@ -2528,7 +2533,7 @@
     "goals": 10
    },
    "seasonsCount": 24,
-   "matchesPlayed": 8
+   "matchesPlayed": 9
   },
   {
    "teamId": "94",

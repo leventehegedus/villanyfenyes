@@ -2012,28 +2012,28 @@
    "scorers": [
     {
      "name": "Németh Richárd",
-     "goals": 2,
-     "teamId": "26"
+     "teamId": "26",
+     "goals": 2
     },
     {
      "name": "Mikesy Tamás",
-     "goals": 1,
-     "teamId": "26"
+     "teamId": "26",
+     "goals": 1
     },
     {
      "name": "Kiss János",
-     "goals": 1,
-     "teamId": "26"
+     "teamId": "26",
+     "goals": 1
     },
     {
      "name": "Csipor Előd",
-     "goals": 1,
-     "teamId": "26"
+     "teamId": "26",
+     "goals": 1
     },
     {
      "name": "Selmeczi Péter",
-     "goals": 1,
-     "teamId": "26"
+     "teamId": "26",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-01T16:05:26.913Z"
@@ -2090,7 +2090,7 @@
      "teamId": "198"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "57627",
@@ -2220,7 +2220,7 @@
      "teamId": "198"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "57361",
@@ -2259,7 +2259,7 @@
      "teamId": "161"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "57451",
@@ -2293,7 +2293,7 @@
      "teamId": "82"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "57439",
@@ -2342,7 +2342,7 @@
      "teamId": "198"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "57470",
@@ -2376,33 +2376,90 @@
      "teamId": "95"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
-   "id": "x-55-L3A-202612012000-light-os-a-polgar-jeno",
-   "siteId": null,
+   "id": "57433",
+   "siteId": 57433,
    "homeTeamId": "1479",
    "awayTeamId": "1480",
    "kickoff": "2026-12-01T20:00:00.000Z",
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [
+    {
+     "name": "Vizkeleti Alex",
+     "goals": 2,
+     "teamId": "1480"
+    },
+    {
+     "name": "Vozár Ákos",
+     "goals": 2,
+     "teamId": "1480"
+    },
+    {
+     "name": "Nagy Patrik",
+     "goals": 1,
+     "teamId": "1480"
+    },
+    {
+     "name": "Popucza Mihály",
+     "goals": 1,
+     "teamId": "1480"
+    },
+    {
+     "name": "Varga Roland",
+     "goals": 1,
+     "teamId": "1480"
+    },
+    {
+     "name": "Molnár Martin",
+     "goals": 1,
+     "teamId": "1480"
+    }
+   ],
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
-   "id": "x-55-L3A-202612012000-domino-kijev-more-czuczor-more-party",
-   "siteId": null,
+   "id": "57468",
+   "siteId": 57468,
    "homeTeamId": "60",
    "awayTeamId": "161",
    "kickoff": "2026-12-01T20:00:00.000Z",
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [
+    {
+     "name": "Molnár Tamás",
+     "goals": 3,
+     "teamId": "60"
+    },
+    {
+     "name": "Makai Kristóf",
+     "goals": 1,
+     "teamId": "60"
+    },
+    {
+     "name": "Nagy Márton",
+     "goals": 1,
+     "teamId": "60"
+    },
+    {
+     "name": "Pavlics László",
+     "goals": 1,
+     "teamId": "60"
+    },
+    {
+     "name": "Takács Máté",
+     "goals": 1,
+     "teamId": "60"
+    }
+   ],
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "x-55-L3A-202612071800-berug-fc-a-polgar-jeno",
@@ -2544,7 +2601,7 @@
    "teamId": "60",
    "bestLeague": null,
    "topScorer": {
-    "name": "Krányecz Csaba",
+    "name": "Molnár Tamás",
     "goals": 5
    },
    "seasonsCount": 38,

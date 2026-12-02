@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 6,
+    "played": 7,
     "won": 0,
     "drawn": 0,
-    "lost": 6,
-    "goalsFor": 17,
-    "goalsAgainst": 36,
+    "lost": 7,
+    "goalsFor": 19,
+    "goalsAgainst": 40,
     "points": 0
    }
   }
@@ -102,6 +102,19 @@
     "goalsAgainst": 5,
     "points": 0
    }
+  },
+  {
+   "teamId": "1513",
+   "name": "Meccs Lemondva FC",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 2,
+    "goalsAgainst": 4,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -129,7 +142,7 @@
   "win": null,
   "unbeaten": null,
   "loss": {
-   "length": 6,
+   "length": 7,
    "from": {
     "seasonId": 55,
     "league": "L4C",
@@ -142,19 +155,32 @@
    "to": {
     "seasonId": 55,
     "league": "L4C",
-    "matchId": "57145",
-    "kickoff": "2026-11-03T19:00:00.000Z",
-    "opponentId": "210",
-    "goalsFor": 3,
-    "goalsAgainst": 5
+    "matchId": "57461",
+    "kickoff": "2026-12-01T19:00:00.000Z",
+    "opponentId": "1513",
+    "goalsFor": 2,
+    "goalsAgainst": 4
    }
   }
  },
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 6,
-  "coveredMatches": 6,
-  "rows": []
+  "playedMatches": 7,
+  "coveredMatches": 7,
+  "rows": [
+   {
+    "name": "Anderla Róbert",
+    "goals": 1,
+    "matches": 1,
+    "hatTricks": 0
+   },
+   {
+    "name": "dr. Kovács Kristóf",
+    "goals": 1,
+    "matches": 1,
+    "hatTricks": 0
+   }
+  ]
  }
 }

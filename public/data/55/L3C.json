@@ -1887,18 +1887,18 @@
    "scorers": [
     {
      "name": "Veres László Dávid",
-     "goals": 4,
-     "teamId": "230"
+     "teamId": "230",
+     "goals": 4
     },
     {
      "name": "Meszlényi Márk",
-     "goals": 2,
-     "teamId": "230"
+     "teamId": "230",
+     "goals": 2
     },
     {
      "name": "Balla Dávid",
-     "goals": 1,
-     "teamId": "230"
+     "teamId": "230",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-01T16:05:26.913Z"
@@ -2008,7 +2008,7 @@
      "teamId": "219"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "57403",
@@ -2027,7 +2027,7 @@
      "teamId": "41"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "57383",
@@ -2105,7 +2105,7 @@
      "teamId": "230"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "57480",
@@ -2134,20 +2134,46 @@
      "teamId": "124"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
-   "id": "x-55-L3C-202612011900-keverton-kozhely-fc",
-   "siteId": null,
+   "id": "57428",
+   "siteId": 57428,
    "homeTeamId": "77",
    "awayTeamId": "110",
    "kickoff": "2026-12-01T19:00:00.000Z",
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [
+    {
+     "name": "Kelly Patrick Alexander",
+     "goals": 5,
+     "teamId": "110"
+    },
+    {
+     "name": "Németh Csaba",
+     "goals": 5,
+     "teamId": "110"
+    },
+    {
+     "name": "Szilágyi Bálint Zsolt",
+     "goals": 4,
+     "teamId": "110"
+    },
+    {
+     "name": "Veres András",
+     "goals": 3,
+     "teamId": "110"
+    },
+    {
+     "name": "Bátori Péter Máté",
+     "goals": 1,
+     "teamId": "110"
+    }
+   ],
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "x-55-L3C-202612031800-sonkastojas-susu-fc",
@@ -2298,7 +2324,7 @@
    "teamId": "192",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Varga Örs",
+    "name": "Könyves László",
     "goals": 6
    },
    "seasonsCount": 5,

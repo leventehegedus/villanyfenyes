@@ -25,9 +25,9 @@
    "name": "Fényév FC"
   },
   {
-   "id": "1512",
-   "siteId": 1512,
-   "name": "Los Magos"
+   "id": "1513",
+   "siteId": 1513,
+   "name": "Meccs Lemondva FC"
   },
   {
    "id": "47",
@@ -35,14 +35,14 @@
    "name": "team miller"
   },
   {
+   "id": "1512",
+   "siteId": 1512,
+   "name": "Los Magos"
+  },
+  {
    "id": "86",
    "siteId": 86,
    "name": "Sörfoci"
-  },
-  {
-   "id": "1513",
-   "siteId": 1513,
-   "name": "Meccs Lemondva FC"
   },
   {
    "id": "131",
@@ -127,16 +127,18 @@
   },
   {
    "position": 5,
-   "teamId": "1512",
+   "teamId": "1513",
    "played": 10,
    "won": 4,
    "drawn": 1,
    "lost": 5,
-   "goalsFor": 39,
-   "goalsAgainst": 43,
-   "goalDiff": -4,
+   "goalsFor": 60,
+   "goalsAgainst": 62,
+   "goalDiff": -2,
    "points": 13,
-   "markers": []
+   "markers": [
+    "manyGoals"
+   ]
   },
   {
    "position": 6,
@@ -153,6 +155,19 @@
   },
   {
    "position": 7,
+   "teamId": "1512",
+   "played": 10,
+   "won": 4,
+   "drawn": 1,
+   "lost": 5,
+   "goalsFor": 39,
+   "goalsAgainst": 43,
+   "goalDiff": -4,
+   "points": 13,
+   "markers": []
+  },
+  {
+   "position": 8,
    "teamId": "86",
    "played": 6,
    "won": 4,
@@ -164,22 +179,6 @@
    "points": 12,
    "markers": [
     "fewConceded"
-   ]
-  },
-  {
-   "position": 8,
-   "teamId": "1513",
-   "played": 9,
-   "won": 3,
-   "drawn": 1,
-   "lost": 5,
-   "goalsFor": 56,
-   "goalsAgainst": 60,
-   "goalDiff": -4,
-   "points": 10,
-   "markers": [
-    "lossStreak",
-    "manyGoals"
    ]
   },
   {
@@ -232,13 +231,13 @@
   {
    "position": 12,
    "teamId": "137",
-   "played": 6,
+   "played": 7,
    "won": 0,
    "drawn": 0,
-   "lost": 6,
-   "goalsFor": 17,
-   "goalsAgainst": 36,
-   "goalDiff": -19,
+   "lost": 7,
+   "goalsFor": 19,
+   "goalsAgainst": 40,
+   "goalDiff": -21,
    "points": 0,
    "markers": [
     "lossStreak",
@@ -2070,7 +2069,7 @@
      "teamId": "131"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "57346",
@@ -2241,33 +2240,70 @@
      "teamId": "86"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
-   "id": "x-55-L4C-202612011700-team-miller-roby-bacsi-bunbandaja",
-   "siteId": null,
+   "id": "57495",
+   "siteId": 57495,
    "homeTeamId": "47",
    "awayTeamId": "131",
    "kickoff": "2026-12-01T17:00:00.000Z",
    "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [
+    {
+     "name": "Doma Zsolt",
+     "goals": 1,
+     "teamId": "47"
+    },
+    {
+     "name": "Zsdrál Bertalan",
+     "goals": 1,
+     "teamId": "47"
+    }
+   ],
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
-   "id": "x-55-L4C-202612011900-bce-phd-goalbreakers-meccs-lemondva-fc",
-   "siteId": null,
+   "id": "57461",
+   "siteId": 57461,
    "homeTeamId": "137",
    "awayTeamId": "1513",
    "kickoff": "2026-12-01T19:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "homeGoals": 2,
+   "awayGoals": 4,
+   "status": "played",
+   "scorers": [
+    {
+     "name": "dr. Kovács Kristóf",
+     "goals": 1,
+     "teamId": "137"
+    },
+    {
+     "name": "Anderla Róbert",
+     "goals": 1,
+     "teamId": "137"
+    },
+    {
+     "name": "Tóth Botond Mihály",
+     "goals": 2,
+     "teamId": "1513"
+    },
+    {
+     "name": "Solymosi András",
+     "goals": 1,
+     "teamId": "1513"
+    },
+    {
+     "name": "Szabó Szilárd",
+     "goals": 1,
+     "teamId": "1513"
+    }
+   ],
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "x-55-L4C-202612021700-gabszk-los-magos",
@@ -2448,18 +2484,18 @@
    "teamId": "1504",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Purosz Leonidasz",
+    "name": "Pothóczki Ábel",
     "goals": 5
    },
    "seasonsCount": 3,
    "matchesPlayed": 8
   },
   {
-   "teamId": "1512",
+   "teamId": "1513",
    "bestLeague": "L4C",
    "topScorer": {
-    "name": "Tóth Domonkos",
-    "goals": 4
+    "name": "Heim Balázs",
+    "goals": 5
    },
    "seasonsCount": 2,
    "matchesPlayed": 10
@@ -2468,11 +2504,21 @@
    "teamId": "47",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Molnár Ákos",
+    "name": "Hajdu Tibor",
     "goals": 5
    },
    "seasonsCount": 26,
    "matchesPlayed": 8
+  },
+  {
+   "teamId": "1512",
+   "bestLeague": "L4C",
+   "topScorer": {
+    "name": "Kis Ádám",
+    "goals": 4
+   },
+   "seasonsCount": 2,
+   "matchesPlayed": 10
   },
   {
    "teamId": "86",
@@ -2483,16 +2529,6 @@
    },
    "seasonsCount": 11,
    "matchesPlayed": 6
-  },
-  {
-   "teamId": "1513",
-   "bestLeague": "L4C",
-   "topScorer": {
-    "name": "Heim Balázs",
-    "goals": 5
-   },
-   "seasonsCount": 2,
-   "matchesPlayed": 9
   },
   {
    "teamId": "131",
@@ -2532,7 +2568,7 @@
     "goals": 5
    },
    "seasonsCount": 7,
-   "matchesPlayed": 6
+   "matchesPlayed": 7
   }
  ]
 }

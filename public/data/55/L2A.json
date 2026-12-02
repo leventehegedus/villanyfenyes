@@ -1960,18 +1960,18 @@
    "scorers": [
     {
      "name": "Markóczy Márk",
-     "goals": 2,
-     "teamId": "70"
+     "teamId": "70",
+     "goals": 2
     },
     {
      "name": "Levente Soma Szabó",
-     "goals": 2,
-     "teamId": "70"
+     "teamId": "70",
+     "goals": 2
     },
     {
      "name": "Sebrek Marcell",
-     "goals": 1,
-     "teamId": "70"
+     "teamId": "70",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-01T16:05:26.913Z"
@@ -2062,7 +2062,7 @@
      "teamId": "45"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "57380",
@@ -2121,7 +2121,7 @@
      "teamId": "170"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "57411",
@@ -2145,7 +2145,7 @@
      "teamId": "109"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "57386",
@@ -2174,7 +2174,7 @@
      "teamId": "139"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "57372",
@@ -2187,7 +2187,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "57471",
@@ -2202,36 +2202,36 @@
    "scorers": [
     {
      "name": "Török Tamás",
-     "teamId": "45",
-     "goals": 3
+     "goals": 3,
+     "teamId": "45"
     },
     {
      "name": "Pintér Richárd",
-     "teamId": "45",
-     "goals": 2
+     "goals": 2,
+     "teamId": "45"
     },
     {
      "name": "Csorba Adrián",
-     "teamId": "45",
-     "goals": 1
+     "goals": 1,
+     "teamId": "45"
     },
     {
      "name": "Sali Roland",
-     "teamId": "188",
-     "goals": 6
+     "goals": 6,
+     "teamId": "188"
     },
     {
      "name": "Varga Olivér",
-     "teamId": "188",
-     "goals": 3
+     "goals": 3,
+     "teamId": "188"
     },
     {
      "name": "Nagy Balázs Ákos",
-     "teamId": "188",
-     "goals": 1
+     "goals": 1,
+     "teamId": "188"
     }
    ],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "x-55-L2A-202612032000-apacza-fc-botladozo-fiuk",
@@ -2505,7 +2505,7 @@
    "teamId": "70",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Markóczy Márk",
+    "name": "Schütz Ádám",
     "goals": 6
    },
    "seasonsCount": 5,

@@ -1931,7 +1931,7 @@
      "teamId": "1556"
     }
    ],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "57310",
@@ -1970,7 +1970,7 @@
      "teamId": "227"
     }
    ],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "57358",
@@ -2053,7 +2053,7 @@
      "teamId": "1553"
     }
    ],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "57375",
@@ -2072,7 +2072,7 @@
      "teamId": "227"
     }
    ],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "57369",
@@ -2101,20 +2101,31 @@
      "teamId": "232"
     }
    ],
-   "detailFetchedAt": "2026-12-01T07:38:30.947Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
-   "id": "x-55-L5H-202612011700-szamaras-se-rosario-juniors",
-   "siteId": null,
+   "id": "57430",
+   "siteId": 57430,
    "homeTeamId": "1553",
    "awayTeamId": "1577",
    "kickoff": "2026-12-01T17:00:00.000Z",
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [
+    {
+     "name": "Koller Aron",
+     "goals": 5,
+     "teamId": "1577"
+    },
+    {
+     "name": "Pékó Zalán Bendegúz",
+     "goals": 1,
+     "teamId": "1577"
+    }
+   ],
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "x-55-L5H-202612021900-csimpanzini-bananini-vakok-es-gyengenjatszok",

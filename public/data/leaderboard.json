@@ -694,8 +694,8 @@
    "name": "2 zenész",
    "titles": 0,
    "l1Seasons": 11,
-   "won": 49,
-   "goalsFor": 500
+   "won": 50,
+   "goalsFor": 508
   },
   {
    "teamId": "94",
@@ -823,7 +823,7 @@
    "titles": 0,
    "l1Seasons": 5,
    "won": 25,
-   "goalsFor": 252
+   "goalsFor": 259
   },
   {
    "teamId": "246",
@@ -1462,8 +1462,8 @@
    "name": "Whiskey Tango Foxtrot",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 4,
-   "goalsFor": 47
+   "won": 5,
+   "goalsFor": 53
   },
   {
    "teamId": "32",
@@ -1511,7 +1511,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 0,
-   "goalsFor": 16
+   "goalsFor": 21
   },
   {
    "teamId": "101",
@@ -1538,12 +1538,12 @@
    "goalsFor": 37
   },
   {
-   "teamId": "1512",
-   "name": "Los Magos",
+   "teamId": "1513",
+   "name": "Meccs Lemondva FC",
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
-   "goalsFor": 39
+   "goalsFor": 60
   },
   {
    "teamId": "47",
@@ -1554,20 +1554,20 @@
    "goalsFor": 40
   },
   {
+   "teamId": "1512",
+   "name": "Los Magos",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 4,
+   "goalsFor": 39
+  },
+  {
    "teamId": "86",
    "name": "Sörfoci",
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
    "goalsFor": 33
-  },
-  {
-   "teamId": "1513",
-   "name": "Meccs Lemondva FC",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 3,
-   "goalsFor": 56
   },
   {
    "teamId": "131",
@@ -1599,7 +1599,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 0,
-   "goalsFor": 17
+   "goalsFor": 19
   },
   {
    "teamId": "1515",
@@ -1990,8 +1990,8 @@
    "name": "Barátok FC",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 8,
-   "goalsFor": 78
+   "won": 9,
+   "goalsFor": 82
   },
   {
    "teamId": "51",
@@ -1999,7 +1999,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 7,
-   "goalsFor": 50
+   "goalsFor": 51
   },
   {
    "teamId": "1575",

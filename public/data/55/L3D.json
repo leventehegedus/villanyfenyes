@@ -2167,23 +2167,23 @@
    "scorers": [
     {
      "name": "Novozánszki Zsombor",
-     "goals": 4,
-     "teamId": "85"
+     "teamId": "85",
+     "goals": 4
     },
     {
      "name": "Horváth Péter",
-     "goals": 3,
-     "teamId": "85"
+     "teamId": "85",
+     "goals": 3
     },
     {
      "name": "Bordás Máté Vilmos",
-     "goals": 1,
-     "teamId": "85"
+     "teamId": "85",
+     "goals": 1
     },
     {
      "name": "Őze Sándor",
-     "goals": 1,
-     "teamId": "85"
+     "teamId": "85",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-01T16:05:26.913Z"
@@ -2308,7 +2308,7 @@
      "teamId": "1489"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "57404",
@@ -2321,7 +2321,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "57382",
@@ -2375,7 +2375,7 @@
      "teamId": "85"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "57366",
@@ -2439,57 +2439,78 @@
    "scorers": [
     {
      "name": "Fekete Balázs Imre",
-     "goals": 1,
-     "teamId": "39"
+     "teamId": "39",
+     "goals": 1
     },
     {
      "name": "dr. Nyulasi Dániel Martin",
-     "goals": 3,
-     "teamId": "175"
+     "teamId": "175",
+     "goals": 3
     },
     {
      "name": "Zsida László",
-     "goals": 3,
-     "teamId": "175"
+     "teamId": "175",
+     "goals": 3
     },
     {
      "name": "Palkó Bálint",
-     "goals": 2,
-     "teamId": "175"
+     "teamId": "175",
+     "goals": 2
     },
     {
      "name": "Pelikán Balázs",
-     "goals": 2,
-     "teamId": "175"
+     "teamId": "175",
+     "goals": 2
     }
    ],
    "detailFetchedAt": "2026-12-01T16:05:26.913Z"
   },
   {
-   "id": "x-55-L3D-202612011700-nagykiralyok-elo-ige",
-   "siteId": null,
+   "id": "57492",
+   "siteId": 57492,
    "homeTeamId": "175",
    "awayTeamId": "1511",
    "kickoff": "2026-12-01T17:00:00.000Z",
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
-   "id": "x-55-L3D-202612011900-as-koma-huslovagok",
-   "siteId": null,
+   "id": "57485",
+   "siteId": 57485,
    "homeTeamId": "40",
    "awayTeamId": "52",
    "kickoff": "2026-12-01T19:00:00.000Z",
    "venue": "Bogdánfy_3",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [
+    {
+     "name": "Hamburger Ákos",
+     "goals": 3,
+     "teamId": "52"
+    },
+    {
+     "name": "Budavári Bendegúz",
+     "goals": 3,
+     "teamId": "52"
+    },
+    {
+     "name": "Török Tamás",
+     "goals": 2,
+     "teamId": "52"
+    },
+    {
+     "name": "Csorba Adrián",
+     "goals": 1,
+     "teamId": "52"
+    }
+   ],
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "x-55-L3D-202612031700-kraken-energ-team",
@@ -2634,7 +2655,7 @@
    "teamId": "85",
    "bestLeague": "L3B",
    "topScorer": {
-    "name": "Horváth Péter",
+    "name": "Novozánszki Zsombor",
     "goals": 6
    },
    "seasonsCount": 14,
@@ -2694,7 +2715,7 @@
    "teamId": "84",
    "bestLeague": "L3C",
    "topScorer": {
-    "name": "Tóth Artúr Benedek",
+    "name": "Grósz Bence",
     "goals": 5
    },
    "seasonsCount": 7,

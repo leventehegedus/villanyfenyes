@@ -2065,7 +2065,7 @@
      "teamId": "105"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "57391",
@@ -2138,7 +2138,7 @@
      "teamId": "1533"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "57384",
@@ -2153,31 +2153,31 @@
    "scorers": [
     {
      "name": "Hódi Péter",
-     "teamId": "215",
-     "goals": 1
+     "goals": 1,
+     "teamId": "215"
     },
     {
      "name": "Adrien Morin",
-     "teamId": "215",
-     "goals": 1
+     "goals": 1,
+     "teamId": "215"
     },
     {
      "name": "Matyi Bálint",
-     "teamId": "215",
-     "goals": 1
+     "goals": 1,
+     "teamId": "215"
     },
     {
      "name": "Budai Bálint",
-     "teamId": "1559",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1559"
     },
     {
      "name": "Székely István",
-     "teamId": "1559",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1559"
     }
    ],
-   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "x-55-L5B-202612031900-jo-az-x-energeng",
@@ -2354,7 +2354,7 @@
    "teamId": "24",
    "bestLeague": "L3B",
    "topScorer": {
-    "name": "Morvai Gábor",
+    "name": "Szemes Péter",
     "goals": 5
    },
    "seasonsCount": 23,

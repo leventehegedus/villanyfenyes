@@ -69,14 +69,14 @@
   {
    "position": 1,
    "teamId": "1560",
-   "played": 8,
-   "won": 8,
+   "played": 9,
+   "won": 9,
    "drawn": 0,
    "lost": 0,
-   "goalsFor": 78,
-   "goalsAgainst": 28,
-   "goalDiff": 50,
-   "points": 24,
+   "goalsFor": 82,
+   "goalsAgainst": 29,
+   "goalDiff": 53,
+   "points": 27,
    "markers": [
     "winStreak",
     "manyGoals",
@@ -87,16 +87,15 @@
   {
    "position": 2,
    "teamId": "51",
-   "played": 8,
+   "played": 9,
    "won": 7,
    "drawn": 0,
-   "lost": 1,
-   "goalsFor": 50,
-   "goalsAgainst": 25,
-   "goalDiff": 25,
+   "lost": 2,
+   "goalsFor": 51,
+   "goalsAgainst": 29,
+   "goalDiff": 22,
    "points": 21,
    "markers": [
-    "winStreak",
     "manyGoals",
     "fewConceded",
     "promotion"
@@ -2009,33 +2008,33 @@
    "scorers": [
     {
      "name": "Szilágyi Péter",
-     "goals": 4,
-     "teamId": "156"
+     "teamId": "156",
+     "goals": 4
     },
     {
      "name": "Horváth Attila",
-     "goals": 2,
-     "teamId": "156"
+     "teamId": "156",
+     "goals": 2
     },
     {
      "name": "Szemesi Tamás",
-     "goals": 1,
-     "teamId": "156"
+     "teamId": "156",
+     "goals": 1
     },
     {
      "name": "Szemesi Péter",
-     "goals": 1,
-     "teamId": "156"
+     "teamId": "156",
+     "goals": 1
     },
     {
      "name": "Jerjomina-Kramarics Miklós",
-     "goals": 1,
-     "teamId": "156"
+     "teamId": "156",
+     "goals": 1
     },
     {
      "name": "Becsei Erik",
-     "goals": 1,
-     "teamId": "156"
+     "teamId": "156",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-01T16:05:26.913Z"
@@ -2067,7 +2066,7 @@
      "teamId": "138"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "57409",
@@ -2106,7 +2105,7 @@
      "teamId": "1575"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "57379",
@@ -2135,7 +2134,7 @@
      "teamId": "156"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "57417",
@@ -2208,7 +2207,7 @@
      "teamId": "51"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "57483",
@@ -2221,20 +2220,36 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
-   "id": "x-55-L5D-202612011900-beton-fc-baratok-fc",
-   "siteId": null,
+   "id": "57616",
+   "siteId": 57616,
    "homeTeamId": "51",
    "awayTeamId": "1560",
    "kickoff": "2026-12-01T19:00:00.000Z",
    "venue": "Bogdánfy_2",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "homeGoals": 1,
+   "awayGoals": 4,
+   "status": "played",
+   "scorers": [
+    {
+     "name": "Szilágyi Imre",
+     "goals": 1,
+     "teamId": "51"
+    },
+    {
+     "name": "Galovich Máté",
+     "goals": 3,
+     "teamId": "1560"
+    },
+    {
+     "name": "Vigano Mario",
+     "goals": 1,
+     "teamId": "1560"
+    }
+   ],
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "x-55-L5D-202612032000-labazati-hibak-baratok-fc",
@@ -2376,7 +2391,7 @@
     "goals": 5
    },
    "seasonsCount": 1,
-   "matchesPlayed": 8
+   "matchesPlayed": 9
   },
   {
    "teamId": "51",
@@ -2386,7 +2401,7 @@
     "goals": 5
    },
    "seasonsCount": 35,
-   "matchesPlayed": 8
+   "matchesPlayed": 9
   },
   {
    "teamId": "1575",
@@ -2482,7 +2497,7 @@
    "teamId": "1495",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Tóth Ábel Csongor",
+    "name": "Erdős Péter Zsombot",
     "goals": 2
    },
    "seasonsCount": 3,

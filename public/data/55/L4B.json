@@ -134,14 +134,14 @@
   {
    "position": 5,
    "teamId": "62",
-   "played": 8,
-   "won": 4,
+   "played": 9,
+   "won": 5,
    "drawn": 1,
    "lost": 3,
-   "goalsFor": 47,
-   "goalsAgainst": 35,
-   "goalDiff": 12,
-   "points": 13,
+   "goalsFor": 53,
+   "goalsAgainst": 40,
+   "goalDiff": 13,
+   "points": 16,
    "markers": [
     "manyGoals"
    ]
@@ -238,16 +238,15 @@
   {
    "position": 12,
    "teamId": "54",
-   "played": 6,
+   "played": 7,
    "won": 0,
    "drawn": 1,
-   "lost": 5,
-   "goalsFor": 16,
-   "goalsAgainst": 27,
-   "goalDiff": -11,
+   "lost": 6,
+   "goalsFor": 21,
+   "goalsAgainst": 33,
+   "goalDiff": -12,
    "points": 1,
    "markers": [
-    "fewConceded",
     "relegation"
    ]
   }
@@ -2026,33 +2025,33 @@
    "scorers": [
     {
      "name": "Morvai Gábor",
-     "goals": 3,
-     "teamId": "54"
+     "teamId": "54",
+     "goals": 3
     },
     {
      "name": "Izsak Jeno Adam",
-     "goals": 3,
-     "teamId": "54"
+     "teamId": "54",
+     "goals": 3
     },
     {
      "name": "Turóczi Viktor",
-     "goals": 3,
-     "teamId": "54"
+     "teamId": "54",
+     "goals": 3
     },
     {
      "name": "Szemes Péter",
-     "goals": 3,
-     "teamId": "54"
+     "teamId": "54",
+     "goals": 3
     },
     {
      "name": "Szita Dávid László",
-     "goals": 3,
-     "teamId": "54"
+     "teamId": "54",
+     "goals": 3
     },
     {
      "name": "Boa Benjámin Péter",
-     "goals": 1,
-     "teamId": "54"
+     "teamId": "54",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-01T16:05:26.913Z"
@@ -2191,46 +2190,92 @@
      "teamId": "62"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
-   "id": "x-55-L4B-202612011800-felizgatott-makaronik-twisters",
-   "siteId": null,
+   "id": "57475",
+   "siteId": 57475,
    "homeTeamId": "1482",
    "awayTeamId": "1507",
    "kickoff": "2026-12-01T18:00:00.000Z",
    "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
-   "id": "x-55-L4B-202612011800-szurkemackok-whiskey-tango-foxtrot",
-   "siteId": null,
+   "id": "57490",
+   "siteId": 57490,
    "homeTeamId": "54",
    "awayTeamId": "62",
    "kickoff": "2026-12-01T18:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "homeGoals": 5,
+   "awayGoals": 6,
+   "status": "played",
+   "scorers": [
+    {
+     "name": "Szita Dávid László",
+     "goals": 2,
+     "teamId": "54"
+    },
+    {
+     "name": "Morvai Gábor",
+     "goals": 1,
+     "teamId": "54"
+    },
+    {
+     "name": "Boa Benjámin Péter",
+     "goals": 1,
+     "teamId": "54"
+    },
+    {
+     "name": "Szemes Péter",
+     "goals": 1,
+     "teamId": "54"
+    },
+    {
+     "name": "Daniel collada nolent",
+     "goals": 2,
+     "teamId": "62"
+    },
+    {
+     "name": "Németh Adrián",
+     "goals": 1,
+     "teamId": "62"
+    },
+    {
+     "name": "Andrea Ragni",
+     "goals": 1,
+     "teamId": "62"
+    },
+    {
+     "name": "Matteo Signoretto",
+     "goals": 1,
+     "teamId": "62"
+    },
+    {
+     "name": "Pal Janos",
+     "goals": 1,
+     "teamId": "62"
+    }
+   ],
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
-   "id": "x-55-L4B-202612011800-szig-stars-froccskosok",
-   "siteId": null,
+   "id": "57438",
+   "siteId": 57438,
    "homeTeamId": "80",
    "awayTeamId": "102",
    "kickoff": "2026-12-01T18:00:00.000Z",
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "x-55-L4B-202612041800-grund-se-asztalon-villa",
@@ -2412,7 +2457,7 @@
     "goals": 5
    },
    "seasonsCount": 5,
-   "matchesPlayed": 8
+   "matchesPlayed": 9
   },
   {
    "teamId": "32",
@@ -2478,11 +2523,11 @@
    "teamId": "54",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Izsak Jeno Adam",
+    "name": "Szemes Péter",
     "goals": 3
    },
    "seasonsCount": 27,
-   "matchesPlayed": 6
+   "matchesPlayed": 7
   }
  ]
 }

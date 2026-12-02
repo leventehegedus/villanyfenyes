@@ -1499,18 +1499,18 @@
    "scorers": [
     {
      "name": "Gór Viktor",
-     "goals": 2,
-     "teamId": "122"
+     "teamId": "122",
+     "goals": 2
     },
     {
      "name": "Kovacs-Pal Zsolt",
-     "goals": 1,
-     "teamId": "122"
+     "teamId": "122",
+     "goals": 1
     },
     {
      "name": "Fűrész Márton",
-     "goals": 1,
-     "teamId": "122"
+     "teamId": "122",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-01T16:05:26.913Z"
@@ -1542,7 +1542,7 @@
      "teamId": "203"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "57287",
@@ -1594,7 +1594,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "57377",
@@ -1721,7 +1721,7 @@
      "teamId": "55"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "57367",
@@ -1755,7 +1755,7 @@
      "teamId": "89"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "57502",
@@ -1768,7 +1768,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "57420",
@@ -1797,7 +1797,7 @@
      "teamId": "1552"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "57368",
@@ -1812,54 +1812,54 @@
    "scorers": [
     {
      "name": "Román Dávid",
-     "teamId": "203",
-     "goals": 1
+     "goals": 1,
+     "teamId": "203"
     },
     {
      "name": "Kovács Attila",
-     "teamId": "203",
-     "goals": 1
+     "goals": 1,
+     "teamId": "203"
     },
     {
      "name": "Fodor András",
-     "teamId": "203",
-     "goals": 1
+     "goals": 1,
+     "teamId": "203"
     },
     {
      "name": "Prezsnyák Péter",
-     "teamId": "203",
-     "goals": 1
+     "goals": 1,
+     "teamId": "203"
     },
     {
      "name": "Purda Soma",
-     "teamId": "1549",
-     "goals": 5
+     "goals": 5,
+     "teamId": "1549"
     },
     {
      "name": "Ladányi Dániel",
-     "teamId": "1549",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1549"
     },
     {
      "name": "Pál Mihály",
-     "teamId": "1549",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1549"
     }
    ],
-   "detailFetchedAt": "2026-11-30T22:34:46.869Z"
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
-   "id": "x-55-L5F-202612012000-fontolva-harapok-john-pork-s-eleven",
-   "siteId": null,
+   "id": "57488",
+   "siteId": 57488,
    "homeTeamId": "201",
    "awayTeamId": "1527",
    "kickoff": "2026-12-01T20:00:00.000Z",
    "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
    "id": "x-55-L5F-202612021900-tottenham-hatsor-golvagohid",
@@ -2007,7 +2007,7 @@
    "teamId": "1552",
    "bestLeague": "L5F",
    "topScorer": {
-    "name": "Varga Bálint",
+    "name": "Kocsis Mátyás",
     "goals": 4
    },
    "seasonsCount": 1,

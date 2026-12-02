@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L1",
    "finished": false,
-   "position": 4,
+   "position": 3,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
-    "won": 5,
+    "played": 10,
+    "won": 6,
     "drawn": 1,
     "lost": 3,
-    "goalsFor": 35,
-    "goalsAgainst": 21,
-    "points": 16
+    "goalsFor": 43,
+    "goalsAgainst": 28,
+    "points": 19
    }
   },
   {
@@ -664,13 +664,13 @@
    "teamId": "93",
    "name": "Milinte te szemét Club de Football",
    "totals": {
-    "played": 3,
-    "won": 2,
+    "played": 4,
+    "won": 3,
     "drawn": 0,
     "lost": 1,
-    "goalsFor": 12,
-    "goalsAgainst": 13,
-    "points": 6
+    "goalsFor": 20,
+    "goalsAgainst": 20,
+    "points": 9
    }
   },
   {
@@ -901,8 +901,8 @@
  "cleanSheets": 9,
  "failedToScore": 3,
  "scorers": {
-  "playedMatches": 116,
-  "coveredMatches": 116,
+  "playedMatches": 117,
+  "coveredMatches": 117,
   "rows": [
    {
     "name": "Stranyóczky László",
@@ -912,20 +912,20 @@
    },
    {
     "name": "Alt Ákos",
-    "goals": 22,
-    "matches": 13,
+    "goals": 24,
+    "matches": 14,
     "hatTricks": 3
    },
    {
     "name": "Gondos Andor",
-    "goals": 18,
-    "matches": 11,
+    "goals": 20,
+    "matches": 12,
     "hatTricks": 2
    },
    {
     "name": "Siket Máté",
-    "goals": 18,
-    "matches": 13,
+    "goals": 20,
+    "matches": 14,
     "hatTricks": 1
    },
    {
@@ -942,8 +942,8 @@
    },
    {
     "name": "Fröhlich Tamás",
-    "goals": 8,
-    "matches": 7,
+    "goals": 10,
+    "matches": 8,
     "hatTricks": 0
    },
    {

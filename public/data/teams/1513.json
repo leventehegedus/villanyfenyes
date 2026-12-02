@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L4C",
    "finished": false,
-   "position": 8,
+   "position": 5,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
-    "won": 3,
+    "played": 10,
+    "won": 4,
     "drawn": 1,
     "lost": 5,
-    "goalsFor": 56,
-    "goalsAgainst": 60,
-    "points": 10
+    "goalsFor": 60,
+    "goalsAgainst": 62,
+    "points": 13
    }
   }
  ],
@@ -141,6 +141,19 @@
     "goalsAgainst": 5,
     "points": 0
    }
+  },
+  {
+   "teamId": "137",
+   "name": "BCE-PhD GoalBreakers",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 4,
+    "goalsAgainst": 2,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -240,8 +253,8 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Péter Németh",
@@ -262,15 +275,21 @@
     "hatTricks": 0
    },
    {
+    "name": "Szabó Szilárd",
+    "goals": 5,
+    "matches": 4,
+    "hatTricks": 0
+   },
+   {
     "name": "Szabó Dániel",
     "goals": 4,
     "matches": 2,
     "hatTricks": 0
    },
    {
-    "name": "Szabó Szilárd",
-    "goals": 4,
-    "matches": 3,
+    "name": "Tóth Botond Mihály",
+    "goals": 2,
+    "matches": 1,
     "hatTricks": 0
    },
    {
@@ -281,6 +300,12 @@
    },
    {
     "name": "Dezső Benedek",
+    "goals": 1,
+    "matches": 1,
+    "hatTricks": 0
+   },
+   {
+    "name": "Solymosi András",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0
