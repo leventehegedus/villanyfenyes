@@ -2086,28 +2086,28 @@
    "scorers": [
     {
      "name": "Gergely Tamas",
-     "goals": 3,
-     "teamId": "44"
+     "teamId": "44",
+     "goals": 3
     },
     {
      "name": "Dobozi Bence",
-     "goals": 1,
-     "teamId": "44"
+     "teamId": "44",
+     "goals": 1
     },
     {
      "name": "Ujfaludi Gábor",
-     "goals": 2,
-     "teamId": "1526"
+     "teamId": "1526",
+     "goals": 2
     },
     {
      "name": "Ötvös Zsombor Kálmán",
-     "goals": 2,
-     "teamId": "1526"
+     "teamId": "1526",
+     "goals": 2
     },
     {
      "name": "Andor Levente",
-     "goals": 1,
-     "teamId": "1526"
+     "teamId": "1526",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-02T14:23:55.115Z"
@@ -2125,13 +2125,13 @@
    "scorers": [
     {
      "name": "Biró Dávid Márton",
-     "goals": 1,
-     "teamId": "19"
+     "teamId": "19",
+     "goals": 1
     },
     {
      "name": "Karancs Iván",
-     "goals": 1,
-     "teamId": "19"
+     "teamId": "19",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-02T14:23:55.115Z"
@@ -2332,13 +2332,13 @@
    "scorers": [
     {
      "name": "Bodroghy Kristóf",
-     "goals": 1,
-     "teamId": "151"
+     "teamId": "151",
+     "goals": 1
     },
     {
      "name": "Kardos Gábor",
-     "goals": 1,
-     "teamId": "151"
+     "teamId": "151",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-02T14:23:55.115Z"
@@ -2356,13 +2356,13 @@
    "scorers": [
     {
      "name": "Fiktusz Botond",
-     "goals": 1,
-     "teamId": "19"
+     "teamId": "19",
+     "goals": 1
     },
     {
      "name": "Szita Dániel",
-     "goals": 1,
-     "teamId": "19"
+     "teamId": "19",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-02T14:23:55.115Z"
@@ -2380,23 +2380,23 @@
    "scorers": [
     {
      "name": "Aizenpreisz Lázár",
-     "goals": 3,
-     "teamId": "44"
+     "teamId": "44",
+     "goals": 3
     },
     {
      "name": "Szántai Mátyás Levente",
-     "goals": 1,
-     "teamId": "44"
+     "teamId": "44",
+     "goals": 1
     },
     {
      "name": "Márialigeti Sebestyén",
-     "goals": 1,
-     "teamId": "44"
+     "teamId": "44",
+     "goals": 1
     },
     {
      "name": "Lökkös Gergő",
-     "goals": 1,
-     "teamId": "44"
+     "teamId": "44",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-02T14:23:55.115Z"

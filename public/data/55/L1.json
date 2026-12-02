@@ -2098,28 +2098,28 @@
    "scorers": [
     {
      "name": "Horváth Olivér",
-     "goals": 7,
-     "teamId": "93"
+     "teamId": "93",
+     "goals": 7
     },
     {
      "name": "Fröhlich Tamás",
-     "goals": 2,
-     "teamId": "199"
+     "teamId": "199",
+     "goals": 2
     },
     {
      "name": "Siket Máté",
-     "goals": 2,
-     "teamId": "199"
+     "teamId": "199",
+     "goals": 2
     },
     {
      "name": "Alt Ákos",
-     "goals": 2,
-     "teamId": "199"
+     "teamId": "199",
+     "goals": 2
     },
     {
      "name": "Gondos Andor",
-     "goals": 2,
-     "teamId": "199"
+     "teamId": "199",
+     "goals": 2
     }
    ],
    "detailFetchedAt": "2026-12-02T14:23:55.115Z"
@@ -2215,18 +2215,18 @@
    "scorers": [
     {
      "name": "Mogyorósi Zoltán",
-     "goals": 4,
-     "teamId": "69"
+     "teamId": "69",
+     "goals": 4
     },
     {
      "name": "Pap Zsombor",
-     "goals": 2,
-     "teamId": "69"
+     "teamId": "69",
+     "goals": 2
     },
     {
      "name": "Kele Balázs",
-     "goals": 1,
-     "teamId": "69"
+     "teamId": "69",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-02T14:23:55.115Z"
@@ -2311,8 +2311,8 @@
    "scorers": [
     {
      "name": "Markó Péter Dániel",
-     "goals": 4,
-     "teamId": "149"
+     "teamId": "149",
+     "goals": 4
     }
    ],
    "detailFetchedAt": "2026-12-02T14:23:55.115Z"
@@ -2559,7 +2559,7 @@
    "teamId": "149",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Szabó Koppány",
+    "name": "Markó Péter Dániel",
     "goals": 5
    },
    "seasonsCount": 9,

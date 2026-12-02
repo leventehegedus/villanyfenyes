@@ -2358,18 +2358,18 @@
    "scorers": [
     {
      "name": "Gecsei Bendegúz István",
-     "goals": 4,
-     "teamId": "212"
+     "teamId": "212",
+     "goals": 4
     },
     {
      "name": "Balogh Marcell János",
-     "goals": 1,
-     "teamId": "212"
+     "teamId": "212",
+     "goals": 1
     },
     {
      "name": "Borbély Balázs",
-     "goals": 1,
-     "teamId": "212"
+     "teamId": "212",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-02T14:23:55.115Z"
@@ -2387,18 +2387,18 @@
    "scorers": [
     {
      "name": "Petrik Solt András",
-     "goals": 2,
-     "teamId": "1572"
+     "teamId": "1572",
+     "goals": 2
     },
     {
      "name": "Krassóy Nándor",
-     "goals": 2,
-     "teamId": "1572"
+     "teamId": "1572",
+     "goals": 2
     },
     {
      "name": "Szőcs András",
-     "goals": 1,
-     "teamId": "1572"
+     "teamId": "1572",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-02T14:23:55.115Z"
@@ -2416,18 +2416,18 @@
    "scorers": [
     {
      "name": "Barnabás Baczynski",
-     "goals": 2,
-     "teamId": "1557"
+     "teamId": "1557",
+     "goals": 2
     },
     {
      "name": "Bódig Péter",
-     "goals": 1,
-     "teamId": "1557"
+     "teamId": "1557",
+     "goals": 1
     },
     {
      "name": "Esztári Zsombor",
-     "goals": 1,
-     "teamId": "1557"
+     "teamId": "1557",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-02T14:23:55.115Z"
@@ -2445,23 +2445,23 @@
    "scorers": [
     {
      "name": "Harnos Zoltán",
-     "goals": 2,
-     "teamId": "59"
+     "teamId": "59",
+     "goals": 2
     },
     {
      "name": "Mester András",
-     "goals": 7,
-     "teamId": "1567"
+     "teamId": "1567",
+     "goals": 7
     },
     {
      "name": "Kopasz Gergő",
-     "goals": 3,
-     "teamId": "1567"
+     "teamId": "1567",
+     "goals": 3
     },
     {
      "name": "Soma Sós",
-     "goals": 1,
-     "teamId": "1567"
+     "teamId": "1567",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-02T14:23:55.115Z"
@@ -2655,7 +2655,7 @@
    "teamId": "212",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Balogh Marcell János",
+    "name": "Gecsei Bendegúz István",
     "goals": 4
    },
    "seasonsCount": 8,
@@ -2705,7 +2705,7 @@
    "teamId": "1518",
    "bestLeague": "L5G",
    "topScorer": {
-    "name": "Hegedűs András",
+    "name": "Székács Kristóf",
     "goals": 4
    },
    "seasonsCount": 2,
@@ -2725,7 +2725,7 @@
    "teamId": "1572",
    "bestLeague": "L5G",
    "topScorer": {
-    "name": "Nádudvari Patrik",
+    "name": "Radics Bendegúz Ádám",
     "goals": 2
    },
    "seasonsCount": 1,

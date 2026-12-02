@@ -2294,18 +2294,18 @@
    "scorers": [
     {
      "name": "Kiss László Bende",
-     "goals": 3,
-     "teamId": "1489"
+     "teamId": "1489",
+     "goals": 3
     },
     {
      "name": "Bús Bertalan Patrik",
-     "goals": 2,
-     "teamId": "1489"
+     "teamId": "1489",
+     "goals": 2
     },
     {
      "name": "Horváth Máté",
-     "goals": 1,
-     "teamId": "1489"
+     "teamId": "1489",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-02T14:23:55.115Z"
@@ -2336,43 +2336,43 @@
    "scorers": [
     {
      "name": "Hamburger Ákos",
-     "goals": 3,
-     "teamId": "52"
+     "teamId": "52",
+     "goals": 3
     },
     {
      "name": "Budavári Bendegúz",
-     "goals": 3,
-     "teamId": "52"
+     "teamId": "52",
+     "goals": 3
     },
     {
      "name": "Török Tamás",
-     "goals": 1,
-     "teamId": "52"
+     "teamId": "52",
+     "goals": 1
     },
     {
      "name": "Bordás Máté Vilmos",
-     "goals": 4,
-     "teamId": "85"
+     "teamId": "85",
+     "goals": 4
     },
     {
      "name": "Horváth Péter",
-     "goals": 3,
-     "teamId": "85"
+     "teamId": "85",
+     "goals": 3
     },
     {
      "name": "Slenker Balázs",
-     "goals": 3,
-     "teamId": "85"
+     "teamId": "85",
+     "goals": 3
     },
     {
      "name": "Novozánszki Zsombor",
-     "goals": 3,
-     "teamId": "85"
+     "teamId": "85",
+     "goals": 3
     },
     {
      "name": "Kristof Ludanyi",
-     "goals": 2,
-     "teamId": "85"
+     "teamId": "85",
+     "goals": 2
     }
    ],
    "detailFetchedAt": "2026-12-02T14:23:55.115Z"
@@ -2491,23 +2491,23 @@
    "scorers": [
     {
      "name": "Hamburger Ákos",
-     "goals": 3,
-     "teamId": "52"
+     "teamId": "52",
+     "goals": 3
     },
     {
      "name": "Budavári Bendegúz",
-     "goals": 3,
-     "teamId": "52"
+     "teamId": "52",
+     "goals": 3
     },
     {
      "name": "Török Tamás",
-     "goals": 2,
-     "teamId": "52"
+     "teamId": "52",
+     "goals": 2
     },
     {
      "name": "Csorba Adrián",
-     "goals": 1,
-     "teamId": "52"
+     "teamId": "52",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-02T14:23:55.115Z"
@@ -2655,7 +2655,7 @@
    "teamId": "85",
    "bestLeague": "L3B",
    "topScorer": {
-    "name": "Novozánszki Zsombor",
+    "name": "Horváth Péter",
     "goals": 6
    },
    "seasonsCount": 14,
@@ -2715,7 +2715,7 @@
    "teamId": "84",
    "bestLeague": "L3C",
    "topScorer": {
-    "name": "Grósz Bence",
+    "name": "Tóth Artúr Benedek",
     "goals": 5
    },
    "seasonsCount": 7,

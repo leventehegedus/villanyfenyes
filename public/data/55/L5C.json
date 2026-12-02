@@ -2146,7 +2146,7 @@
      "teamId": "181"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T15:08:11.075Z"
   },
   {
    "id": "57292",
@@ -2238,6 +2238,26 @@
    "status": "unknown",
    "scorers": [
     {
+     "name": "Esküdt Ádám Péter",
+     "goals": 4,
+     "teamId": "75"
+    },
+    {
+     "name": "Barnabás Ilosvai",
+     "goals": 3,
+     "teamId": "75"
+    },
+    {
+     "name": "Paksi Ábel",
+     "goals": 3,
+     "teamId": "75"
+    },
+    {
+     "name": "Theisz Aurél Levente",
+     "goals": 2,
+     "teamId": "75"
+    },
+    {
      "name": "Kelemen Ábel",
      "goals": 4,
      "teamId": "132"
@@ -2258,7 +2278,7 @@
      "teamId": "132"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T15:08:11.075Z"
   },
   {
    "id": "57374",
@@ -2349,7 +2369,7 @@
      "teamId": "241"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T15:08:11.075Z"
   },
   {
    "id": "57387",
@@ -2378,7 +2398,7 @@
      "teamId": "1544"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-02T15:08:11.075Z"
   },
   {
    "id": "x-55-L5C-202612021900-el-westham-united-stoczek-wanderers-fc",
@@ -2619,7 +2639,7 @@
    "teamId": "1473",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Tóth Martin",
+    "name": "Szekeres Kornél",
     "goals": 3
    },
    "seasonsCount": 4,
@@ -2629,8 +2649,8 @@
    "teamId": "75",
    "bestLeague": "L5A",
    "topScorer": {
-    "name": "Nagy Álmos Sámuel",
-    "goals": 3
+    "name": "Esküdt Ádám Péter",
+    "goals": 4
    },
    "seasonsCount": 3,
    "matchesPlayed": 8

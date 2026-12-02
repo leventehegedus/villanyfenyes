@@ -2054,23 +2054,23 @@
    "scorers": [
     {
      "name": "Jánosi Imre Hunor",
-     "goals": 2,
-     "teamId": "1523"
+     "teamId": "1523",
+     "goals": 2
     },
     {
      "name": "Kocsis Gellért",
-     "goals": 1,
-     "teamId": "1523"
+     "teamId": "1523",
+     "goals": 1
     },
     {
      "name": "Csordás Kevin",
-     "goals": 1,
-     "teamId": "1523"
+     "teamId": "1523",
+     "goals": 1
     },
     {
      "name": "Horváth Balázs",
-     "goals": 1,
-     "teamId": "1523"
+     "teamId": "1523",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-02T14:23:55.115Z"
@@ -2088,28 +2088,28 @@
    "scorers": [
     {
      "name": "Ádám Zsuga",
-     "goals": 3,
-     "teamId": "126"
+     "teamId": "126",
+     "goals": 3
     },
     {
      "name": "Hollósi Gergely",
-     "goals": 2,
-     "teamId": "126"
+     "teamId": "126",
+     "goals": 2
     },
     {
      "name": "Ficzere Dániel",
-     "goals": 2,
-     "teamId": "126"
+     "teamId": "126",
+     "goals": 2
     },
     {
      "name": "Kántor Tibor",
-     "goals": 1,
-     "teamId": "126"
+     "teamId": "126",
+     "goals": 1
     },
     {
      "name": "Nagy Ádám",
-     "goals": 1,
-     "teamId": "126"
+     "teamId": "126",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-02T14:23:55.115Z"
@@ -2161,28 +2161,28 @@
    "scorers": [
     {
      "name": "Prohászka Kristóf",
-     "goals": 1,
-     "teamId": "1520"
+     "teamId": "1520",
+     "goals": 1
     },
     {
      "name": "Klein Patrik",
-     "goals": 1,
-     "teamId": "1520"
+     "teamId": "1520",
+     "goals": 1
     },
     {
      "name": "Fatuska Benedek",
-     "goals": 1,
-     "teamId": "1520"
+     "teamId": "1520",
+     "goals": 1
     },
     {
      "name": "Pikács Patrik",
-     "goals": 1,
-     "teamId": "1520"
+     "teamId": "1520",
+     "goals": 1
     },
     {
      "name": "Lupu-Maár Endre",
-     "goals": 1,
-     "teamId": "1520"
+     "teamId": "1520",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-02T14:23:55.115Z"
@@ -2200,28 +2200,28 @@
    "scorers": [
     {
      "name": "Leposa Péter",
-     "goals": 1,
-     "teamId": "20"
+     "teamId": "20",
+     "goals": 1
     },
     {
      "name": "Kiss Ádám",
-     "goals": 1,
-     "teamId": "20"
+     "teamId": "20",
+     "goals": 1
     },
     {
      "name": "Beke PÉter",
-     "goals": 1,
-     "teamId": "20"
+     "teamId": "20",
+     "goals": 1
     },
     {
      "name": "Horváth Gergő",
-     "goals": 1,
-     "teamId": "20"
+     "teamId": "20",
+     "goals": 1
     },
     {
      "name": "Beke Gábor",
-     "goals": 1,
-     "teamId": "20"
+     "teamId": "20",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-02T14:23:55.115Z"
@@ -2485,7 +2485,7 @@
    "teamId": "34",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Rajnai Gábor",
+    "name": "Farkas Márton",
     "goals": 5
    },
    "seasonsCount": 13,

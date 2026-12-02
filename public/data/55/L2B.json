@@ -2196,18 +2196,18 @@
    "scorers": [
     {
      "name": "Hornyák Krisztofer",
-     "goals": 1,
-     "teamId": "154"
+     "teamId": "154",
+     "goals": 1
     },
     {
      "name": "Hegedüs Dániel",
-     "goals": 1,
-     "teamId": "154"
+     "teamId": "154",
+     "goals": 1
     },
     {
      "name": "Juhász Csongor",
-     "goals": 1,
-     "teamId": "154"
+     "teamId": "154",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-02T14:23:55.115Z"
@@ -2293,43 +2293,43 @@
    "scorers": [
     {
      "name": "Reizinger Bence",
-     "goals": 5,
-     "teamId": "37"
+     "teamId": "37",
+     "goals": 5
     },
     {
      "name": "Fülöp Gergő",
-     "goals": 2,
-     "teamId": "37"
+     "teamId": "37",
+     "goals": 2
     },
     {
      "name": "Fülöp Csongor",
-     "goals": 2,
-     "teamId": "37"
+     "teamId": "37",
+     "goals": 2
     },
     {
      "name": "Molnár Levente",
-     "goals": 1,
-     "teamId": "37"
+     "teamId": "37",
+     "goals": 1
     },
     {
      "name": "Juhász Csongor",
-     "goals": 2,
-     "teamId": "154"
+     "teamId": "154",
+     "goals": 2
     },
     {
      "name": "Pallaghy József Barnabás",
-     "goals": 1,
-     "teamId": "154"
+     "teamId": "154",
+     "goals": 1
     },
     {
      "name": "Hornyák Krisztofer",
-     "goals": 1,
-     "teamId": "154"
+     "teamId": "154",
+     "goals": 1
     },
     {
      "name": "Hegedüs Balázs",
-     "goals": 1,
-     "teamId": "154"
+     "teamId": "154",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-02T14:23:55.115Z"
@@ -2347,28 +2347,28 @@
    "scorers": [
     {
      "name": "Albrecht Armand",
-     "goals": 2,
-     "teamId": "123"
+     "teamId": "123",
+     "goals": 2
     },
     {
      "name": "Kecskeméti Róbert Zoltán",
-     "goals": 2,
-     "teamId": "123"
+     "teamId": "123",
+     "goals": 2
     },
     {
      "name": "Mendebaba Szásá",
-     "goals": 2,
-     "teamId": "123"
+     "teamId": "123",
+     "goals": 2
     },
     {
      "name": "Dr. Kincses András",
-     "goals": 1,
-     "teamId": "123"
+     "teamId": "123",
+     "goals": 1
     },
     {
      "name": "Bolyós Erik",
-     "goals": 1,
-     "teamId": "123"
+     "teamId": "123",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-02T14:23:55.115Z"
@@ -2415,28 +2415,28 @@
    "scorers": [
     {
      "name": "Pallaghy József Barnabás",
-     "goals": 1,
-     "teamId": "154"
+     "teamId": "154",
+     "goals": 1
     },
     {
      "name": "Hornyák Krisztofer",
-     "goals": 1,
-     "teamId": "154"
+     "teamId": "154",
+     "goals": 1
     },
     {
      "name": "Hegedüs Dániel",
-     "goals": 1,
-     "teamId": "154"
+     "teamId": "154",
+     "goals": 1
     },
     {
      "name": "Gergely Juhasz",
-     "goals": 1,
-     "teamId": "154"
+     "teamId": "154",
+     "goals": 1
     },
     {
      "name": "Juhász Csongor",
-     "goals": 1,
-     "teamId": "154"
+     "teamId": "154",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-02T14:23:55.115Z"
@@ -2454,13 +2454,13 @@
    "scorers": [
     {
      "name": "Horváth Kristóf",
-     "goals": 1,
-     "teamId": "31"
+     "teamId": "31",
+     "goals": 1
     },
     {
      "name": "Szabó Gergely",
-     "goals": 1,
-     "teamId": "31"
+     "teamId": "31",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-02T14:23:55.115Z"
@@ -2478,23 +2478,23 @@
    "scorers": [
     {
      "name": "Biró Botond",
-     "goals": 3,
-     "teamId": "81"
+     "teamId": "81",
+     "goals": 3
     },
     {
      "name": "Horváth Ákos",
-     "goals": 1,
-     "teamId": "81"
+     "teamId": "81",
+     "goals": 1
     },
     {
      "name": "Lajtos Levente",
-     "goals": 1,
-     "teamId": "81"
+     "teamId": "81",
+     "goals": 1
     },
     {
      "name": "Kiss Bence",
-     "goals": 1,
-     "teamId": "81"
+     "teamId": "81",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-02T14:23:55.115Z"
@@ -2619,7 +2619,7 @@
    "teamId": "116",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Pusztai Bertalan",
+    "name": "Luk Féreg",
     "goals": 6
    },
    "seasonsCount": 9,
@@ -2719,7 +2719,7 @@
    "teamId": "31",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Husznai Albert József",
+    "name": "Szabó Gergely",
     "goals": 3
    },
    "seasonsCount": 16,
