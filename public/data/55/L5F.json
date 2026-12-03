@@ -1594,7 +1594,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57377",
@@ -1702,26 +1702,26 @@
    "scorers": [
     {
      "name": "Ignátkó Bence",
-     "teamId": "55",
-     "goals": 2
+     "goals": 2,
+     "teamId": "55"
     },
     {
      "name": "Fábián Hunor",
-     "teamId": "55",
-     "goals": 1
+     "goals": 1,
+     "teamId": "55"
     },
     {
      "name": "Dániel Jaczkó",
-     "teamId": "55",
-     "goals": 1
+     "goals": 1,
+     "teamId": "55"
     },
     {
      "name": "Gaskó Simon",
-     "teamId": "55",
-     "goals": 1
+     "goals": 1,
+     "teamId": "55"
     }
    ],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57367",
@@ -1736,26 +1736,26 @@
    "scorers": [
     {
      "name": "Holló Balázs",
-     "teamId": "89",
-     "goals": 4
+     "goals": 4,
+     "teamId": "89"
     },
     {
      "name": "Lipcsey Levente",
-     "teamId": "89",
-     "goals": 1
+     "goals": 1,
+     "teamId": "89"
     },
     {
      "name": "Krakkai Levente",
-     "teamId": "89",
-     "goals": 1
+     "goals": 1,
+     "teamId": "89"
     },
     {
      "name": "Szitka Akos",
-     "teamId": "89",
-     "goals": 1
+     "goals": 1,
+     "teamId": "89"
     }
    ],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57502",
@@ -1768,7 +1768,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57420",
@@ -1783,21 +1783,21 @@
    "scorers": [
     {
      "name": "Kocsis Mátyás",
-     "teamId": "1552",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1552"
     },
     {
      "name": "Plavecz Norbert",
-     "teamId": "1552",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1552"
     },
     {
      "name": "Száz Balázs",
-     "teamId": "1552",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1552"
     }
    ],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57368",
@@ -1859,33 +1859,33 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
-   "id": "x-55-L5F-202612021900-tottenham-hatsor-golvagohid",
-   "siteId": null,
+   "id": "57456",
+   "siteId": 57456,
    "homeTeamId": "178",
    "awayTeamId": "203",
    "kickoff": "2026-12-02T19:00:00.000Z",
    "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
-   "id": "x-55-L5F-202612022000-kecsap-football-fanatix",
-   "siteId": null,
+   "id": "57458",
+   "siteId": 57458,
    "homeTeamId": "1549",
    "awayTeamId": "1552",
    "kickoff": "2026-12-02T20:00:00.000Z",
    "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "x-55-L5F-202612042000-torteto-maszkos-buzak-el-km-hyundai-football-club",
@@ -2007,7 +2007,7 @@
    "teamId": "1552",
    "bestLeague": "L5F",
    "topScorer": {
-    "name": "Varga Bálint",
+    "name": "Kocsis Mátyás",
     "goals": 4
    },
    "seasonsCount": 1,
@@ -2084,7 +2084,7 @@
    "teamId": "203",
    "bestLeague": "L5A",
    "topScorer": {
-    "name": "Oszlányi Zsolt",
+    "name": "Román Dávid",
     "goals": 3
    },
    "seasonsCount": 8,

@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L2B",
    "finished": false,
-   "position": 9,
+   "position": 8,
    "teamsInLeague": 12,
-   "marker": "relegation",
+   "marker": null,
    "totals": {
-    "played": 8,
-    "won": 2,
+    "played": 9,
+    "won": 3,
     "drawn": 1,
     "lost": 5,
-    "goalsFor": 30,
-    "goalsAgainst": 38,
-    "points": 7
+    "goalsFor": 36,
+    "goalsAgainst": 42,
+    "points": 10
    }
   }
  ],
@@ -128,6 +128,19 @@
     "goalsAgainst": 5,
     "points": 0
    }
+  },
+  {
+   "teamId": "116",
+   "name": "Toilet Time",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 6,
+    "goalsAgainst": 4,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -227,25 +240,25 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Biró Botond",
-    "goals": 9,
-    "matches": 5,
-    "hatTricks": 2
+    "goals": 12,
+    "matches": 6,
+    "hatTricks": 3
    },
    {
     "name": "Horváth Ákos",
-    "goals": 5,
-    "matches": 3,
+    "goals": 6,
+    "matches": 4,
     "hatTricks": 1
    },
    {
     "name": "Kiss Bence",
-    "goals": 5,
-    "matches": 3,
+    "goals": 6,
+    "matches": 4,
     "hatTricks": 1
    },
    {
@@ -270,6 +283,12 @@
     "name": "Szilárdi Kristóf",
     "goals": 2,
     "matches": 2,
+    "hatTricks": 0
+   },
+   {
+    "name": "Lajtos Levente",
+    "goals": 1,
+    "matches": 1,
     "hatTricks": 0
    }
   ]

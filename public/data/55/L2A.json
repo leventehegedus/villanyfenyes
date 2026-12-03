@@ -2043,26 +2043,26 @@
    "scorers": [
     {
      "name": "Csorba Adrián",
-     "teamId": "45",
-     "goals": 3
+     "goals": 3,
+     "teamId": "45"
     },
     {
      "name": "Pintér Richárd",
-     "teamId": "45",
-     "goals": 2
+     "goals": 2,
+     "teamId": "45"
     },
     {
      "name": "Török Tamás",
-     "teamId": "45",
-     "goals": 1
+     "goals": 1,
+     "teamId": "45"
     },
     {
      "name": "Dr. Zováthi Örkény",
-     "teamId": "45",
-     "goals": 1
+     "goals": 1,
+     "teamId": "45"
     }
    ],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57380",
@@ -2077,51 +2077,51 @@
    "scorers": [
     {
      "name": "Erdei Krisztián",
-     "teamId": "38",
-     "goals": 2
+     "goals": 2,
+     "teamId": "38"
     },
     {
      "name": "Szabadi Zalán",
-     "teamId": "38",
-     "goals": 2
+     "goals": 2,
+     "teamId": "38"
     },
     {
      "name": "Romsics Péter",
-     "teamId": "38",
-     "goals": 1
+     "goals": 1,
+     "teamId": "38"
     },
     {
      "name": "Tálas Artúr",
-     "teamId": "38",
-     "goals": 1
+     "goals": 1,
+     "teamId": "38"
     },
     {
      "name": "Pesti Ádám",
-     "teamId": "38",
-     "goals": 1
+     "goals": 1,
+     "teamId": "38"
     },
     {
      "name": "Hajas Ádám",
-     "teamId": "38",
-     "goals": 1
+     "goals": 1,
+     "teamId": "38"
     },
     {
      "name": "Lakatos István Levente",
-     "teamId": "38",
-     "goals": 1
+     "goals": 1,
+     "teamId": "38"
     },
     {
      "name": "Kosztyu Ádám",
-     "teamId": "170",
-     "goals": 1
+     "goals": 1,
+     "teamId": "170"
     },
     {
      "name": "Kecskeméti Balázs",
-     "teamId": "170",
-     "goals": 1
+     "goals": 1,
+     "teamId": "170"
     }
    ],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57411",
@@ -2136,16 +2136,16 @@
    "scorers": [
     {
      "name": "Nieselberger Ádám",
-     "teamId": "109",
-     "goals": 3
+     "goals": 3,
+     "teamId": "109"
     },
     {
      "name": "Horváth Barnabás",
-     "teamId": "109",
-     "goals": 1
+     "goals": 1,
+     "teamId": "109"
     }
    ],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57386",
@@ -2160,21 +2160,21 @@
    "scorers": [
     {
      "name": "Szőke István",
-     "teamId": "139",
-     "goals": 2
+     "goals": 2,
+     "teamId": "139"
     },
     {
      "name": "Kéménczy Márton",
-     "teamId": "139",
-     "goals": 1
+     "goals": 1,
+     "teamId": "139"
     },
     {
      "name": "Rimóczi Gergő",
-     "teamId": "139",
-     "goals": 1
+     "goals": 1,
+     "teamId": "139"
     }
    ],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57372",
@@ -2187,7 +2187,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57471",
@@ -2202,36 +2202,36 @@
    "scorers": [
     {
      "name": "Török Tamás",
-     "teamId": "45",
-     "goals": 3
+     "goals": 3,
+     "teamId": "45"
     },
     {
      "name": "Pintér Richárd",
-     "teamId": "45",
-     "goals": 2
+     "goals": 2,
+     "teamId": "45"
     },
     {
      "name": "Csorba Adrián",
-     "teamId": "45",
-     "goals": 1
+     "goals": 1,
+     "teamId": "45"
     },
     {
      "name": "Sali Roland",
-     "teamId": "188",
-     "goals": 6
+     "goals": 6,
+     "teamId": "188"
     },
     {
      "name": "Varga Olivér",
-     "teamId": "188",
-     "goals": 3
+     "goals": 3,
+     "teamId": "188"
     },
     {
      "name": "Nagy Balázs Ákos",
-     "teamId": "188",
-     "goals": 1
+     "goals": 1,
+     "teamId": "188"
     }
    ],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "x-55-L2A-202612032000-apacza-fc-botladozo-fiuk",
@@ -2465,7 +2465,7 @@
    "teamId": "115",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Zoltán Prantner",
+    "name": "Tüttő Olivér",
     "goals": 4
    },
    "seasonsCount": 8,
@@ -2505,7 +2505,7 @@
    "teamId": "70",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Schütz Ádám",
+    "name": "Markóczy Márk",
     "goals": 6
    },
    "seasonsCount": 5,

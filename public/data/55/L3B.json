@@ -78,6 +78,7 @@
    "goalDiff": 12,
    "points": 19,
    "markers": [
+    "fewConceded",
     "promotion"
    ]
   },
@@ -2051,18 +2052,18 @@
    "scorers": [
     {
      "name": "Tóth Gellért",
-     "goals": 2,
-     "teamId": "27"
+     "teamId": "27",
+     "goals": 2
     },
     {
      "name": "Csvila Péter",
-     "goals": 2,
-     "teamId": "27"
+     "teamId": "27",
+     "goals": 2
     },
     {
      "name": "Tárai Dániel",
-     "goals": 1,
-     "teamId": "27"
+     "teamId": "27",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-01T16:05:26.913Z"
@@ -2080,43 +2081,43 @@
    "scorers": [
     {
      "name": "Theobald Bence",
-     "goals": 2,
-     "teamId": "43"
+     "teamId": "43",
+     "goals": 2
     },
     {
      "name": "Kovács Áron",
-     "goals": 2,
-     "teamId": "43"
+     "teamId": "43",
+     "goals": 2
     },
     {
      "name": "Csömör Dávid",
-     "goals": 1,
-     "teamId": "43"
+     "teamId": "43",
+     "goals": 1
     },
     {
      "name": "Himics Dávid",
-     "goals": 1,
-     "teamId": "43"
+     "teamId": "43",
+     "goals": 1
     },
     {
      "name": "Mándi Ferenc",
-     "goals": 5,
-     "teamId": "146"
+     "teamId": "146",
+     "goals": 5
     },
     {
      "name": "Göncz Levente",
-     "goals": 3,
-     "teamId": "146"
+     "teamId": "146",
+     "goals": 3
     },
     {
      "name": "Alács Mihály",
-     "goals": 1,
-     "teamId": "146"
+     "teamId": "146",
+     "goals": 1
     },
     {
      "name": "Glück Péter",
-     "goals": 1,
-     "teamId": "146"
+     "teamId": "146",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-01T16:05:26.913Z"
@@ -2138,7 +2139,7 @@
      "teamId": "98"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57357",
@@ -2221,7 +2222,7 @@
      "teamId": "233"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57389",
@@ -2280,7 +2281,7 @@
      "teamId": "98"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57399",
@@ -2304,7 +2305,7 @@
      "teamId": "64"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57405",
@@ -2338,7 +2339,7 @@
      "teamId": "146"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57481",
@@ -2351,20 +2352,20 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
-   "id": "x-55-L3B-202612021800-minden-heten-haboru-szikla",
-   "siteId": null,
+   "id": "57431",
+   "siteId": 57431,
    "homeTeamId": "27",
    "awayTeamId": "162",
    "kickoff": "2026-12-02T18:00:00.000Z",
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "x-55-L3B-202612041700-egri-kulonitmeny-csibeszek",
@@ -2489,7 +2490,7 @@
    "teamId": "30",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Stift Máté Kálmán",
+    "name": "Méhes Levente",
     "goals": 4
    },
    "seasonsCount": 20,

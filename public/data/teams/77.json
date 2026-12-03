@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 3,
     "drawn": 1,
-    "lost": 5,
-    "goalsFor": 27,
-    "goalsAgainst": 44,
+    "lost": 6,
+    "goalsFor": 31,
+    "goalsAgainst": 62,
     "points": 10
    }
   },
@@ -931,6 +931,19 @@
     "goalsAgainst": 5,
     "points": 0
    }
+  },
+  {
+   "teamId": "110",
+   "name": "Közhely FC",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 4,
+    "goalsAgainst": 18,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -944,22 +957,22 @@
    "goalsAgainst": 3
   },
   "biggestDefeat": {
-   "seasonId": 39,
-   "league": "L1",
-   "matchId": "36577",
-   "kickoff": "2025-05-19T06:17:16.000Z",
-   "opponentId": "473",
-   "goalsFor": 1,
-   "goalsAgainst": 12
+   "seasonId": 55,
+   "league": "L3C",
+   "matchId": "57428",
+   "kickoff": "2026-12-01T19:00:00.000Z",
+   "opponentId": "110",
+   "goalsFor": 4,
+   "goalsAgainst": 18
   },
   "highestScoring": {
-   "seasonId": 35,
-   "league": "L1",
-   "matchId": "33925",
-   "kickoff": "2025-05-19T06:10:47.000Z",
-   "opponentId": "196",
-   "goalsFor": 11,
-   "goalsAgainst": 7
+   "seasonId": 55,
+   "league": "L3C",
+   "matchId": "57428",
+   "kickoff": "2026-12-01T19:00:00.000Z",
+   "opponentId": "110",
+   "goalsFor": 4,
+   "goalsAgainst": 18
   }
  },
  "streaks": {
@@ -1030,13 +1043,13 @@
  "cleanSheets": 7,
  "failedToScore": 7,
  "scorers": {
-  "playedMatches": 166,
-  "coveredMatches": 166,
+  "playedMatches": 167,
+  "coveredMatches": 167,
   "rows": [
    {
     "name": "Bakó Milán",
-    "goals": 7,
-    "matches": 5,
+    "goals": 9,
+    "matches": 6,
     "hatTricks": 1
    },
    {
@@ -1047,8 +1060,8 @@
    },
    {
     "name": "Kovács Bálint",
-    "goals": 3,
-    "matches": 3,
+    "goals": 4,
+    "matches": 4,
     "hatTricks": 0
    },
    {
@@ -1070,6 +1083,12 @@
     "hatTricks": 0
    },
    {
+    "name": "Törjék-Szabó Ádám",
+    "goals": 2,
+    "matches": 2,
+    "hatTricks": 0
+   },
+   {
     "name": "Henz Ákos",
     "goals": 1,
     "matches": 1,
@@ -1077,12 +1096,6 @@
    },
    {
     "name": "Kis Ádám",
-    "goals": 1,
-    "matches": 1,
-    "hatTricks": 0
-   },
-   {
-    "name": "Törjék-Szabó Ádám",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0

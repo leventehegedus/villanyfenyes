@@ -40,14 +40,14 @@
    "name": "Tunyacsáp"
   },
   {
-   "id": "220",
-   "siteId": 220,
-   "name": "Jó lövés bedobás"
-  },
-  {
    "id": "81",
    "siteId": 81,
    "name": "BallDogs"
+  },
+  {
+   "id": "220",
+   "siteId": 220,
+   "name": "Jó lövés bedobás"
   },
   {
    "id": "73",
@@ -85,18 +85,16 @@
   {
    "position": 2,
    "teamId": "116",
-   "played": 9,
+   "played": 10,
    "won": 7,
    "drawn": 1,
-   "lost": 1,
-   "goalsFor": 57,
-   "goalsAgainst": 30,
-   "goalDiff": 27,
+   "lost": 2,
+   "goalsFor": 61,
+   "goalsAgainst": 36,
+   "goalDiff": 25,
    "points": 22,
    "markers": [
-    "winStreak",
     "manyGoals",
-    "fewConceded",
     "promotion"
    ]
   },
@@ -176,6 +174,19 @@
   },
   {
    "position": 8,
+   "teamId": "81",
+   "played": 9,
+   "won": 3,
+   "drawn": 1,
+   "lost": 5,
+   "goalsFor": 36,
+   "goalsAgainst": 42,
+   "goalDiff": -6,
+   "points": 10,
+   "markers": []
+  },
+  {
+   "position": 9,
    "teamId": "220",
    "played": 8,
    "won": 2,
@@ -185,21 +196,7 @@
    "goalsAgainst": 47,
    "goalDiff": -13,
    "points": 9,
-   "markers": []
-  },
-  {
-   "position": 9,
-   "teamId": "81",
-   "played": 8,
-   "won": 2,
-   "drawn": 1,
-   "lost": 5,
-   "goalsFor": 30,
-   "goalsAgainst": 38,
-   "goalDiff": -8,
-   "points": 7,
    "markers": [
-    "lossStreak",
     "relegation"
    ]
   },
@@ -2293,46 +2290,46 @@
    "scorers": [
     {
      "name": "Reizinger Bence",
-     "teamId": "37",
-     "goals": 5
+     "goals": 5,
+     "teamId": "37"
     },
     {
      "name": "Fülöp Gergő",
-     "teamId": "37",
-     "goals": 2
+     "goals": 2,
+     "teamId": "37"
     },
     {
      "name": "Fülöp Csongor",
-     "teamId": "37",
-     "goals": 2
+     "goals": 2,
+     "teamId": "37"
     },
     {
      "name": "Molnár Levente",
-     "teamId": "37",
-     "goals": 1
+     "goals": 1,
+     "teamId": "37"
     },
     {
      "name": "Juhász Csongor",
-     "teamId": "154",
-     "goals": 2
+     "goals": 2,
+     "teamId": "154"
     },
     {
      "name": "Pallaghy József Barnabás",
-     "teamId": "154",
-     "goals": 1
+     "goals": 1,
+     "teamId": "154"
     },
     {
      "name": "Hornyák Krisztofer",
-     "teamId": "154",
-     "goals": 1
+     "goals": 1,
+     "teamId": "154"
     },
     {
      "name": "Hegedüs Balázs",
-     "teamId": "154",
-     "goals": 1
+     "goals": 1,
+     "teamId": "154"
     }
    ],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57402",
@@ -2347,31 +2344,31 @@
    "scorers": [
     {
      "name": "Albrecht Armand",
-     "teamId": "123",
-     "goals": 2
+     "goals": 2,
+     "teamId": "123"
     },
     {
      "name": "Kecskeméti Róbert Zoltán",
-     "teamId": "123",
-     "goals": 2
+     "goals": 2,
+     "teamId": "123"
     },
     {
      "name": "Mendebaba Szásá",
-     "teamId": "123",
-     "goals": 2
+     "goals": 2,
+     "teamId": "123"
     },
     {
      "name": "Dr. Kincses András",
-     "teamId": "123",
-     "goals": 1
+     "goals": 1,
+     "teamId": "123"
     },
     {
      "name": "Bolyós Erik",
-     "teamId": "123",
-     "goals": 1
+     "goals": 1,
+     "teamId": "123"
     }
    ],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57385",
@@ -2415,31 +2412,31 @@
    "scorers": [
     {
      "name": "Pallaghy József Barnabás",
-     "teamId": "154",
-     "goals": 1
+     "goals": 1,
+     "teamId": "154"
     },
     {
      "name": "Hornyák Krisztofer",
-     "teamId": "154",
-     "goals": 1
+     "goals": 1,
+     "teamId": "154"
     },
     {
      "name": "Hegedüs Dániel",
-     "teamId": "154",
-     "goals": 1
+     "goals": 1,
+     "teamId": "154"
     },
     {
      "name": "Gergely Juhasz",
-     "teamId": "154",
-     "goals": 1
+     "goals": 1,
+     "teamId": "154"
     },
     {
      "name": "Juhász Csongor",
-     "teamId": "154",
-     "goals": 1
+     "goals": 1,
+     "teamId": "154"
     }
    ],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57496",
@@ -2454,16 +2451,16 @@
    "scorers": [
     {
      "name": "Horváth Kristóf",
-     "teamId": "31",
-     "goals": 1
+     "goals": 1,
+     "teamId": "31"
     },
     {
      "name": "Szabó Gergely",
-     "teamId": "31",
-     "goals": 1
+     "goals": 1,
+     "teamId": "31"
     }
    ],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57494",
@@ -2472,32 +2469,47 @@
    "awayTeamId": "116",
    "kickoff": "2026-12-01T17:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 6,
+   "awayGoals": 4,
+   "status": "played",
    "scorers": [
     {
      "name": "Biró Botond",
-     "teamId": "81",
-     "goals": 3
+     "goals": 3,
+     "teamId": "81"
     },
     {
      "name": "Horváth Ákos",
-     "teamId": "81",
-     "goals": 1
+     "goals": 1,
+     "teamId": "81"
     },
     {
      "name": "Lajtos Levente",
-     "teamId": "81",
-     "goals": 1
+     "goals": 1,
+     "teamId": "81"
     },
     {
      "name": "Kiss Bence",
-     "teamId": "81",
-     "goals": 1
+     "goals": 1,
+     "teamId": "81"
+    },
+    {
+     "name": "Török Máté",
+     "goals": 2,
+     "teamId": "116"
+    },
+    {
+     "name": "Mészáros László",
+     "goals": 1,
+     "teamId": "116"
+    },
+    {
+     "name": "Duda",
+     "goals": 1,
+     "teamId": "116"
     }
    ],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "x-55-L2B-202612041900-tesz-kulakok",
@@ -2623,7 +2635,7 @@
     "goals": 6
    },
    "seasonsCount": 9,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "123",
@@ -2676,16 +2688,6 @@
    "matchesPlayed": 9
   },
   {
-   "teamId": "220",
-   "bestLeague": "L1",
-   "topScorer": {
-    "name": "Bertold Pék",
-    "goals": 5
-   },
-   "seasonsCount": 16,
-   "matchesPlayed": 8
-  },
-  {
    "teamId": "81",
    "bestLeague": "L2A",
    "topScorer": {
@@ -2693,6 +2695,16 @@
     "goals": 5
    },
    "seasonsCount": 5,
+   "matchesPlayed": 9
+  },
+  {
+   "teamId": "220",
+   "bestLeague": "L1",
+   "topScorer": {
+    "name": "Bertold Pék",
+    "goals": 5
+   },
+   "seasonsCount": 16,
    "matchesPlayed": 8
   },
   {

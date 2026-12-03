@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L4C",
    "finished": false,
-   "position": 6,
+   "position": 3,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 7,
-    "won": 3,
+    "played": 8,
+    "won": 4,
     "drawn": 1,
     "lost": 3,
-    "goalsFor": 40,
-    "goalsAgainst": 40,
-    "points": 10
+    "goalsFor": 47,
+    "goalsAgainst": 45,
+    "points": 13
    }
   }
  ],
@@ -114,6 +114,19 @@
     "goalsFor": 3,
     "goalsAgainst": 5,
     "points": 0
+   }
+  },
+  {
+   "teamId": "131",
+   "name": "Roby Bácsi Bűnbandája",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 7,
+    "goalsAgainst": 5,
+    "points": 3
    }
   }
  ],
@@ -214,8 +227,8 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
+  "playedMatches": 8,
+  "coveredMatches": 8,
   "rows": [
    {
     "name": "Hajdu Tibor",
@@ -225,18 +238,18 @@
    },
    {
     "name": "Zsdrál Bertalan",
-    "goals": 4,
-    "matches": 2,
-    "hatTricks": 0
-   },
-   {
-    "name": "Doma Gergely",
-    "goals": 3,
-    "matches": 2,
+    "goals": 5,
+    "matches": 3,
     "hatTricks": 0
    },
    {
     "name": "Doma Zsolt",
+    "goals": 4,
+    "matches": 3,
+    "hatTricks": 0
+   },
+   {
+    "name": "Doma Gergely",
     "goals": 3,
     "matches": 2,
     "hatTricks": 0

@@ -2127,23 +2127,23 @@
    "scorers": [
     {
      "name": "Varga Bálint",
-     "goals": 1,
-     "teamId": "132"
+     "teamId": "132",
+     "goals": 1
     },
     {
      "name": "Kelemen Ábel",
-     "goals": 1,
-     "teamId": "132"
+     "teamId": "132",
+     "goals": 1
     },
     {
      "name": "dr. Filipszki Gábor",
-     "goals": 5,
-     "teamId": "181"
+     "teamId": "181",
+     "goals": 5
     },
     {
      "name": "Dr. Bebesi Ákos László",
-     "goals": 3,
-     "teamId": "181"
+     "teamId": "181",
+     "goals": 3
     }
    ],
    "detailFetchedAt": "2026-12-02T15:08:11.075Z"
@@ -2278,7 +2278,7 @@
      "teamId": "132"
     }
    ],
-   "detailFetchedAt": "2026-12-02T15:08:11.075Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57374",
@@ -2369,7 +2369,7 @@
      "teamId": "241"
     }
    ],
-   "detailFetchedAt": "2026-12-02T15:08:11.075Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57387",
@@ -2398,33 +2398,80 @@
      "teamId": "1544"
     }
    ],
-   "detailFetchedAt": "2026-12-02T15:08:11.075Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
-   "id": "x-55-L5C-202612021900-el-westham-united-stoczek-wanderers-fc",
-   "siteId": null,
+   "id": "57441",
+   "siteId": 57441,
    "homeTeamId": "1473",
    "awayTeamId": "1544",
    "kickoff": "2026-12-02T19:00:00.000Z",
    "venue": "Bogdánfy_3",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [
+    {
+     "name": "Pálffy Tamás",
+     "goals": 6,
+     "teamId": "1544"
+    },
+    {
+     "name": "Kovács Ármin István",
+     "goals": 2,
+     "teamId": "1544"
+    },
+    {
+     "name": "Karsai Áron",
+     "goals": 2,
+     "teamId": "1544"
+    },
+    {
+     "name": "Tóth-Milei Ábel Félix",
+     "goals": 1,
+     "teamId": "1544"
+    },
+    {
+     "name": "Pados Szilárd Marcell",
+     "goals": 1,
+     "teamId": "1544"
+    }
+   ],
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
-   "id": "x-55-L5C-202612022000-brazilok-pinatinaikos",
-   "siteId": null,
+   "id": "57446",
+   "siteId": 57446,
    "homeTeamId": "181",
    "awayTeamId": "1509",
    "kickoff": "2026-12-02T20:00:00.000Z",
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [
+    {
+     "name": "Virág Roland",
+     "goals": 2,
+     "teamId": "1509"
+    },
+    {
+     "name": "Vass Dániel",
+     "goals": 1,
+     "teamId": "1509"
+    },
+    {
+     "name": "Teklits Vince",
+     "goals": 1,
+     "teamId": "1509"
+    },
+    {
+     "name": "Andai Márk",
+     "goals": 1,
+     "teamId": "1509"
+    }
+   ],
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "x-55-L5C-202612041700-malaj-medve-se-bomboclaat-fc",
@@ -2639,7 +2686,7 @@
    "teamId": "1473",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Szekeres Kornél",
+    "name": "Tóth Martin",
     "goals": 3
    },
    "seasonsCount": 4,

@@ -55,7 +55,7 @@
    "titles": 1,
    "l1Seasons": 15,
    "won": 68,
-   "goalsFor": 628
+   "goalsFor": 632
   },
   {
    "teamId": "1442",
@@ -935,7 +935,7 @@
    "titles": 0,
    "l1Seasons": 1,
    "won": 9,
-   "goalsFor": 75
+   "goalsFor": 79
   },
   {
    "teamId": "73",
@@ -1022,8 +1022,8 @@
    "name": "BallDogs",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 2,
-   "goalsFor": 30
+   "won": 3,
+   "goalsFor": 36
   },
   {
    "teamId": "31",
@@ -1058,6 +1058,14 @@
    "goalsFor": 45
   },
   {
+   "teamId": "95",
+   "name": "fc akármi",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 3,
+   "goalsFor": 53
+  },
+  {
    "teamId": "198",
    "name": "KungFuci",
    "titles": 0,
@@ -1079,15 +1087,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 2,
-   "goalsFor": 25
-  },
-  {
-   "teamId": "95",
-   "name": "fc akármi",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 2,
-   "goalsFor": 47
+   "goalsFor": 26
   },
   {
    "teamId": "208",
@@ -1186,6 +1186,14 @@
    "goalsFor": 15
   },
   {
+   "teamId": "110",
+   "name": "Közhely FC",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 6,
+   "goalsFor": 74
+  },
+  {
    "teamId": "192",
    "name": "SNASA 2.0",
    "titles": 0,
@@ -1200,14 +1208,6 @@
    "l1Seasons": 0,
    "won": 5,
    "goalsFor": 35
-  },
-  {
-   "teamId": "110",
-   "name": "Közhely FC",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 5,
-   "goalsFor": 56
   },
   {
    "teamId": "219",
@@ -1262,8 +1262,8 @@
    "name": "Húslovagok",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 4,
-   "goalsFor": 62
+   "won": 5,
+   "goalsFor": 71
   },
   {
    "teamId": "85",
@@ -1295,7 +1295,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
-   "goalsFor": 31
+   "goalsFor": 34
   },
   {
    "teamId": "1511",
@@ -1530,12 +1530,12 @@
    "goalsFor": 41
   },
   {
-   "teamId": "1504",
-   "name": "Fényév FC",
+   "teamId": "47",
+   "name": "team miller",
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
-   "goalsFor": 37
+   "goalsFor": 47
   },
   {
    "teamId": "1513",
@@ -1546,12 +1546,12 @@
    "goalsFor": 60
   },
   {
-   "teamId": "47",
-   "name": "team miller",
+   "teamId": "1504",
+   "name": "Fényév FC",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 3,
-   "goalsFor": 40
+   "won": 4,
+   "goalsFor": 37
   },
   {
    "teamId": "1512",
@@ -1575,7 +1575,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 2,
-   "goalsFor": 19
+   "goalsFor": 24
   },
   {
    "teamId": "210",
@@ -2306,16 +2306,16 @@
    "goalsFor": 40
   },
   {
-   "teamId": "212",
-   "name": "Lándzsás útifű",
+   "teamId": "1488",
+   "name": "she said she was 5+1",
    "titles": 0,
    "l1Seasons": 0,
    "won": 3,
-   "goalsFor": 39
+   "goalsFor": 44
   },
   {
-   "teamId": "1488",
-   "name": "she said she was 5+1",
+   "teamId": "212",
+   "name": "Lándzsás útifű",
    "titles": 0,
    "l1Seasons": 0,
    "won": 3,
@@ -2367,7 +2367,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 0,
-   "goalsFor": 30
+   "goalsFor": 35
   },
   {
    "teamId": "1566",

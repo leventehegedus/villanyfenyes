@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L3A",
    "finished": false,
-   "position": 11,
+   "position": 7,
    "teamsInLeague": 12,
-   "marker": "relegation",
+   "marker": null,
    "totals": {
-    "played": 10,
-    "won": 2,
+    "played": 11,
+    "won": 3,
     "drawn": 1,
     "lost": 7,
-    "goalsFor": 47,
-    "goalsAgainst": 83,
-    "points": 7
+    "goalsFor": 53,
+    "goalsAgainst": 84,
+    "points": 10
    }
   }
  ],
@@ -154,17 +154,30 @@
     "goalsAgainst": 5,
     "points": 0
    }
+  },
+  {
+   "teamId": "176",
+   "name": "KrumpliVanEladó",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 6,
+    "goalsAgainst": 1,
+    "points": 3
+   }
   }
  ],
  "records": {
   "biggestWin": {
    "seasonId": 55,
    "league": "L3A",
-   "matchId": "57263",
-   "kickoff": "2026-11-10T17:00:00.000Z",
-   "opponentId": "208",
-   "goalsFor": 9,
-   "goalsAgainst": 7
+   "matchId": "57470",
+   "kickoff": "2026-11-30T20:00:00.000Z",
+   "opponentId": "176",
+   "goalsFor": 6,
+   "goalsAgainst": 1
   },
   "biggestDefeat": {
    "seasonId": 55,
@@ -191,20 +204,20 @@
    "from": {
     "seasonId": 55,
     "league": "L3A",
-    "matchId": "57263",
-    "kickoff": "2026-11-10T17:00:00.000Z",
-    "opponentId": "208",
-    "goalsFor": 9,
-    "goalsAgainst": 7
+    "matchId": "57470",
+    "kickoff": "2026-11-30T20:00:00.000Z",
+    "opponentId": "176",
+    "goalsFor": 6,
+    "goalsAgainst": 1
    },
    "to": {
     "seasonId": 55,
     "league": "L3A",
-    "matchId": "57263",
-    "kickoff": "2026-11-10T17:00:00.000Z",
-    "opponentId": "208",
-    "goalsFor": 9,
-    "goalsAgainst": 7
+    "matchId": "57470",
+    "kickoff": "2026-11-30T20:00:00.000Z",
+    "opponentId": "176",
+    "goalsFor": 6,
+    "goalsAgainst": 1
    }
   },
   "unbeaten": {
@@ -212,20 +225,20 @@
    "from": {
     "seasonId": 55,
     "league": "L3A",
-    "matchId": "57263",
-    "kickoff": "2026-11-10T17:00:00.000Z",
-    "opponentId": "208",
-    "goalsFor": 9,
-    "goalsAgainst": 7
+    "matchId": "57470",
+    "kickoff": "2026-11-30T20:00:00.000Z",
+    "opponentId": "176",
+    "goalsFor": 6,
+    "goalsAgainst": 1
    },
    "to": {
     "seasonId": 55,
     "league": "L3A",
-    "matchId": "57263",
-    "kickoff": "2026-11-10T17:00:00.000Z",
-    "opponentId": "208",
-    "goalsFor": 9,
-    "goalsAgainst": 7
+    "matchId": "57470",
+    "kickoff": "2026-11-30T20:00:00.000Z",
+    "opponentId": "176",
+    "goalsFor": 6,
+    "goalsAgainst": 1
    }
   },
   "loss": {
@@ -253,19 +266,19 @@
  "cleanSheets": 0,
  "failedToScore": 2,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Mayer Emil",
-    "goals": 11,
-    "matches": 6,
+    "goals": 13,
+    "matches": 7,
     "hatTricks": 0
    },
    {
     "name": "Bozsik Márton",
-    "goals": 9,
-    "matches": 5,
+    "goals": 10,
+    "matches": 6,
     "hatTricks": 1
    },
    {
@@ -275,15 +288,15 @@
     "hatTricks": 0
    },
    {
-    "name": "Vőneki Péter",
-    "goals": 6,
-    "matches": 4,
+    "name": "Szabó Balázs",
+    "goals": 7,
+    "matches": 5,
     "hatTricks": 0
    },
    {
-    "name": "Szabó Balázs",
-    "goals": 5,
-    "matches": 4,
+    "name": "Vőneki Péter",
+    "goals": 7,
+    "matches": 5,
     "hatTricks": 0
    },
    {

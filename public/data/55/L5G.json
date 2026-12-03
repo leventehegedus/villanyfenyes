@@ -25,14 +25,14 @@
    "name": "Footbalekok"
   },
   {
-   "id": "212",
-   "siteId": 212,
-   "name": "Lándzsás útifű"
-  },
-  {
    "id": "1488",
    "siteId": 1488,
    "name": "she said she was 5+1"
+  },
+  {
+   "id": "212",
+   "siteId": 212,
+   "name": "Lándzsás útifű"
   },
   {
    "id": "1529",
@@ -134,6 +134,19 @@
   },
   {
    "position": 5,
+   "teamId": "1488",
+   "played": 8,
+   "won": 3,
+   "drawn": 2,
+   "lost": 3,
+   "goalsFor": 44,
+   "goalsAgainst": 50,
+   "goalDiff": -6,
+   "points": 11,
+   "markers": []
+  },
+  {
+   "position": 6,
    "teamId": "212",
    "played": 9,
    "won": 3,
@@ -144,21 +157,6 @@
    "goalDiff": -22,
    "points": 11,
    "markers": []
-  },
-  {
-   "position": 6,
-   "teamId": "1488",
-   "played": 7,
-   "won": 3,
-   "drawn": 1,
-   "lost": 3,
-   "goalsFor": 39,
-   "goalsAgainst": 45,
-   "goalDiff": -6,
-   "points": 10,
-   "markers": [
-    "winStreak"
-   ]
   },
   {
    "position": 7,
@@ -230,14 +228,14 @@
   {
    "position": 12,
    "teamId": "1572",
-   "played": 8,
+   "played": 9,
    "won": 0,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 5,
-   "goalsFor": 30,
-   "goalsAgainst": 43,
+   "goalsFor": 35,
+   "goalsAgainst": 48,
    "goalDiff": -13,
-   "points": 3,
+   "points": 4,
    "markers": []
   }
  ],
@@ -2358,21 +2356,21 @@
    "scorers": [
     {
      "name": "Gecsei Bendegúz István",
-     "teamId": "212",
-     "goals": 4
+     "goals": 4,
+     "teamId": "212"
     },
     {
      "name": "Balogh Marcell János",
-     "teamId": "212",
-     "goals": 1
+     "goals": 1,
+     "teamId": "212"
     },
     {
      "name": "Borbély Balázs",
-     "teamId": "212",
-     "goals": 1
+     "goals": 1,
+     "teamId": "212"
     }
    ],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57373",
@@ -2381,27 +2379,37 @@
    "awayTeamId": "1572",
    "kickoff": "2026-11-25T17:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 5,
+   "awayGoals": 5,
+   "status": "played",
    "scorers": [
     {
+     "name": "Lukács Ákos",
+     "goals": 3,
+     "teamId": "1488"
+    },
+    {
+     "name": "Vasbányai Vince",
+     "goals": 2,
+     "teamId": "1488"
+    },
+    {
      "name": "Petrik Solt András",
-     "teamId": "1572",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1572"
     },
     {
      "name": "Krassóy Nándor",
-     "teamId": "1572",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1572"
     },
     {
      "name": "Szőcs András",
-     "teamId": "1572",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1572"
     }
    ],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57423",
@@ -2416,21 +2424,21 @@
    "scorers": [
     {
      "name": "Barnabás Baczynski",
-     "teamId": "1557",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1557"
     },
     {
      "name": "Bódig Péter",
-     "teamId": "1557",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1557"
     },
     {
      "name": "Esztári Zsombor",
-     "teamId": "1557",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1557"
     }
    ],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57394",
@@ -2445,26 +2453,26 @@
    "scorers": [
     {
      "name": "Harnos Zoltán",
-     "teamId": "59",
-     "goals": 2
+     "goals": 2,
+     "teamId": "59"
     },
     {
      "name": "Mester András",
-     "teamId": "1567",
-     "goals": 7
+     "goals": 7,
+     "teamId": "1567"
     },
     {
      "name": "Kopasz Gergő",
-     "teamId": "1567",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1567"
     },
     {
      "name": "Soma Sós",
-     "teamId": "1567",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1567"
     }
    ],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57462",
@@ -2477,20 +2485,20 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
-   "id": "x-55-L5G-202612021800-szakik-she-said-she-was-5-1",
-   "siteId": null,
+   "id": "57464",
+   "siteId": 57464,
    "homeTeamId": "135",
    "awayTeamId": "1488",
    "kickoff": "2026-12-02T18:00:00.000Z",
    "venue": "Bogdánfy_3",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "x-55-L5G-202612031900-becsuszok-argentinos-juniors",
@@ -2652,16 +2660,6 @@
    "matchesPlayed": 7
   },
   {
-   "teamId": "212",
-   "bestLeague": "L3A",
-   "topScorer": {
-    "name": "Gecsei Bendegúz István",
-    "goals": 4
-   },
-   "seasonsCount": 8,
-   "matchesPlayed": 9
-  },
-  {
    "teamId": "1488",
    "bestLeague": "L5D",
    "topScorer": {
@@ -2669,7 +2667,17 @@
     "goals": 5
    },
    "seasonsCount": 3,
-   "matchesPlayed": 7
+   "matchesPlayed": 8
+  },
+  {
+   "teamId": "212",
+   "bestLeague": "L3A",
+   "topScorer": {
+    "name": "Németh Norbert",
+    "goals": 4
+   },
+   "seasonsCount": 8,
+   "matchesPlayed": 9
   },
   {
    "teamId": "1529",
@@ -2705,7 +2713,7 @@
    "teamId": "1518",
    "bestLeague": "L5G",
    "topScorer": {
-    "name": "Székács Kristóf",
+    "name": "Hegedűs András",
     "goals": 4
    },
    "seasonsCount": 2,
@@ -2725,11 +2733,11 @@
    "teamId": "1572",
    "bestLeague": "L5G",
    "topScorer": {
-    "name": "Radics Bendegúz Ádám",
+    "name": "Sabáli Soma",
     "goals": 2
    },
    "seasonsCount": 1,
-   "matchesPlayed": 8
+   "matchesPlayed": 9
   }
  ]
 }

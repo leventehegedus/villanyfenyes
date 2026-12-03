@@ -5,6 +5,11 @@
  "sourceUrl": "https://villanyfenyesbajnoksag.hu/tabella?selected_season=55&league=L3C",
  "teams": [
   {
+   "id": "110",
+   "siteId": 110,
+   "name": "Közhely FC"
+  },
+  {
    "id": "192",
    "siteId": 192,
    "name": "SNASA 2.0"
@@ -13,11 +18,6 @@
    "id": "1496",
    "siteId": 1496,
    "name": "Tröger Fc"
-  },
-  {
-   "id": "110",
-   "siteId": 110,
-   "name": "Közhely FC"
   },
   {
    "id": "219",
@@ -68,6 +68,24 @@
  "standings": [
   {
    "position": 1,
+   "teamId": "110",
+   "played": 8,
+   "won": 6,
+   "drawn": 1,
+   "lost": 1,
+   "goalsFor": 74,
+   "goalsAgainst": 30,
+   "goalDiff": 44,
+   "points": 19,
+   "markers": [
+    "winStreak",
+    "manyGoals",
+    "fewConceded",
+    "promotion"
+   ]
+  },
+  {
+   "position": 2,
    "teamId": "192",
    "played": 9,
    "won": 6,
@@ -84,7 +102,7 @@
    ]
   },
   {
-   "position": 2,
+   "position": 3,
    "teamId": "1496",
    "played": 8,
    "won": 5,
@@ -95,24 +113,6 @@
    "goalDiff": 6,
    "points": 16,
    "markers": [
-    "fewConceded",
-    "promotion"
-   ]
-  },
-  {
-   "position": 3,
-   "teamId": "110",
-   "played": 7,
-   "won": 5,
-   "drawn": 1,
-   "lost": 1,
-   "goalsFor": 56,
-   "goalsAgainst": 26,
-   "goalDiff": 30,
-   "points": 16,
-   "markers": [
-    "winStreak",
-    "manyGoals",
     "fewConceded"
    ]
   },
@@ -178,15 +178,17 @@
   {
    "position": 8,
    "teamId": "77",
-   "played": 9,
+   "played": 10,
    "won": 3,
    "drawn": 1,
-   "lost": 5,
-   "goalsFor": 27,
-   "goalsAgainst": 44,
-   "goalDiff": -17,
+   "lost": 6,
+   "goalsFor": 31,
+   "goalsAgainst": 62,
+   "goalDiff": -31,
    "points": 10,
-   "markers": []
+   "markers": [
+    "lossStreak"
+   ]
   },
   {
    "position": 9,
@@ -250,35 +252,6 @@
  ],
  "matches": [
   {
-   "id": "56515",
-   "siteId": 56515,
-   "homeTeamId": "159",
-   "awayTeamId": "192",
-   "kickoff": "2026-09-01T18:00:00.000Z",
-   "venue": "Bogdánfy_4",
-   "homeGoals": 4,
-   "awayGoals": 7,
-   "status": "played",
-   "scorers": [
-    {
-     "name": "Könyves László",
-     "teamId": "192",
-     "goals": 3
-    },
-    {
-     "name": "Cserős Dávid",
-     "teamId": "192",
-     "goals": 2
-    },
-    {
-     "name": "Bekker Norbert",
-     "teamId": "192",
-     "goals": 2
-    }
-   ],
-   "detailFetchedAt": "2026-11-20T12:38:28.503Z"
-  },
-  {
    "id": "56539",
    "siteId": 56539,
    "homeTeamId": "110",
@@ -323,6 +296,35 @@
      "name": "Kálmán Dániel",
      "teamId": "110",
      "goals": 1
+    }
+   ],
+   "detailFetchedAt": "2026-11-20T12:38:28.503Z"
+  },
+  {
+   "id": "56515",
+   "siteId": 56515,
+   "homeTeamId": "159",
+   "awayTeamId": "192",
+   "kickoff": "2026-09-01T18:00:00.000Z",
+   "venue": "Bogdánfy_4",
+   "homeGoals": 4,
+   "awayGoals": 7,
+   "status": "played",
+   "scorers": [
+    {
+     "name": "Könyves László",
+     "teamId": "192",
+     "goals": 3
+    },
+    {
+     "name": "Cserős Dávid",
+     "teamId": "192",
+     "goals": 2
+    },
+    {
+     "name": "Bekker Norbert",
+     "teamId": "192",
+     "goals": 2
     }
    ],
    "detailFetchedAt": "2026-11-20T12:38:28.503Z"
@@ -1994,21 +1996,21 @@
    "scorers": [
     {
      "name": "Füzesi Vince",
-     "teamId": "219",
-     "goals": 2
+     "goals": 2,
+     "teamId": "219"
     },
     {
      "name": "Zsigmond Boldizsár",
-     "teamId": "219",
-     "goals": 2
+     "goals": 2,
+     "teamId": "219"
     },
     {
      "name": "Molnár Csaba",
-     "teamId": "219",
-     "goals": 2
+     "goals": 2,
+     "teamId": "219"
     }
    ],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57403",
@@ -2023,11 +2025,11 @@
    "scorers": [
     {
      "name": "Dr. Lukács Dávid",
-     "teamId": "41",
-     "goals": 3
+     "goals": 3,
+     "teamId": "41"
     }
    ],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57383",
@@ -2061,51 +2063,51 @@
    "scorers": [
     {
      "name": "Szilágyi Bálint Zsolt",
-     "teamId": "110",
-     "goals": 2
+     "goals": 2,
+     "teamId": "110"
     },
     {
      "name": "Veres András",
-     "teamId": "110",
-     "goals": 2
+     "goals": 2,
+     "teamId": "110"
     },
     {
      "name": "Kőmives Tamás",
-     "teamId": "110",
-     "goals": 1
+     "goals": 1,
+     "teamId": "110"
     },
     {
      "name": "Szűcs Tamás",
-     "teamId": "110",
-     "goals": 1
+     "goals": 1,
+     "teamId": "110"
     },
     {
      "name": "Péter Hoffmann",
-     "teamId": "230",
-     "goals": 4
+     "goals": 4,
+     "teamId": "230"
     },
     {
      "name": "Balla Dávid",
-     "teamId": "230",
-     "goals": 4
+     "goals": 4,
+     "teamId": "230"
     },
     {
      "name": "Lehel Péter András",
-     "teamId": "230",
-     "goals": 2
+     "goals": 2,
+     "teamId": "230"
     },
     {
      "name": "Miklós Martin",
-     "teamId": "230",
-     "goals": 2
+     "goals": 2,
+     "teamId": "230"
     },
     {
      "name": "Kállai Gábor",
-     "teamId": "230",
-     "goals": 1
+     "goals": 1,
+     "teamId": "230"
     }
    ],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57480",
@@ -2120,21 +2122,21 @@
    "scorers": [
     {
      "name": "Langer Ákos",
-     "teamId": "124",
-     "goals": 1
+     "goals": 1,
+     "teamId": "124"
     },
     {
      "name": "Kiss Nimród",
-     "teamId": "124",
-     "goals": 1
+     "goals": 1,
+     "teamId": "124"
     },
     {
      "name": "Németh Krisztofer",
-     "teamId": "124",
-     "goals": 1
+     "goals": 1,
+     "teamId": "124"
     }
    ],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57428",
@@ -2143,37 +2145,52 @@
    "awayTeamId": "110",
    "kickoff": "2026-12-01T19:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 4,
+   "awayGoals": 18,
+   "status": "played",
    "scorers": [
     {
+     "name": "Bakó Milán",
+     "goals": 2,
+     "teamId": "77"
+    },
+    {
+     "name": "Törjék-Szabó Ádám",
+     "goals": 1,
+     "teamId": "77"
+    },
+    {
+     "name": "Kovács Bálint",
+     "goals": 1,
+     "teamId": "77"
+    },
+    {
      "name": "Kelly Patrick Alexander",
-     "teamId": "110",
-     "goals": 5
+     "goals": 5,
+     "teamId": "110"
     },
     {
      "name": "Németh Csaba",
-     "teamId": "110",
-     "goals": 5
+     "goals": 5,
+     "teamId": "110"
     },
     {
      "name": "Szilágyi Bálint Zsolt",
-     "teamId": "110",
-     "goals": 4
+     "goals": 4,
+     "teamId": "110"
     },
     {
      "name": "Veres András",
-     "teamId": "110",
-     "goals": 3
+     "goals": 3,
+     "teamId": "110"
     },
     {
      "name": "Bátori Péter Máté",
-     "teamId": "110",
-     "goals": 1
+     "goals": 1,
+     "teamId": "110"
     }
    ],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "x-55-L3C-202612031800-sonkastojas-susu-fc",
@@ -2321,10 +2338,20 @@
  ],
  "summaries": [
   {
+   "teamId": "110",
+   "bestLeague": "L3A",
+   "topScorer": {
+    "name": "Pieskó Tamás Bendegúz",
+    "goals": 8
+   },
+   "seasonsCount": 4,
+   "matchesPlayed": 8
+  },
+  {
    "teamId": "192",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Könyves László",
+    "name": "Varga Örs",
     "goals": 6
    },
    "seasonsCount": 5,
@@ -2339,16 +2366,6 @@
    },
    "seasonsCount": 3,
    "matchesPlayed": 8
-  },
-  {
-   "teamId": "110",
-   "bestLeague": "L3A",
-   "topScorer": {
-    "name": "Pieskó Tamás Bendegúz",
-    "goals": 8
-   },
-   "seasonsCount": 4,
-   "matchesPlayed": 7
   },
   {
    "teamId": "219",
@@ -2398,7 +2415,7 @@
     "goals": 7
    },
    "seasonsCount": 43,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "124",

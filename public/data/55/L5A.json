@@ -201,7 +201,9 @@
    "goalsAgainst": 31,
    "goalDiff": -7,
    "points": 7,
-   "markers": []
+   "markers": [
+    "fewConceded"
+   ]
   },
   {
    "position": 10,
@@ -2147,7 +2149,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57412",
@@ -2317,7 +2319,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "56520",
@@ -2332,16 +2334,16 @@
    "scorers": [
     {
      "name": "Bodroghy Kristóf",
-     "teamId": "151",
-     "goals": 1
+     "goals": 1,
+     "teamId": "151"
     },
     {
      "name": "Kardos Gábor",
-     "teamId": "151",
-     "goals": 1
+     "goals": 1,
+     "teamId": "151"
     }
    ],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57493",
@@ -2356,16 +2358,16 @@
    "scorers": [
     {
      "name": "Fiktusz Botond",
-     "teamId": "19",
-     "goals": 1
+     "goals": 1,
+     "teamId": "19"
     },
     {
      "name": "Szita Dániel",
-     "teamId": "19",
-     "goals": 1
+     "goals": 1,
+     "teamId": "19"
     }
    ],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57479",
@@ -2380,26 +2382,26 @@
    "scorers": [
     {
      "name": "Aizenpreisz Lázár",
-     "teamId": "44",
-     "goals": 3
+     "goals": 3,
+     "teamId": "44"
     },
     {
      "name": "Szántai Mátyás Levente",
-     "teamId": "44",
-     "goals": 1
+     "goals": 1,
+     "teamId": "44"
     },
     {
      "name": "Márialigeti Sebestyén",
-     "teamId": "44",
-     "goals": 1
+     "goals": 1,
+     "teamId": "44"
     },
     {
      "name": "Lökkös Gergő",
-     "teamId": "44",
-     "goals": 1
+     "goals": 1,
+     "teamId": "44"
     }
    ],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "x-55-L5A-202612031800-se-villa-se-kanal-fc-sor",

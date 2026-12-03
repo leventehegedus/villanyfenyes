@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": "promotion",
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 7,
     "drawn": 1,
-    "lost": 1,
-    "goalsFor": 57,
-    "goalsAgainst": 30,
+    "lost": 2,
+    "goalsFor": 61,
+    "goalsAgainst": 36,
     "points": 22
    }
   },
@@ -185,6 +185,19 @@
     "goalsAgainst": 1,
     "points": 3
    }
+  },
+  {
+   "teamId": "81",
+   "name": "BallDogs",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 4,
+    "goalsAgainst": 6,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -284,8 +297,8 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 14,
-  "coveredMatches": 14,
+  "playedMatches": 15,
+  "coveredMatches": 15,
   "rows": [
    {
     "name": "Pusztai Bertalan",
@@ -307,20 +320,20 @@
    },
    {
     "name": "Mészáros László",
-    "goals": 9,
-    "matches": 7,
+    "goals": 10,
+    "matches": 8,
     "hatTricks": 0
+   },
+   {
+    "name": "Török Máté",
+    "goals": 9,
+    "matches": 4,
+    "hatTricks": 1
    },
    {
     "name": "Fábián Imre",
     "goals": 7,
     "matches": 4,
-    "hatTricks": 1
-   },
-   {
-    "name": "Török Máté",
-    "goals": 7,
-    "matches": 3,
     "hatTricks": 1
    },
    {
@@ -331,8 +344,8 @@
    },
    {
     "name": "Duda",
-    "goals": 2,
-    "matches": 1,
+    "goals": 3,
+    "matches": 2,
     "hatTricks": 0
    },
    {

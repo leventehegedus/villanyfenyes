@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
+    "played": 9,
     "won": 0,
-    "drawn": 3,
+    "drawn": 4,
     "lost": 5,
-    "goalsFor": 30,
-    "goalsAgainst": 43,
-    "points": 3
+    "goalsFor": 35,
+    "goalsAgainst": 48,
+    "points": 4
    }
   }
  ],
@@ -128,6 +128,19 @@
     "goalsAgainst": 5,
     "points": 0
    }
+  },
+  {
+   "teamId": "1488",
+   "name": "she said she was 5+1",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 1,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 5,
+    "points": 1
+   }
   }
  ],
  "records": {
@@ -199,19 +212,25 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Szőcs András",
-    "goals": 5,
-    "matches": 4,
+    "goals": 6,
+    "matches": 5,
     "hatTricks": 0
    },
    {
     "name": "Nádudvari Patrik",
     "goals": 4,
     "matches": 3,
+    "hatTricks": 0
+   },
+   {
+    "name": "Petrik Solt András",
+    "goals": 4,
+    "matches": 2,
     "hatTricks": 0
    },
    {
@@ -227,7 +246,7 @@
     "hatTricks": 0
    },
    {
-    "name": "Petrik Solt András",
+    "name": "Krassóy Nándor",
     "goals": 2,
     "matches": 1,
     "hatTricks": 0

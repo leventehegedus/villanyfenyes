@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
+    "played": 9,
     "won": 4,
     "drawn": 0,
-    "lost": 4,
-    "goalsFor": 31,
-    "goalsAgainst": 33,
+    "lost": 5,
+    "goalsFor": 34,
+    "goalsAgainst": 42,
     "points": 12
    }
   }
@@ -128,6 +128,19 @@
     "goalsAgainst": 5,
     "points": 0
    }
+  },
+  {
+   "teamId": "52",
+   "name": "Húslovagok",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 3,
+    "goalsAgainst": 9,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -152,11 +165,11 @@
   "highestScoring": {
    "seasonId": 55,
    "league": "L3D",
-   "matchId": "56524",
-   "kickoff": "2026-10-30T20:00:00.000Z",
-   "opponentId": "85",
-   "goalsFor": 5,
-   "goalsAgainst": 7
+   "matchId": "57485",
+   "kickoff": "2026-12-01T19:00:00.000Z",
+   "opponentId": "52",
+   "goalsFor": 3,
+   "goalsAgainst": 9
   }
  },
  "streaks": {
@@ -227,13 +240,19 @@
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Varga Lénárd Zsombor",
     "goals": 8,
     "matches": 5,
+    "hatTricks": 0
+   },
+   {
+    "name": "Márk Bartók",
+    "goals": 5,
+    "matches": 4,
     "hatTricks": 0
    },
    {
@@ -249,7 +268,7 @@
     "hatTricks": 0
    },
    {
-    "name": "Márk Bartók",
+    "name": "Düh Richárd",
     "goals": 3,
     "matches": 3,
     "hatTricks": 0
@@ -257,12 +276,6 @@
    {
     "name": "Szalai Belián",
     "goals": 3,
-    "matches": 2,
-    "hatTricks": 0
-   },
-   {
-    "name": "Düh Richárd",
-    "goals": 2,
     "matches": 2,
     "hatTricks": 0
    },

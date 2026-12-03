@@ -2262,26 +2262,26 @@
    "scorers": [
     {
      "name": "Bakó Dávid",
-     "teamId": "50",
-     "goals": 7
+     "goals": 7,
+     "teamId": "50"
     },
     {
      "name": "Szabó Bátor László",
-     "teamId": "50",
-     "goals": 5
+     "goals": 5,
+     "teamId": "50"
     },
     {
      "name": "Szabó Fülöp",
-     "teamId": "50",
-     "goals": 3
+     "goals": 3,
+     "teamId": "50"
     },
     {
      "name": "Márkus Bence",
-     "teamId": "50",
-     "goals": 1
+     "goals": 1,
+     "teamId": "50"
     }
    ],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57359",
@@ -2296,31 +2296,31 @@
    "scorers": [
     {
      "name": "Stranyóczky László",
-     "teamId": "33",
-     "goals": 1
+     "goals": 1,
+     "teamId": "33"
     },
     {
      "name": "Bacsó Krisztián",
-     "teamId": "33",
-     "goals": 1
+     "goals": 1,
+     "teamId": "33"
     },
     {
      "name": "Breier Péter",
-     "teamId": "33",
-     "goals": 1
+     "goals": 1,
+     "teamId": "33"
     },
     {
      "name": "Dancsik Barnabás",
-     "teamId": "1528",
-     "goals": 4
+     "goals": 4,
+     "teamId": "1528"
     },
     {
      "name": "Nagy Levente",
-     "teamId": "1528",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1528"
     }
    ],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57406",
@@ -2335,16 +2335,16 @@
    "scorers": [
     {
      "name": "Haag Domonkos",
-     "teamId": "1530",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1530"
     },
     {
      "name": "Szabó Bence Péter",
-     "teamId": "1530",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1530"
     }
    ],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57426",
@@ -2413,36 +2413,36 @@
    "scorers": [
     {
      "name": "Stranyóczky László",
-     "teamId": "33",
-     "goals": 3
+     "goals": 3,
+     "teamId": "33"
     },
     {
      "name": "Csávás Bálint",
-     "teamId": "33",
-     "goals": 1
+     "goals": 1,
+     "teamId": "33"
     },
     {
      "name": "Marosi Marcell",
-     "teamId": "33",
-     "goals": 1
+     "goals": 1,
+     "teamId": "33"
     },
     {
      "name": "Bacsó Krisztián",
-     "teamId": "33",
-     "goals": 1
+     "goals": 1,
+     "teamId": "33"
     },
     {
      "name": "Szabó Bátor László",
-     "teamId": "50",
-     "goals": 5
+     "goals": 5,
+     "teamId": "50"
     },
     {
      "name": "Kálóczi István",
-     "teamId": "50",
-     "goals": 1
+     "goals": 1,
+     "teamId": "50"
     }
    ],
-   "detailFetchedAt": "2026-12-01T16:05:26.913Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57477",
@@ -2454,34 +2454,92 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "scorers": [
+    {
+     "name": "Dudás Viktor",
+     "goals": 4,
+     "teamId": "1530"
+    },
+    {
+     "name": "Szabó Bence Péter",
+     "goals": 3,
+     "teamId": "1530"
+    },
+    {
+     "name": "Vigh Balázs",
+     "goals": 2,
+     "teamId": "1530"
+    },
+    {
+     "name": "Gulyás Barnabás",
+     "goals": 2,
+     "teamId": "1530"
+    },
+    {
+     "name": "Szabó Barnabás",
+     "goals": 1,
+     "teamId": "1530"
+    }
+   ],
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
-   "id": "x-55-L4D-202612021700-al-kaloida-kaptalan",
-   "siteId": null,
+   "id": "57466",
+   "siteId": 57466,
    "homeTeamId": "189",
    "awayTeamId": "221",
    "kickoff": "2026-12-02T17:00:00.000Z",
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [
+    {
+     "name": "Roland Reményi",
+     "goals": 3,
+     "teamId": "189"
+    },
+    {
+     "name": "Kiss Balázs",
+     "goals": 2,
+     "teamId": "189"
+    },
+    {
+     "name": "Márton Tamássy",
+     "goals": 2,
+     "teamId": "189"
+    },
+    {
+     "name": "Oroszlán Gábor",
+     "goals": 1,
+     "teamId": "189"
+    }
+   ],
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
-   "id": "x-55-L4D-202612021700-fcb-a-focicsapat",
-   "siteId": null,
+   "id": "57445",
+   "siteId": 57445,
    "homeTeamId": "1494",
    "awayTeamId": "1528",
    "kickoff": "2026-12-02T17:00:00.000Z",
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [
+    {
+     "name": "Szauer Miklós",
+     "goals": 2,
+     "teamId": "1494"
+    },
+    {
+     "name": "Schön Boldizsár",
+     "goals": 1,
+     "teamId": "1494"
+    }
+   ],
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "x-55-L4D-202612031800-polak-kiddos-egyenlok",
@@ -2619,7 +2677,7 @@
    "teamId": "1515",
    "bestLeague": "L4D",
    "topScorer": {
-    "name": "Makkos Gergely",
+    "name": "Scheibert Márton",
     "goals": 5
    },
    "seasonsCount": 2,

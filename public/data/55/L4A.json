@@ -110,7 +110,9 @@
    "goalsAgainst": 31,
    "goalDiff": 15,
    "points": 19,
-   "markers": []
+   "markers": [
+    "fewConceded"
+   ]
   },
   {
    "position": 4,
@@ -186,7 +188,8 @@
    "goalDiff": -3,
    "points": 11,
    "markers": [
-    "lossStreak"
+    "lossStreak",
+    "fewConceded"
    ]
   },
   {
@@ -2054,26 +2057,26 @@
    "scorers": [
     {
      "name": "Jánosi Imre Hunor",
-     "teamId": "1523",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1523"
     },
     {
      "name": "Kocsis Gellért",
-     "teamId": "1523",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1523"
     },
     {
      "name": "Csordás Kevin",
-     "teamId": "1523",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1523"
     },
     {
      "name": "Horváth Balázs",
-     "teamId": "1523",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1523"
     }
    ],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57378",
@@ -2088,31 +2091,31 @@
    "scorers": [
     {
      "name": "Ádám Zsuga",
-     "teamId": "126",
-     "goals": 3
+     "goals": 3,
+     "teamId": "126"
     },
     {
      "name": "Hollósi Gergely",
-     "teamId": "126",
-     "goals": 2
+     "goals": 2,
+     "teamId": "126"
     },
     {
      "name": "Ficzere Dániel",
-     "teamId": "126",
-     "goals": 2
+     "goals": 2,
+     "teamId": "126"
     },
     {
      "name": "Kántor Tibor",
-     "teamId": "126",
-     "goals": 1
+     "goals": 1,
+     "teamId": "126"
     },
     {
      "name": "Nagy Ádám",
-     "teamId": "126",
-     "goals": 1
+     "goals": 1,
+     "teamId": "126"
     }
    ],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57360",
@@ -2161,31 +2164,31 @@
    "scorers": [
     {
      "name": "Prohászka Kristóf",
-     "teamId": "1520",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1520"
     },
     {
      "name": "Klein Patrik",
-     "teamId": "1520",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1520"
     },
     {
      "name": "Fatuska Benedek",
-     "teamId": "1520",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1520"
     },
     {
      "name": "Pikács Patrik",
-     "teamId": "1520",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1520"
     },
     {
      "name": "Lupu-Maár Endre",
-     "teamId": "1520",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1520"
     }
    ],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57414",
@@ -2227,17 +2230,33 @@
    "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
-   "id": "x-55-L4A-202612021800-buda-ballers-ibiza",
-   "siteId": null,
+   "id": "57443",
+   "siteId": 57443,
    "homeTeamId": "1471",
    "awayTeamId": "1520",
    "kickoff": "2026-12-02T18:00:00.000Z",
    "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [
+    {
+     "name": "Klein Patrik",
+     "goals": 3,
+     "teamId": "1520"
+    },
+    {
+     "name": "Fatuska Benedek",
+     "goals": 1,
+     "teamId": "1520"
+    },
+    {
+     "name": "Lupu-Maár Endre",
+     "goals": 1,
+     "teamId": "1520"
+    }
+   ],
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "x-55-L4A-202612031700-gabriel-jesus-kfc-light",
@@ -2248,7 +2267,7 @@
    "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
+   "status": "unknown",
    "scorers": null,
    "detailFetchedAt": null
   },
@@ -2261,7 +2280,7 @@
    "venue": "Bogdánfy_3",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
+   "status": "unknown",
    "scorers": null,
    "detailFetchedAt": null
   },
@@ -2485,7 +2504,7 @@
    "teamId": "34",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Farkas Márton",
+    "name": "Rajnai Gábor",
     "goals": 5
    },
    "seasonsCount": 13,

@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L3C",
    "finished": false,
-   "position": 3,
+   "position": 1,
    "teamsInLeague": 12,
-   "marker": null,
+   "marker": "promotion",
    "totals": {
-    "played": 7,
-    "won": 5,
+    "played": 8,
+    "won": 6,
     "drawn": 1,
     "lost": 1,
-    "goalsFor": 56,
-    "goalsAgainst": 26,
-    "points": 16
+    "goalsFor": 74,
+    "goalsAgainst": 30,
+    "points": 19
    }
   }
  ],
@@ -115,17 +115,30 @@
     "goalsAgainst": 2,
     "points": 3
    }
+  },
+  {
+   "teamId": "77",
+   "name": "Keverton",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 18,
+    "goalsAgainst": 4,
+    "points": 3
+   }
   }
  ],
  "records": {
   "biggestWin": {
    "seasonId": 55,
    "league": "L3C",
-   "matchId": "57210",
-   "kickoff": "2026-11-06T17:00:00.000Z",
-   "opponentId": "202",
-   "goalsFor": 14,
-   "goalsAgainst": 3
+   "matchId": "57428",
+   "kickoff": "2026-12-01T19:00:00.000Z",
+   "opponentId": "77",
+   "goalsFor": 18,
+   "goalsAgainst": 4
   },
   "biggestDefeat": {
    "seasonId": 55,
@@ -139,16 +152,16 @@
   "highestScoring": {
    "seasonId": 55,
    "league": "L3C",
-   "matchId": "57210",
-   "kickoff": "2026-11-06T17:00:00.000Z",
-   "opponentId": "202",
-   "goalsFor": 14,
-   "goalsAgainst": 3
+   "matchId": "57428",
+   "kickoff": "2026-12-01T19:00:00.000Z",
+   "opponentId": "77",
+   "goalsFor": 18,
+   "goalsAgainst": 4
   }
  },
  "streaks": {
   "win": {
-   "length": 2,
+   "length": 3,
    "from": {
     "seasonId": 55,
     "league": "L3C",
@@ -161,15 +174,15 @@
    "to": {
     "seasonId": 55,
     "league": "L3C",
-    "matchId": "57224",
-    "kickoff": "2026-11-11T17:00:00.000Z",
-    "opponentId": "118",
-    "goalsFor": 5,
-    "goalsAgainst": 2
+    "matchId": "57428",
+    "kickoff": "2026-12-01T19:00:00.000Z",
+    "opponentId": "77",
+    "goalsFor": 18,
+    "goalsAgainst": 4
    }
   },
   "unbeaten": {
-   "length": 4,
+   "length": 5,
    "from": {
     "seasonId": 55,
     "league": "L3C",
@@ -182,11 +195,11 @@
    "to": {
     "seasonId": 55,
     "league": "L3C",
-    "matchId": "57224",
-    "kickoff": "2026-11-11T17:00:00.000Z",
-    "opponentId": "118",
-    "goalsFor": 5,
-    "goalsAgainst": 2
+    "matchId": "57428",
+    "kickoff": "2026-12-01T19:00:00.000Z",
+    "opponentId": "77",
+    "goalsFor": 18,
+    "goalsAgainst": 4
    }
   },
   "loss": {
@@ -214,25 +227,31 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
+  "playedMatches": 8,
+  "coveredMatches": 8,
   "rows": [
    {
     "name": "Németh Csaba",
-    "goals": 13,
-    "matches": 6,
-    "hatTricks": 2
+    "goals": 18,
+    "matches": 7,
+    "hatTricks": 3
    },
    {
     "name": "Szilágyi Bálint Zsolt",
-    "goals": 12,
-    "matches": 6,
-    "hatTricks": 2
+    "goals": 16,
+    "matches": 7,
+    "hatTricks": 3
    },
    {
     "name": "Bátori Péter Máté",
-    "goals": 10,
-    "matches": 6,
+    "goals": 11,
+    "matches": 7,
+    "hatTricks": 1
+   },
+   {
+    "name": "Veres András",
+    "goals": 9,
+    "matches": 5,
     "hatTricks": 1
    },
    {
@@ -242,10 +261,10 @@
     "hatTricks": 1
    },
    {
-    "name": "Veres András",
-    "goals": 6,
-    "matches": 4,
-    "hatTricks": 0
+    "name": "Kelly Patrick Alexander",
+    "goals": 5,
+    "matches": 1,
+    "hatTricks": 1
    },
    {
     "name": "Szűcs Tamás",

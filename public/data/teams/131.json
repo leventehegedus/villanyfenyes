@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 7,
+    "played": 8,
     "won": 2,
     "drawn": 1,
-    "lost": 4,
-    "goalsFor": 19,
-    "goalsAgainst": 27,
+    "lost": 5,
+    "goalsFor": 24,
+    "goalsAgainst": 34,
     "points": 7
    }
   }
@@ -115,6 +115,19 @@
     "goalsAgainst": 4,
     "points": 0
    }
+  },
+  {
+   "teamId": "47",
+   "name": "team miller",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 5,
+    "goalsAgainst": 7,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -190,7 +203,7 @@
    }
   },
   "loss": {
-   "length": 3,
+   "length": 4,
    "from": {
     "seasonId": 55,
     "league": "L4C",
@@ -203,19 +216,26 @@
    "to": {
     "seasonId": 55,
     "league": "L4C",
-    "matchId": "57185",
-    "kickoff": "2026-11-03T18:00:00.000Z",
-    "opponentId": "101",
-    "goalsFor": 2,
-    "goalsAgainst": 4
+    "matchId": "57495",
+    "kickoff": "2026-12-01T17:00:00.000Z",
+    "opponentId": "47",
+    "goalsFor": 5,
+    "goalsAgainst": 7
    }
   }
  },
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
-  "rows": []
+  "playedMatches": 8,
+  "coveredMatches": 8,
+  "rows": [
+   {
+    "name": "Lukács Gergely",
+    "goals": 5,
+    "matches": 1,
+    "hatTricks": 1
+   }
+  ]
  }
 }

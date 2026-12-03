@@ -229,7 +229,9 @@
    "goalsAgainst": 31,
    "goalDiff": -17,
    "points": 1,
-   "markers": []
+   "markers": [
+    "fewConceded"
+   ]
   },
   {
    "position": 12,
@@ -1946,31 +1948,31 @@
    "scorers": [
     {
      "name": "Vadas Gellért",
-     "teamId": "227",
-     "goals": 2
+     "goals": 2,
+     "teamId": "227"
     },
     {
      "name": "Kiss Benedek",
-     "teamId": "227",
-     "goals": 1
+     "goals": 1,
+     "teamId": "227"
     },
     {
      "name": "Telek András",
-     "teamId": "227",
-     "goals": 1
+     "goals": 1,
+     "teamId": "227"
     },
     {
      "name": "Karvázy Ábel",
-     "teamId": "227",
-     "goals": 1
+     "goals": 1,
+     "teamId": "227"
     },
     {
      "name": "Németh Bence",
-     "teamId": "227",
-     "goals": 1
+     "goals": 1,
+     "teamId": "227"
     }
    ],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57358",
@@ -2029,31 +2031,31 @@
    "scorers": [
     {
      "name": "Ferenczi Csongor",
-     "teamId": "1553",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1553"
     },
     {
      "name": "Ghiczy Gergő",
-     "teamId": "1553",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1553"
     },
     {
      "name": "Bagyinszki Dániel",
-     "teamId": "1553",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1553"
     },
     {
      "name": "Filipánics András",
-     "teamId": "1553",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1553"
     },
     {
      "name": "Gyenes Márton Bendegúz",
-     "teamId": "1553",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1553"
     }
    ],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57375",
@@ -2068,11 +2070,11 @@
    "scorers": [
     {
      "name": "Karvázy Ábel",
-     "teamId": "227",
-     "goals": 5
+     "goals": 5,
+     "teamId": "227"
     }
    ],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57369",
@@ -2087,21 +2089,21 @@
    "scorers": [
     {
      "name": "Rózsavölgyi Péter",
-     "teamId": "232",
-     "goals": 2
+     "goals": 2,
+     "teamId": "232"
     },
     {
      "name": "Oláh Boldizsár",
-     "teamId": "232",
-     "goals": 2
+     "goals": 2,
+     "teamId": "232"
     },
     {
      "name": "Farkas Bence",
-     "teamId": "232",
-     "goals": 1
+     "goals": 1,
+     "teamId": "232"
     }
    ],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "57430",
@@ -2116,29 +2118,29 @@
    "scorers": [
     {
      "name": "Koller Aron",
-     "teamId": "1577",
-     "goals": 5
+     "goals": 5,
+     "teamId": "1577"
     },
     {
      "name": "Pékó Zalán Bendegúz",
-     "teamId": "1577",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1577"
     }
    ],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
-   "id": "x-55-L5H-202612021900-csimpanzini-bananini-vakok-es-gyengenjatszok",
-   "siteId": null,
+   "id": "57434",
+   "siteId": 57434,
    "homeTeamId": "35",
    "awayTeamId": "225",
    "kickoff": "2026-12-02T19:00:00.000Z",
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "x-55-L5H-202612031700-dorsum-futball-pistak",
@@ -2149,7 +2151,7 @@
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
+   "status": "unknown",
    "scorers": null,
    "detailFetchedAt": null
   },
@@ -2339,7 +2341,7 @@
    "teamId": "35",
    "bestLeague": "L3C",
    "topScorer": {
-    "name": "Kész Roland",
+    "name": "Mórocz Bence",
     "goals": 6
    },
    "seasonsCount": 6,
@@ -2379,7 +2381,7 @@
    "teamId": "225",
    "bestLeague": "L5C",
    "topScorer": {
-    "name": "Komáromy Áron",
+    "name": "Kozma Boldizsár",
     "goals": 2
    },
    "seasonsCount": 4,
@@ -2399,7 +2401,7 @@
    "teamId": "227",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Telek András",
+    "name": "Karvázy Ábel",
     "goals": 5
    },
    "seasonsCount": 16,

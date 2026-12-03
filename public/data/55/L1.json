@@ -2215,21 +2215,21 @@
    "scorers": [
     {
      "name": "Mogyorósi Zoltán",
-     "teamId": "69",
-     "goals": 4
+     "goals": 4,
+     "teamId": "69"
     },
     {
      "name": "Pap Zsombor",
-     "teamId": "69",
-     "goals": 2
+     "goals": 2,
+     "teamId": "69"
     },
     {
      "name": "Kele Balázs",
-     "teamId": "69",
-     "goals": 1
+     "goals": 1,
+     "teamId": "69"
     }
    ],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "48355",
@@ -2242,7 +2242,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "48356",
@@ -2311,11 +2311,11 @@
    "scorers": [
     {
      "name": "Markó Péter Dániel",
-     "teamId": "149",
-     "goals": 4
+     "goals": 4,
+     "teamId": "149"
     }
    ],
-   "detailFetchedAt": "2026-12-02T14:23:55.115Z"
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "48358",
@@ -2396,43 +2396,54 @@
    "detailFetchedAt": "2026-12-01T07:38:30.947Z"
   },
   {
-   "id": "x-55-L1-202612021800-szia-uram-invincibles",
-   "siteId": null,
+   "id": "48294",
+   "siteId": 48294,
    "homeTeamId": "108",
    "awayTeamId": "90",
    "kickoff": "2026-12-02T18:00:00.000Z",
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [
+    {
+     "name": "Wolford Márk",
+     "goals": 3,
+     "teamId": "90"
+    },
+    {
+     "name": "Németh Csaba",
+     "goals": 1,
+     "teamId": "90"
+    }
+   ],
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
-   "id": "x-55-L1-202612021900-lokomotiv-mfc-szponzorok-helye",
-   "siteId": null,
+   "id": "48295",
+   "siteId": 48295,
    "homeTeamId": "69",
    "awayTeamId": "142",
    "kickoff": "2026-12-02T19:00:00.000Z",
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
-   "id": "x-55-L1-202612022000-borg-turbo-nitro-super-team",
-   "siteId": null,
+   "id": "48296",
+   "siteId": 48296,
    "homeTeamId": "166",
    "awayTeamId": "94",
    "kickoff": "2026-12-02T20:00:00.000Z",
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
   },
   {
    "id": "x-55-L1-202612031800-banditak-2-zenesz",
