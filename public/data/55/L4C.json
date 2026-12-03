@@ -2212,33 +2212,33 @@
    "scorers": [
     {
      "name": "Hajdu Tibor",
-     "goals": 2,
-     "teamId": "47"
+     "teamId": "47",
+     "goals": 2
     },
     {
      "name": "Pallaghy József Barnabás",
-     "goals": 1,
-     "teamId": "47"
+     "teamId": "47",
+     "goals": 1
     },
     {
      "name": "Széll Sándor",
-     "goals": 1,
-     "teamId": "47"
+     "teamId": "47",
+     "goals": 1
     },
     {
      "name": "Váradi Vince",
-     "goals": 3,
-     "teamId": "86"
+     "teamId": "86",
+     "goals": 3
     },
     {
      "name": "Kolok István Baksa",
-     "goals": 1,
-     "teamId": "86"
+     "teamId": "86",
+     "goals": 1
     },
     {
      "name": "Varga Lukács",
-     "goals": 1,
-     "teamId": "86"
+     "teamId": "86",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-03T17:18:41.502Z"
@@ -2256,18 +2256,18 @@
    "scorers": [
     {
      "name": "Doma Zsolt",
-     "goals": 1,
-     "teamId": "47"
+     "teamId": "47",
+     "goals": 1
     },
     {
      "name": "Zsdrál Bertalan",
-     "goals": 1,
-     "teamId": "47"
+     "teamId": "47",
+     "goals": 1
     },
     {
      "name": "Lukács Gergely",
-     "goals": 5,
-     "teamId": "131"
+     "teamId": "131",
+     "goals": 5
     }
    ],
    "detailFetchedAt": "2026-12-03T17:18:41.502Z"
@@ -2285,28 +2285,28 @@
    "scorers": [
     {
      "name": "dr. Kovács Kristóf",
-     "goals": 1,
-     "teamId": "137"
+     "teamId": "137",
+     "goals": 1
     },
     {
      "name": "Anderla Róbert",
-     "goals": 1,
-     "teamId": "137"
+     "teamId": "137",
+     "goals": 1
     },
     {
      "name": "Tóth Botond Mihály",
-     "goals": 2,
-     "teamId": "1513"
+     "teamId": "1513",
+     "goals": 2
     },
     {
      "name": "Solymosi András",
-     "goals": 1,
-     "teamId": "1513"
+     "teamId": "1513",
+     "goals": 1
     },
     {
      "name": "Szabó Szilárd",
-     "goals": 1,
-     "teamId": "1513"
+     "teamId": "1513",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-03T17:18:41.502Z"
@@ -2324,18 +2324,18 @@
    "scorers": [
     {
      "name": "Denke Mátyás",
-     "goals": 1,
-     "teamId": "147"
+     "teamId": "147",
+     "goals": 1
     },
     {
      "name": "Bányai Benjámin",
-     "goals": 1,
-     "teamId": "147"
+     "teamId": "147",
+     "goals": 1
     },
     {
      "name": "Nagy Gábor",
-     "goals": 1,
-     "teamId": "147"
+     "teamId": "147",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-03T17:18:41.502Z"
@@ -2353,13 +2353,13 @@
    "scorers": [
     {
      "name": "Kolok István Baksa",
-     "goals": 1,
-     "teamId": "86"
+     "teamId": "86",
+     "goals": 1
     },
     {
      "name": "Pellet Dávid",
-     "goals": 1,
-     "teamId": "86"
+     "teamId": "86",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-03T17:18:41.502Z"
@@ -2537,7 +2537,7 @@
    "teamId": "1504",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Purosz Leonidasz",
+    "name": "Pothóczki Ábel",
     "goals": 5
    },
    "seasonsCount": 3,

@@ -2334,13 +2334,13 @@
    "scorers": [
     {
      "name": "Bodroghy Kristóf",
-     "goals": 1,
-     "teamId": "151"
+     "teamId": "151",
+     "goals": 1
     },
     {
      "name": "Kardos Gábor",
-     "goals": 1,
-     "teamId": "151"
+     "teamId": "151",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-03T17:18:41.502Z"
@@ -2358,13 +2358,13 @@
    "scorers": [
     {
      "name": "Fiktusz Botond",
-     "goals": 1,
-     "teamId": "19"
+     "teamId": "19",
+     "goals": 1
     },
     {
      "name": "Szita Dániel",
-     "goals": 1,
-     "teamId": "19"
+     "teamId": "19",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-03T17:18:41.502Z"
@@ -2382,23 +2382,23 @@
    "scorers": [
     {
      "name": "Aizenpreisz Lázár",
-     "goals": 3,
-     "teamId": "44"
+     "teamId": "44",
+     "goals": 3
     },
     {
      "name": "Szántai Mátyás Levente",
-     "goals": 1,
-     "teamId": "44"
+     "teamId": "44",
+     "goals": 1
     },
     {
      "name": "Márialigeti Sebestyén",
-     "goals": 1,
-     "teamId": "44"
+     "teamId": "44",
+     "goals": 1
     },
     {
      "name": "Lökkös Gergő",
-     "goals": 1,
-     "teamId": "44"
+     "teamId": "44",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-03T17:18:41.502Z"
@@ -2412,7 +2412,7 @@
    "venue": "Bogdánfy_3",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
+   "status": "unknown",
    "scorers": null,
    "detailFetchedAt": null
   },

@@ -2215,18 +2215,18 @@
    "scorers": [
     {
      "name": "Mogyorósi Zoltán",
-     "goals": 4,
-     "teamId": "69"
+     "teamId": "69",
+     "goals": 4
     },
     {
      "name": "Pap Zsombor",
-     "goals": 2,
-     "teamId": "69"
+     "teamId": "69",
+     "goals": 2
     },
     {
      "name": "Kele Balázs",
-     "goals": 1,
-     "teamId": "69"
+     "teamId": "69",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-03T17:18:41.502Z"
@@ -2311,8 +2311,8 @@
    "scorers": [
     {
      "name": "Markó Péter Dániel",
-     "goals": 4,
-     "teamId": "149"
+     "teamId": "149",
+     "goals": 4
     }
    ],
    "detailFetchedAt": "2026-12-03T17:18:41.502Z"
@@ -2408,13 +2408,13 @@
    "scorers": [
     {
      "name": "Wolford Márk",
-     "goals": 3,
-     "teamId": "90"
+     "teamId": "90",
+     "goals": 3
     },
     {
      "name": "Németh Csaba",
-     "goals": 1,
-     "teamId": "90"
+     "teamId": "90",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-03T17:18:41.502Z"
@@ -2454,7 +2454,7 @@
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
+   "status": "unknown",
    "scorers": null,
    "detailFetchedAt": null
   },
