@@ -2293,7 +2293,7 @@
      "teamId": "82"
     }
    ],
-   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
+   "detailFetchedAt": "2026-12-04T23:47:43.242Z"
   },
   {
    "id": "57439",
@@ -2342,7 +2342,7 @@
      "teamId": "198"
     }
    ],
-   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
+   "detailFetchedAt": "2026-12-04T23:47:43.242Z"
   },
   {
    "id": "57470",
@@ -2357,28 +2357,28 @@
    "scorers": [
     {
      "name": "Szabó Balázs",
-     "goals": 2,
-     "teamId": "95"
+     "teamId": "95",
+     "goals": 2
     },
     {
      "name": "Mayer Emil",
-     "goals": 2,
-     "teamId": "95"
+     "teamId": "95",
+     "goals": 2
     },
     {
      "name": "Vőneki Péter",
-     "goals": 1,
-     "teamId": "95"
+     "teamId": "95",
+     "goals": 1
     },
     {
      "name": "Bozsik Márton",
-     "goals": 1,
-     "teamId": "95"
+     "teamId": "95",
+     "goals": 1
     },
     {
      "name": "Dr. Altorjay Áron Gellért",
-     "goals": 1,
-     "teamId": "176"
+     "teamId": "176",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-04T20:50:37.139Z"
@@ -2425,7 +2425,7 @@
      "teamId": "1480"
     }
    ],
-   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
+   "detailFetchedAt": "2026-12-04T23:47:43.242Z"
   },
   {
    "id": "57468",
@@ -2474,7 +2474,7 @@
      "teamId": "161"
     }
    ],
-   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
+   "detailFetchedAt": "2026-12-04T23:47:43.242Z"
   },
   {
    "id": "x-55-L3A-202612071800-berug-fc-a-polgar-jeno",
@@ -2596,7 +2596,7 @@
    "teamId": "26",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Zsoldos Áron",
+    "name": "Orosz Dávid",
     "goals": 5
    },
    "seasonsCount": 9,

@@ -2257,18 +2257,18 @@
    "scorers": [
     {
      "name": "Doma Zsolt",
-     "goals": 1,
-     "teamId": "47"
+     "teamId": "47",
+     "goals": 1
     },
     {
      "name": "Zsdrál Bertalan",
-     "goals": 1,
-     "teamId": "47"
+     "teamId": "47",
+     "goals": 1
     },
     {
      "name": "Lukács Gergely",
-     "goals": 5,
-     "teamId": "131"
+     "teamId": "131",
+     "goals": 5
     }
    ],
    "detailFetchedAt": "2026-12-04T20:50:37.139Z"
@@ -2286,28 +2286,28 @@
    "scorers": [
     {
      "name": "dr. Kovács Kristóf",
-     "goals": 1,
-     "teamId": "137"
+     "teamId": "137",
+     "goals": 1
     },
     {
      "name": "Anderla Róbert",
-     "goals": 1,
-     "teamId": "137"
+     "teamId": "137",
+     "goals": 1
     },
     {
      "name": "Tóth Botond Mihály",
-     "goals": 2,
-     "teamId": "1513"
+     "teamId": "1513",
+     "goals": 2
     },
     {
      "name": "Solymosi András",
-     "goals": 1,
-     "teamId": "1513"
+     "teamId": "1513",
+     "goals": 1
     },
     {
      "name": "Szabó Szilárd",
-     "goals": 1,
-     "teamId": "1513"
+     "teamId": "1513",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-04T20:50:37.139Z"
@@ -2339,7 +2339,7 @@
      "teamId": "147"
     }
    ],
-   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
+   "detailFetchedAt": "2026-12-04T23:47:43.242Z"
   },
   {
    "id": "57450",
@@ -2363,7 +2363,7 @@
      "teamId": "86"
     }
    ],
-   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
+   "detailFetchedAt": "2026-12-04T23:47:43.242Z"
   },
   {
    "id": "57459",
@@ -2397,7 +2397,7 @@
      "teamId": "101"
     }
    ],
-   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
+   "detailFetchedAt": "2026-12-04T23:47:43.242Z"
   },
   {
    "id": "x-55-L4C-202612071700-pite-fc-fenyev-fc",
@@ -2569,7 +2569,7 @@
    "teamId": "1504",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Purosz Leonidasz",
+    "name": "Pothóczki Ábel",
     "goals": 5
    },
    "seasonsCount": 3,

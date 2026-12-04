@@ -2411,38 +2411,38 @@
    "scorers": [
     {
      "name": "Zax Norbert",
-     "goals": 2,
-     "teamId": "29"
+     "teamId": "29",
+     "goals": 2
     },
     {
      "name": "Bubits László",
-     "goals": 1,
-     "teamId": "29"
+     "teamId": "29",
+     "goals": 1
     },
     {
      "name": "Pallaghy József Barnabás",
-     "goals": 1,
-     "teamId": "154"
+     "teamId": "154",
+     "goals": 1
     },
     {
      "name": "Hornyák Krisztofer",
-     "goals": 1,
-     "teamId": "154"
+     "teamId": "154",
+     "goals": 1
     },
     {
      "name": "Hegedüs Dániel",
-     "goals": 1,
-     "teamId": "154"
+     "teamId": "154",
+     "goals": 1
     },
     {
      "name": "Gergely Juhasz",
-     "goals": 1,
-     "teamId": "154"
+     "teamId": "154",
+     "goals": 1
     },
     {
      "name": "Juhász Csongor",
-     "goals": 1,
-     "teamId": "154"
+     "teamId": "154",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-04T20:50:37.139Z"
@@ -2460,33 +2460,33 @@
    "scorers": [
     {
      "name": "Horváth Kristóf",
-     "goals": 1,
-     "teamId": "31"
+     "teamId": "31",
+     "goals": 1
     },
     {
      "name": "Szabó Gergely",
-     "goals": 1,
-     "teamId": "31"
+     "teamId": "31",
+     "goals": 1
     },
     {
      "name": "Stier Gábor",
-     "goals": 1,
-     "teamId": "220"
+     "teamId": "220",
+     "goals": 1
     },
     {
      "name": "Lontai Bendegúz",
-     "goals": 1,
-     "teamId": "220"
+     "teamId": "220",
+     "goals": 1
     },
     {
      "name": "Tuska József",
-     "goals": 1,
-     "teamId": "220"
+     "teamId": "220",
+     "goals": 1
     },
     {
      "name": "Sári Márk",
-     "goals": 1,
-     "teamId": "220"
+     "teamId": "220",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-04T20:50:37.139Z"
@@ -2504,45 +2504,45 @@
    "scorers": [
     {
      "name": "Biró Botond",
-     "goals": 3,
-     "teamId": "81"
+     "teamId": "81",
+     "goals": 3
     },
     {
      "name": "Horváth Ákos",
-     "goals": 1,
-     "teamId": "81"
+     "teamId": "81",
+     "goals": 1
     },
     {
      "name": "Lajtos Levente",
-     "goals": 1,
-     "teamId": "81"
+     "teamId": "81",
+     "goals": 1
     },
     {
      "name": "Kiss Bence",
-     "goals": 1,
-     "teamId": "81"
+     "teamId": "81",
+     "goals": 1
     },
     {
      "name": "Török Máté",
-     "goals": 2,
-     "teamId": "116"
+     "teamId": "116",
+     "goals": 2
     },
     {
      "name": "Mészáros László",
-     "goals": 1,
-     "teamId": "116"
+     "teamId": "116",
+     "goals": 1
     },
     {
      "name": "Duda",
-     "goals": 1,
-     "teamId": "116"
+     "teamId": "116",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
-   "id": "x-55-L2B-202612041900-tesz-kulakok",
-   "siteId": null,
+   "id": "57499",
+   "siteId": 57499,
    "homeTeamId": "28",
    "awayTeamId": "73",
    "kickoff": "2026-12-04T19:00:00.000Z",
@@ -2550,12 +2550,12 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": null,
-   "detailFetchedAt": null
+   "scorers": [],
+   "detailFetchedAt": "2026-12-04T23:47:43.242Z"
   },
   {
-   "id": "x-55-L2B-202612041900-vergewalti-gang-ridomil-sc",
-   "siteId": null,
+   "id": "57501",
+   "siteId": 57501,
    "homeTeamId": "182",
    "awayTeamId": "197",
    "kickoff": "2026-12-04T19:00:00.000Z",
@@ -2563,8 +2563,8 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": null,
-   "detailFetchedAt": null
+   "scorers": [],
+   "detailFetchedAt": "2026-12-04T23:47:43.242Z"
   },
   {
    "id": "x-55-L2B-202612071900-toilet-time-dzsum-dzsum",

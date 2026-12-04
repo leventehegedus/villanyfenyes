@@ -2416,33 +2416,33 @@
    "scorers": [
     {
      "name": "Stranyóczky László",
-     "goals": 3,
-     "teamId": "33"
+     "teamId": "33",
+     "goals": 3
     },
     {
      "name": "Csávás Bálint",
-     "goals": 1,
-     "teamId": "33"
+     "teamId": "33",
+     "goals": 1
     },
     {
      "name": "Marosi Marcell",
-     "goals": 1,
-     "teamId": "33"
+     "teamId": "33",
+     "goals": 1
     },
     {
      "name": "Bacsó Krisztián",
-     "goals": 1,
-     "teamId": "33"
+     "teamId": "33",
+     "goals": 1
     },
     {
      "name": "Szabó Bátor László",
-     "goals": 5,
-     "teamId": "50"
+     "teamId": "50",
+     "goals": 5
     },
     {
      "name": "Kálóczi István",
-     "goals": 1,
-     "teamId": "50"
+     "teamId": "50",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-04T20:50:37.139Z"
@@ -2484,7 +2484,7 @@
      "teamId": "1530"
     }
    ],
-   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
+   "detailFetchedAt": "2026-12-04T23:47:43.242Z"
   },
   {
    "id": "57466",
@@ -2518,7 +2518,7 @@
      "teamId": "189"
     }
    ],
-   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
+   "detailFetchedAt": "2026-12-04T23:47:43.242Z"
   },
   {
    "id": "57445",
@@ -2581,7 +2581,7 @@
      "teamId": "96"
     }
    ],
-   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
+   "detailFetchedAt": "2026-12-04T23:47:43.242Z"
   },
   {
    "id": "x-55-L4D-202612072000-kaptalan-fleo-rc",
@@ -2706,7 +2706,7 @@
    "teamId": "1515",
    "bestLeague": "L4D",
    "topScorer": {
-    "name": "Makkos Gergely",
+    "name": "Scheibert Márton",
     "goals": 5
    },
    "seasonsCount": 2,
@@ -2736,7 +2736,7 @@
    "teamId": "221",
    "bestLeague": "L4D",
    "topScorer": {
-    "name": "Bangó-Fi Domonkos",
+    "name": "Marton Lázár",
     "goals": 6
    },
    "seasonsCount": 4,

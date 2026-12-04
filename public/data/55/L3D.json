@@ -2482,7 +2482,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
+   "detailFetchedAt": "2026-12-04T23:47:43.242Z"
   },
   {
    "id": "57485",
@@ -2497,33 +2497,33 @@
    "scorers": [
     {
      "name": "Márk Bartók",
-     "goals": 2,
-     "teamId": "40"
+     "teamId": "40",
+     "goals": 2
     },
     {
      "name": "Düh Richárd",
-     "goals": 1,
-     "teamId": "40"
+     "teamId": "40",
+     "goals": 1
     },
     {
      "name": "Hamburger Ákos",
-     "goals": 3,
-     "teamId": "52"
+     "teamId": "52",
+     "goals": 3
     },
     {
      "name": "Budavári Bendegúz",
-     "goals": 3,
-     "teamId": "52"
+     "teamId": "52",
+     "goals": 3
     },
     {
      "name": "Török Tamás",
-     "goals": 2,
-     "teamId": "52"
+     "teamId": "52",
+     "goals": 2
     },
     {
      "name": "Csorba Adrián",
-     "goals": 1,
-     "teamId": "52"
+     "teamId": "52",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-04T20:50:37.139Z"

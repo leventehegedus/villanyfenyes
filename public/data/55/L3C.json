@@ -2136,7 +2136,7 @@
      "teamId": "124"
     }
    ],
-   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
+   "detailFetchedAt": "2026-12-04T23:47:43.242Z"
   },
   {
    "id": "57428",
@@ -2151,43 +2151,43 @@
    "scorers": [
     {
      "name": "Bakó Milán",
-     "goals": 2,
-     "teamId": "77"
+     "teamId": "77",
+     "goals": 2
     },
     {
      "name": "Törjék-Szabó Ádám",
-     "goals": 1,
-     "teamId": "77"
+     "teamId": "77",
+     "goals": 1
     },
     {
      "name": "Kovács Bálint",
-     "goals": 1,
-     "teamId": "77"
+     "teamId": "77",
+     "goals": 1
     },
     {
      "name": "Kelly Patrick Alexander",
-     "goals": 5,
-     "teamId": "110"
+     "teamId": "110",
+     "goals": 5
     },
     {
      "name": "Németh Csaba",
-     "goals": 5,
-     "teamId": "110"
+     "teamId": "110",
+     "goals": 5
     },
     {
      "name": "Szilágyi Bálint Zsolt",
-     "goals": 4,
-     "teamId": "110"
+     "teamId": "110",
+     "goals": 4
     },
     {
      "name": "Veres András",
-     "goals": 3,
-     "teamId": "110"
+     "teamId": "110",
+     "goals": 3
     },
     {
      "name": "Bátori Péter Máté",
-     "goals": 1,
-     "teamId": "110"
+     "teamId": "110",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-04T20:50:37.139Z"
@@ -2203,7 +2203,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
+   "detailFetchedAt": "2026-12-04T23:47:43.242Z"
   },
   {
    "id": "57447",
@@ -2237,7 +2237,7 @@
      "teamId": "118"
     }
    ],
-   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
+   "detailFetchedAt": "2026-12-04T23:47:43.242Z"
   },
   {
    "id": "x-55-L3C-202612081700-ejakulazio-troger-fc",
@@ -2382,7 +2382,7 @@
    "teamId": "192",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Varga Örs",
+    "name": "Könyves László",
     "goals": 6
    },
    "seasonsCount": 5,

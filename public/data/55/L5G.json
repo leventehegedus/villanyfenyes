@@ -2516,7 +2516,7 @@
      "teamId": "1534"
     }
    ],
-   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
+   "detailFetchedAt": "2026-12-04T23:47:43.242Z"
   },
   {
    "id": "57464",
@@ -2545,7 +2545,7 @@
      "teamId": "1488"
     }
    ],
-   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
+   "detailFetchedAt": "2026-12-04T23:47:43.242Z"
   },
   {
    "id": "57444",
@@ -2587,11 +2587,11 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
+   "detailFetchedAt": "2026-12-04T23:47:43.242Z"
   },
   {
-   "id": "x-55-L5G-202612042000-footbalekok-taktaharkanyi-ifjusagi-fuvoszenekar-u-40",
-   "siteId": null,
+   "id": "57500",
+   "siteId": 57500,
    "homeTeamId": "1557",
    "awayTeamId": "1567",
    "kickoff": "2026-12-04T20:00:00.000Z",
@@ -2599,8 +2599,8 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": null,
-   "detailFetchedAt": null
+   "scorers": [],
+   "detailFetchedAt": "2026-12-04T23:47:43.242Z"
   },
   {
    "id": "x-55-L5G-202612091900-she-said-she-was-5-1-gugugaga-gang",
@@ -2796,7 +2796,7 @@
    "teamId": "1572",
    "bestLeague": "L5G",
    "topScorer": {
-    "name": "Nádudvari Patrik",
+    "name": "Radics Bendegúz Ádám",
     "goals": 2
    },
    "seasonsCount": 1,
