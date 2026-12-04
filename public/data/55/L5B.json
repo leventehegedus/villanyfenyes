@@ -2048,23 +2048,23 @@
    "scorers": [
     {
      "name": "Isó Gábor",
-     "goals": 2,
-     "teamId": "105"
+     "teamId": "105",
+     "goals": 2
     },
     {
      "name": "Luter Alfonz Balázs",
-     "goals": 2,
-     "teamId": "105"
+     "teamId": "105",
+     "goals": 2
     },
     {
      "name": "Szabó Viktor",
-     "goals": 1,
-     "teamId": "105"
+     "teamId": "105",
+     "goals": 1
     },
     {
      "name": "Sárvári Tamás",
-     "goals": 1,
-     "teamId": "105"
+     "teamId": "105",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-04T09:41:24.758Z"
@@ -2126,18 +2126,18 @@
    "scorers": [
     {
      "name": "Susán Henrik",
-     "goals": 3,
-     "teamId": "1533"
+     "teamId": "1533",
+     "goals": 3
     },
     {
      "name": "Szász Gergely Gábor",
-     "goals": 2,
-     "teamId": "1533"
+     "teamId": "1533",
+     "goals": 2
     },
     {
      "name": "Felszner Márk",
-     "goals": 2,
-     "teamId": "1533"
+     "teamId": "1533",
+     "goals": 2
     }
    ],
    "detailFetchedAt": "2026-12-04T09:41:24.758Z"
@@ -2194,8 +2194,8 @@
    "scorers": [
     {
      "name": "Hoós Marcell",
-     "goals": 4,
-     "teamId": "228"
+     "teamId": "228",
+     "goals": 4
     }
    ],
    "detailFetchedAt": "2026-12-04T09:41:24.758Z"
@@ -2442,7 +2442,7 @@
    "teamId": "1559",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Hudi Martin",
+    "name": "Loósz Benedek",
     "goals": 3
    },
    "seasonsCount": 1,

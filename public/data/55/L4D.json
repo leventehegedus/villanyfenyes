@@ -2265,23 +2265,23 @@
    "scorers": [
     {
      "name": "Bakó Dávid",
-     "goals": 7,
-     "teamId": "50"
+     "teamId": "50",
+     "goals": 7
     },
     {
      "name": "Szabó Bátor László",
-     "goals": 5,
-     "teamId": "50"
+     "teamId": "50",
+     "goals": 5
     },
     {
      "name": "Szabó Fülöp",
-     "goals": 3,
-     "teamId": "50"
+     "teamId": "50",
+     "goals": 3
     },
     {
      "name": "Márkus Bence",
-     "goals": 1,
-     "teamId": "50"
+     "teamId": "50",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-04T09:41:24.758Z"
@@ -2299,28 +2299,28 @@
    "scorers": [
     {
      "name": "Stranyóczky László",
-     "goals": 1,
-     "teamId": "33"
+     "teamId": "33",
+     "goals": 1
     },
     {
      "name": "Bacsó Krisztián",
-     "goals": 1,
-     "teamId": "33"
+     "teamId": "33",
+     "goals": 1
     },
     {
      "name": "Breier Péter",
-     "goals": 1,
-     "teamId": "33"
+     "teamId": "33",
+     "goals": 1
     },
     {
      "name": "Dancsik Barnabás",
-     "goals": 4,
-     "teamId": "1528"
+     "teamId": "1528",
+     "goals": 4
     },
     {
      "name": "Nagy Levente",
-     "goals": 1,
-     "teamId": "1528"
+     "teamId": "1528",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-04T09:41:24.758Z"
@@ -2338,13 +2338,13 @@
    "scorers": [
     {
      "name": "Haag Domonkos",
-     "goals": 1,
-     "teamId": "1530"
+     "teamId": "1530",
+     "goals": 1
     },
     {
      "name": "Szabó Bence Péter",
-     "goals": 1,
-     "teamId": "1530"
+     "teamId": "1530",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-04T09:41:24.758Z"
@@ -2460,28 +2460,28 @@
    "scorers": [
     {
      "name": "Dudás Viktor",
-     "goals": 4,
-     "teamId": "1530"
+     "teamId": "1530",
+     "goals": 4
     },
     {
      "name": "Szabó Bence Péter",
-     "goals": 3,
-     "teamId": "1530"
+     "teamId": "1530",
+     "goals": 3
     },
     {
      "name": "Vigh Balázs",
-     "goals": 2,
-     "teamId": "1530"
+     "teamId": "1530",
+     "goals": 2
     },
     {
      "name": "Gulyás Barnabás",
-     "goals": 2,
-     "teamId": "1530"
+     "teamId": "1530",
+     "goals": 2
     },
     {
      "name": "Szabó Barnabás",
-     "goals": 1,
-     "teamId": "1530"
+     "teamId": "1530",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-04T09:41:24.758Z"
@@ -2499,23 +2499,23 @@
    "scorers": [
     {
      "name": "Roland Reményi",
-     "goals": 3,
-     "teamId": "189"
+     "teamId": "189",
+     "goals": 3
     },
     {
      "name": "Kiss Balázs",
-     "goals": 2,
-     "teamId": "189"
+     "teamId": "189",
+     "goals": 2
     },
     {
      "name": "Márton Tamássy",
-     "goals": 2,
-     "teamId": "189"
+     "teamId": "189",
+     "goals": 2
     },
     {
      "name": "Oroszlán Gábor",
-     "goals": 1,
-     "teamId": "189"
+     "teamId": "189",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-04T09:41:24.758Z"
@@ -2533,23 +2533,23 @@
    "scorers": [
     {
      "name": "Szauer Miklós",
-     "goals": 2,
-     "teamId": "1494"
+     "teamId": "1494",
+     "goals": 2
     },
     {
      "name": "Schön Boldizsár",
-     "goals": 1,
-     "teamId": "1494"
+     "teamId": "1494",
+     "goals": 1
     },
     {
      "name": "Nagy Levente",
-     "goals": 2,
-     "teamId": "1528"
+     "teamId": "1528",
+     "goals": 2
     },
     {
      "name": "Gerencsér Máté",
-     "goals": 1,
-     "teamId": "1528"
+     "teamId": "1528",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-04T09:41:24.758Z"
@@ -2720,7 +2720,7 @@
    "teamId": "221",
    "bestLeague": "L4D",
    "topScorer": {
-    "name": "Bangó-Fi Domonkos",
+    "name": "Marton Lázár",
     "goals": 6
    },
    "seasonsCount": 4,

@@ -2084,28 +2084,28 @@
    "scorers": [
     {
      "name": "Varga Domonkos",
-     "goals": 2,
-     "teamId": "1575"
+     "teamId": "1575",
+     "goals": 2
     },
     {
      "name": "Tóth Sebestyén",
-     "goals": 2,
-     "teamId": "1575"
+     "teamId": "1575",
+     "goals": 2
     },
     {
      "name": "Nahum Dominik",
-     "goals": 1,
-     "teamId": "1575"
+     "teamId": "1575",
+     "goals": 1
     },
     {
      "name": "Virág András Bence",
-     "goals": 1,
-     "teamId": "1575"
+     "teamId": "1575",
+     "goals": 1
     },
     {
      "name": "Speer Bálint Bence",
-     "goals": 1,
-     "teamId": "1575"
+     "teamId": "1575",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-04T09:41:24.758Z"
@@ -2123,18 +2123,18 @@
    "scorers": [
     {
      "name": "Becsei Erik",
-     "goals": 2,
-     "teamId": "156"
+     "teamId": "156",
+     "goals": 2
     },
     {
      "name": "Szemesi Gábor",
-     "goals": 1,
-     "teamId": "156"
+     "teamId": "156",
+     "goals": 1
     },
     {
      "name": "Horváth Attila",
-     "goals": 1,
-     "teamId": "156"
+     "teamId": "156",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-04T09:41:24.758Z"
@@ -2201,13 +2201,13 @@
    "scorers": [
     {
      "name": "Szilágyi Imre",
-     "goals": 4,
-     "teamId": "51"
+     "teamId": "51",
+     "goals": 4
     },
     {
      "name": "Kiss Dávid",
-     "goals": 2,
-     "teamId": "51"
+     "teamId": "51",
+     "goals": 2
     }
    ],
    "detailFetchedAt": "2026-12-04T09:41:24.758Z"
@@ -2267,18 +2267,18 @@
    "scorers": [
     {
      "name": "Galovich Máté",
-     "goals": 3,
-     "teamId": "1560"
+     "teamId": "1560",
+     "goals": 3
     },
     {
      "name": "Takács Ábel",
-     "goals": 2,
-     "teamId": "1560"
+     "teamId": "1560",
+     "goals": 2
     },
     {
      "name": "Páll Donát Domonkos",
-     "goals": 1,
-     "teamId": "1560"
+     "teamId": "1560",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-04T09:41:24.758Z"
@@ -2506,7 +2506,7 @@
    "teamId": "144",
    "bestLeague": "L3B",
    "topScorer": {
-    "name": "Gégény Bálint",
+    "name": "Drabik Péter Dániel",
     "goals": 4
    },
    "seasonsCount": 6,
@@ -2516,7 +2516,7 @@
    "teamId": "1495",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Erdős Péter Zsombot",
+    "name": "Tóth Ábel Csongor",
     "goals": 2
    },
    "seasonsCount": 3,

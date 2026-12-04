@@ -2213,33 +2213,33 @@
    "scorers": [
     {
      "name": "Hajdu Tibor",
-     "goals": 2,
-     "teamId": "47"
+     "teamId": "47",
+     "goals": 2
     },
     {
      "name": "Pallaghy József Barnabás",
-     "goals": 1,
-     "teamId": "47"
+     "teamId": "47",
+     "goals": 1
     },
     {
      "name": "Széll Sándor",
-     "goals": 1,
-     "teamId": "47"
+     "teamId": "47",
+     "goals": 1
     },
     {
      "name": "Váradi Vince",
-     "goals": 3,
-     "teamId": "86"
+     "teamId": "86",
+     "goals": 3
     },
     {
      "name": "Kolok István Baksa",
-     "goals": 1,
-     "teamId": "86"
+     "teamId": "86",
+     "goals": 1
     },
     {
      "name": "Varga Lukács",
-     "goals": 1,
-     "teamId": "86"
+     "teamId": "86",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-04T09:41:24.758Z"
@@ -2325,18 +2325,18 @@
    "scorers": [
     {
      "name": "Denke Mátyás",
-     "goals": 1,
-     "teamId": "147"
+     "teamId": "147",
+     "goals": 1
     },
     {
      "name": "Bányai Benjámin",
-     "goals": 1,
-     "teamId": "147"
+     "teamId": "147",
+     "goals": 1
     },
     {
      "name": "Nagy Gábor",
-     "goals": 1,
-     "teamId": "147"
+     "teamId": "147",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-04T09:41:24.758Z"
@@ -2354,13 +2354,13 @@
    "scorers": [
     {
      "name": "Kolok István Baksa",
-     "goals": 1,
-     "teamId": "86"
+     "teamId": "86",
+     "goals": 1
     },
     {
      "name": "Pellet Dávid",
-     "goals": 1,
-     "teamId": "86"
+     "teamId": "86",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-04T09:41:24.758Z"
@@ -2548,7 +2548,7 @@
    "teamId": "1504",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Pothóczki Ábel",
+    "name": "Purosz Leonidasz",
     "goals": 5
    },
    "seasonsCount": 3,
