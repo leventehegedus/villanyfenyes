@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 1,
     "drawn": 1,
-    "lost": 7,
-    "goalsFor": 30,
-    "goalsAgainst": 48,
+    "lost": 8,
+    "goalsFor": 32,
+    "goalsAgainst": 52,
     "points": 4
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 5,
     "points": 0
    }
+  },
+  {
+   "teamId": "220",
+   "name": "Jó lövés bedobás",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 2,
+    "goalsAgainst": 4,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -240,8 +253,8 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Hencsei Zsombor",
@@ -250,13 +263,13 @@
     "hatTricks": 1
    },
    {
-    "name": "Igari András",
-    "goals": 5,
-    "matches": 4,
+    "name": "Szabó Gergely",
+    "goals": 6,
+    "matches": 5,
     "hatTricks": 0
    },
    {
-    "name": "Szabó Gergely",
+    "name": "Igari András",
     "goals": 5,
     "matches": 4,
     "hatTricks": 0
@@ -276,6 +289,12 @@
    {
     "name": "Kovács Bence",
     "goals": 2,
+    "matches": 1,
+    "hatTricks": 0
+   },
+   {
+    "name": "Horváth Kristóf",
+    "goals": 1,
     "matches": 1,
     "hatTricks": 0
    },

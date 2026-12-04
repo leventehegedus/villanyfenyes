@@ -2353,7 +2353,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "57431",
@@ -2366,33 +2366,33 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
-   "id": "x-55-L3B-202612041700-egri-kulonitmeny-csibeszek",
-   "siteId": null,
+   "id": "57489",
+   "siteId": 57489,
    "homeTeamId": "119",
    "awayTeamId": "190",
    "kickoff": "2026-12-04T17:00:00.000Z",
    "venue": "Bogdánfy_3",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
-   "id": "x-55-L3B-202612041800-fe-c-fc-babyblue",
-   "siteId": null,
+   "id": "57482",
+   "siteId": 57482,
    "homeTeamId": "43",
    "awayTeamId": "168",
    "kickoff": "2026-12-04T18:00:00.000Z",
    "venue": "Bogdánfy_3",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "x-55-L3B-202612072000-no-czuczor-no-party-budai-bombazok",
@@ -2601,7 +2601,7 @@
    "teamId": "72",
    "bestLeague": "L3B",
    "topScorer": {
-    "name": "Zsinka László István",
+    "name": "Stirling Balázs",
     "goals": 5
    },
    "seasonsCount": 4,

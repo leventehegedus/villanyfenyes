@@ -2257,21 +2257,21 @@
    "scorers": [
     {
      "name": "Doma Zsolt",
-     "teamId": "47",
-     "goals": 1
+     "goals": 1,
+     "teamId": "47"
     },
     {
      "name": "Zsdrál Bertalan",
-     "teamId": "47",
-     "goals": 1
+     "goals": 1,
+     "teamId": "47"
     },
     {
      "name": "Lukács Gergely",
-     "teamId": "131",
-     "goals": 5
+     "goals": 5,
+     "teamId": "131"
     }
    ],
-   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "57461",
@@ -2286,31 +2286,31 @@
    "scorers": [
     {
      "name": "dr. Kovács Kristóf",
-     "teamId": "137",
-     "goals": 1
+     "goals": 1,
+     "teamId": "137"
     },
     {
      "name": "Anderla Róbert",
-     "teamId": "137",
-     "goals": 1
+     "goals": 1,
+     "teamId": "137"
     },
     {
      "name": "Tóth Botond Mihály",
-     "teamId": "1513",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1513"
     },
     {
      "name": "Solymosi András",
-     "teamId": "1513",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1513"
     },
     {
      "name": "Szabó Szilárd",
-     "teamId": "1513",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1513"
     }
    ],
-   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "57463",
@@ -2325,21 +2325,21 @@
    "scorers": [
     {
      "name": "Denke Mátyás",
-     "teamId": "147",
-     "goals": 1
+     "goals": 1,
+     "teamId": "147"
     },
     {
      "name": "Bányai Benjámin",
-     "teamId": "147",
-     "goals": 1
+     "goals": 1,
+     "teamId": "147"
     },
     {
      "name": "Nagy Gábor",
-     "teamId": "147",
-     "goals": 1
+     "goals": 1,
+     "teamId": "147"
     }
    ],
-   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "57450",
@@ -2354,16 +2354,16 @@
    "scorers": [
     {
      "name": "Kolok István Baksa",
-     "teamId": "86",
-     "goals": 1
+     "goals": 1,
+     "teamId": "86"
     },
     {
      "name": "Pellet Dávid",
-     "teamId": "86",
-     "goals": 1
+     "goals": 1,
+     "teamId": "86"
     }
    ],
-   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "57459",
@@ -2375,8 +2375,29 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
+   "scorers": [
+    {
+     "name": "Langer Attila",
+     "goals": 2,
+     "teamId": "101"
+    },
+    {
+     "name": "Máté Tibor Mestyanek",
+     "goals": 2,
+     "teamId": "101"
+    },
+    {
+     "name": "Ráthonyi Tamás",
+     "goals": 1,
+     "teamId": "101"
+    },
+    {
+     "name": "Szécsényi Szilárd",
+     "goals": 1,
+     "teamId": "101"
+    }
+   ],
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "x-55-L4C-202612071700-pite-fc-fenyev-fc",

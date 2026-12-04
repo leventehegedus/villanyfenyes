@@ -101,14 +101,14 @@
   {
    "position": 3,
    "teamId": "199",
-   "played": 10,
-   "won": 6,
+   "played": 11,
+   "won": 7,
    "drawn": 1,
    "lost": 3,
-   "goalsFor": 43,
-   "goalsAgainst": 28,
-   "goalDiff": 15,
-   "points": 19,
+   "goalsFor": 50,
+   "goalsAgainst": 32,
+   "goalDiff": 18,
+   "points": 22,
    "markers": [
     "fewConceded"
    ]
@@ -235,13 +235,13 @@
   {
    "position": 12,
    "teamId": "107",
-   "played": 10,
+   "played": 11,
    "won": 1,
    "drawn": 2,
-   "lost": 7,
-   "goalsFor": 33,
-   "goalsAgainst": 50,
-   "goalDiff": -17,
+   "lost": 8,
+   "goalsFor": 37,
+   "goalsAgainst": 57,
+   "goalDiff": -20,
    "points": 5,
    "markers": [
     "lossStreak",
@@ -2405,16 +2405,16 @@
    "scorers": [
     {
      "name": "Wolford Márk",
-     "teamId": "90",
-     "goals": 3
+     "goals": 3,
+     "teamId": "90"
     },
     {
      "name": "Németh Csaba",
-     "teamId": "90",
-     "goals": 1
+     "goals": 1,
+     "teamId": "90"
     }
    ],
-   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "48295",
@@ -2429,31 +2429,31 @@
    "scorers": [
     {
      "name": "Bencze Mártom",
-     "teamId": "142",
-     "goals": 2
+     "goals": 2,
+     "teamId": "142"
     },
     {
      "name": "Szigeti Balázs",
-     "teamId": "142",
-     "goals": 1
+     "goals": 1,
+     "teamId": "142"
     },
     {
      "name": "Dudás Dániel",
-     "teamId": "142",
-     "goals": 1
+     "goals": 1,
+     "teamId": "142"
     },
     {
      "name": "Barna Zsombor Bence",
-     "teamId": "142",
-     "goals": 1
+     "goals": 1,
+     "teamId": "142"
     },
     {
      "name": "Andorka Kristóf",
-     "teamId": "142",
-     "goals": 1
+     "goals": 1,
+     "teamId": "142"
     }
    ],
-   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "48296",
@@ -2466,7 +2466,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "48297",
@@ -2475,27 +2475,42 @@
    "awayTeamId": "199",
    "kickoff": "2026-12-03T18:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 4,
+   "awayGoals": 7,
+   "status": "played",
    "scorers": [
     {
+     "name": "Szabo Andras",
+     "goals": 2,
+     "teamId": "107"
+    },
+    {
+     "name": "Varga László",
+     "goals": 1,
+     "teamId": "107"
+    },
+    {
+     "name": "Horváth-Almaski Ádám",
+     "goals": 1,
+     "teamId": "107"
+    },
+    {
      "name": "Raport Dániel",
-     "teamId": "199",
-     "goals": 3
+     "goals": 3,
+     "teamId": "199"
     },
     {
      "name": "Gondos Andor",
-     "teamId": "199",
-     "goals": 2
+     "goals": 2,
+     "teamId": "199"
     },
     {
      "name": "Dr. Garamvölgyi Bence",
-     "teamId": "199",
-     "goals": 1
+     "goals": 1,
+     "teamId": "199"
     }
    ],
-   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "48298",
@@ -2510,26 +2525,26 @@
    "scorers": [
     {
      "name": "Füle András",
-     "teamId": "100",
-     "goals": 5
+     "goals": 5,
+     "teamId": "100"
     },
     {
      "name": "Horváth Dávid",
-     "teamId": "100",
-     "goals": 2
+     "goals": 2,
+     "teamId": "100"
     },
     {
      "name": "Horváth Bálint",
-     "teamId": "100",
-     "goals": 1
+     "goals": 1,
+     "teamId": "100"
     },
     {
      "name": "Horváth Zalán",
-     "teamId": "100",
-     "goals": 1
+     "goals": 1,
+     "teamId": "100"
     }
    ],
-   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "48299",
@@ -2541,8 +2556,34 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
+   "scorers": [
+    {
+     "name": "Gelics Márton",
+     "goals": 2,
+     "teamId": "238"
+    },
+    {
+     "name": "Rimóczi Tamás",
+     "goals": 1,
+     "teamId": "238"
+    },
+    {
+     "name": "Mlecsenkov Mátyás",
+     "goals": 1,
+     "teamId": "238"
+    },
+    {
+     "name": "Gauzer Levente",
+     "goals": 1,
+     "teamId": "238"
+    },
+    {
+     "name": "Szűcs Balázs",
+     "goals": 1,
+     "teamId": "238"
+    }
+   ],
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   }
  ],
  "summaries": [
@@ -2560,7 +2601,7 @@
    "teamId": "142",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Bencze Mártom",
+    "name": "Andorka Kristóf",
     "goals": 4
    },
    "seasonsCount": 8,
@@ -2574,7 +2615,7 @@
     "goals": 5
    },
    "seasonsCount": 24,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "100",
@@ -2630,7 +2671,7 @@
    "teamId": "149",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Szabó Koppány",
+    "name": "Markó Péter Dániel",
     "goals": 5
    },
    "seasonsCount": 9,
@@ -2664,7 +2705,7 @@
     "goals": 13
    },
    "seasonsCount": 22,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   }
  ]
 }

@@ -2416,36 +2416,36 @@
    "scorers": [
     {
      "name": "Stranyóczky László",
-     "teamId": "33",
-     "goals": 3
+     "goals": 3,
+     "teamId": "33"
     },
     {
      "name": "Csávás Bálint",
-     "teamId": "33",
-     "goals": 1
+     "goals": 1,
+     "teamId": "33"
     },
     {
      "name": "Marosi Marcell",
-     "teamId": "33",
-     "goals": 1
+     "goals": 1,
+     "teamId": "33"
     },
     {
      "name": "Bacsó Krisztián",
-     "teamId": "33",
-     "goals": 1
+     "goals": 1,
+     "teamId": "33"
     },
     {
      "name": "Szabó Bátor László",
-     "teamId": "50",
-     "goals": 5
+     "goals": 5,
+     "teamId": "50"
     },
     {
      "name": "Kálóczi István",
-     "teamId": "50",
-     "goals": 1
+     "goals": 1,
+     "teamId": "50"
     }
    ],
-   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "57477",
@@ -2460,31 +2460,31 @@
    "scorers": [
     {
      "name": "Dudás Viktor",
-     "teamId": "1530",
-     "goals": 4
+     "goals": 4,
+     "teamId": "1530"
     },
     {
      "name": "Szabó Bence Péter",
-     "teamId": "1530",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1530"
     },
     {
      "name": "Vigh Balázs",
-     "teamId": "1530",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1530"
     },
     {
      "name": "Gulyás Barnabás",
-     "teamId": "1530",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1530"
     },
     {
      "name": "Szabó Barnabás",
-     "teamId": "1530",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1530"
     }
    ],
-   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "57466",
@@ -2499,26 +2499,26 @@
    "scorers": [
     {
      "name": "Roland Reményi",
-     "teamId": "189",
-     "goals": 3
+     "goals": 3,
+     "teamId": "189"
     },
     {
      "name": "Kiss Balázs",
-     "teamId": "189",
-     "goals": 2
+     "goals": 2,
+     "teamId": "189"
     },
     {
      "name": "Márton Tamássy",
-     "teamId": "189",
-     "goals": 2
+     "goals": 2,
+     "teamId": "189"
     },
     {
      "name": "Oroszlán Gábor",
-     "teamId": "189",
-     "goals": 1
+     "goals": 1,
+     "teamId": "189"
     }
    ],
-   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "57445",
@@ -2564,8 +2564,24 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
+   "scorers": [
+    {
+     "name": "Lukács Krisztián",
+     "goals": 3,
+     "teamId": "96"
+    },
+    {
+     "name": "Rideg Viktor",
+     "goals": 2,
+     "teamId": "96"
+    },
+    {
+     "name": "Lukács Zénó",
+     "goals": 1,
+     "teamId": "96"
+    }
+   ],
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "x-55-L4D-202612072000-kaptalan-fleo-rc",
@@ -2720,7 +2736,7 @@
    "teamId": "221",
    "bestLeague": "L4D",
    "topScorer": {
-    "name": "Marton Lázár",
+    "name": "Bangó-Fi Domonkos",
     "goals": 6
    },
    "seasonsCount": 4,

@@ -2319,16 +2319,16 @@
    "scorers": [
     {
      "name": "Weibl Gergely",
-     "teamId": "34",
-     "goals": 3
+     "goals": 3,
+     "teamId": "34"
     },
     {
      "name": "Rajnai Gábor",
-     "teamId": "34",
-     "goals": 2
+     "goals": 2,
+     "teamId": "34"
     }
    ],
-   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "x-55-L4A-202612071700-kek-labdak-havankapus6-5",
@@ -2500,7 +2500,7 @@
    "teamId": "1471",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Szabó Tamás",
+    "name": "Vámosi Marcell",
     "goals": 3
    },
    "seasonsCount": 4,

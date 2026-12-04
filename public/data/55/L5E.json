@@ -2106,51 +2106,51 @@
    "scorers": [
     {
      "name": "Ujjady Bálint László",
-     "teamId": "1476",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1476"
     },
     {
      "name": "Faludi Mátyás",
-     "teamId": "1476",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1476"
     },
     {
      "name": "Simon Brúnó",
-     "teamId": "1476",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1476"
     },
     {
      "name": "Czövek Marcell",
-     "teamId": "1476",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1476"
     },
     {
      "name": "Vitényi Dávid",
-     "teamId": "1476",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1476"
     },
     {
      "name": "Olgyay Benjámin",
-     "teamId": "1486",
-     "goals": 4
+     "goals": 4,
+     "teamId": "1486"
     },
     {
      "name": "Józsa István Roland",
-     "teamId": "1486",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1486"
     },
     {
      "name": "Farkas Zsombor",
-     "teamId": "1486",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1486"
     },
     {
      "name": "Török Gergő",
-     "teamId": "1486",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1486"
     }
    ],
-   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "57454",
@@ -2165,26 +2165,26 @@
    "scorers": [
     {
      "name": "Kemény András",
-     "teamId": "1569",
-     "goals": 4
+     "goals": 4,
+     "teamId": "1569"
     },
     {
      "name": "Tóth Norbert",
-     "teamId": "1569",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1569"
     },
     {
      "name": "Könczöl János",
-     "teamId": "1569",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1569"
     },
     {
      "name": "Gere Zsolt Tamás",
-     "teamId": "1569",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1569"
     }
    ],
-   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "57437",
@@ -2199,21 +2199,21 @@
    "scorers": [
     {
      "name": "Hamburger Tamás",
-     "teamId": "163",
-     "goals": 2
+     "goals": 2,
+     "teamId": "163"
     },
     {
      "name": "Bónis Dénes",
-     "teamId": "163",
-     "goals": 2
+     "goals": 2,
+     "teamId": "163"
     },
     {
      "name": "Viliam Kovács",
-     "teamId": "163",
-     "goals": 1
+     "goals": 1,
+     "teamId": "163"
     }
    ],
-   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "57440",
@@ -2228,36 +2228,36 @@
    "scorers": [
     {
      "name": "Nemes Gáspár József",
-     "teamId": "1571",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1571"
     },
     {
      "name": "Iker Előd Sebestyén",
-     "teamId": "1571",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1571"
     },
     {
      "name": "Kis Hunor",
-     "teamId": "1571",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1571"
     },
     {
      "name": "Benczik-Hrncsár Áron",
-     "teamId": "1571",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1571"
     },
     {
      "name": "Paulik Barnabás",
-     "teamId": "1571",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1571"
     },
     {
      "name": "Sárdi Ádám",
-     "teamId": "1571",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1571"
     }
    ],
-   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "x-55-L5E-202612071800-ekschon-tim-boccs-boccs",
@@ -2478,7 +2478,7 @@
    "teamId": "1476",
    "bestLeague": "L5C",
    "topScorer": {
-    "name": "Vitényi Dávid",
+    "name": "Simon Brúnó",
     "goals": 4
    },
    "seasonsCount": 2,

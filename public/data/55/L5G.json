@@ -2489,8 +2489,34 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
+   "scorers": [
+    {
+     "name": "Sárán Tamás",
+     "goals": 7,
+     "teamId": "1534"
+    },
+    {
+     "name": "Gajzágó Márk",
+     "goals": 3,
+     "teamId": "1534"
+    },
+    {
+     "name": "Unyi Dániel",
+     "goals": 3,
+     "teamId": "1534"
+    },
+    {
+     "name": "Szemán Balázs",
+     "goals": 1,
+     "teamId": "1534"
+    },
+    {
+     "name": "Böröcz Bence",
+     "goals": 1,
+     "teamId": "1534"
+    }
+   ],
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "57464",
@@ -2505,21 +2531,21 @@
    "scorers": [
     {
      "name": "Dékány Péter",
-     "teamId": "1488",
-     "goals": 5
+     "goals": 5,
+     "teamId": "1488"
     },
     {
      "name": "Péteri Bendegúz",
-     "teamId": "1488",
-     "goals": 5
+     "goals": 5,
+     "teamId": "1488"
     },
     {
      "name": "Márki Levente Zalán",
-     "teamId": "1488",
-     "goals": 5
+     "goals": 5,
+     "teamId": "1488"
     }
    ],
-   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "57444",
@@ -2551,17 +2577,17 @@
    "detailFetchedAt": "2026-12-04T09:41:24.758Z"
   },
   {
-   "id": "x-55-L5G-202612041800-landzsas-utifu-gugugaga-gang",
-   "siteId": null,
+   "id": "57486",
+   "siteId": 57486,
    "homeTeamId": "212",
    "awayTeamId": "1570",
    "kickoff": "2026-12-04T18:00:00.000Z",
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "x-55-L5G-202612042000-footbalekok-taktaharkanyi-ifjusagi-fuvoszenekar-u-40",
@@ -2572,7 +2598,7 @@
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
+   "status": "unknown",
    "scorers": null,
    "detailFetchedAt": null
   },
@@ -2661,7 +2687,7 @@
    "bestLeague": "L5E",
    "topScorer": {
     "name": "Sárán Tamás",
-    "goals": 6
+    "goals": 7
    },
    "seasonsCount": 2,
    "matchesPlayed": 9
@@ -2770,7 +2796,7 @@
    "teamId": "1572",
    "bestLeague": "L5G",
    "topScorer": {
-    "name": "Radics Bendegúz Ádám",
+    "name": "Nádudvari Patrik",
     "goals": 2
    },
    "seasonsCount": 1,

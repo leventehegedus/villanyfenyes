@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 1,
     "drawn": 2,
-    "lost": 7,
-    "goalsFor": 33,
-    "goalsAgainst": 50,
+    "lost": 8,
+    "goalsFor": 37,
+    "goalsAgainst": 57,
     "points": 5
    }
   },
@@ -65,12 +65,12 @@
    "teamId": "199",
    "name": "2 zenész",
    "totals": {
-    "played": 1,
+    "played": 2,
     "won": 1,
     "drawn": 0,
-    "lost": 0,
-    "goalsFor": 5,
-    "goalsAgainst": 2,
+    "lost": 1,
+    "goalsFor": 9,
+    "goalsAgainst": 9,
     "points": 3
    }
   },
@@ -484,8 +484,8 @@
  "cleanSheets": 0,
  "failedToScore": 2,
  "scorers": {
-  "playedMatches": 27,
-  "coveredMatches": 27,
+  "playedMatches": 28,
+  "coveredMatches": 28,
   "rows": [
    {
     "name": "sikvölgyi martin",
@@ -494,27 +494,27 @@
     "hatTricks": 3
    },
    {
+    "name": "Szabo Andras",
+    "goals": 13,
+    "matches": 8,
+    "hatTricks": 1
+   },
+   {
     "name": "Zoltán Prantner",
     "goals": 12,
     "matches": 6,
     "hatTricks": 1
    },
    {
-    "name": "Szabo Andras",
-    "goals": 11,
-    "matches": 7,
-    "hatTricks": 1
-   },
-   {
     "name": "Horváth-Almaski Ádám",
-    "goals": 4,
-    "matches": 3,
+    "goals": 5,
+    "matches": 4,
     "hatTricks": 0
    },
    {
     "name": "Varga László",
-    "goals": 4,
-    "matches": 4,
+    "goals": 5,
+    "matches": 5,
     "hatTricks": 0
    },
    {

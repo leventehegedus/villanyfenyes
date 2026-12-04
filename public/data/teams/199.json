@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
-    "won": 6,
+    "played": 11,
+    "won": 7,
     "drawn": 1,
     "lost": 3,
-    "goalsFor": 43,
-    "goalsAgainst": 28,
-    "points": 19
+    "goalsFor": 50,
+    "goalsAgainst": 32,
+    "points": 22
    }
   },
   {
@@ -443,13 +443,13 @@
    "teamId": "107",
    "name": "Banditák",
    "totals": {
-    "played": 1,
-    "won": 0,
+    "played": 2,
+    "won": 1,
     "drawn": 0,
     "lost": 1,
-    "goalsFor": 2,
-    "goalsAgainst": 5,
-    "points": 0
+    "goalsFor": 9,
+    "goalsAgainst": 9,
+    "points": 3
    }
   },
   {
@@ -901,8 +901,8 @@
  "cleanSheets": 9,
  "failedToScore": 3,
  "scorers": {
-  "playedMatches": 117,
-  "coveredMatches": 117,
+  "playedMatches": 118,
+  "coveredMatches": 118,
   "rows": [
    {
     "name": "Stranyóczky László",
@@ -918,8 +918,8 @@
    },
    {
     "name": "Gondos Andor",
-    "goals": 20,
-    "matches": 12,
+    "goals": 22,
+    "matches": 13,
     "hatTricks": 2
    },
    {
@@ -936,9 +936,9 @@
    },
    {
     "name": "Raport Dániel",
-    "goals": 14,
-    "matches": 10,
-    "hatTricks": 1
+    "goals": 17,
+    "matches": 11,
+    "hatTricks": 2
    },
    {
     "name": "Fröhlich Tamás",
@@ -956,6 +956,12 @@
     "name": "Kőrösi Péter",
     "goals": 3,
     "matches": 2,
+    "hatTricks": 0
+   },
+   {
+    "name": "Dr. Garamvölgyi Bence",
+    "goals": 1,
+    "matches": 1,
     "hatTricks": 0
    },
    {

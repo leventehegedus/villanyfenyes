@@ -2482,7 +2482,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "57485",
@@ -2497,36 +2497,36 @@
    "scorers": [
     {
      "name": "Márk Bartók",
-     "teamId": "40",
-     "goals": 2
+     "goals": 2,
+     "teamId": "40"
     },
     {
      "name": "Düh Richárd",
-     "teamId": "40",
-     "goals": 1
+     "goals": 1,
+     "teamId": "40"
     },
     {
      "name": "Hamburger Ákos",
-     "teamId": "52",
-     "goals": 3
+     "goals": 3,
+     "teamId": "52"
     },
     {
      "name": "Budavári Bendegúz",
-     "teamId": "52",
-     "goals": 3
+     "goals": 3,
+     "teamId": "52"
     },
     {
      "name": "Török Tamás",
-     "teamId": "52",
-     "goals": 2
+     "goals": 2,
+     "teamId": "52"
     },
     {
      "name": "Csorba Adrián",
-     "teamId": "52",
-     "goals": 1
+     "goals": 1,
+     "teamId": "52"
     }
    ],
-   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "57432",
@@ -2753,7 +2753,7 @@
    "teamId": "84",
    "bestLeague": "L3C",
    "topScorer": {
-    "name": "Pálfay András",
+    "name": "Grósz Bence",
     "goals": 5
    },
    "seasonsCount": 7,

@@ -1858,8 +1858,29 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
+   "scorers": [
+    {
+     "name": "Fábián Bence",
+     "goals": 3,
+     "teamId": "1527"
+    },
+    {
+     "name": "Erdősi Márk",
+     "goals": 2,
+     "teamId": "1527"
+    },
+    {
+     "name": "Szabó Dávid",
+     "goals": 1,
+     "teamId": "1527"
+    },
+    {
+     "name": "Fejes Olivér",
+     "goals": 1,
+     "teamId": "1527"
+    }
+   ],
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "57456",
@@ -1872,7 +1893,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "57458",
@@ -1885,7 +1906,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "x-55-L5F-202612042000-torteto-maszkos-buzak-el-km-hyundai-football-club",
@@ -1896,7 +1917,7 @@
    "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
+   "status": "unknown",
    "scorers": null,
    "detailFetchedAt": null
   },

@@ -2209,7 +2209,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "57490",
@@ -2224,51 +2224,51 @@
    "scorers": [
     {
      "name": "Szita Dávid László",
-     "teamId": "54",
-     "goals": 2
+     "goals": 2,
+     "teamId": "54"
     },
     {
      "name": "Morvai Gábor",
-     "teamId": "54",
-     "goals": 1
+     "goals": 1,
+     "teamId": "54"
     },
     {
      "name": "Boa Benjámin Péter",
-     "teamId": "54",
-     "goals": 1
+     "goals": 1,
+     "teamId": "54"
     },
     {
      "name": "Szemes Péter",
-     "teamId": "54",
-     "goals": 1
+     "goals": 1,
+     "teamId": "54"
     },
     {
      "name": "Daniel collada nolent",
-     "teamId": "62",
-     "goals": 2
+     "goals": 2,
+     "teamId": "62"
     },
     {
      "name": "Németh Adrián",
-     "teamId": "62",
-     "goals": 1
+     "goals": 1,
+     "teamId": "62"
     },
     {
      "name": "Andrea Ragni",
-     "teamId": "62",
-     "goals": 1
+     "goals": 1,
+     "teamId": "62"
     },
     {
      "name": "Matteo Signoretto",
-     "teamId": "62",
-     "goals": 1
+     "goals": 1,
+     "teamId": "62"
     },
     {
      "name": "Pal Janos",
-     "teamId": "62",
-     "goals": 1
+     "goals": 1,
+     "teamId": "62"
     }
    ],
-   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "57438",
@@ -2281,20 +2281,20 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
-   "id": "x-55-L4B-202612041800-grund-se-asztalon-villa",
-   "siteId": null,
+   "id": "57498",
+   "siteId": 57498,
    "homeTeamId": "32",
    "awayTeamId": "141",
    "kickoff": "2026-12-04T18:00:00.000Z",
    "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "x-55-L4B-202612042000-gyros-fc-delben-kocsma",
@@ -2305,7 +2305,7 @@
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
+   "status": "unknown",
    "scorers": null,
    "detailFetchedAt": null
   },

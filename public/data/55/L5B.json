@@ -2194,37 +2194,37 @@
    "scorers": [
     {
      "name": "Hoós Marcell",
-     "teamId": "228",
-     "goals": 4
+     "goals": 4,
+     "teamId": "228"
     }
    ],
-   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
-   "id": "x-55-L5B-202612041700-zomboss-alibi-fc",
-   "siteId": null,
+   "id": "57487",
+   "siteId": 57487,
    "homeTeamId": "57",
    "awayTeamId": "125",
    "kickoff": "2026-12-04T17:00:00.000Z",
    "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
-   "id": "x-55-L5B-202612041700-aliz-utca-fc-husvilla-tona-klubb",
-   "siteId": null,
+   "id": "57469",
+   "siteId": 57469,
    "homeTeamId": "1559",
    "awayTeamId": "1564",
    "kickoff": "2026-12-04T17:00:00.000Z",
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "x-55-L5B-202612071800-a-jo-a-rossz-es-a-dagadt-joga-bonito",
@@ -2442,7 +2442,7 @@
    "teamId": "1559",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Loósz Benedek",
+    "name": "Hudi Martin",
     "goals": 3
    },
    "seasonsCount": 1,

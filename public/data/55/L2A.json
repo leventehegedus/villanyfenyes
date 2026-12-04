@@ -2204,36 +2204,36 @@
    "scorers": [
     {
      "name": "Török Tamás",
-     "teamId": "45",
-     "goals": 3
+     "goals": 3,
+     "teamId": "45"
     },
     {
      "name": "Pintér Richárd",
-     "teamId": "45",
-     "goals": 2
+     "goals": 2,
+     "teamId": "45"
     },
     {
      "name": "Csorba Adrián",
-     "teamId": "45",
-     "goals": 1
+     "goals": 1,
+     "teamId": "45"
     },
     {
      "name": "Sali Roland",
-     "teamId": "188",
-     "goals": 6
+     "goals": 6,
+     "teamId": "188"
     },
     {
      "name": "Varga Olivér",
-     "teamId": "188",
-     "goals": 3
+     "goals": 3,
+     "teamId": "188"
     },
     {
      "name": "Nagy Balázs Ákos",
-     "teamId": "188",
-     "goals": 1
+     "goals": 1,
+     "teamId": "188"
     }
    ],
-   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "57452",
@@ -2246,7 +2246,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "x-55-L2A-202612072000-cs-tanszek-leverpool",
@@ -2487,7 +2487,7 @@
    "teamId": "179",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Nagy Kristóf",
+    "name": "Németh Balázs",
     "goals": 4
    },
    "seasonsCount": 26,
@@ -2507,7 +2507,7 @@
    "teamId": "70",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Markóczy Márk",
+    "name": "Schütz Ádám",
     "goals": 6
    },
    "seasonsCount": 5,

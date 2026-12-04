@@ -10,16 +10,16 @@
    "label": "2026 - Ősz",
    "league": "L2B",
    "finished": false,
-   "position": 5,
+   "position": 7,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 3,
     "drawn": 2,
-    "lost": 4,
-    "goalsFor": 39,
-    "goalsAgainst": 43,
+    "lost": 5,
+    "goalsFor": 42,
+    "goalsAgainst": 48,
     "points": 11
    }
   },
@@ -320,6 +320,19 @@
     "goalsAgainst": 2,
     "points": 3
    }
+  },
+  {
+   "teamId": "154",
+   "name": "Cefre Town",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 3,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -419,8 +432,8 @@
  "cleanSheets": 0,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 25,
-  "coveredMatches": 25,
+  "playedMatches": 26,
+  "coveredMatches": 26,
   "rows": [
    {
     "name": "Reményi Balázs",
@@ -472,20 +485,20 @@
    },
    {
     "name": "Zax Norbert",
-    "goals": 3,
-    "matches": 3,
+    "goals": 5,
+    "matches": 4,
+    "hatTricks": 0
+   },
+   {
+    "name": "Bubits László",
+    "goals": 2,
+    "matches": 2,
     "hatTricks": 0
    },
    {
     "name": "Paksa Tamás",
     "goals": 2,
     "matches": 2,
-    "hatTricks": 0
-   },
-   {
-    "name": "Bubits László",
-    "goals": 1,
-    "matches": 1,
     "hatTricks": 0
    }
   ]

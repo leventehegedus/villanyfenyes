@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L2B",
    "finished": false,
-   "position": 8,
+   "position": 6,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
-    "won": 2,
+    "played": 9,
+    "won": 3,
     "drawn": 3,
     "lost": 3,
-    "goalsFor": 34,
-    "goalsAgainst": 47,
-    "points": 9
+    "goalsFor": 38,
+    "goalsAgainst": 49,
+    "points": 12
    }
   },
   {
@@ -172,6 +172,19 @@
     "goalsAgainst": 4,
     "points": 3
    }
+  },
+  {
+   "teamId": "31",
+   "name": "SZIKértelem",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 4,
+    "goalsAgainst": 2,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -228,22 +241,22 @@
   "unbeaten": {
    "length": 3,
    "from": {
-    "seasonId": 54,
-    "league": "L1",
-    "matchId": "48129",
-    "kickoff": "2026-06-23T18:00:00.000Z",
-    "opponentId": "41",
-    "goalsFor": 6,
-    "goalsAgainst": 3
+    "seasonId": 55,
+    "league": "L2B",
+    "matchId": "57174",
+    "kickoff": "2026-11-05T19:00:00.000Z",
+    "opponentId": "197",
+    "goalsFor": 4,
+    "goalsAgainst": 4
    },
    "to": {
-    "seasonId": 54,
-    "league": "L1",
-    "matchId": "48164",
-    "kickoff": "2026-07-08T18:00:00.000Z",
-    "opponentId": "29",
-    "goalsFor": 6,
-    "goalsAgainst": 4
+    "seasonId": 55,
+    "league": "L2B",
+    "matchId": "57496",
+    "kickoff": "2026-11-30T17:00:00.000Z",
+    "opponentId": "31",
+    "goalsFor": 4,
+    "goalsAgainst": 2
    }
   },
   "loss": {
@@ -271,8 +284,8 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 14,
-  "coveredMatches": 14,
+  "playedMatches": 15,
+  "coveredMatches": 15,
   "rows": [
    {
     "name": "Dudás Zoltán",
@@ -282,20 +295,26 @@
    },
    {
     "name": "Lontai Bendegúz",
-    "goals": 12,
-    "matches": 8,
+    "goals": 13,
+    "matches": 9,
     "hatTricks": 1
    },
    {
     "name": "Sári Márk",
-    "goals": 5,
-    "matches": 3,
+    "goals": 6,
+    "matches": 4,
     "hatTricks": 0
    },
    {
     "name": "Tuska József",
-    "goals": 5,
-    "matches": 4,
+    "goals": 6,
+    "matches": 5,
+    "hatTricks": 0
+   },
+   {
+    "name": "Stier Gábor",
+    "goals": 4,
+    "matches": 3,
     "hatTricks": 0
    },
    {
@@ -303,12 +322,6 @@
     "goals": 3,
     "matches": 1,
     "hatTricks": 1
-   },
-   {
-    "name": "Stier Gábor",
-    "goals": 3,
-    "matches": 2,
-    "hatTricks": 0
    },
    {
     "name": "Pék Gergely",

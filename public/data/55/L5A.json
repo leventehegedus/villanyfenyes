@@ -2319,7 +2319,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "56520",
@@ -2358,16 +2358,16 @@
    "scorers": [
     {
      "name": "Fiktusz Botond",
-     "teamId": "19",
-     "goals": 1
+     "goals": 1,
+     "teamId": "19"
     },
     {
      "name": "Szita Dániel",
-     "teamId": "19",
-     "goals": 1
+     "goals": 1,
+     "teamId": "19"
     }
    ],
-   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "57479",
@@ -2382,26 +2382,26 @@
    "scorers": [
     {
      "name": "Aizenpreisz Lázár",
-     "teamId": "44",
-     "goals": 3
+     "goals": 3,
+     "teamId": "44"
     },
     {
      "name": "Szántai Mátyás Levente",
-     "teamId": "44",
-     "goals": 1
+     "goals": 1,
+     "teamId": "44"
     },
     {
      "name": "Márialigeti Sebestyén",
-     "teamId": "44",
-     "goals": 1
+     "goals": 1,
+     "teamId": "44"
     },
     {
      "name": "Lökkös Gergő",
-     "teamId": "44",
-     "goals": 1
+     "goals": 1,
+     "teamId": "44"
     }
    ],
-   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "57457",
@@ -2416,36 +2416,36 @@
    "scorers": [
     {
      "name": "Nérer Donát",
-     "teamId": "169",
-     "goals": 2
+     "goals": 2,
+     "teamId": "169"
     },
     {
      "name": "Mityka András",
-     "teamId": "169",
-     "goals": 1
+     "goals": 1,
+     "teamId": "169"
     },
     {
      "name": "Kis Domonkos",
-     "teamId": "209",
-     "goals": 3
+     "goals": 3,
+     "teamId": "209"
     },
     {
      "name": "Musitz Bendegúz",
-     "teamId": "209",
-     "goals": 2
+     "goals": 2,
+     "teamId": "209"
     },
     {
      "name": "Havasi Róbert Dániel",
-     "teamId": "209",
-     "goals": 2
+     "goals": 2,
+     "teamId": "209"
     },
     {
      "name": "Ágoston Tatár",
-     "teamId": "209",
-     "goals": 1
+     "goals": 1,
+     "teamId": "209"
     }
    ],
-   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
   },
   {
    "id": "x-55-L5A-202612041900-massive-attack-csokihiany",
@@ -2456,7 +2456,7 @@
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
+   "status": "unknown",
    "scorers": null,
    "detailFetchedAt": null
   },
