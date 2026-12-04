@@ -20,6 +20,11 @@
    "name": "Stoplis tilos"
   },
   {
+   "id": "1571",
+   "siteId": 1571,
+   "name": "FÉK FC"
+  },
+  {
    "id": "171",
    "siteId": 171,
    "name": "EKSCHÖN TÍM"
@@ -35,9 +40,9 @@
    "name": "Boccs-boccs"
   },
   {
-   "id": "1571",
-   "siteId": 1571,
-   "name": "FÉK FC"
+   "id": "1476",
+   "siteId": 1476,
+   "name": "Los Galacticos"
   },
   {
    "id": "1532",
@@ -48,11 +53,6 @@
    "id": "63",
    "siteId": 63,
    "name": "Balo FC"
-  },
-  {
-   "id": "1476",
-   "siteId": 1476,
-   "name": "Los Galacticos"
   },
   {
    "id": "1561",
@@ -104,13 +104,13 @@
   {
    "position": 3,
    "teamId": "1569",
-   "played": 7,
+   "played": 8,
    "won": 5,
    "drawn": 1,
-   "lost": 1,
+   "lost": 2,
    "goalsFor": 42,
-   "goalsAgainst": 20,
-   "goalDiff": 22,
+   "goalsAgainst": 25,
+   "goalDiff": 17,
    "points": 16,
    "markers": [
     "fewConceded"
@@ -118,6 +118,21 @@
   },
   {
    "position": 4,
+   "teamId": "1571",
+   "played": 8,
+   "won": 5,
+   "drawn": 0,
+   "lost": 3,
+   "goalsFor": 24,
+   "goalsAgainst": 23,
+   "goalDiff": 1,
+   "points": 15,
+   "markers": [
+    "fewConceded"
+   ]
+  },
+  {
+   "position": 5,
    "teamId": "171",
    "played": 8,
    "won": 4,
@@ -132,7 +147,7 @@
    ]
   },
   {
-   "position": 5,
+   "position": 6,
    "teamId": "21",
    "played": 9,
    "won": 4,
@@ -143,12 +158,11 @@
    "goalDiff": 0,
    "points": 14,
    "markers": [
-    "winStreak",
-    "manyGoals"
+    "winStreak"
    ]
   },
   {
-   "position": 6,
+   "position": 7,
    "teamId": "193",
    "played": 9,
    "won": 4,
@@ -161,23 +175,23 @@
    "markers": []
   },
   {
-   "position": 7,
-   "teamId": "1571",
-   "played": 7,
+   "position": 8,
+   "teamId": "1476",
+   "played": 9,
    "won": 4,
-   "drawn": 0,
-   "lost": 3,
-   "goalsFor": 20,
-   "goalsAgainst": 20,
+   "drawn": 1,
+   "lost": 4,
+   "goalsFor": 57,
+   "goalsAgainst": 57,
    "goalDiff": 0,
-   "points": 12,
+   "points": 13,
    "markers": [
-    "lossStreak",
-    "fewConceded"
+    "winStreak",
+    "manyGoals"
    ]
   },
   {
-   "position": 8,
+   "position": 9,
    "teamId": "1532",
    "played": 9,
    "won": 3,
@@ -192,58 +206,43 @@
    ]
   },
   {
-   "position": 9,
+   "position": 10,
    "teamId": "63",
-   "played": 7,
+   "played": 8,
    "won": 2,
    "drawn": 2,
-   "lost": 3,
-   "goalsFor": 28,
-   "goalsAgainst": 28,
-   "goalDiff": 0,
+   "lost": 4,
+   "goalsFor": 33,
+   "goalsAgainst": 34,
+   "goalDiff": -1,
    "points": 8,
    "markers": [
     "fewConceded"
    ]
   },
   {
-   "position": 10,
-   "teamId": "1476",
-   "played": 7,
-   "won": 2,
-   "drawn": 1,
-   "lost": 4,
-   "goalsFor": 46,
-   "goalsAgainst": 52,
-   "goalDiff": -6,
-   "points": 7,
-   "markers": []
-  },
-  {
    "position": 11,
    "teamId": "1561",
-   "played": 8,
-   "won": 0,
+   "played": 9,
+   "won": 1,
    "drawn": 2,
    "lost": 6,
-   "goalsFor": 28,
-   "goalsAgainst": 55,
-   "goalDiff": -27,
-   "points": 2,
-   "markers": [
-    "lossStreak"
-   ]
+   "goalsFor": 31,
+   "goalsAgainst": 56,
+   "goalDiff": -25,
+   "points": 5,
+   "markers": []
   },
   {
    "position": 12,
    "teamId": "1536",
-   "played": 8,
+   "played": 10,
    "won": 0,
    "drawn": 0,
-   "lost": 8,
-   "goalsFor": 24,
-   "goalsAgainst": 62,
-   "goalDiff": -38,
+   "lost": 10,
+   "goalsFor": 28,
+   "goalsAgainst": 69,
+   "goalDiff": -41,
    "points": 0,
    "markers": [
     "lossStreak"
@@ -2038,32 +2037,32 @@
    "awayTeamId": "1476",
    "kickoff": "2026-11-24T18:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 5,
+   "awayGoals": 6,
+   "status": "played",
    "scorers": [
     {
      "name": "Simon Brúnó",
-     "teamId": "1476",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1476"
     },
     {
      "name": "Faludi Mátyás",
-     "teamId": "1476",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1476"
     },
     {
      "name": "Szűcs Krisztián",
-     "teamId": "1476",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1476"
     },
     {
      "name": "Vitényi Dávid",
-     "teamId": "1476",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1476"
     }
    ],
-   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
+   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
   },
   {
    "id": "57410",
@@ -2072,27 +2071,27 @@
    "awayTeamId": "1561",
    "kickoff": "2026-11-24T20:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 1,
+   "awayGoals": 3,
+   "status": "played",
    "scorers": [
     {
      "name": "Gergő Szebeni",
-     "teamId": "1561",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1561"
     },
     {
      "name": "Gergely Szilárd",
-     "teamId": "1561",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1561"
     },
     {
      "name": "Zalán Varga",
-     "teamId": "1561",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1561"
     }
    ],
-   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
+   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
   },
   {
    "id": "57460",
@@ -2107,51 +2106,51 @@
    "scorers": [
     {
      "name": "Ujjady Bálint László",
-     "teamId": "1476",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1476"
     },
     {
      "name": "Faludi Mátyás",
-     "teamId": "1476",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1476"
     },
     {
      "name": "Simon Brúnó",
-     "teamId": "1476",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1476"
     },
     {
      "name": "Czövek Marcell",
-     "teamId": "1476",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1476"
     },
     {
      "name": "Vitényi Dávid",
-     "teamId": "1476",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1476"
     },
     {
      "name": "Olgyay Benjámin",
-     "teamId": "1486",
-     "goals": 4
+     "goals": 4,
+     "teamId": "1486"
     },
     {
      "name": "Józsa István Roland",
-     "teamId": "1486",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1486"
     },
     {
      "name": "Farkas Zsombor",
-     "teamId": "1486",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1486"
     },
     {
      "name": "Török Gergő",
-     "teamId": "1486",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1486"
     }
    ],
-   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
+   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
   },
   {
    "id": "57454",
@@ -2166,26 +2165,26 @@
    "scorers": [
     {
      "name": "Kemény András",
-     "teamId": "1569",
-     "goals": 4
+     "goals": 4,
+     "teamId": "1569"
     },
     {
      "name": "Tóth Norbert",
-     "teamId": "1569",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1569"
     },
     {
      "name": "Könczöl János",
-     "teamId": "1569",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1569"
     },
     {
      "name": "Gere Zsolt Tamás",
-     "teamId": "1569",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1569"
     }
    ],
-   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
+   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
   },
   {
    "id": "57437",
@@ -2200,21 +2199,21 @@
    "scorers": [
     {
      "name": "Hamburger Tamás",
-     "teamId": "163",
-     "goals": 2
+     "goals": 2,
+     "teamId": "163"
     },
     {
      "name": "Bónis Dénes",
-     "teamId": "163",
-     "goals": 2
+     "goals": 2,
+     "teamId": "163"
     },
     {
      "name": "Viliam Kovács",
-     "teamId": "163",
-     "goals": 1
+     "goals": 1,
+     "teamId": "163"
     }
    ],
-   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
+   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
   },
   {
    "id": "57440",
@@ -2229,36 +2228,36 @@
    "scorers": [
     {
      "name": "Nemes Gáspár József",
-     "teamId": "1571",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1571"
     },
     {
      "name": "Iker Előd Sebestyén",
-     "teamId": "1571",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1571"
     },
     {
      "name": "Kis Hunor",
-     "teamId": "1571",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1571"
     },
     {
      "name": "Benczik-Hrncsár Áron",
-     "teamId": "1571",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1571"
     },
     {
      "name": "Paulik Barnabás",
-     "teamId": "1571",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1571"
     },
     {
      "name": "Sárdi Ádám",
-     "teamId": "1571",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1571"
     }
    ],
-   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
+   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
   },
   {
    "id": "x-55-L5E-202612071800-ekschon-tim-boccs-boccs",
@@ -2433,7 +2432,17 @@
     "goals": 4
    },
    "seasonsCount": 1,
-   "matchesPlayed": 7
+   "matchesPlayed": 8
+  },
+  {
+   "teamId": "1571",
+   "bestLeague": "L5E",
+   "topScorer": {
+    "name": "Benczik-Hrncsár Áron",
+    "goals": 2
+   },
+   "seasonsCount": 1,
+   "matchesPlayed": 8
   },
   {
    "teamId": "171",
@@ -2466,20 +2475,20 @@
    "matchesPlayed": 9
   },
   {
-   "teamId": "1571",
-   "bestLeague": "L5E",
+   "teamId": "1476",
+   "bestLeague": "L5C",
    "topScorer": {
-    "name": "Benczik-Hrncsár Áron",
-    "goals": 2
+    "name": "Vitényi Dávid",
+    "goals": 4
    },
-   "seasonsCount": 1,
-   "matchesPlayed": 7
+   "seasonsCount": 2,
+   "matchesPlayed": 9
   },
   {
    "teamId": "1532",
    "bestLeague": "L5A",
    "topScorer": {
-    "name": "Czibula Márk Milán",
+    "name": "Kalapos Titusz",
     "goals": 3
    },
    "seasonsCount": 2,
@@ -2493,27 +2502,17 @@
     "goals": 8
    },
    "seasonsCount": 27,
-   "matchesPlayed": 7
-  },
-  {
-   "teamId": "1476",
-   "bestLeague": "L5C",
-   "topScorer": {
-    "name": "Vitényi Dávid",
-    "goals": 4
-   },
-   "seasonsCount": 2,
-   "matchesPlayed": 7
+   "matchesPlayed": 8
   },
   {
    "teamId": "1561",
    "bestLeague": "L5E",
    "topScorer": {
-    "name": "Kozák Márton",
+    "name": "Gergely Szilárd",
     "goals": 3
    },
    "seasonsCount": 1,
-   "matchesPlayed": 8
+   "matchesPlayed": 9
   },
   {
    "teamId": "1536",
@@ -2523,7 +2522,7 @@
     "goals": 5
    },
    "seasonsCount": 3,
-   "matchesPlayed": 8
+   "matchesPlayed": 10
   }
  ]
 }

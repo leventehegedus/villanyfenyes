@@ -10,16 +10,16 @@
    "label": "2026 - Ősz",
    "league": "L2B",
    "finished": false,
-   "position": 5,
+   "position": 7,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 6,
+    "played": 7,
     "won": 4,
     "drawn": 0,
-    "lost": 2,
-    "goalsFor": 33,
-    "goalsAgainst": 36,
+    "lost": 3,
+    "goalsFor": 38,
+    "goalsAgainst": 46,
     "points": 12
    }
   },
@@ -263,6 +263,19 @@
     "goalsAgainst": 3,
     "points": 3
    }
+  },
+  {
+   "teamId": "37",
+   "name": "CF Babinénik",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 5,
+    "goalsAgainst": 10,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -362,9 +375,15 @@
  "cleanSheets": 0,
  "failedToScore": 4,
  "scorers": {
-  "playedMatches": 17,
-  "coveredMatches": 17,
+  "playedMatches": 18,
+  "coveredMatches": 18,
   "rows": [
+   {
+    "name": "Juhász Csongor",
+    "goals": 12,
+    "matches": 6,
+    "hatTricks": 1
+   },
    {
     "name": "Hegedüs Dániel",
     "goals": 10,
@@ -372,32 +391,26 @@
     "hatTricks": 1
    },
    {
-    "name": "Juhász Csongor",
-    "goals": 10,
-    "matches": 5,
-    "hatTricks": 1
-   },
-   {
     "name": "Hornyák Krisztofer",
-    "goals": 7,
-    "matches": 5,
+    "goals": 8,
+    "matches": 6,
     "hatTricks": 0
    },
    {
     "name": "Pallaghy József Barnabás",
-    "goals": 5,
-    "matches": 3,
+    "goals": 6,
+    "matches": 4,
+    "hatTricks": 0
+   },
+   {
+    "name": "Hegedüs Balázs",
+    "goals": 2,
+    "matches": 2,
     "hatTricks": 0
    },
    {
     "name": "Kovács Bence Gábor",
     "goals": 2,
-    "matches": 1,
-    "hatTricks": 0
-   },
-   {
-    "name": "Hegedüs Balázs",
-    "goals": 1,
     "matches": 1,
     "hatTricks": 0
    },

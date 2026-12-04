@@ -10,16 +10,16 @@
    "label": "2026 - Ősz",
    "league": "L3D",
    "finished": false,
-   "position": 2,
+   "position": 3,
    "teamsInLeague": 12,
-   "marker": "promotion",
+   "marker": null,
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 5,
     "drawn": 4,
-    "lost": 1,
-    "goalsFor": 71,
-    "goalsAgainst": 57,
+    "lost": 2,
+    "goalsFor": 78,
+    "goalsAgainst": 72,
     "points": 19
    }
   }
@@ -143,6 +143,19 @@
    }
   },
   {
+   "teamId": "85",
+   "name": "AFST",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 7,
+    "goalsAgainst": 15,
+    "points": 0
+   }
+  },
+  {
    "teamId": "40",
    "name": "AS Kóma",
    "totals": {
@@ -169,11 +182,11 @@
   "biggestDefeat": {
    "seasonId": 55,
    "league": "L3D",
-   "matchId": "56821",
-   "kickoff": "2026-09-30T17:00:00.000Z",
-   "opponentId": "1489",
-   "goalsFor": 9,
-   "goalsAgainst": 14
+   "matchId": "57382",
+   "kickoff": "2026-11-26T19:00:00.000Z",
+   "opponentId": "85",
+   "goalsFor": 7,
+   "goalsAgainst": 15
   },
   "highestScoring": {
    "seasonId": 55,
@@ -191,24 +204,24 @@
    "from": {
     "seasonId": 55,
     "league": "L3D",
-    "matchId": "57136",
-    "kickoff": "2026-10-30T17:00:00.000Z",
-    "opponentId": "84",
-    "goalsFor": 8,
-    "goalsAgainst": 5
+    "matchId": "56542",
+    "kickoff": "2026-08-31T17:00:00.000Z",
+    "opponentId": "175",
+    "goalsFor": 5,
+    "goalsAgainst": 0
    },
    "to": {
     "seasonId": 55,
     "league": "L3D",
-    "matchId": "57485",
-    "kickoff": "2026-12-01T19:00:00.000Z",
-    "opponentId": "40",
-    "goalsFor": 9,
-    "goalsAgainst": 3
+    "matchId": "56563",
+    "kickoff": "2026-09-09T17:00:00.000Z",
+    "opponentId": "104",
+    "goalsFor": 11,
+    "goalsAgainst": 9
    }
   },
   "unbeaten": {
-   "length": 5,
+   "length": 4,
    "from": {
     "seasonId": 55,
     "league": "L3D",
@@ -221,11 +234,11 @@
    "to": {
     "seasonId": 55,
     "league": "L3D",
-    "matchId": "57485",
-    "kickoff": "2026-12-01T19:00:00.000Z",
-    "opponentId": "40",
-    "goalsFor": 9,
-    "goalsAgainst": 3
+    "matchId": "57136",
+    "kickoff": "2026-10-30T17:00:00.000Z",
+    "opponentId": "84",
+    "goalsFor": 8,
+    "goalsAgainst": 5
    }
   },
   "loss": {
@@ -233,46 +246,46 @@
    "from": {
     "seasonId": 55,
     "league": "L3D",
-    "matchId": "56821",
-    "kickoff": "2026-09-30T17:00:00.000Z",
-    "opponentId": "1489",
-    "goalsFor": 9,
-    "goalsAgainst": 14
+    "matchId": "57382",
+    "kickoff": "2026-11-26T19:00:00.000Z",
+    "opponentId": "85",
+    "goalsFor": 7,
+    "goalsAgainst": 15
    },
    "to": {
     "seasonId": 55,
     "league": "L3D",
-    "matchId": "56821",
-    "kickoff": "2026-09-30T17:00:00.000Z",
-    "opponentId": "1489",
-    "goalsFor": 9,
-    "goalsAgainst": 14
+    "matchId": "57382",
+    "kickoff": "2026-11-26T19:00:00.000Z",
+    "opponentId": "85",
+    "goalsFor": 7,
+    "goalsAgainst": 15
    }
   }
  },
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Budavári Bendegúz",
-    "goals": 20,
-    "matches": 5,
-    "hatTricks": 5
+    "goals": 23,
+    "matches": 6,
+    "hatTricks": 6
    },
    {
     "name": "Török Tamás",
-    "goals": 16,
-    "matches": 8,
+    "goals": 17,
+    "matches": 9,
     "hatTricks": 2
    },
    {
     "name": "Hamburger Ákos",
-    "goals": 12,
-    "matches": 6,
-    "hatTricks": 1
+    "goals": 15,
+    "matches": 7,
+    "hatTricks": 2
    },
    {
     "name": "Csorba Adrián",

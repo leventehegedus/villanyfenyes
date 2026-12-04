@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L5D",
    "finished": false,
-   "position": 6,
+   "position": 5,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
+    "played": 9,
     "won": 4,
-    "drawn": 0,
+    "drawn": 1,
     "lost": 4,
-    "goalsFor": 27,
-    "goalsAgainst": 41,
-    "points": 12
+    "goalsFor": 31,
+    "goalsAgainst": 45,
+    "points": 13
    }
   }
  ],
@@ -128,6 +128,19 @@
     "goalsAgainst": 5,
     "points": 3
    }
+  },
+  {
+   "teamId": "155",
+   "name": "K FC",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 1,
+    "lost": 0,
+    "goalsFor": 4,
+    "goalsAgainst": 4,
+    "points": 1
+   }
   }
  ],
  "records": {
@@ -186,20 +199,20 @@
    "from": {
     "seasonId": 55,
     "league": "L5D",
-    "matchId": "56494",
-    "kickoff": "2026-09-03T17:00:00.000Z",
-    "opponentId": "144",
-    "goalsFor": 5,
-    "goalsAgainst": 3
+    "matchId": "57658",
+    "kickoff": "2026-11-09T20:00:00.000Z",
+    "opponentId": "1522",
+    "goalsFor": 7,
+    "goalsAgainst": 5
    },
    "to": {
     "seasonId": 55,
     "league": "L5D",
-    "matchId": "56623",
-    "kickoff": "2026-09-07T19:00:00.000Z",
-    "opponentId": "195",
-    "goalsFor": 3,
-    "goalsAgainst": 2
+    "matchId": "57379",
+    "kickoff": "2026-11-26T18:00:00.000Z",
+    "opponentId": "155",
+    "goalsFor": 4,
+    "goalsAgainst": 4
    }
   },
   "loss": {
@@ -227,13 +240,25 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Horváth Attila",
+    "goals": 5,
+    "matches": 5,
+    "hatTricks": 0
+   },
+   {
+    "name": "Becsei Erik",
     "goals": 4,
-    "matches": 4,
+    "matches": 3,
+    "hatTricks": 0
+   },
+   {
+    "name": "Szemesi Gábor",
+    "goals": 4,
+    "matches": 3,
     "hatTricks": 0
    },
    {
@@ -249,20 +274,8 @@
     "hatTricks": 1
    },
    {
-    "name": "Szemesi Gábor",
-    "goals": 3,
-    "matches": 2,
-    "hatTricks": 0
-   },
-   {
     "name": "Tóth Bence",
     "goals": 3,
-    "matches": 2,
-    "hatTricks": 0
-   },
-   {
-    "name": "Becsei Erik",
-    "goals": 2,
     "matches": 2,
     "hatTricks": 0
    },

@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L3D",
    "finished": false,
-   "position": 9,
+   "position": 6,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
-    "won": 3,
+    "played": 10,
+    "won": 4,
     "drawn": 2,
     "lost": 4,
-    "goalsFor": 41,
-    "goalsAgainst": 48,
-    "points": 11
+    "goalsFor": 46,
+    "goalsAgainst": 52,
+    "points": 14
    }
   }
  ],
@@ -141,6 +141,19 @@
     "goalsAgainst": 5,
     "points": 3
    }
+  },
+  {
+   "teamId": "196",
+   "name": "Koma Sutra",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 4,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -174,7 +187,7 @@
  },
  "streaks": {
   "win": {
-   "length": 1,
+   "length": 2,
    "from": {
     "seasonId": 55,
     "league": "L3D",
@@ -187,11 +200,11 @@
    "to": {
     "seasonId": 55,
     "league": "L3D",
-    "matchId": "57366",
-    "kickoff": "2026-11-26T19:00:00.000Z",
-    "opponentId": "67",
-    "goalsFor": 7,
-    "goalsAgainst": 5
+    "matchId": "57453",
+    "kickoff": "2026-12-03T19:00:00.000Z",
+    "opponentId": "196",
+    "goalsFor": 5,
+    "goalsAgainst": 4
    }
   },
   "unbeaten": {
@@ -240,8 +253,8 @@
  "cleanSheets": 1,
  "failedToScore": 2,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Rieger Ádám",
@@ -251,14 +264,20 @@
    },
    {
     "name": "Tóth Artúr Benedek",
-    "goals": 9,
-    "matches": 3,
-    "hatTricks": 2
+    "goals": 12,
+    "matches": 4,
+    "hatTricks": 3
    },
    {
     "name": "Pálfay András",
     "goals": 4,
     "matches": 3,
+    "hatTricks": 0
+   },
+   {
+    "name": "Gönczi László",
+    "goals": 3,
+    "matches": 2,
     "hatTricks": 0
    },
    {
@@ -282,12 +301,6 @@
    {
     "name": "Járai Gergely",
     "goals": 2,
-    "matches": 1,
-    "hatTricks": 0
-   },
-   {
-    "name": "Gönczi László",
-    "goals": 1,
     "matches": 1,
     "hatTricks": 0
    }

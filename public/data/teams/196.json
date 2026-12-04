@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 3,
     "drawn": 1,
-    "lost": 5,
-    "goalsFor": 37,
-    "goalsAgainst": 51,
+    "lost": 6,
+    "goalsFor": 41,
+    "goalsAgainst": 56,
     "points": 10
    }
   },
@@ -1141,6 +1141,19 @@
     "goalsAgainst": 9,
     "points": 0
    }
+  },
+  {
+   "teamId": "84",
+   "name": "Töretlen FC",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 4,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -1240,8 +1253,8 @@
  "cleanSheets": 11,
  "failedToScore": 8,
  "scorers": {
-  "playedMatches": 198,
-  "coveredMatches": 198,
+  "playedMatches": 199,
+  "coveredMatches": 199,
   "rows": [
    {
     "name": "Schneider Dávid",
@@ -1251,8 +1264,8 @@
    },
    {
     "name": "toth dani",
-    "goals": 7,
-    "matches": 5,
+    "goals": 9,
+    "matches": 6,
     "hatTricks": 0
    },
    {
@@ -1260,6 +1273,12 @@
     "goals": 6,
     "matches": 3,
     "hatTricks": 1
+   },
+   {
+    "name": "Csanaki Péter",
+    "goals": 3,
+    "matches": 2,
+    "hatTricks": 0
    },
    {
     "name": "Gáspár Attila",
@@ -1287,12 +1306,6 @@
    },
    {
     "name": "Balogh János",
-    "goals": 1,
-    "matches": 1,
-    "hatTricks": 0
-   },
-   {
-    "name": "Csanaki Péter",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0

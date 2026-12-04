@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 7,
+    "played": 8,
     "won": 2,
     "drawn": 0,
-    "lost": 5,
-    "goalsFor": 22,
-    "goalsAgainst": 43,
+    "lost": 6,
+    "goalsFor": 24,
+    "goalsAgainst": 50,
     "points": 6
    }
   }
@@ -115,6 +115,19 @@
     "goalsAgainst": 5,
     "points": 0
    }
+  },
+  {
+   "teamId": "1533",
+   "name": "Sördögök",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 2,
+    "goalsAgainst": 7,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -190,7 +203,7 @@
    }
   },
   "loss": {
-   "length": 4,
+   "length": 5,
    "from": {
     "seasonId": 55,
     "league": "L5B",
@@ -203,19 +216,19 @@
    "to": {
     "seasonId": 55,
     "league": "L5B",
-    "matchId": "57268",
-    "kickoff": "2026-11-10T19:00:00.000Z",
-    "opponentId": "1483",
-    "goalsFor": 0,
-    "goalsAgainst": 5
+    "matchId": "57419",
+    "kickoff": "2026-11-27T18:00:00.000Z",
+    "opponentId": "1533",
+    "goalsFor": 2,
+    "goalsAgainst": 7
    }
   }
  },
  "cleanSheets": 0,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
+  "playedMatches": 8,
+  "coveredMatches": 8,
   "rows": [
    {
     "name": "Lakatos Márk",

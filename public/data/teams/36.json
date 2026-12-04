@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
-    "won": 4,
+    "played": 10,
+    "won": 5,
     "drawn": 0,
     "lost": 5,
-    "goalsFor": 27,
-    "goalsAgainst": 30,
-    "points": 12
+    "goalsFor": 30,
+    "goalsAgainst": 32,
+    "points": 15
    }
   }
  ],
@@ -141,6 +141,19 @@
     "goalsAgainst": 6,
     "points": 0
    }
+  },
+  {
+   "teamId": "205",
+   "name": "KFC Light",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 3,
+    "goalsAgainst": 2,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -240,23 +253,23 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Fazakas Csaba",
+    "goals": 6,
+    "matches": 5,
+    "hatTricks": 0
+   },
+   {
+    "name": "Végső Bence Levente",
     "goals": 5,
     "matches": 4,
     "hatTricks": 0
    },
    {
     "name": "Sziráki Tamás",
-    "goals": 4,
-    "matches": 3,
-    "hatTricks": 0
-   },
-   {
-    "name": "Végső Bence Levente",
     "goals": 4,
     "matches": 3,
     "hatTricks": 0
@@ -292,6 +305,12 @@
     "hatTricks": 0
    },
    {
+    "name": "Tuska Tomaj",
+    "goals": 2,
+    "matches": 2,
+    "hatTricks": 0
+   },
+   {
     "name": "Bognár Csongor",
     "goals": 1,
     "matches": 1,
@@ -299,12 +318,6 @@
    },
    {
     "name": "Nős Botond",
-    "goals": 1,
-    "matches": 1,
-    "hatTricks": 0
-   },
-   {
-    "name": "Tuska Tomaj",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0

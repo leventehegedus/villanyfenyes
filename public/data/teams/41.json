@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L3C",
    "finished": false,
-   "position": 6,
+   "position": 5,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 7,
-    "won": 3,
+    "played": 8,
+    "won": 4,
     "drawn": 1,
     "lost": 3,
-    "goalsFor": 35,
+    "goalsFor": 38,
     "goalsAgainst": 33,
-    "points": 10
+    "points": 13
    }
   },
   {
@@ -211,6 +211,19 @@
     "goalsAgainst": 3,
     "points": 3
    }
+  },
+  {
+   "teamId": "1496",
+   "name": "Tröger Fc",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 3,
+    "goalsAgainst": 0,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -244,7 +257,7 @@
  },
  "streaks": {
   "win": {
-   "length": 1,
+   "length": 2,
    "from": {
     "seasonId": 55,
     "league": "L3C",
@@ -257,15 +270,15 @@
    "to": {
     "seasonId": 55,
     "league": "L3C",
-    "matchId": "56683",
-    "kickoff": "2026-11-19T20:00:00.000Z",
-    "opponentId": "77",
-    "goalsFor": 5,
-    "goalsAgainst": 3
+    "matchId": "57403",
+    "kickoff": "2026-11-24T18:00:00.000Z",
+    "opponentId": "1496",
+    "goalsFor": 3,
+    "goalsAgainst": 0
    }
   },
   "unbeaten": {
-   "length": 3,
+   "length": 4,
    "from": {
     "seasonId": 55,
     "league": "L3C",
@@ -278,11 +291,11 @@
    "to": {
     "seasonId": 55,
     "league": "L3C",
-    "matchId": "56683",
-    "kickoff": "2026-11-19T20:00:00.000Z",
-    "opponentId": "77",
-    "goalsFor": 5,
-    "goalsAgainst": 3
+    "matchId": "57403",
+    "kickoff": "2026-11-24T18:00:00.000Z",
+    "opponentId": "1496",
+    "goalsFor": 3,
+    "goalsAgainst": 0
    }
   },
   "loss": {
@@ -307,17 +320,17 @@
    }
   }
  },
- "cleanSheets": 0,
+ "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 13,
-  "coveredMatches": 13,
+  "playedMatches": 14,
+  "coveredMatches": 14,
   "rows": [
    {
     "name": "Dr. Lukács Dávid",
-    "goals": 11,
-    "matches": 4,
-    "hatTricks": 2
+    "goals": 14,
+    "matches": 5,
+    "hatTricks": 3
    },
    {
     "name": "Ferincz Ákos",

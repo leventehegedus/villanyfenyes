@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
-    "won": 5,
+    "played": 10,
+    "won": 6,
     "drawn": 1,
     "lost": 3,
-    "goalsFor": 53,
-    "goalsAgainst": 40,
-    "points": 16
+    "goalsFor": 58,
+    "goalsAgainst": 43,
+    "points": 19
    }
   }
  ],
@@ -130,6 +130,19 @@
    }
   },
   {
+   "teamId": "106",
+   "name": "Gyros FC",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 3,
+    "points": 3
+   }
+  },
+  {
    "teamId": "54",
    "name": "Szürkemackók",
    "totals": {
@@ -178,24 +191,24 @@
    "from": {
     "seasonId": 55,
     "league": "L4B",
-    "matchId": "56576",
-    "kickoff": "2026-09-07T17:00:00.000Z",
-    "opponentId": "102",
-    "goalsFor": 7,
-    "goalsAgainst": 2
+    "matchId": "57398",
+    "kickoff": "2026-11-26T20:00:00.000Z",
+    "opponentId": "106",
+    "goalsFor": 5,
+    "goalsAgainst": 3
    },
    "to": {
     "seasonId": 55,
     "league": "L4B",
-    "matchId": "56658",
-    "kickoff": "2026-09-14T18:00:00.000Z",
-    "opponentId": "130",
-    "goalsFor": 9,
-    "goalsAgainst": 3
+    "matchId": "57490",
+    "kickoff": "2026-12-01T18:00:00.000Z",
+    "opponentId": "54",
+    "goalsFor": 6,
+    "goalsAgainst": 5
    }
   },
   "unbeaten": {
-   "length": 2,
+   "length": 3,
    "from": {
     "seasonId": 55,
     "league": "L4B",
@@ -240,8 +253,8 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Pusztai Bertalan",
@@ -251,14 +264,14 @@
    },
    {
     "name": "Daniel collada nolent",
-    "goals": 9,
-    "matches": 5,
-    "hatTricks": 1
+    "goals": 12,
+    "matches": 6,
+    "hatTricks": 2
    },
    {
     "name": "Matteo Signoretto",
-    "goals": 9,
-    "matches": 6,
+    "goals": 11,
+    "matches": 7,
     "hatTricks": 1
    },
    {

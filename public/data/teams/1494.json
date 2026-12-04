@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L4D",
    "finished": false,
-   "position": 6,
+   "position": 8,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
+    "played": 9,
     "won": 3,
-    "drawn": 1,
+    "drawn": 2,
     "lost": 4,
-    "goalsFor": 49,
-    "goalsAgainst": 42,
-    "points": 10
+    "goalsFor": 52,
+    "goalsAgainst": 45,
+    "points": 11
    }
   }
  ],
@@ -128,6 +128,19 @@
     "goalsAgainst": 3,
     "points": 0
    }
+  },
+  {
+   "teamId": "1528",
+   "name": "A Focicsapat",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 1,
+    "lost": 0,
+    "goalsFor": 3,
+    "goalsAgainst": 3,
+    "points": 1
+   }
   }
  ],
  "records": {
@@ -227,24 +240,24 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Schön Boldizsár",
-    "goals": 18,
-    "matches": 7,
+    "goals": 19,
+    "matches": 8,
     "hatTricks": 4
+   },
+   {
+    "name": "Szauer Miklós",
+    "goals": 10,
+    "matches": 6,
+    "hatTricks": 1
    },
    {
     "name": "Bayer Ákos",
     "goals": 9,
-    "matches": 5,
-    "hatTricks": 1
-   },
-   {
-    "name": "Szauer Miklós",
-    "goals": 8,
     "matches": 5,
     "hatTricks": 1
    },

@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 6,
+    "played": 7,
     "won": 2,
     "drawn": 0,
-    "lost": 4,
-    "goalsFor": 19,
-    "goalsAgainst": 49,
+    "lost": 5,
+    "goalsFor": 20,
+    "goalsAgainst": 57,
     "points": 6
    }
   },
@@ -146,6 +146,19 @@
     "goalsAgainst": 15,
     "points": 0
    }
+  },
+  {
+   "teamId": "123",
+   "name": "Dzsum Dzsum",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 1,
+    "goalsAgainst": 8,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -223,30 +236,30 @@
   "loss": {
    "length": 3,
    "from": {
-    "seasonId": 54,
-    "league": "L1",
-    "matchId": "48108",
-    "kickoff": "2026-06-15T18:00:00.000Z",
-    "opponentId": "41",
-    "goalsFor": 1,
-    "goalsAgainst": 8
+    "seasonId": 55,
+    "league": "L2B",
+    "matchId": "56993",
+    "kickoff": "2026-10-15T16:00:00.000Z",
+    "opponentId": "116",
+    "goalsFor": 3,
+    "goalsAgainst": 15
    },
    "to": {
-    "seasonId": 54,
-    "league": "L1",
-    "matchId": "48189",
-    "kickoff": "2026-07-15T19:00:00.000Z",
-    "opponentId": "37",
-    "goalsFor": 8,
-    "goalsAgainst": 12
+    "seasonId": 55,
+    "league": "L2B",
+    "matchId": "57402",
+    "kickoff": "2026-11-25T17:00:00.000Z",
+    "opponentId": "123",
+    "goalsFor": 1,
+    "goalsAgainst": 8
    }
   }
  },
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Hanák Zoltán",

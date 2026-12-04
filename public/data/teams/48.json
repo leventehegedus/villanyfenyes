@@ -10,16 +10,16 @@
    "label": "2026 - Ősz",
    "league": "L2A",
    "finished": false,
-   "position": 5,
+   "position": 6,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
+    "played": 9,
     "won": 4,
     "drawn": 0,
-    "lost": 4,
-    "goalsFor": 50,
-    "goalsAgainst": 40,
+    "lost": 5,
+    "goalsFor": 53,
+    "goalsAgainst": 47,
     "points": 12
    }
   },
@@ -473,6 +473,19 @@
     "goalsAgainst": 9,
     "points": 0
    }
+  },
+  {
+   "teamId": "45",
+   "name": "National Sechs",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 3,
+    "goalsAgainst": 7,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -572,8 +585,8 @@
  "cleanSheets": 4,
  "failedToScore": 2,
  "scorers": {
-  "playedMatches": 52,
-  "coveredMatches": 52,
+  "playedMatches": 53,
+  "coveredMatches": 53,
   "rows": [
    {
     "name": "Varga Levente",

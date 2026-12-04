@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L2A",
    "finished": false,
-   "position": 6,
+   "position": 5,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
-    "won": 3,
+    "played": 10,
+    "won": 4,
     "drawn": 2,
     "lost": 4,
-    "goalsFor": 38,
-    "goalsAgainst": 54,
-    "points": 11
+    "goalsFor": 42,
+    "goalsAgainst": 57,
+    "points": 14
    }
   },
   {
@@ -564,6 +564,19 @@
     "goalsAgainst": 8,
     "points": 3
    }
+  },
+  {
+   "teamId": "136",
+   "name": "Leverpool",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 4,
+    "goalsAgainst": 3,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -599,22 +612,22 @@
   "win": {
    "length": 3,
    "from": {
-    "seasonId": 14,
-    "league": "L1",
-    "matchId": "10191",
-    "kickoff": "2019-04-01T17:00:00.000Z",
-    "opponentId": "74",
-    "goalsFor": 7,
-    "goalsAgainst": 2
+    "seasonId": 55,
+    "league": "L2A",
+    "matchId": "57124",
+    "kickoff": "2026-10-27T20:00:00.000Z",
+    "opponentId": "188",
+    "goalsFor": 5,
+    "goalsAgainst": 0
    },
    "to": {
-    "seasonId": 14,
-    "league": "L1",
-    "matchId": "10202",
-    "kickoff": "2019-04-15T17:00:00.000Z",
-    "opponentId": "199",
-    "goalsFor": 5,
-    "goalsAgainst": 4
+    "seasonId": 55,
+    "league": "L2A",
+    "matchId": "57411",
+    "kickoff": "2026-11-24T17:00:00.000Z",
+    "opponentId": "136",
+    "goalsFor": 4,
+    "goalsAgainst": 3
    }
   },
   "unbeaten": {
@@ -622,19 +635,19 @@
    "from": {
     "seasonId": 55,
     "league": "L2A",
-    "matchId": "56694",
-    "kickoff": "2026-09-15T18:00:00.000Z",
-    "opponentId": "115",
-    "goalsFor": 7,
-    "goalsAgainst": 2
+    "matchId": "57124",
+    "kickoff": "2026-10-27T20:00:00.000Z",
+    "opponentId": "188",
+    "goalsFor": 5,
+    "goalsAgainst": 0
    },
    "to": {
     "seasonId": 55,
     "league": "L2A",
-    "matchId": "56850",
-    "kickoff": "2026-10-02T19:00:00.000Z",
-    "opponentId": "70",
-    "goalsFor": 3,
+    "matchId": "57411",
+    "kickoff": "2026-11-24T17:00:00.000Z",
+    "opponentId": "136",
+    "goalsFor": 4,
     "goalsAgainst": 3
    }
   },
@@ -663,8 +676,8 @@
  "cleanSheets": 2,
  "failedToScore": 2,
  "scorers": {
-  "playedMatches": 52,
-  "coveredMatches": 52,
+  "playedMatches": 53,
+  "coveredMatches": 53,
   "rows": [
    {
     "name": "Szabó Roland",
@@ -680,8 +693,8 @@
    },
    {
     "name": "Horváth Barnabás",
-    "goals": 4,
-    "matches": 3,
+    "goals": 5,
+    "matches": 4,
     "hatTricks": 0
    },
    {
@@ -693,6 +706,12 @@
    {
     "name": "Szabó Patrik",
     "goals": 4,
+    "matches": 1,
+    "hatTricks": 1
+   },
+   {
+    "name": "Nieselberger Ádám",
+    "goals": 3,
     "matches": 1,
     "hatTricks": 1
    },

@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
-    "won": 4,
+    "played": 10,
+    "won": 5,
     "drawn": 1,
     "lost": 4,
-    "goalsFor": 39,
-    "goalsAgainst": 40,
-    "points": 13
+    "goalsFor": 50,
+    "goalsAgainst": 44,
+    "points": 16
    }
   },
   {
@@ -270,13 +270,13 @@
    "teamId": "149",
    "name": "Nagyon fincsi",
    "totals": {
-    "played": 3,
-    "won": 2,
+    "played": 4,
+    "won": 3,
     "drawn": 0,
     "lost": 1,
-    "goalsFor": 12,
-    "goalsAgainst": 10,
-    "points": 6
+    "goalsFor": 23,
+    "goalsAgainst": 14,
+    "points": 9
    }
   },
   {
@@ -533,8 +533,8 @@
  "cleanSheets": 2,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 52,
-  "coveredMatches": 52,
+  "playedMatches": 53,
+  "coveredMatches": 53,
   "rows": [
    {
     "name": "Horváth Olivér",

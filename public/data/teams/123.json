@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 7,
-    "won": 5,
+    "played": 8,
+    "won": 6,
     "drawn": 1,
     "lost": 1,
-    "goalsFor": 45,
-    "goalsAgainst": 28,
-    "points": 16
+    "goalsFor": 53,
+    "goalsAgainst": 29,
+    "points": 19
    }
   }
  ],
@@ -115,17 +115,30 @@
     "goalsAgainst": 1,
     "points": 3
    }
+  },
+  {
+   "teamId": "73",
+   "name": "Kulákok",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 8,
+    "goalsAgainst": 1,
+    "points": 3
+   }
   }
  ],
  "records": {
   "biggestWin": {
    "seasonId": 55,
    "league": "L2B",
-   "matchId": "57048",
-   "kickoff": "2026-10-20T18:00:00.000Z",
-   "opponentId": "28",
+   "matchId": "57402",
+   "kickoff": "2026-11-25T17:00:00.000Z",
+   "opponentId": "73",
    "goalsFor": 8,
-   "goalsAgainst": 2
+   "goalsAgainst": 1
   },
   "biggestDefeat": {
    "seasonId": 55,
@@ -148,7 +161,7 @@
  },
  "streaks": {
   "win": {
-   "length": 2,
+   "length": 3,
    "from": {
     "seasonId": 55,
     "league": "L2B",
@@ -161,15 +174,15 @@
    "to": {
     "seasonId": 55,
     "league": "L2B",
-    "matchId": "57353",
-    "kickoff": "2026-11-20T19:00:00.000Z",
-    "opponentId": "182",
-    "goalsFor": 3,
+    "matchId": "57402",
+    "kickoff": "2026-11-25T17:00:00.000Z",
+    "opponentId": "73",
+    "goalsFor": 8,
     "goalsAgainst": 1
    }
   },
   "unbeaten": {
-   "length": 4,
+   "length": 5,
    "from": {
     "seasonId": 55,
     "league": "L2B",
@@ -182,10 +195,10 @@
    "to": {
     "seasonId": 55,
     "league": "L2B",
-    "matchId": "57353",
-    "kickoff": "2026-11-20T19:00:00.000Z",
-    "opponentId": "182",
-    "goalsFor": 3,
+    "matchId": "57402",
+    "kickoff": "2026-11-25T17:00:00.000Z",
+    "opponentId": "73",
+    "goalsFor": 8,
     "goalsAgainst": 1
    }
   },
@@ -214,30 +227,36 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
+  "playedMatches": 8,
+  "coveredMatches": 8,
   "rows": [
    {
     "name": "Mendebaba Szásá",
-    "goals": 7,
-    "matches": 3,
+    "goals": 9,
+    "matches": 4,
     "hatTricks": 1
    },
    {
     "name": "Albrecht Armand",
-    "goals": 5,
+    "goals": 7,
+    "matches": 5,
+    "hatTricks": 0
+   },
+   {
+    "name": "Kecskeméti Róbert Zoltán",
+    "goals": 6,
     "matches": 4,
     "hatTricks": 0
    },
    {
     "name": "Dr. Kincses András",
-    "goals": 4,
-    "matches": 4,
+    "goals": 5,
+    "matches": 5,
     "hatTricks": 0
    },
    {
-    "name": "Kecskeméti Róbert Zoltán",
-    "goals": 4,
+    "name": "Bolyós Erik",
+    "goals": 3,
     "matches": 3,
     "hatTricks": 0
    },
@@ -250,12 +269,6 @@
    {
     "name": "Mucsi Mihály",
     "goals": 3,
-    "matches": 2,
-    "hatTricks": 0
-   },
-   {
-    "name": "Bolyós Erik",
-    "goals": 2,
     "matches": 2,
     "hatTricks": 0
    },

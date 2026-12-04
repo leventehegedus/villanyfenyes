@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 3,
     "drawn": 2,
-    "lost": 4,
-    "goalsFor": 39,
-    "goalsAgainst": 61,
+    "lost": 5,
+    "goalsFor": 45,
+    "goalsAgainst": 69,
     "points": 11
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 12,
     "points": 0
    }
+  },
+  {
+   "teamId": "135",
+   "name": "Szakik",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 6,
+    "goalsAgainst": 8,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -220,29 +233,47 @@
    "from": {
     "seasonId": 55,
     "league": "L5G",
-    "matchId": "57169",
-    "kickoff": "2026-11-02T19:00:00.000Z",
-    "opponentId": "1534",
+    "matchId": "56905",
+    "kickoff": "2026-11-20T19:00:00.000Z",
+    "opponentId": "1488",
     "goalsFor": 4,
-    "goalsAgainst": 10
+    "goalsAgainst": 12
    },
    "to": {
     "seasonId": 55,
     "league": "L5G",
-    "matchId": "57266",
-    "kickoff": "2026-11-09T20:00:00.000Z",
-    "opponentId": "1567",
-    "goalsFor": 1,
-    "goalsAgainst": 10
+    "matchId": "57363",
+    "kickoff": "2026-11-23T20:00:00.000Z",
+    "opponentId": "135",
+    "goalsFor": 6,
+    "goalsAgainst": 8
    }
   }
  },
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
+   {
+    "name": "Gecsei Bendegúz István",
+    "goals": 9,
+    "matches": 4,
+    "hatTricks": 2
+   },
+   {
+    "name": "Balogh Marcell János",
+    "goals": 8,
+    "matches": 6,
+    "hatTricks": 1
+   },
+   {
+    "name": "Borbély Balázs",
+    "goals": 8,
+    "matches": 5,
+    "hatTricks": 1
+   },
    {
     "name": "Németh Norbert",
     "goals": 8,
@@ -250,27 +281,9 @@
     "hatTricks": 1
    },
    {
-    "name": "Balogh Marcell János",
-    "goals": 7,
-    "matches": 5,
-    "hatTricks": 1
-   },
-   {
-    "name": "Borbély Balázs",
-    "goals": 7,
-    "matches": 4,
-    "hatTricks": 1
-   },
-   {
     "name": "Baranyai Boldizsár Márton",
     "goals": 5,
     "matches": 2,
-    "hatTricks": 1
-   },
-   {
-    "name": "Gecsei Bendegúz István",
-    "goals": 5,
-    "matches": 3,
     "hatTricks": 1
    },
    {

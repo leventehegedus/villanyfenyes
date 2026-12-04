@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 7,
+    "played": 8,
     "won": 1,
     "drawn": 0,
-    "lost": 6,
-    "goalsFor": 22,
-    "goalsAgainst": 40,
+    "lost": 7,
+    "goalsFor": 27,
+    "goalsAgainst": 48,
     "points": 3
    }
   }
@@ -113,6 +113,19 @@
     "lost": 1,
     "goalsFor": 0,
     "goalsAgainst": 5,
+    "points": 0
+   }
+  },
+  {
+   "teamId": "121",
+   "name": "Kék Labdák",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 5,
+    "goalsAgainst": 8,
     "points": 0
    }
   }
@@ -214,25 +227,25 @@
  "cleanSheets": 0,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
+  "playedMatches": 8,
+  "coveredMatches": 8,
   "rows": [
    {
     "name": "Kocsis Gellért",
-    "goals": 8,
-    "matches": 4,
+    "goals": 9,
+    "matches": 5,
     "hatTricks": 2
    },
    {
     "name": "Csordás Kevin",
-    "goals": 7,
-    "matches": 4,
+    "goals": 8,
+    "matches": 5,
     "hatTricks": 1
    },
    {
     "name": "Jánosi Imre Hunor",
-    "goals": 2,
-    "matches": 2,
+    "goals": 4,
+    "matches": 3,
     "hatTricks": 0
    },
    {
@@ -243,6 +256,12 @@
    },
    {
     "name": "Cseresznye Zalán",
+    "goals": 1,
+    "matches": 1,
+    "hatTricks": 0
+   },
+   {
+    "name": "Horváth Balázs",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0

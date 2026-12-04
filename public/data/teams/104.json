@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 5,
     "drawn": 0,
-    "lost": 4,
-    "goalsFor": 60,
-    "goalsAgainst": 43,
+    "lost": 5,
+    "goalsFor": 65,
+    "goalsAgainst": 49,
     "points": 15
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 6,
     "points": 3
    }
+  },
+  {
+   "teamId": "1489",
+   "name": "Energ team",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 5,
+    "goalsAgainst": 6,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -240,8 +253,8 @@
  "cleanSheets": 0,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Levente Warta",

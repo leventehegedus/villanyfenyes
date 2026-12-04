@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L4C",
    "finished": false,
-   "position": 8,
+   "position": 5,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 6,
-    "won": 4,
+    "played": 7,
+    "won": 5,
     "drawn": 0,
     "lost": 2,
-    "goalsFor": 33,
-    "goalsAgainst": 29,
-    "points": 12
+    "goalsFor": 39,
+    "goalsAgainst": 33,
+    "points": 15
    }
   }
  ],
@@ -99,6 +99,19 @@
     "drawn": 0,
     "lost": 0,
     "goalsFor": 8,
+    "goalsAgainst": 4,
+    "points": 3
+   }
+  },
+  {
+   "teamId": "47",
+   "name": "team miller",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 6,
     "goalsAgainst": 4,
     "points": 3
    }
@@ -201,14 +214,14 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 6,
-  "coveredMatches": 6,
+  "playedMatches": 7,
+  "coveredMatches": 7,
   "rows": [
    {
     "name": "Váradi Vince",
-    "goals": 8,
-    "matches": 2,
-    "hatTricks": 1
+    "goals": 11,
+    "matches": 3,
+    "hatTricks": 2
    },
    {
     "name": "Pellet Dávid",
@@ -229,19 +242,19 @@
     "hatTricks": 0
    },
    {
-    "name": "Kókai Bálint",
-    "goals": 1,
-    "matches": 1,
-    "hatTricks": 0
-   },
-   {
     "name": "Kolok István Baksa",
-    "goals": 1,
-    "matches": 1,
+    "goals": 2,
+    "matches": 2,
     "hatTricks": 0
    },
    {
     "name": "Varga Lukács",
+    "goals": 2,
+    "matches": 2,
+    "hatTricks": 0
+   },
+   {
+    "name": "Kókai Bálint",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0

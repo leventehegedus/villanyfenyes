@@ -5,14 +5,14 @@
  "sourceUrl": "https://villanyfenyesbajnoksag.hu/tabella?selected_season=55&league=L3B",
  "teams": [
   {
-   "id": "30",
-   "siteId": 30,
-   "name": "no czuczor no party"
-  },
-  {
    "id": "98",
    "siteId": 98,
    "name": "Calcio Budarossa"
+  },
+  {
+   "id": "30",
+   "siteId": 30,
+   "name": "no czuczor no party"
   },
   {
    "id": "119",
@@ -20,9 +20,19 @@
    "name": "Egri Különítmény"
   },
   {
+   "id": "146",
+   "siteId": 146,
+   "name": "Lokomotív Akadémia"
+  },
+  {
    "id": "190",
    "siteId": 190,
    "name": "Csibészek"
+  },
+  {
+   "id": "43",
+   "siteId": 43,
+   "name": "FE-C FC"
   },
   {
    "id": "233",
@@ -35,19 +45,14 @@
    "name": "Szikla"
   },
   {
-   "id": "146",
-   "siteId": 146,
-   "name": "Lokomotív Akadémia"
-  },
-  {
-   "id": "43",
-   "siteId": 43,
-   "name": "FE-C FC"
-  },
-  {
    "id": "64",
    "siteId": 64,
    "name": "Vizes Zsömle"
+  },
+  {
+   "id": "27",
+   "siteId": 27,
+   "name": "Minden héten háború"
   },
   {
    "id": "168",
@@ -58,44 +63,38 @@
    "id": "72",
    "siteId": 72,
    "name": "Budai Bombázók"
-  },
-  {
-   "id": "27",
-   "siteId": 27,
-   "name": "Minden héten háború"
   }
  ],
  "standings": [
   {
    "position": 1,
-   "teamId": "30",
-   "played": 8,
-   "won": 6,
+   "teamId": "98",
+   "played": 10,
+   "won": 8,
    "drawn": 1,
    "lost": 1,
-   "goalsFor": 43,
-   "goalsAgainst": 31,
-   "goalDiff": 12,
-   "points": 19,
+   "goalsFor": 65,
+   "goalsAgainst": 41,
+   "goalDiff": 24,
+   "points": 25,
    "markers": [
-    "fewConceded",
+    "winStreak",
+    "manyGoals",
     "promotion"
    ]
   },
   {
    "position": 2,
-   "teamId": "98",
-   "played": 8,
-   "won": 6,
+   "teamId": "30",
+   "played": 9,
+   "won": 7,
    "drawn": 1,
    "lost": 1,
-   "goalsFor": 53,
-   "goalsAgainst": 34,
-   "goalDiff": 19,
-   "points": 19,
+   "goalsFor": 51,
+   "goalsAgainst": 37,
+   "goalDiff": 14,
+   "points": 22,
    "markers": [
-    "winStreak",
-    "manyGoals",
     "promotion"
    ]
   },
@@ -111,11 +110,28 @@
    "goalDiff": 24,
    "points": 18,
    "markers": [
-    "manyGoals"
+    "manyGoals",
+    "fewConceded"
    ]
   },
   {
    "position": 4,
+   "teamId": "146",
+   "played": 10,
+   "won": 5,
+   "drawn": 0,
+   "lost": 5,
+   "goalsFor": 62,
+   "goalsAgainst": 56,
+   "goalDiff": 6,
+   "points": 15,
+   "markers": [
+    "winStreak",
+    "manyGoals"
+   ]
+  },
+  {
+   "position": 5,
    "teamId": "190",
    "played": 8,
    "won": 4,
@@ -130,22 +146,38 @@
    ]
   },
   {
-   "position": 5,
-   "teamId": "233",
+   "position": 6,
+   "teamId": "43",
    "played": 9,
-   "won": 3,
-   "drawn": 3,
-   "lost": 3,
-   "goalsFor": 47,
-   "goalsAgainst": 47,
-   "goalDiff": 0,
+   "won": 4,
+   "drawn": 0,
+   "lost": 5,
+   "goalsFor": 46,
+   "goalsAgainst": 57,
+   "goalDiff": -11,
    "points": 12,
    "markers": [
+    "lossStreak"
+   ]
+  },
+  {
+   "position": 7,
+   "teamId": "233",
+   "played": 10,
+   "won": 3,
+   "drawn": 3,
+   "lost": 4,
+   "goalsFor": 53,
+   "goalsAgainst": 55,
+   "goalDiff": -2,
+   "points": 12,
+   "markers": [
+    "lossStreak",
     "manyGoals"
    ]
   },
   {
-   "position": 6,
+   "position": 8,
    "teamId": "162",
    "played": 8,
    "won": 4,
@@ -158,91 +190,60 @@
    "markers": []
   },
   {
-   "position": 7,
-   "teamId": "146",
-   "played": 8,
-   "won": 3,
-   "drawn": 0,
-   "lost": 5,
-   "goalsFor": 46,
-   "goalsAgainst": 50,
-   "goalDiff": -4,
-   "points": 9,
-   "markers": []
-  },
-  {
-   "position": 8,
-   "teamId": "43",
-   "played": 6,
-   "won": 3,
-   "drawn": 0,
-   "lost": 3,
-   "goalsFor": 27,
-   "goalsAgainst": 34,
-   "goalDiff": -7,
-   "points": 9,
-   "markers": []
-  },
-  {
    "position": 9,
    "teamId": "64",
-   "played": 6,
-   "won": 3,
+   "played": 9,
+   "won": 4,
    "drawn": 0,
-   "lost": 3,
-   "goalsFor": 19,
-   "goalsAgainst": 27,
-   "goalDiff": -8,
-   "points": 9,
-   "markers": [
-    "winStreak",
-    "fewConceded"
-   ]
+   "lost": 5,
+   "goalsFor": 28,
+   "goalsAgainst": 39,
+   "goalDiff": -11,
+   "points": 12,
+   "markers": []
   },
   {
    "position": 10,
-   "teamId": "168",
+   "teamId": "27",
    "played": 9,
    "won": 2,
-   "drawn": 0,
-   "lost": 7,
-   "goalsFor": 39,
-   "goalsAgainst": 52,
-   "goalDiff": -13,
-   "points": 6,
-   "markers": [
-    "lossStreak"
-   ]
+   "drawn": 2,
+   "lost": 5,
+   "goalsFor": 25,
+   "goalsAgainst": 39,
+   "goalDiff": -14,
+   "points": 8,
+   "markers": []
   },
   {
    "position": 11,
-   "teamId": "72",
-   "played": 7,
-   "won": 1,
-   "drawn": 1,
-   "lost": 5,
-   "goalsFor": 32,
-   "goalsAgainst": 43,
-   "goalDiff": -11,
-   "points": 4,
+   "teamId": "168",
+   "played": 10,
+   "won": 2,
+   "drawn": 0,
+   "lost": 8,
+   "goalsFor": 39,
+   "goalsAgainst": 57,
+   "goalDiff": -18,
+   "points": 6,
    "markers": [
+    "lossStreak",
     "relegation"
    ]
   },
   {
    "position": 12,
-   "teamId": "27",
-   "played": 6,
-   "won": 0,
-   "drawn": 2,
-   "lost": 4,
-   "goalsFor": 15,
-   "goalsAgainst": 30,
+   "teamId": "72",
+   "played": 9,
+   "won": 1,
+   "drawn": 1,
+   "lost": 7,
+   "goalsFor": 37,
+   "goalsAgainst": 52,
    "goalDiff": -15,
-   "points": 2,
+   "points": 4,
    "markers": [
     "lossStreak",
-    "fewConceded",
     "relegation"
    ]
   }
@@ -2202,27 +2203,27 @@
    "awayTeamId": "233",
    "kickoff": "2026-11-23T18:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 8,
+   "awayGoals": 6,
+   "status": "played",
    "scorers": [
     {
      "name": "Veres András",
-     "teamId": "233",
-     "goals": 3
+     "goals": 3,
+     "teamId": "233"
     },
     {
      "name": "Kovács Dorián",
-     "teamId": "233",
-     "goals": 2
+     "goals": 2,
+     "teamId": "233"
     },
     {
      "name": "Bagyinszki Dániel",
-     "teamId": "233",
-     "goals": 1
+     "goals": 1,
+     "teamId": "233"
     }
    ],
-   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
+   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
   },
   {
    "id": "57389",
@@ -2231,57 +2232,57 @@
    "awayTeamId": "98",
    "kickoff": "2026-11-24T17:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 7,
+   "awayGoals": 9,
+   "status": "played",
    "scorers": [
     {
      "name": "Bakucz Dániel Attila",
-     "teamId": "43",
-     "goals": 3
+     "goals": 3,
+     "teamId": "43"
     },
     {
      "name": "Szász Viktor",
-     "teamId": "43",
-     "goals": 2
+     "goals": 2,
+     "teamId": "43"
     },
     {
      "name": "Theobald Bence",
-     "teamId": "43",
-     "goals": 2
+     "goals": 2,
+     "teamId": "43"
     },
     {
      "name": "Bojtor Csongor Marcell",
-     "teamId": "98",
-     "goals": 2
+     "goals": 2,
+     "teamId": "98"
     },
     {
      "name": "Szemes Marcell",
-     "teamId": "98",
-     "goals": 2
+     "goals": 2,
+     "teamId": "98"
     },
     {
      "name": "Mészáros Bence",
-     "teamId": "98",
-     "goals": 2
+     "goals": 2,
+     "teamId": "98"
     },
     {
      "name": "Katona Sebestyén",
-     "teamId": "98",
-     "goals": 1
+     "goals": 1,
+     "teamId": "98"
     },
     {
      "name": "Prettenhoffer Gergő",
-     "teamId": "98",
-     "goals": 1
+     "goals": 1,
+     "teamId": "98"
     },
     {
      "name": "Kovács Ákos",
-     "teamId": "98",
-     "goals": 1
+     "goals": 1,
+     "teamId": "98"
     }
    ],
-   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
+   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
   },
   {
    "id": "57399",
@@ -2290,22 +2291,22 @@
    "awayTeamId": "72",
    "kickoff": "2026-11-25T17:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 5,
+   "awayGoals": 2,
+   "status": "played",
    "scorers": [
     {
      "name": "Cservenák Csaba",
-     "teamId": "64",
-     "goals": 3
+     "goals": 3,
+     "teamId": "64"
     },
     {
      "name": "Juhász László",
-     "teamId": "64",
-     "goals": 2
+     "goals": 2,
+     "teamId": "64"
     }
    ],
-   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
+   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
   },
   {
    "id": "57405",
@@ -2314,32 +2315,32 @@
    "awayTeamId": "146",
    "kickoff": "2026-11-26T17:00:00.000Z",
    "venue": "Bogdánfy_2",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 1,
+   "awayGoals": 6,
+   "status": "played",
    "scorers": [
     {
      "name": "Tóth Gellért",
-     "teamId": "27",
-     "goals": 1
+     "goals": 1,
+     "teamId": "27"
     },
     {
      "name": "Alács Mihály",
-     "teamId": "146",
-     "goals": 3
+     "goals": 3,
+     "teamId": "146"
     },
     {
      "name": "Mándi Ferenc",
-     "teamId": "146",
-     "goals": 2
+     "goals": 2,
+     "teamId": "146"
     },
     {
      "name": "Szikszay András Viktor",
-     "teamId": "146",
-     "goals": 1
+     "goals": 1,
+     "teamId": "146"
     }
    ],
-   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
+   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
   },
   {
    "id": "57481",
@@ -2352,7 +2353,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
+   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
   },
   {
    "id": "57431",
@@ -2365,7 +2366,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
+   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
   },
   {
    "id": "x-55-L3B-202612041700-egri-kulonitmeny-csibeszek",
@@ -2487,16 +2488,6 @@
  ],
  "summaries": [
   {
-   "teamId": "30",
-   "bestLeague": "L2A",
-   "topScorer": {
-    "name": "Méhes Levente",
-    "goals": 4
-   },
-   "seasonsCount": 20,
-   "matchesPlayed": 8
-  },
-  {
    "teamId": "98",
    "bestLeague": "L3B",
    "topScorer": {
@@ -2504,7 +2495,17 @@
     "goals": 6
    },
    "seasonsCount": 4,
-   "matchesPlayed": 8
+   "matchesPlayed": 10
+  },
+  {
+   "teamId": "30",
+   "bestLeague": "L2A",
+   "topScorer": {
+    "name": "Méhes Levente",
+    "goals": 4
+   },
+   "seasonsCount": 20,
+   "matchesPlayed": 9
   },
   {
    "teamId": "119",
@@ -2517,6 +2518,16 @@
    "matchesPlayed": 9
   },
   {
+   "teamId": "146",
+   "bestLeague": "L2A",
+   "topScorer": {
+    "name": "Alács Mihály",
+    "goals": 5
+   },
+   "seasonsCount": 12,
+   "matchesPlayed": 10
+  },
+  {
    "teamId": "190",
    "bestLeague": "L2A",
    "topScorer": {
@@ -2527,6 +2538,16 @@
    "matchesPlayed": 8
   },
   {
+   "teamId": "43",
+   "bestLeague": "L3B",
+   "topScorer": {
+    "name": "Theobald Bence",
+    "goals": 5
+   },
+   "seasonsCount": 13,
+   "matchesPlayed": 9
+  },
+  {
    "teamId": "233",
    "bestLeague": "L3B",
    "topScorer": {
@@ -2534,7 +2555,7 @@
     "goals": 5
    },
    "seasonsCount": 9,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "162",
@@ -2547,26 +2568,6 @@
    "matchesPlayed": 8
   },
   {
-   "teamId": "146",
-   "bestLeague": "L2A",
-   "topScorer": {
-    "name": "Alács Mihály",
-    "goals": 5
-   },
-   "seasonsCount": 12,
-   "matchesPlayed": 8
-  },
-  {
-   "teamId": "43",
-   "bestLeague": "L3B",
-   "topScorer": {
-    "name": "Theobald Bence",
-    "goals": 5
-   },
-   "seasonsCount": 13,
-   "matchesPlayed": 6
-  },
-  {
    "teamId": "64",
    "bestLeague": "L1",
    "topScorer": {
@@ -2574,27 +2575,7 @@
     "goals": 4
    },
    "seasonsCount": 18,
-   "matchesPlayed": 6
-  },
-  {
-   "teamId": "168",
-   "bestLeague": "L2A",
-   "topScorer": {
-    "name": "Rácz Gergő",
-    "goals": 7
-   },
-   "seasonsCount": 10,
    "matchesPlayed": 9
-  },
-  {
-   "teamId": "72",
-   "bestLeague": "L3B",
-   "topScorer": {
-    "name": "Stirling Balázs",
-    "goals": 5
-   },
-   "seasonsCount": 4,
-   "matchesPlayed": 7
   },
   {
    "teamId": "27",
@@ -2604,7 +2585,27 @@
     "goals": 8
    },
    "seasonsCount": 9,
-   "matchesPlayed": 6
+   "matchesPlayed": 9
+  },
+  {
+   "teamId": "168",
+   "bestLeague": "L2A",
+   "topScorer": {
+    "name": "Rácz Gergő",
+    "goals": 7
+   },
+   "seasonsCount": 10,
+   "matchesPlayed": 10
+  },
+  {
+   "teamId": "72",
+   "bestLeague": "L3B",
+   "topScorer": {
+    "name": "Stirling Balázs",
+    "goals": 5
+   },
+   "seasonsCount": 4,
+   "matchesPlayed": 9
   }
  ]
 }

@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 7,
-    "won": 5,
+    "played": 8,
+    "won": 6,
     "drawn": 0,
     "lost": 2,
-    "goalsFor": 40,
-    "goalsAgainst": 27,
-    "points": 15
+    "goalsFor": 44,
+    "goalsAgainst": 29,
+    "points": 18
    }
   }
  ],
@@ -115,6 +115,19 @@
     "goalsAgainst": 3,
     "points": 3
    }
+  },
+  {
+   "teamId": "1570",
+   "name": "Gugugaga gang",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 4,
+    "goalsAgainst": 2,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -152,19 +165,19 @@
    "from": {
     "seasonId": 55,
     "league": "L5G",
-    "matchId": "56806",
-    "kickoff": "2026-09-29T17:00:00.000Z",
-    "opponentId": "1572",
+    "matchId": "57171",
+    "kickoff": "2026-11-03T18:00:00.000Z",
+    "opponentId": "135",
     "goalsFor": 5,
     "goalsAgainst": 3
    },
    "to": {
     "seasonId": 55,
     "league": "L5G",
-    "matchId": "56886",
-    "kickoff": "2026-10-07T18:00:00.000Z",
-    "opponentId": "59",
-    "goalsFor": 8,
+    "matchId": "57423",
+    "kickoff": "2026-11-27T17:00:00.000Z",
+    "opponentId": "1570",
+    "goalsFor": 4,
     "goalsAgainst": 2
    }
   },
@@ -173,19 +186,19 @@
    "from": {
     "seasonId": 55,
     "league": "L5G",
-    "matchId": "56806",
-    "kickoff": "2026-09-29T17:00:00.000Z",
-    "opponentId": "1572",
+    "matchId": "57171",
+    "kickoff": "2026-11-03T18:00:00.000Z",
+    "opponentId": "135",
     "goalsFor": 5,
     "goalsAgainst": 3
    },
    "to": {
     "seasonId": 55,
     "league": "L5G",
-    "matchId": "56886",
-    "kickoff": "2026-10-07T18:00:00.000Z",
-    "opponentId": "59",
-    "goalsFor": 8,
+    "matchId": "57423",
+    "kickoff": "2026-11-27T17:00:00.000Z",
+    "opponentId": "1570",
+    "goalsFor": 4,
     "goalsAgainst": 2
    }
   },
@@ -214,19 +227,19 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
+  "playedMatches": 8,
+  "coveredMatches": 8,
   "rows": [
    {
     "name": "Barnabás Baczynski",
-    "goals": 9,
-    "matches": 6,
+    "goals": 11,
+    "matches": 7,
     "hatTricks": 1
    },
    {
     "name": "Bódig Péter",
-    "goals": 6,
-    "matches": 4,
+    "goals": 7,
+    "matches": 5,
     "hatTricks": 0
    },
    {
@@ -236,14 +249,14 @@
     "hatTricks": 1
    },
    {
-    "name": "Vörös István Andor",
+    "name": "Esztári Zsombor",
     "goals": 5,
-    "matches": 3,
+    "matches": 4,
     "hatTricks": 0
    },
    {
-    "name": "Esztári Zsombor",
-    "goals": 4,
+    "name": "Vörös István Andor",
+    "goals": 5,
     "matches": 3,
     "hatTricks": 0
    },

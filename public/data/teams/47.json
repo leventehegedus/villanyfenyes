@@ -10,16 +10,16 @@
    "label": "2026 - Ősz",
    "league": "L4C",
    "finished": false,
-   "position": 3,
+   "position": 4,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
+    "played": 9,
     "won": 4,
     "drawn": 1,
-    "lost": 3,
-    "goalsFor": 47,
-    "goalsAgainst": 45,
+    "lost": 4,
+    "goalsFor": 51,
+    "goalsAgainst": 51,
     "points": 13
    }
   }
@@ -117,6 +117,19 @@
    }
   },
   {
+   "teamId": "86",
+   "name": "Sörfoci",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 4,
+    "goalsAgainst": 6,
+    "points": 0
+   }
+  },
+  {
    "teamId": "131",
    "name": "Roby Bácsi Bűnbandája",
    "totals": {
@@ -203,7 +216,7 @@
    }
   },
   "loss": {
-   "length": 1,
+   "length": 2,
    "from": {
     "seasonId": 55,
     "league": "L4C",
@@ -216,24 +229,24 @@
    "to": {
     "seasonId": 55,
     "league": "L4C",
-    "matchId": "57322",
-    "kickoff": "2026-11-18T17:00:00.000Z",
-    "opponentId": "1512",
-    "goalsFor": 3,
-    "goalsAgainst": 5
+    "matchId": "57370",
+    "kickoff": "2026-11-26T17:00:00.000Z",
+    "opponentId": "86",
+    "goalsFor": 4,
+    "goalsAgainst": 6
    }
   }
  },
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Hajdu Tibor",
-    "goals": 10,
-    "matches": 4,
+    "goals": 12,
+    "matches": 5,
     "hatTricks": 2
    },
    {
@@ -249,6 +262,18 @@
     "hatTricks": 0
    },
    {
+    "name": "Pallaghy József Barnabás",
+    "goals": 4,
+    "matches": 3,
+    "hatTricks": 0
+   },
+   {
+    "name": "Széll Sándor",
+    "goals": 4,
+    "matches": 4,
+    "hatTricks": 0
+   },
+   {
     "name": "Doma Gergely",
     "goals": 3,
     "matches": 2,
@@ -258,18 +283,6 @@
     "name": "Molnár Ákos",
     "goals": 3,
     "matches": 2,
-    "hatTricks": 0
-   },
-   {
-    "name": "Pallaghy József Barnabás",
-    "goals": 3,
-    "matches": 2,
-    "hatTricks": 0
-   },
-   {
-    "name": "Széll Sándor",
-    "goals": 3,
-    "matches": 3,
     "hatTricks": 0
    },
    {

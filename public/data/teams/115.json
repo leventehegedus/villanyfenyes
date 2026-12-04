@@ -10,16 +10,16 @@
    "label": "2026 - Ősz",
    "league": "L2A",
    "finished": false,
-   "position": 8,
+   "position": 9,
    "teamsInLeague": 12,
-   "marker": null,
+   "marker": "relegation",
    "totals": {
-    "played": 7,
+    "played": 8,
     "won": 3,
     "drawn": 0,
-    "lost": 4,
+    "lost": 5,
     "goalsFor": 27,
-    "goalsAgainst": 39,
+    "goalsAgainst": 44,
     "points": 9
    }
   },
@@ -263,6 +263,19 @@
     "goalsAgainst": 4,
     "points": 0
    }
+  },
+  {
+   "teamId": "188",
+   "name": "Al Dubai",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 0,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -360,10 +373,10 @@
   }
  },
  "cleanSheets": 0,
- "failedToScore": 0,
+ "failedToScore": 1,
  "scorers": {
-  "playedMatches": 18,
-  "coveredMatches": 18,
+  "playedMatches": 19,
+  "coveredMatches": 19,
   "rows": [
    {
     "name": "Tüttő Olivér",

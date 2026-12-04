@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 6,
-    "won": 3,
+    "played": 7,
+    "won": 4,
     "drawn": 0,
     "lost": 3,
-    "goalsFor": 19,
-    "goalsAgainst": 27,
-    "points": 9
+    "goalsFor": 24,
+    "goalsAgainst": 29,
+    "points": 12
    }
   },
   {
@@ -250,17 +250,30 @@
     "goalsAgainst": 4,
     "points": 3
    }
+  },
+  {
+   "teamId": "72",
+   "name": "Budai Bombázók",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 2,
+    "points": 3
+   }
   }
  ],
  "records": {
   "biggestWin": {
    "seasonId": 55,
    "league": "L3B",
-   "matchId": "56508",
-   "kickoff": "2026-10-19T18:00:00.000Z",
-   "opponentId": "168",
-   "goalsFor": 6,
-   "goalsAgainst": 3
+   "matchId": "57399",
+   "kickoff": "2026-11-25T17:00:00.000Z",
+   "opponentId": "72",
+   "goalsFor": 5,
+   "goalsAgainst": 2
   },
   "biggestDefeat": {
    "seasonId": 9,
@@ -283,7 +296,7 @@
  },
  "streaks": {
   "win": {
-   "length": 3,
+   "length": 4,
    "from": {
     "seasonId": 55,
     "league": "L3B",
@@ -296,15 +309,15 @@
    "to": {
     "seasonId": 55,
     "league": "L3B",
-    "matchId": "57074",
-    "kickoff": "2026-10-28T17:00:00.000Z",
-    "opponentId": "190",
-    "goalsFor": 6,
-    "goalsAgainst": 4
+    "matchId": "57399",
+    "kickoff": "2026-11-25T17:00:00.000Z",
+    "opponentId": "72",
+    "goalsFor": 5,
+    "goalsAgainst": 2
    }
   },
   "unbeaten": {
-   "length": 3,
+   "length": 4,
    "from": {
     "seasonId": 55,
     "league": "L3B",
@@ -317,11 +330,11 @@
    "to": {
     "seasonId": 55,
     "league": "L3B",
-    "matchId": "57074",
-    "kickoff": "2026-10-28T17:00:00.000Z",
-    "opponentId": "190",
-    "goalsFor": 6,
-    "goalsAgainst": 4
+    "matchId": "57399",
+    "kickoff": "2026-11-25T17:00:00.000Z",
+    "opponentId": "72",
+    "goalsFor": 5,
+    "goalsAgainst": 2
    }
   },
   "loss": {
@@ -349,9 +362,21 @@
  "cleanSheets": 0,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 16,
-  "coveredMatches": 16,
+  "playedMatches": 17,
+  "coveredMatches": 17,
   "rows": [
+   {
+    "name": "Cservenák Csaba",
+    "goals": 3,
+    "matches": 1,
+    "hatTricks": 1
+   },
+   {
+    "name": "Juhász László",
+    "goals": 2,
+    "matches": 1,
+    "hatTricks": 0
+   },
    {
     "name": "Csonka Máté",
     "goals": 1,

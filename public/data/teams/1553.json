@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L5H",
    "finished": false,
-   "position": 7,
+   "position": 6,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 7,
-    "won": 3,
+    "played": 8,
+    "won": 4,
     "drawn": 1,
     "lost": 3,
-    "goalsFor": 33,
-    "goalsAgainst": 32,
-    "points": 10
+    "goalsFor": 40,
+    "goalsAgainst": 37,
+    "points": 13
    }
   }
  ],
@@ -115,6 +115,19 @@
     "goalsAgainst": 9,
     "points": 0
    }
+  },
+  {
+   "teamId": "1524",
+   "name": "Futball Pisták",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 7,
+    "goalsAgainst": 5,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -139,11 +152,11 @@
   "highestScoring": {
    "seasonId": 55,
    "league": "L5H",
-   "matchId": "57195",
-   "kickoff": "2026-11-05T17:00:00.000Z",
-   "opponentId": "1566",
-   "goalsFor": 2,
-   "goalsAgainst": 9
+   "matchId": "57401",
+   "kickoff": "2026-11-25T17:00:00.000Z",
+   "opponentId": "1524",
+   "goalsFor": 7,
+   "goalsAgainst": 5
   }
  },
  "streaks": {
@@ -214,25 +227,25 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
+  "playedMatches": 8,
+  "coveredMatches": 8,
   "rows": [
    {
     "name": "Ferenczi Csongor",
-    "goals": 9,
-    "matches": 4,
+    "goals": 11,
+    "matches": 5,
     "hatTricks": 2
    },
    {
     "name": "Filipánics András",
-    "goals": 9,
-    "matches": 5,
+    "goals": 10,
+    "matches": 6,
     "hatTricks": 0
    },
    {
     "name": "Ghiczy Gergő",
-    "goals": 6,
-    "matches": 4,
+    "goals": 8,
+    "matches": 5,
     "hatTricks": 0
    },
    {
@@ -243,14 +256,14 @@
    },
    {
     "name": "Bagyinszki Dániel",
-    "goals": 1,
-    "matches": 1,
+    "goals": 2,
+    "matches": 2,
     "hatTricks": 0
    },
    {
     "name": "Gyenes Márton Bendegúz",
-    "goals": 1,
-    "matches": 1,
+    "goals": 2,
+    "matches": 2,
     "hatTricks": 0
    },
    {

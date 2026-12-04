@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L3C",
    "finished": false,
-   "position": 11,
+   "position": 6,
    "teamsInLeague": 12,
-   "marker": "relegation",
+   "marker": null,
    "totals": {
-    "played": 5,
-    "won": 2,
+    "played": 6,
+    "won": 3,
     "drawn": 0,
     "lost": 3,
-    "goalsFor": 7,
-    "goalsAgainst": 20,
-    "points": 6
+    "goalsFor": 20,
+    "goalsAgainst": 26,
+    "points": 9
    }
   },
   {
@@ -1038,6 +1038,19 @@
     "goalsAgainst": 2,
     "points": 3
    }
+  },
+  {
+   "teamId": "110",
+   "name": "Közhely FC",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 13,
+    "goalsAgainst": 6,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -1060,13 +1073,13 @@
    "goalsAgainst": 13
   },
   "highestScoring": {
-   "seasonId": 23,
-   "league": "L1",
-   "matchId": "21317",
-   "kickoff": "2014-10-27T20:00:00.000Z",
-   "opponentId": "648",
-   "goalsFor": 9,
-   "goalsAgainst": 9
+   "seasonId": 55,
+   "league": "L3C",
+   "matchId": "56714",
+   "kickoff": "2026-11-26T17:00:00.000Z",
+   "opponentId": "110",
+   "goalsFor": 13,
+   "goalsAgainst": 6
   }
  },
  "streaks": {
@@ -1137,14 +1150,26 @@
  "cleanSheets": 10,
  "failedToScore": 17,
  "scorers": {
-  "playedMatches": 141,
-  "coveredMatches": 141,
+  "playedMatches": 142,
+  "coveredMatches": 142,
   "rows": [
    {
     "name": "Lehel Péter András",
-    "goals": 6,
-    "matches": 5,
+    "goals": 8,
+    "matches": 6,
     "hatTricks": 0
+   },
+   {
+    "name": "Péter Hoffmann",
+    "goals": 7,
+    "matches": 3,
+    "hatTricks": 1
+   },
+   {
+    "name": "Balla Dávid",
+    "goals": 5,
+    "matches": 2,
+    "hatTricks": 1
    },
    {
     "name": "Kulcsár Dávid",
@@ -1165,14 +1190,14 @@
     "hatTricks": 1
    },
    {
-    "name": "Péter Hoffmann",
+    "name": "Kállai Gábor",
     "goals": 3,
-    "matches": 2,
+    "matches": 3,
     "hatTricks": 0
    },
    {
-    "name": "Kállai Gábor",
-    "goals": 2,
+    "name": "Miklós Martin",
+    "goals": 3,
     "matches": 2,
     "hatTricks": 0
    },
@@ -1180,18 +1205,6 @@
     "name": "Veres László Dávid",
     "goals": 2,
     "matches": 2,
-    "hatTricks": 0
-   },
-   {
-    "name": "Balla Dávid",
-    "goals": 1,
-    "matches": 1,
-    "hatTricks": 0
-   },
-   {
-    "name": "Miklós Martin",
-    "goals": 1,
-    "matches": 1,
     "hatTricks": 0
    },
    {

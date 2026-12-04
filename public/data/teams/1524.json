@@ -10,16 +10,16 @@
    "label": "2026 - Ősz",
    "league": "L5H",
    "finished": false,
-   "position": 11,
+   "position": 12,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 6,
+    "played": 7,
     "won": 0,
     "drawn": 1,
-    "lost": 5,
-    "goalsFor": 14,
-    "goalsAgainst": 31,
+    "lost": 6,
+    "goalsFor": 19,
+    "goalsAgainst": 38,
     "points": 1
    }
   }
@@ -102,6 +102,19 @@
     "goalsAgainst": 3,
     "points": 0
    }
+  },
+  {
+   "teamId": "1553",
+   "name": "Szamaras SE",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 5,
+    "goalsAgainst": 7,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -118,11 +131,11 @@
   "highestScoring": {
    "seasonId": 55,
    "league": "L5H",
-   "matchId": "56647",
-   "kickoff": "2026-09-08T20:00:00.000Z",
-   "opponentId": "1566",
-   "goalsFor": 3,
-   "goalsAgainst": 8
+   "matchId": "57401",
+   "kickoff": "2026-11-25T17:00:00.000Z",
+   "opponentId": "1553",
+   "goalsFor": 5,
+   "goalsAgainst": 7
   }
  },
  "streaks": {
@@ -173,8 +186,8 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 6,
-  "coveredMatches": 6,
+  "playedMatches": 7,
+  "coveredMatches": 7,
   "rows": [
    {
     "name": "Nádasdi Péter",

@@ -15,14 +15,19 @@
    "name": "GABSZK"
   },
   {
+   "id": "153",
+   "siteId": 153,
+   "name": "Selecao"
+  },
+  {
    "id": "47",
    "siteId": 47,
    "name": "team miller"
   },
   {
-   "id": "153",
-   "siteId": 153,
-   "name": "Selecao"
+   "id": "86",
+   "siteId": 86,
+   "name": "Sörfoci"
   },
   {
    "id": "1513",
@@ -38,11 +43,6 @@
    "id": "1512",
    "siteId": 1512,
    "name": "Los Magos"
-  },
-  {
-   "id": "86",
-   "siteId": 86,
-   "name": "Sörfoci"
   },
   {
    "id": "131",
@@ -101,34 +101,50 @@
   },
   {
    "position": 3,
-   "teamId": "47",
+   "teamId": "153",
    "played": 9,
+   "won": 6,
+   "drawn": 0,
+   "lost": 3,
+   "goalsFor": 55,
+   "goalsAgainst": 36,
+   "goalDiff": 19,
+   "points": 18,
+   "markers": [
+    "winStreak",
+    "manyGoals"
+   ]
+  },
+  {
+   "position": 4,
+   "teamId": "47",
+   "played": 10,
    "won": 5,
    "drawn": 1,
-   "lost": 3,
-   "goalsFor": 53,
-   "goalsAgainst": 49,
-   "goalDiff": 4,
+   "lost": 4,
+   "goalsFor": 57,
+   "goalsAgainst": 55,
+   "goalDiff": 2,
    "points": 16,
    "markers": [
     "manyGoals"
    ]
   },
   {
-   "position": 4,
-   "teamId": "153",
+   "position": 5,
+   "teamId": "86",
    "played": 8,
    "won": 5,
    "drawn": 0,
    "lost": 3,
-   "goalsFor": 45,
-   "goalsAgainst": 34,
-   "goalDiff": 11,
+   "goalsFor": 42,
+   "goalsAgainst": 37,
+   "goalDiff": 5,
    "points": 15,
    "markers": []
   },
   {
-   "position": 5,
+   "position": 6,
    "teamId": "1513",
    "played": 10,
    "won": 4,
@@ -143,7 +159,7 @@
    ]
   },
   {
-   "position": 6,
+   "position": 7,
    "teamId": "1504",
    "played": 8,
    "won": 4,
@@ -156,7 +172,7 @@
    "markers": []
   },
   {
-   "position": 7,
+   "position": 8,
    "teamId": "1512",
    "played": 10,
    "won": 4,
@@ -169,33 +185,17 @@
    "markers": []
   },
   {
-   "position": 8,
-   "teamId": "86",
-   "played": 6,
-   "won": 4,
-   "drawn": 0,
-   "lost": 2,
-   "goalsFor": 33,
-   "goalsAgainst": 29,
-   "goalDiff": 4,
-   "points": 12,
-   "markers": [
-    "fewConceded"
-   ]
-  },
-  {
    "position": 9,
    "teamId": "131",
-   "played": 8,
-   "won": 2,
+   "played": 10,
+   "won": 4,
    "drawn": 1,
    "lost": 5,
-   "goalsFor": 24,
-   "goalsAgainst": 34,
-   "goalDiff": -10,
-   "points": 7,
+   "goalsFor": 32,
+   "goalsAgainst": 40,
+   "goalDiff": -8,
+   "points": 13,
    "markers": [
-    "lossStreak",
     "relegation"
    ]
   },
@@ -211,6 +211,7 @@
    "goalDiff": -5,
    "points": 7,
    "markers": [
+    "fewConceded",
     "relegation"
    ]
   },
@@ -232,13 +233,13 @@
   {
    "position": 12,
    "teamId": "137",
-   "played": 7,
+   "played": 9,
    "won": 0,
    "drawn": 0,
-   "lost": 7,
-   "goalsFor": 19,
-   "goalsAgainst": 40,
-   "goalDiff": -21,
+   "lost": 9,
+   "goalsFor": 24,
+   "goalsAgainst": 54,
+   "goalDiff": -30,
    "points": 0,
    "markers": [
     "lossStreak",
@@ -2206,42 +2207,42 @@
    "awayTeamId": "86",
    "kickoff": "2026-11-26T17:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 4,
+   "awayGoals": 6,
+   "status": "played",
    "scorers": [
     {
      "name": "Hajdu Tibor",
-     "teamId": "47",
-     "goals": 2
+     "goals": 2,
+     "teamId": "47"
     },
     {
      "name": "Pallaghy József Barnabás",
-     "teamId": "47",
-     "goals": 1
+     "goals": 1,
+     "teamId": "47"
     },
     {
      "name": "Széll Sándor",
-     "teamId": "47",
-     "goals": 1
+     "goals": 1,
+     "teamId": "47"
     },
     {
      "name": "Váradi Vince",
-     "teamId": "86",
-     "goals": 3
+     "goals": 3,
+     "teamId": "86"
     },
     {
      "name": "Kolok István Baksa",
-     "teamId": "86",
-     "goals": 1
+     "goals": 1,
+     "teamId": "86"
     },
     {
      "name": "Varga Lukács",
-     "teamId": "86",
-     "goals": 1
+     "goals": 1,
+     "teamId": "86"
     }
    ],
-   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
+   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
   },
   {
    "id": "57495",
@@ -2324,21 +2325,21 @@
    "scorers": [
     {
      "name": "Denke Mátyás",
-     "teamId": "147",
-     "goals": 1
+     "goals": 1,
+     "teamId": "147"
     },
     {
      "name": "Bányai Benjámin",
-     "teamId": "147",
-     "goals": 1
+     "goals": 1,
+     "teamId": "147"
     },
     {
      "name": "Nagy Gábor",
-     "teamId": "147",
-     "goals": 1
+     "goals": 1,
+     "teamId": "147"
     }
    ],
-   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
+   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
   },
   {
    "id": "57450",
@@ -2353,16 +2354,16 @@
    "scorers": [
     {
      "name": "Kolok István Baksa",
-     "teamId": "86",
-     "goals": 1
+     "goals": 1,
+     "teamId": "86"
     },
     {
      "name": "Pellet Dávid",
-     "teamId": "86",
-     "goals": 1
+     "goals": 1,
+     "teamId": "86"
     }
    ],
-   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
+   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
   },
   {
    "id": "57459",
@@ -2375,7 +2376,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
+   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
   },
   {
    "id": "x-55-L4C-202612071700-pite-fc-fenyev-fc",
@@ -2504,16 +2505,6 @@
    "matchesPlayed": 9
   },
   {
-   "teamId": "47",
-   "bestLeague": "L3A",
-   "topScorer": {
-    "name": "Hajdu Tibor",
-    "goals": 5
-   },
-   "seasonsCount": 26,
-   "matchesPlayed": 9
-  },
-  {
    "teamId": "153",
    "bestLeague": null,
    "topScorer": {
@@ -2521,6 +2512,26 @@
     "goals": 4
    },
    "seasonsCount": 35,
+   "matchesPlayed": 9
+  },
+  {
+   "teamId": "47",
+   "bestLeague": "L3A",
+   "topScorer": {
+    "name": "Hajdu Tibor",
+    "goals": 5
+   },
+   "seasonsCount": 26,
+   "matchesPlayed": 10
+  },
+  {
+   "teamId": "86",
+   "bestLeague": "L3A",
+   "topScorer": {
+    "name": "Váradi Vince",
+    "goals": 6
+   },
+   "seasonsCount": 11,
    "matchesPlayed": 8
   },
   {
@@ -2554,16 +2565,6 @@
    "matchesPlayed": 10
   },
   {
-   "teamId": "86",
-   "bestLeague": "L3A",
-   "topScorer": {
-    "name": "Váradi Vince",
-    "goals": 6
-   },
-   "seasonsCount": 11,
-   "matchesPlayed": 6
-  },
-  {
    "teamId": "131",
    "bestLeague": "L4A",
    "topScorer": {
@@ -2571,7 +2572,7 @@
     "goals": 8
    },
    "seasonsCount": 14,
-   "matchesPlayed": 8
+   "matchesPlayed": 10
   },
   {
    "teamId": "210",
@@ -2601,7 +2602,7 @@
     "goals": 5
    },
    "seasonsCount": 7,
-   "matchesPlayed": 7
+   "matchesPlayed": 9
   }
  ]
 }

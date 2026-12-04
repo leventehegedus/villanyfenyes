@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L4D",
    "finished": false,
-   "position": 3,
+   "position": 2,
    "teamsInLeague": 12,
-   "marker": null,
+   "marker": "promotion",
    "totals": {
-    "played": 6,
+    "played": 7,
     "won": 4,
-    "drawn": 1,
+    "drawn": 2,
     "lost": 1,
-    "goalsFor": 45,
-    "goalsAgainst": 22,
-    "points": 13
+    "goalsFor": 47,
+    "goalsAgainst": 24,
+    "points": 14
    }
   }
  ],
@@ -101,6 +101,19 @@
     "goalsFor": 2,
     "goalsAgainst": 8,
     "points": 0
+   }
+  },
+  {
+   "teamId": "65",
+   "name": "Polak Kiddos",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 1,
+    "lost": 0,
+    "goalsFor": 2,
+    "goalsAgainst": 2,
+    "points": 1
    }
   }
  ],
@@ -201,13 +214,13 @@
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 6,
-  "coveredMatches": 6,
+  "playedMatches": 7,
+  "coveredMatches": 7,
   "rows": [
    {
     "name": "Szabó Bence Péter",
-    "goals": 12,
-    "matches": 6,
+    "goals": 13,
+    "matches": 7,
     "hatTricks": 2
    },
    {
@@ -223,15 +236,15 @@
     "hatTricks": 0
    },
    {
-    "name": "Keresztes Alex Zsolt",
+    "name": "Haag Domonkos",
     "goals": 5,
     "matches": 3,
     "hatTricks": 1
    },
    {
-    "name": "Haag Domonkos",
-    "goals": 4,
-    "matches": 2,
+    "name": "Keresztes Alex Zsolt",
+    "goals": 5,
+    "matches": 3,
     "hatTricks": 1
    },
    {

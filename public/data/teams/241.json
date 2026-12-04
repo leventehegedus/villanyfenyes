@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L5C",
    "finished": false,
-   "position": 5,
+   "position": 1,
    "teamsInLeague": 12,
-   "marker": null,
+   "marker": "promotion",
    "totals": {
-    "played": 7,
-    "won": 5,
+    "played": 8,
+    "won": 6,
     "drawn": 0,
     "lost": 2,
-    "goalsFor": 40,
-    "goalsAgainst": 23,
-    "points": 15
+    "goalsFor": 54,
+    "goalsAgainst": 25,
+    "points": 18
    }
   }
  ],
@@ -115,17 +115,30 @@
     "goalsAgainst": 8,
     "points": 0
    }
+  },
+  {
+   "teamId": "216",
+   "name": "ESZKFC",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 14,
+    "goalsAgainst": 2,
+    "points": 3
+   }
   }
  ],
  "records": {
   "biggestWin": {
    "seasonId": 55,
    "league": "L5C",
-   "matchId": "56964",
-   "kickoff": "2026-10-15T19:00:00.000Z",
-   "opponentId": "181",
-   "goalsFor": 10,
-   "goalsAgainst": 3
+   "matchId": "57390",
+   "kickoff": "2026-11-26T18:00:00.000Z",
+   "opponentId": "216",
+   "goalsFor": 14,
+   "goalsAgainst": 2
   },
   "biggestDefeat": {
    "seasonId": 55,
@@ -139,11 +152,11 @@
   "highestScoring": {
    "seasonId": 55,
    "league": "L5C",
-   "matchId": "56964",
-   "kickoff": "2026-10-15T19:00:00.000Z",
-   "opponentId": "181",
-   "goalsFor": 10,
-   "goalsAgainst": 3
+   "matchId": "57390",
+   "kickoff": "2026-11-26T18:00:00.000Z",
+   "opponentId": "216",
+   "goalsFor": 14,
+   "goalsAgainst": 2
   }
  },
  "streaks": {
@@ -214,9 +227,15 @@
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
+  "playedMatches": 8,
+  "coveredMatches": 8,
   "rows": [
+   {
+    "name": "Péntek Péter",
+    "goals": 10,
+    "matches": 4,
+    "hatTricks": 1
+   },
    {
     "name": "Alvári Botond Zétény",
     "goals": 8,
@@ -230,8 +249,14 @@
     "hatTricks": 2
    },
    {
-    "name": "Péntek Péter",
-    "goals": 5,
+    "name": "Elekes Dániel",
+    "goals": 7,
+    "matches": 2,
+    "hatTricks": 1
+   },
+   {
+    "name": "Centgraf András",
+    "goals": 3,
     "matches": 3,
     "hatTricks": 0
    },
@@ -242,19 +267,13 @@
     "hatTricks": 0
    },
    {
-    "name": "Centgraf András",
-    "goals": 2,
+    "name": "Szerencsi Márton",
+    "goals": 3,
     "matches": 2,
     "hatTricks": 0
    },
    {
-    "name": "Elekes Dániel",
-    "goals": 2,
-    "matches": 1,
-    "hatTricks": 0
-   },
-   {
-    "name": "Szerencsi Márton",
+    "name": "Horog Zalán",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0

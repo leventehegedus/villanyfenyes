@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 3,
     "drawn": 0,
-    "lost": 6,
-    "goalsFor": 19,
-    "goalsAgainst": 34,
+    "lost": 7,
+    "goalsFor": 23,
+    "goalsAgainst": 45,
     "points": 9
    }
   },
@@ -161,12 +161,12 @@
    "teamId": "93",
    "name": "Milinte te szemét Club de Football",
    "totals": {
-    "played": 3,
+    "played": 4,
     "won": 1,
     "drawn": 0,
-    "lost": 2,
-    "goalsFor": 10,
-    "goalsAgainst": 12,
+    "lost": 3,
+    "goalsFor": 14,
+    "goalsAgainst": 23,
     "points": 3
    }
   },
@@ -373,13 +373,13 @@
    "goalsAgainst": 9
   },
   "highestScoring": {
-   "seasonId": 53,
+   "seasonId": 55,
    "league": "L1",
-   "matchId": "47507",
-   "kickoff": "2026-04-08T19:00:00.000Z",
-   "opponentId": "154",
-   "goalsFor": 11,
-   "goalsAgainst": 2
+   "matchId": "48357",
+   "kickoff": "2026-11-26T18:00:00.000Z",
+   "opponentId": "93",
+   "goalsFor": 4,
+   "goalsAgainst": 11
   }
  },
  "streaks": {
@@ -450,8 +450,8 @@
  "cleanSheets": 1,
  "failedToScore": 2,
  "scorers": {
-  "playedMatches": 42,
-  "coveredMatches": 42,
+  "playedMatches": 43,
+  "coveredMatches": 43,
   "rows": [
    {
     "name": "Szabó Koppány",
@@ -473,9 +473,9 @@
    },
    {
     "name": "Markó Péter Dániel",
-    "goals": 11,
-    "matches": 7,
-    "hatTricks": 1
+    "goals": 15,
+    "matches": 8,
+    "hatTricks": 2
    },
    {
     "name": "Vigh Balázs",

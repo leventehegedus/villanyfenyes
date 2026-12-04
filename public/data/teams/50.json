@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L4D",
    "finished": false,
-   "position": 8,
+   "position": 7,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
-    "won": 2,
+    "played": 10,
+    "won": 3,
     "drawn": 3,
     "lost": 4,
-    "goalsFor": 49,
-    "goalsAgainst": 54,
-    "points": 9
+    "goalsFor": 65,
+    "goalsAgainst": 57,
+    "points": 12
    }
   }
  ],
@@ -130,6 +130,19 @@
    }
   },
   {
+   "teamId": "1537",
+   "name": "Közpénz FC",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 16,
+    "goalsAgainst": 3,
+    "points": 3
+   }
+  },
+  {
    "teamId": "33",
    "name": "hoferővonat",
    "totals": {
@@ -147,11 +160,11 @@
   "biggestWin": {
    "seasonId": 55,
    "league": "L4D",
-   "matchId": "57078",
-   "kickoff": "2026-10-26T20:00:00.000Z",
-   "opponentId": "1528",
-   "goalsFor": 13,
-   "goalsAgainst": 2
+   "matchId": "57421",
+   "kickoff": "2026-11-23T17:00:00.000Z",
+   "opponentId": "1537",
+   "goalsFor": 16,
+   "goalsAgainst": 3
   },
   "biggestDefeat": {
    "seasonId": 55,
@@ -178,24 +191,24 @@
    "from": {
     "seasonId": 55,
     "league": "L4D",
-    "matchId": "57078",
-    "kickoff": "2026-10-26T20:00:00.000Z",
-    "opponentId": "1528",
-    "goalsFor": 13,
-    "goalsAgainst": 2
+    "matchId": "57421",
+    "kickoff": "2026-11-23T17:00:00.000Z",
+    "opponentId": "1537",
+    "goalsFor": 16,
+    "goalsAgainst": 3
    },
    "to": {
     "seasonId": 55,
     "league": "L4D",
-    "matchId": "57078",
-    "kickoff": "2026-10-26T20:00:00.000Z",
-    "opponentId": "1528",
-    "goalsFor": 13,
-    "goalsAgainst": 2
+    "matchId": "57421",
+    "kickoff": "2026-11-23T17:00:00.000Z",
+    "opponentId": "1537",
+    "goalsFor": 16,
+    "goalsAgainst": 3
    }
   },
   "unbeaten": {
-   "length": 3,
+   "length": 4,
    "from": {
     "seasonId": 55,
     "league": "L4D",
@@ -240,26 +253,26 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Bakó Dávid",
-    "goals": 12,
-    "matches": 4,
-    "hatTricks": 2
+    "goals": 19,
+    "matches": 5,
+    "hatTricks": 3
    },
    {
     "name": "Szabó Bátor László",
-    "goals": 9,
-    "matches": 4,
-    "hatTricks": 1
+    "goals": 14,
+    "matches": 5,
+    "hatTricks": 2
    },
    {
     "name": "Szabó Fülöp",
-    "goals": 5,
-    "matches": 4,
-    "hatTricks": 0
+    "goals": 8,
+    "matches": 5,
+    "hatTricks": 1
    },
    {
     "name": "Kálóczi István",
@@ -293,6 +306,12 @@
    },
    {
     "name": "Klár Marcell",
+    "goals": 1,
+    "matches": 1,
+    "hatTricks": 0
+   },
+   {
+    "name": "Márkus Bence",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0

@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 1,
     "drawn": 3,
-    "lost": 5,
+    "lost": 6,
     "goalsFor": 22,
-    "goalsAgainst": 41,
+    "goalsAgainst": 46,
     "points": 6
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 2,
     "points": 1
    }
+  },
+  {
+   "teamId": "90",
+   "name": "Invincibles",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 0,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -238,10 +251,10 @@
   }
  },
  "cleanSheets": 0,
- "failedToScore": 1,
+ "failedToScore": 2,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Grigorszky Péter",

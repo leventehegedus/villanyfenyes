@@ -10,16 +10,16 @@
    "label": "2026 - Ősz",
    "league": "L2A",
    "finished": false,
-   "position": 9,
+   "position": 11,
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 6,
+    "played": 7,
     "won": 2,
     "drawn": 0,
-    "lost": 4,
-    "goalsFor": 24,
-    "goalsAgainst": 39,
+    "lost": 5,
+    "goalsFor": 27,
+    "goalsAgainst": 43,
     "points": 6
    }
   }
@@ -101,6 +101,19 @@
     "goalsFor": 10,
     "goalsAgainst": 6,
     "points": 3
+   }
+  },
+  {
+   "teamId": "109",
+   "name": "Absinthe FC",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 3,
+    "goalsAgainst": 4,
+    "points": 0
    }
   }
  ],
@@ -201,8 +214,8 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 6,
-  "coveredMatches": 6,
+  "playedMatches": 7,
+  "coveredMatches": 7,
   "rows": [
    {
     "name": "Lisku Andor Rafael",

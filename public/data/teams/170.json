@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": "promotion",
    "totals": {
-    "played": 7,
+    "played": 8,
     "won": 6,
     "drawn": 1,
-    "lost": 0,
-    "goalsFor": 31,
-    "goalsAgainst": 12,
+    "lost": 1,
+    "goalsFor": 33,
+    "goalsAgainst": 21,
     "points": 19
    }
   },
@@ -621,6 +621,19 @@
     "goalsAgainst": 1,
     "points": 3
    }
+  },
+  {
+   "teamId": "38",
+   "name": "Szeszpanyol",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 2,
+    "goalsAgainst": 9,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -720,13 +733,13 @@
  "cleanSheets": 3,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 61,
-  "coveredMatches": 61,
+  "playedMatches": 62,
+  "coveredMatches": 62,
   "rows": [
    {
     "name": "Kecskeméti Balázs",
-    "goals": 6,
-    "matches": 4,
+    "goals": 7,
+    "matches": 5,
     "hatTricks": 0
    },
    {
@@ -767,6 +780,12 @@
    },
    {
     "name": "Fertig Dávid",
+    "goals": 1,
+    "matches": 1,
+    "hatTricks": 0
+   },
+   {
+    "name": "Kosztyu Ádám",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0

@@ -10,16 +10,16 @@
    "label": "2026 - Ősz",
    "league": "L5G",
    "finished": false,
-   "position": 9,
+   "position": 11,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 7,
+    "played": 8,
     "won": 2,
     "drawn": 2,
-    "lost": 3,
-    "goalsFor": 33,
-    "goalsAgainst": 32,
+    "lost": 4,
+    "goalsFor": 35,
+    "goalsAgainst": 36,
     "points": 8
    }
   }
@@ -115,6 +115,19 @@
     "goalsAgainst": 5,
     "points": 1
    }
+  },
+  {
+   "teamId": "1557",
+   "name": "Footbalekok",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 2,
+    "goalsAgainst": 4,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -130,11 +143,11 @@
   "biggestDefeat": {
    "seasonId": 55,
    "league": "L5G",
-   "matchId": "57125",
-   "kickoff": "2026-10-27T18:00:00.000Z",
-   "opponentId": "59",
-   "goalsFor": 6,
-   "goalsAgainst": 8
+   "matchId": "57423",
+   "kickoff": "2026-11-27T17:00:00.000Z",
+   "opponentId": "1557",
+   "goalsFor": 2,
+   "goalsAgainst": 4
   },
   "highestScoring": {
    "seasonId": 55,
@@ -214,8 +227,8 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
+  "playedMatches": 8,
+  "coveredMatches": 8,
   "rows": [
    {
     "name": "Pleschinger Norbert Gyula",

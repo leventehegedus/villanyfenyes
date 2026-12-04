@@ -10,16 +10,16 @@
    "label": "2026 - Ősz",
    "league": "L3B",
    "finished": false,
-   "position": 5,
+   "position": 7,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 3,
     "drawn": 3,
-    "lost": 3,
-    "goalsFor": 47,
-    "goalsAgainst": 47,
+    "lost": 4,
+    "goalsFor": 53,
+    "goalsAgainst": 55,
     "points": 12
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 7,
     "points": 0
    }
+  },
+  {
+   "teamId": "30",
+   "name": "no czuczor no party",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 6,
+    "goalsAgainst": 8,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -156,18 +169,18 @@
   "biggestDefeat": {
    "seasonId": 55,
    "league": "L3B",
-   "matchId": "57283",
-   "kickoff": "2026-11-12T21:00:00.000Z",
-   "opponentId": "98",
-   "goalsFor": 5,
-   "goalsAgainst": 7
+   "matchId": "57408",
+   "kickoff": "2026-11-23T18:00:00.000Z",
+   "opponentId": "30",
+   "goalsFor": 6,
+   "goalsAgainst": 8
   },
   "highestScoring": {
    "seasonId": 55,
    "league": "L3B",
-   "matchId": "56774",
-   "kickoff": "2026-09-24T19:00:00.000Z",
-   "opponentId": "43",
+   "matchId": "57408",
+   "kickoff": "2026-11-23T18:00:00.000Z",
+   "opponentId": "30",
    "goalsFor": 6,
    "goalsAgainst": 8
   }
@@ -216,7 +229,7 @@
    }
   },
   "loss": {
-   "length": 1,
+   "length": 2,
    "from": {
     "seasonId": 55,
     "league": "L3B",
@@ -229,19 +242,19 @@
    "to": {
     "seasonId": 55,
     "league": "L3B",
-    "matchId": "57283",
-    "kickoff": "2026-11-12T21:00:00.000Z",
-    "opponentId": "98",
-    "goalsFor": 5,
-    "goalsAgainst": 7
+    "matchId": "57408",
+    "kickoff": "2026-11-23T18:00:00.000Z",
+    "opponentId": "30",
+    "goalsFor": 6,
+    "goalsAgainst": 8
    }
   }
  },
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Ferenczi Csongor",
@@ -262,27 +275,27 @@
     "hatTricks": 1
    },
    {
+    "name": "Kovács Dorián",
+    "goals": 6,
+    "matches": 3,
+    "hatTricks": 0
+   },
+   {
+    "name": "Veres András",
+    "goals": 6,
+    "matches": 3,
+    "hatTricks": 1
+   },
+   {
     "name": "Bakó Milán",
     "goals": 4,
     "matches": 3,
     "hatTricks": 0
    },
    {
-    "name": "Kovács Dorián",
-    "goals": 4,
-    "matches": 2,
-    "hatTricks": 0
-   },
-   {
-    "name": "Veres András",
-    "goals": 3,
-    "matches": 2,
-    "hatTricks": 0
-   },
-   {
     "name": "Bagyinszki Dániel",
-    "goals": 2,
-    "matches": 2,
+    "goals": 3,
+    "matches": 3,
     "hatTricks": 0
    },
    {

@@ -10,16 +10,16 @@
    "label": "2026 - Ősz",
    "league": "L3B",
    "finished": false,
-   "position": 11,
+   "position": 12,
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 7,
+    "played": 8,
     "won": 1,
     "drawn": 1,
-    "lost": 5,
-    "goalsFor": 32,
-    "goalsAgainst": 43,
+    "lost": 6,
+    "goalsFor": 34,
+    "goalsAgainst": 48,
     "points": 4
    }
   }
@@ -113,6 +113,19 @@
     "lost": 1,
     "goalsFor": 5,
     "goalsAgainst": 8,
+    "points": 0
+   }
+  },
+  {
+   "teamId": "64",
+   "name": "Vizes Zsömle",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 2,
+    "goalsAgainst": 5,
     "points": 0
    }
   }
@@ -214,8 +227,8 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
+  "playedMatches": 8,
+  "coveredMatches": 8,
   "rows": [
    {
     "name": "Zsinka László István",

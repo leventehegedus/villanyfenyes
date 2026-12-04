@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
-    "won": 6,
+    "played": 9,
+    "won": 7,
     "drawn": 1,
     "lost": 1,
-    "goalsFor": 66,
-    "goalsAgainst": 19,
-    "points": 19
+    "goalsFor": 73,
+    "goalsAgainst": 23,
+    "points": 22
    }
   }
  ],
@@ -128,6 +128,19 @@
     "goalsAgainst": 2,
     "points": 3
    }
+  },
+  {
+   "teamId": "195",
+   "name": "Gatya FC",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 7,
+    "goalsAgainst": 4,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -182,7 +195,7 @@
    }
   },
   "unbeaten": {
-   "length": 4,
+   "length": 5,
    "from": {
     "seasonId": 55,
     "league": "L5D",
@@ -195,11 +208,11 @@
    "to": {
     "seasonId": 55,
     "league": "L5D",
-    "matchId": "57285",
-    "kickoff": "2026-11-13T18:00:00.000Z",
-    "opponentId": "155",
-    "goalsFor": 17,
-    "goalsAgainst": 2
+    "matchId": "57409",
+    "kickoff": "2026-11-23T19:00:00.000Z",
+    "opponentId": "195",
+    "goalsFor": 7,
+    "goalsAgainst": 4
    }
   },
   "loss": {
@@ -227,20 +240,26 @@
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Virág András Bence",
-    "goals": 16,
-    "matches": 7,
+    "goals": 17,
+    "matches": 8,
     "hatTricks": 3
    },
    {
     "name": "Speer Bálint Bence",
-    "goals": 14,
-    "matches": 7,
+    "goals": 15,
+    "matches": 8,
     "hatTricks": 2
+   },
+   {
+    "name": "Varga Domonkos",
+    "goals": 11,
+    "matches": 6,
+    "hatTricks": 1
    },
    {
     "name": "Jeney Máté András",
@@ -250,20 +269,14 @@
    },
    {
     "name": "Nahum Dominik",
-    "goals": 9,
-    "matches": 4,
+    "goals": 10,
+    "matches": 5,
     "hatTricks": 2
    },
    {
-    "name": "Varga Domonkos",
-    "goals": 9,
-    "matches": 5,
-    "hatTricks": 1
-   },
-   {
     "name": "Tóth Sebestyén",
-    "goals": 8,
-    "matches": 6,
+    "goals": 10,
+    "matches": 7,
     "hatTricks": 0
    }
   ]

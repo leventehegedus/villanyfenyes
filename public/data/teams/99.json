@@ -10,16 +10,16 @@
    "label": "2026 - Ősz",
    "league": "L5F",
    "finished": false,
-   "position": 5,
+   "position": 7,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
+    "played": 9,
     "won": 3,
     "drawn": 1,
-    "lost": 4,
+    "lost": 5,
     "goalsFor": 23,
-    "goalsAgainst": 37,
+    "goalsAgainst": 42,
     "points": 10
    }
   }
@@ -128,6 +128,19 @@
     "goalsAgainst": 3,
     "points": 3
    }
+  },
+  {
+   "teamId": "157",
+   "name": "Ekho",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 0,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -225,10 +238,10 @@
   }
  },
  "cleanSheets": 0,
- "failedToScore": 2,
+ "failedToScore": 3,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Kőszegi Gábor",

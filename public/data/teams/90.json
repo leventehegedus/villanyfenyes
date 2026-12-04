@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
-    "won": 5,
+    "played": 10,
+    "won": 6,
     "drawn": 0,
     "lost": 4,
-    "goalsFor": 44,
+    "goalsFor": 49,
     "goalsAgainst": 36,
-    "points": 15
+    "points": 18
    }
   },
   {
@@ -268,6 +268,19 @@
     "goalsAgainst": 3,
     "points": 3
    }
+  },
+  {
+   "teamId": "166",
+   "name": "Borg",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 0,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -301,7 +314,7 @@
  },
  "streaks": {
   "win": {
-   "length": 3,
+   "length": 4,
    "from": {
     "seasonId": 55,
     "league": "L1",
@@ -314,32 +327,32 @@
    "to": {
     "seasonId": 55,
     "league": "L1",
-    "matchId": "48348",
-    "kickoff": "2026-11-18T18:00:00.000Z",
-    "opponentId": "238",
-    "goalsFor": 7,
-    "goalsAgainst": 3
+    "matchId": "48355",
+    "kickoff": "2026-11-25T19:00:00.000Z",
+    "opponentId": "166",
+    "goalsFor": 5,
+    "goalsAgainst": 0
    }
   },
   "unbeaten": {
    "length": 4,
    "from": {
-    "seasonId": 53,
+    "seasonId": 55,
     "league": "L1",
-    "matchId": "47278",
-    "kickoff": "2026-03-17T18:00:00.000Z",
+    "matchId": "48340",
+    "kickoff": "2026-11-05T19:00:00.000Z",
     "opponentId": "199",
-    "goalsFor": 4,
-    "goalsAgainst": 1
+    "goalsFor": 5,
+    "goalsAgainst": 4
    },
    "to": {
-    "seasonId": 53,
+    "seasonId": 55,
     "league": "L1",
-    "matchId": "47503",
-    "kickoff": "2026-04-08T18:00:00.000Z",
-    "opponentId": "94",
-    "goalsFor": 4,
-    "goalsAgainst": 2
+    "matchId": "48355",
+    "kickoff": "2026-11-25T19:00:00.000Z",
+    "opponentId": "166",
+    "goalsFor": 5,
+    "goalsAgainst": 0
    }
   },
   "loss": {
@@ -364,11 +377,11 @@
    }
   }
  },
- "cleanSheets": 4,
+ "cleanSheets": 5,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 31,
-  "coveredMatches": 31,
+  "playedMatches": 32,
+  "coveredMatches": 32,
   "rows": [
    {
     "name": "Németh Csaba",

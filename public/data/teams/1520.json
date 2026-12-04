@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L4A",
    "finished": false,
-   "position": 4,
+   "position": 1,
    "teamsInLeague": 12,
-   "marker": null,
+   "marker": "promotion",
    "totals": {
-    "played": 7,
-    "won": 5,
+    "played": 9,
+    "won": 7,
     "drawn": 1,
     "lost": 1,
-    "goalsFor": 43,
-    "goalsAgainst": 28,
-    "points": 16
+    "goalsFor": 53,
+    "goalsAgainst": 30,
+    "points": 22
    }
   }
  ],
@@ -115,6 +115,32 @@
     "goalsAgainst": 0,
     "points": 3
    }
+  },
+  {
+   "teamId": "152",
+   "name": "Nocc Kánti",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 0,
+    "points": 3
+   }
+  },
+  {
+   "teamId": "1471",
+   "name": "Buda Ballers",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 2,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -169,7 +195,7 @@
    }
   },
   "unbeaten": {
-   "length": 6,
+   "length": 8,
    "from": {
     "seasonId": 55,
     "league": "L4A",
@@ -182,11 +208,11 @@
    "to": {
     "seasonId": 55,
     "league": "L4A",
-    "matchId": "57265",
-    "kickoff": "2026-11-10T20:00:00.000Z",
-    "opponentId": "20",
-    "goalsFor": 9,
-    "goalsAgainst": 0
+    "matchId": "57443",
+    "kickoff": "2026-12-02T18:00:00.000Z",
+    "opponentId": "1471",
+    "goalsFor": 5,
+    "goalsAgainst": 2
    }
   },
   "loss": {
@@ -211,11 +237,11 @@
    }
   }
  },
- "cleanSheets": 1,
+ "cleanSheets": 2,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Németh Csaba",
@@ -224,9 +250,15 @@
     "hatTricks": 3
    },
    {
+    "name": "Klein Patrik",
+    "goals": 10,
+    "matches": 6,
+    "hatTricks": 1
+   },
+   {
     "name": "Fatuska Benedek",
-    "goals": 7,
-    "matches": 5,
+    "goals": 9,
+    "matches": 7,
     "hatTricks": 1
    },
    {
@@ -236,27 +268,21 @@
     "hatTricks": 1
    },
    {
-    "name": "Klein Patrik",
-    "goals": 6,
+    "name": "Prohászka Kristóf",
+    "goals": 5,
     "matches": 4,
     "hatTricks": 0
    },
    {
-    "name": "Prohászka Kristóf",
-    "goals": 4,
-    "matches": 3,
-    "hatTricks": 0
-   },
-   {
     "name": "Lupu-Maár Endre",
-    "goals": 2,
-    "matches": 2,
+    "goals": 4,
+    "matches": 4,
     "hatTricks": 0
    },
    {
     "name": "Pikács Patrik",
-    "goals": 1,
-    "matches": 1,
+    "goals": 2,
+    "matches": 2,
     "hatTricks": 0
    }
   ]

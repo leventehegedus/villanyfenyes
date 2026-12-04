@@ -10,16 +10,16 @@
    "label": "2026 - Ősz",
    "league": "L3A",
    "finished": false,
-   "position": 3,
+   "position": 4,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 7,
+    "played": 8,
     "won": 5,
     "drawn": 0,
-    "lost": 2,
-    "goalsFor": 45,
-    "goalsAgainst": 28,
+    "lost": 3,
+    "goalsFor": 48,
+    "goalsAgainst": 37,
     "points": 15
    }
   },
@@ -473,6 +473,19 @@
     "goalsAgainst": 1,
     "points": 3
    }
+  },
+  {
+   "teamId": "198",
+   "name": "KungFuci",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 3,
+    "goalsAgainst": 9,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -572,8 +585,8 @@
  "cleanSheets": 1,
  "failedToScore": 3,
  "scorers": {
-  "playedMatches": 48,
-  "coveredMatches": 48,
+  "playedMatches": 49,
+  "coveredMatches": 49,
   "rows": [
    {
     "name": "Forró Jonatán",
@@ -582,21 +595,27 @@
     "hatTricks": 4
    },
    {
+    "name": "Tomasovszky Péter",
+    "goals": 6,
+    "matches": 4,
+    "hatTricks": 1
+   },
+   {
     "name": "Anka Vince",
     "goals": 5,
     "matches": 1,
     "hatTricks": 1
    },
    {
-    "name": "Rácz József",
+    "name": "Komán Attila",
     "goals": 5,
-    "matches": 2,
+    "matches": 3,
     "hatTricks": 1
    },
    {
-    "name": "Tomasovszky Péter",
+    "name": "Rácz József",
     "goals": 5,
-    "matches": 3,
+    "matches": 2,
     "hatTricks": 1
    },
    {
@@ -614,12 +633,6 @@
    {
     "name": "Viczián Ákos",
     "goals": 3,
-    "matches": 2,
-    "hatTricks": 0
-   },
-   {
-    "name": "Komán Attila",
-    "goals": 2,
     "matches": 2,
     "hatTricks": 0
    },

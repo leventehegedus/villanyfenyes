@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 6,
+    "played": 7,
     "won": 1,
     "drawn": 3,
-    "lost": 2,
-    "goalsFor": 24,
-    "goalsAgainst": 34,
+    "lost": 3,
+    "goalsFor": 27,
+    "goalsAgainst": 39,
     "points": 6
    }
   }
@@ -93,6 +93,19 @@
   {
    "teamId": "89",
    "name": "Big bulls fc",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 3,
+    "goalsAgainst": 5,
+    "points": 0
+   }
+  },
+  {
+   "teamId": "55",
+   "name": "Droidhadsereg",
    "totals": {
     "played": 1,
     "won": 0,
@@ -177,7 +190,7 @@
    }
   },
   "loss": {
-   "length": 1,
+   "length": 2,
    "from": {
     "seasonId": 55,
     "league": "L5F",
@@ -190,9 +203,9 @@
    "to": {
     "seasonId": 55,
     "league": "L5F",
-    "matchId": "57087",
-    "kickoff": "2026-10-27T20:00:00.000Z",
-    "opponentId": "89",
+    "matchId": "57362",
+    "kickoff": "2026-11-25T19:00:00.000Z",
+    "opponentId": "55",
     "goalsFor": 3,
     "goalsAgainst": 5
    }
@@ -201,8 +214,8 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 6,
-  "coveredMatches": 6,
+  "playedMatches": 7,
+  "coveredMatches": 7,
   "rows": []
  }
 }

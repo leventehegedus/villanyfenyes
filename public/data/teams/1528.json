@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L4D",
    "finished": false,
-   "position": 9,
+   "position": 5,
    "teamsInLeague": 12,
-   "marker": "relegation",
+   "marker": null,
    "totals": {
-    "played": 6,
-    "won": 3,
-    "drawn": 0,
+    "played": 8,
+    "won": 4,
+    "drawn": 1,
     "lost": 3,
-    "goalsFor": 23,
-    "goalsAgainst": 32,
-    "points": 9
+    "goalsFor": 31,
+    "goalsAgainst": 38,
+    "points": 13
    }
   }
  ],
@@ -101,6 +101,32 @@
     "goalsFor": 2,
     "goalsAgainst": 4,
     "points": 0
+   }
+  },
+  {
+   "teamId": "33",
+   "name": "hoferővonat",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 3,
+    "points": 3
+   }
+  },
+  {
+   "teamId": "1494",
+   "name": "FCB",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 1,
+    "lost": 0,
+    "goalsFor": 3,
+    "goalsAgainst": 3,
+    "points": 1
    }
   }
  ],
@@ -201,25 +227,25 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 6,
-  "coveredMatches": 6,
+  "playedMatches": 8,
+  "coveredMatches": 8,
   "rows": [
    {
     "name": "Dancsik Barnabás",
-    "goals": 4,
-    "matches": 3,
+    "goals": 8,
+    "matches": 4,
+    "hatTricks": 1
+   },
+   {
+    "name": "Nagy Levente",
+    "goals": 6,
+    "matches": 4,
     "hatTricks": 0
    },
    {
     "name": "Gerencsér Máté",
-    "goals": 3,
-    "matches": 3,
-    "hatTricks": 0
-   },
-   {
-    "name": "Nagy Levente",
-    "goals": 3,
-    "matches": 2,
+    "goals": 4,
+    "matches": 4,
     "hatTricks": 0
    },
    {

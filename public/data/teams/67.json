@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L3D",
    "finished": false,
-   "position": 5,
+   "position": 7,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
+    "played": 9,
     "won": 4,
-    "drawn": 1,
+    "drawn": 2,
     "lost": 3,
-    "goalsFor": 31,
-    "goalsAgainst": 33,
-    "points": 13
+    "goalsFor": 35,
+    "goalsAgainst": 37,
+    "points": 14
    }
   },
   {
@@ -618,6 +618,19 @@
     "goalsAgainst": 7,
     "points": 0
    }
+  },
+  {
+   "teamId": "1489",
+   "name": "Energ team",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 1,
+    "lost": 0,
+    "goalsFor": 4,
+    "goalsAgainst": 4,
+    "points": 1
+   }
   }
  ],
  "records": {
@@ -717,8 +730,8 @@
  "cleanSheets": 2,
  "failedToScore": 2,
  "scorers": {
-  "playedMatches": 77,
-  "coveredMatches": 77,
+  "playedMatches": 78,
+  "coveredMatches": 78,
   "rows": [
    {
     "name": "Bankó Balázs",
@@ -728,30 +741,30 @@
    },
    {
     "name": "Dr. Csillag Gergely",
-    "goals": 3,
-    "matches": 3,
-    "hatTricks": 0
-   },
-   {
-    "name": "Fodor Kristóf",
-    "goals": 3,
-    "matches": 3,
+    "goals": 4,
+    "matches": 4,
     "hatTricks": 0
    },
    {
     "name": "Horvath Karoly Zamanbek",
-    "goals": 3,
-    "matches": 3,
+    "goals": 4,
+    "matches": 4,
     "hatTricks": 0
    },
    {
     "name": "Horváth Soma",
-    "goals": 3,
-    "matches": 2,
+    "goals": 4,
+    "matches": 3,
     "hatTricks": 0
    },
    {
     "name": "Kovács Olivér",
+    "goals": 4,
+    "matches": 4,
+    "hatTricks": 0
+   },
+   {
+    "name": "Fodor Kristóf",
     "goals": 3,
     "matches": 3,
     "hatTricks": 0

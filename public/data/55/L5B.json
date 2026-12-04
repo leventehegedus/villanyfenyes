@@ -5,14 +5,14 @@
  "sourceUrl": "https://villanyfenyesbajnoksag.hu/tabella?selected_season=55&league=L5B",
  "teams": [
   {
-   "id": "24",
-   "siteId": 24,
-   "name": "A jó, a rossz és a dagadt"
-  },
-  {
    "id": "1533",
    "siteId": 1533,
    "name": "Sördögök"
+  },
+  {
+   "id": "24",
+   "siteId": 24,
+   "name": "A jó, a rossz és a dagadt"
   },
   {
    "id": "228",
@@ -30,14 +30,14 @@
    "name": "Alibi FC"
   },
   {
-   "id": "143",
-   "siteId": 143,
-   "name": "Magyi"
-  },
-  {
    "id": "1483",
    "siteId": 1483,
    "name": "Al Kohol"
+  },
+  {
+   "id": "143",
+   "siteId": 143,
+   "name": "Magyi"
   },
   {
    "id": "58",
@@ -68,6 +68,22 @@
  "standings": [
   {
    "position": 1,
+   "teamId": "1533",
+   "played": 9,
+   "won": 7,
+   "drawn": 0,
+   "lost": 2,
+   "goalsFor": 59,
+   "goalsAgainst": 39,
+   "goalDiff": 20,
+   "points": 21,
+   "markers": [
+    "manyGoals",
+    "promotion"
+   ]
+  },
+  {
+   "position": 2,
    "teamId": "24",
    "played": 9,
    "won": 6,
@@ -77,22 +93,6 @@
    "goalsAgainst": 45,
    "goalDiff": 9,
    "points": 19,
-   "markers": [
-    "manyGoals",
-    "promotion"
-   ]
-  },
-  {
-   "position": 2,
-   "teamId": "1533",
-   "played": 8,
-   "won": 6,
-   "drawn": 0,
-   "lost": 2,
-   "goalsFor": 52,
-   "goalsAgainst": 37,
-   "goalDiff": 15,
-   "points": 18,
    "markers": [
     "manyGoals",
     "promotion"
@@ -116,16 +116,15 @@
   {
    "position": 4,
    "teamId": "105",
-   "played": 8,
+   "played": 9,
    "won": 6,
    "drawn": 0,
-   "lost": 2,
-   "goalsFor": 56,
-   "goalsAgainst": 35,
-   "goalDiff": 21,
+   "lost": 3,
+   "goalsFor": 62,
+   "goalsAgainst": 43,
+   "goalDiff": 19,
    "points": 18,
    "markers": [
-    "winStreak",
     "manyGoals"
    ]
   },
@@ -146,6 +145,22 @@
   },
   {
    "position": 6,
+   "teamId": "1483",
+   "played": 10,
+   "won": 4,
+   "drawn": 2,
+   "lost": 4,
+   "goalsFor": 55,
+   "goalsAgainst": 54,
+   "goalDiff": 1,
+   "points": 14,
+   "markers": [
+    "winStreak",
+    "manyGoals"
+   ]
+  },
+  {
+   "position": 7,
    "teamId": "143",
    "played": 10,
    "won": 3,
@@ -156,21 +171,6 @@
    "goalDiff": -9,
    "points": 11,
    "markers": []
-  },
-  {
-   "position": 7,
-   "teamId": "1483",
-   "played": 9,
-   "won": 3,
-   "drawn": 2,
-   "lost": 4,
-   "goalsFor": 47,
-   "goalsAgainst": 48,
-   "goalDiff": -1,
-   "points": 11,
-   "markers": [
-    "manyGoals"
-   ]
   },
   {
    "position": 8,
@@ -220,13 +220,13 @@
   {
    "position": 11,
    "teamId": "57",
-   "played": 7,
+   "played": 8,
    "won": 2,
    "drawn": 0,
-   "lost": 5,
-   "goalsFor": 22,
-   "goalsAgainst": 43,
-   "goalDiff": -21,
+   "lost": 6,
+   "goalsFor": 24,
+   "goalsAgainst": 50,
+   "goalDiff": -26,
    "points": 6,
    "markers": [
     "lossStreak"
@@ -2042,32 +2042,32 @@
    "awayTeamId": "1483",
    "kickoff": "2026-11-23T21:00:00.000Z",
    "venue": "Bogdánfy_2",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 6,
+   "awayGoals": 8,
+   "status": "played",
    "scorers": [
     {
      "name": "Isó Gábor",
-     "teamId": "105",
-     "goals": 2
+     "goals": 2,
+     "teamId": "105"
     },
     {
      "name": "Luter Alfonz Balázs",
-     "teamId": "105",
-     "goals": 2
+     "goals": 2,
+     "teamId": "105"
     },
     {
      "name": "Szabó Viktor",
-     "teamId": "105",
-     "goals": 1
+     "goals": 1,
+     "teamId": "105"
     },
     {
      "name": "Sárvári Tamás",
-     "teamId": "105",
-     "goals": 1
+     "goals": 1,
+     "teamId": "105"
     }
    ],
-   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
+   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
   },
   {
    "id": "57391",
@@ -2120,27 +2120,27 @@
    "awayTeamId": "1533",
    "kickoff": "2026-11-27T18:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 2,
+   "awayGoals": 7,
+   "status": "played",
    "scorers": [
     {
      "name": "Susán Henrik",
-     "teamId": "1533",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1533"
     },
     {
      "name": "Szász Gergely Gábor",
-     "teamId": "1533",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1533"
     },
     {
      "name": "Felszner Márk",
-     "teamId": "1533",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1533"
     }
    ],
-   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
+   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
   },
   {
    "id": "57384",
@@ -2182,17 +2182,23 @@
    "detailFetchedAt": "2026-12-02T14:23:55.115Z"
   },
   {
-   "id": "x-55-L5B-202612031900-jo-az-x-energeng",
-   "siteId": null,
+   "id": "57435",
+   "siteId": 57435,
    "homeTeamId": "58",
    "awayTeamId": "228",
    "kickoff": "2026-12-03T19:00:00.000Z",
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [
+    {
+     "name": "Hoós Marcell",
+     "goals": 4,
+     "teamId": "228"
+    }
+   ],
+   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
   },
   {
    "id": "x-55-L5B-202612041700-zomboss-alibi-fc",
@@ -2353,6 +2359,16 @@
  ],
  "summaries": [
   {
+   "teamId": "1533",
+   "bestLeague": "L5B",
+   "topScorer": {
+    "name": "Czibula Márk Milán",
+    "goals": 6
+   },
+   "seasonsCount": 2,
+   "matchesPlayed": 9
+  },
+  {
    "teamId": "24",
    "bestLeague": "L3B",
    "topScorer": {
@@ -2361,16 +2377,6 @@
    },
    "seasonsCount": 23,
    "matchesPlayed": 9
-  },
-  {
-   "teamId": "1533",
-   "bestLeague": "L5B",
-   "topScorer": {
-    "name": "Czibula Márk Milán",
-    "goals": 6
-   },
-   "seasonsCount": 2,
-   "matchesPlayed": 8
   },
   {
    "teamId": "228",
@@ -2390,7 +2396,7 @@
     "goals": 8
    },
    "seasonsCount": 20,
-   "matchesPlayed": 8
+   "matchesPlayed": 9
   },
   {
    "teamId": "125",
@@ -2403,6 +2409,16 @@
    "matchesPlayed": 9
   },
   {
+   "teamId": "1483",
+   "bestLeague": "L3C",
+   "topScorer": {
+    "name": "Schrick Benjámin",
+    "goals": 9
+   },
+   "seasonsCount": 4,
+   "matchesPlayed": 10
+  },
+  {
    "teamId": "143",
    "bestLeague": "L3B",
    "topScorer": {
@@ -2411,16 +2427,6 @@
    },
    "seasonsCount": 29,
    "matchesPlayed": 10
-  },
-  {
-   "teamId": "1483",
-   "bestLeague": "L3C",
-   "topScorer": {
-    "name": "Schrick Benjámin",
-    "goals": 9
-   },
-   "seasonsCount": 4,
-   "matchesPlayed": 9
   },
   {
    "teamId": "58",
@@ -2460,7 +2466,7 @@
     "goals": 4
    },
    "seasonsCount": 23,
-   "matchesPlayed": 7
+   "matchesPlayed": 8
   },
   {
    "teamId": "1564",

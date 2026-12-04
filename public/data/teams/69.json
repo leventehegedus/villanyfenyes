@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L1",
    "finished": false,
-   "position": 2,
+   "position": 1,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 8,
-    "drawn": 0,
+    "drawn": 1,
     "lost": 1,
-    "goalsFor": 53,
-    "goalsAgainst": 23,
-    "points": 24
+    "goalsFor": 60,
+    "goalsAgainst": 30,
+    "points": 25
    }
   },
   {
@@ -649,6 +649,19 @@
     "goalsAgainst": 3,
     "points": 3
    }
+  },
+  {
+   "teamId": "108",
+   "name": "Szia Uram!",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 1,
+    "lost": 0,
+    "goalsFor": 7,
+    "goalsAgainst": 7,
+    "points": 1
+   }
   }
  ],
  "records": {
@@ -748,26 +761,26 @@
  "cleanSheets": 9,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 97,
-  "coveredMatches": 97,
+  "playedMatches": 98,
+  "coveredMatches": 98,
   "rows": [
    {
     "name": "Kele Balázs",
-    "goals": 62,
-    "matches": 31,
+    "goals": 63,
+    "matches": 32,
     "hatTricks": 8
    },
    {
     "name": "Pap Zsombor",
-    "goals": 49,
-    "matches": 28,
+    "goals": 51,
+    "matches": 29,
     "hatTricks": 5
    },
    {
     "name": "Mogyorósi Zoltán",
-    "goals": 39,
-    "matches": 18,
-    "hatTricks": 3
+    "goals": 43,
+    "matches": 19,
+    "hatTricks": 4
    },
    {
     "name": "Alács Mihály",

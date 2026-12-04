@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": "promotion",
    "totals": {
-    "played": 10,
-    "won": 9,
+    "played": 11,
+    "won": 10,
     "drawn": 0,
     "lost": 1,
-    "goalsFor": 85,
-    "goalsAgainst": 38,
-    "points": 27
+    "goalsFor": 95,
+    "goalsAgainst": 43,
+    "points": 30
    }
   },
   {
@@ -460,6 +460,19 @@
     "goalsAgainst": 4,
     "points": 3
    }
+  },
+  {
+   "teamId": "154",
+   "name": "Cefre Town",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 10,
+    "goalsAgainst": 5,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -559,25 +572,25 @@
  "cleanSheets": 2,
  "failedToScore": 4,
  "scorers": {
-  "playedMatches": 49,
-  "coveredMatches": 49,
+  "playedMatches": 50,
+  "coveredMatches": 50,
   "rows": [
    {
     "name": "Reizinger Bence",
-    "goals": 57,
-    "matches": 14,
-    "hatTricks": 12
+    "goals": 62,
+    "matches": 15,
+    "hatTricks": 13
    },
    {
     "name": "Fülöp Gergő",
-    "goals": 28,
-    "matches": 11,
+    "goals": 30,
+    "matches": 12,
     "hatTricks": 5
    },
    {
     "name": "Fülöp Csongor",
-    "goals": 27,
-    "matches": 10,
+    "goals": 29,
+    "matches": 11,
     "hatTricks": 5
    },
    {
@@ -588,8 +601,8 @@
    },
    {
     "name": "Molnár Levente",
-    "goals": 7,
-    "matches": 7,
+    "goals": 8,
+    "matches": 8,
     "hatTricks": 0
    },
    {

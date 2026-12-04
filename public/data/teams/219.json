@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L3C",
    "finished": false,
-   "position": 4,
+   "position": 2,
    "teamsInLeague": 12,
-   "marker": null,
+   "marker": "promotion",
    "totals": {
-    "played": 6,
-    "won": 5,
+    "played": 7,
+    "won": 6,
     "drawn": 0,
     "lost": 1,
-    "goalsFor": 34,
-    "goalsAgainst": 15,
-    "points": 15
+    "goalsFor": 40,
+    "goalsAgainst": 18,
+    "points": 18
    }
   }
  ],
@@ -100,6 +100,19 @@
     "lost": 0,
     "goalsFor": 5,
     "goalsAgainst": 2,
+    "points": 3
+   }
+  },
+  {
+   "teamId": "159",
+   "name": "DÉVCS",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 6,
+    "goalsAgainst": 3,
     "points": 3
    }
   }
@@ -201,17 +214,23 @@
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 6,
-  "coveredMatches": 6,
+  "playedMatches": 7,
+  "coveredMatches": 7,
   "rows": [
    {
     "name": "Füzesi Vince",
-    "goals": 10,
-    "matches": 5,
+    "goals": 12,
+    "matches": 6,
     "hatTricks": 2
    },
    {
     "name": "Lippai Gergely",
+    "goals": 5,
+    "matches": 3,
+    "hatTricks": 0
+   },
+   {
+    "name": "Molnár Csaba",
     "goals": 5,
     "matches": 3,
     "hatTricks": 0
@@ -235,7 +254,7 @@
     "hatTricks": 1
    },
    {
-    "name": "Molnár Csaba",
+    "name": "Zsigmond Boldizsár",
     "goals": 3,
     "matches": 2,
     "hatTricks": 0
@@ -244,12 +263,6 @@
     "name": "LOBMAYER BENDEGÚZ",
     "goals": 2,
     "matches": 2,
-    "hatTricks": 0
-   },
-   {
-    "name": "Zsigmond Boldizsár",
-    "goals": 1,
-    "matches": 1,
     "hatTricks": 0
    }
   ]

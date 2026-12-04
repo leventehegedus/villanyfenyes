@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
-    "won": 0,
+    "played": 9,
+    "won": 1,
     "drawn": 2,
     "lost": 6,
-    "goalsFor": 28,
-    "goalsAgainst": 55,
-    "points": 2
+    "goalsFor": 31,
+    "goalsAgainst": 56,
+    "points": 5
    }
   }
  ],
@@ -128,10 +128,31 @@
     "goalsAgainst": 9,
     "points": 0
    }
+  },
+  {
+   "teamId": "1536",
+   "name": "SFAC",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 3,
+    "goalsAgainst": 1,
+    "points": 3
+   }
   }
  ],
  "records": {
-  "biggestWin": null,
+  "biggestWin": {
+   "seasonId": 55,
+   "league": "L5E",
+   "matchId": "57410",
+   "kickoff": "2026-11-24T20:00:00.000Z",
+   "opponentId": "1536",
+   "goalsFor": 3,
+   "goalsAgainst": 1
+  },
   "biggestDefeat": {
    "seasonId": 55,
    "league": "L5E",
@@ -152,26 +173,46 @@
   }
  },
  "streaks": {
-  "win": null,
+  "win": {
+   "length": 1,
+   "from": {
+    "seasonId": 55,
+    "league": "L5E",
+    "matchId": "57410",
+    "kickoff": "2026-11-24T20:00:00.000Z",
+    "opponentId": "1536",
+    "goalsFor": 3,
+    "goalsAgainst": 1
+   },
+   "to": {
+    "seasonId": 55,
+    "league": "L5E",
+    "matchId": "57410",
+    "kickoff": "2026-11-24T20:00:00.000Z",
+    "opponentId": "1536",
+    "goalsFor": 3,
+    "goalsAgainst": 1
+   }
+  },
   "unbeaten": {
    "length": 1,
    "from": {
     "seasonId": 55,
     "league": "L5E",
-    "matchId": "56861",
-    "kickoff": "2026-09-28T17:00:00.000Z",
-    "opponentId": "171",
-    "goalsFor": 5,
-    "goalsAgainst": 5
+    "matchId": "57410",
+    "kickoff": "2026-11-24T20:00:00.000Z",
+    "opponentId": "1536",
+    "goalsFor": 3,
+    "goalsAgainst": 1
    },
    "to": {
     "seasonId": 55,
     "league": "L5E",
-    "matchId": "56861",
-    "kickoff": "2026-09-28T17:00:00.000Z",
-    "opponentId": "171",
-    "goalsFor": 5,
-    "goalsAgainst": 5
+    "matchId": "57410",
+    "kickoff": "2026-11-24T20:00:00.000Z",
+    "opponentId": "1536",
+    "goalsFor": 3,
+    "goalsAgainst": 1
    }
   },
   "loss": {
@@ -199,26 +240,26 @@
  "cleanSheets": 0,
  "failedToScore": 2,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Gergely Szilárd",
-    "goals": 7,
-    "matches": 4,
+    "goals": 8,
+    "matches": 5,
     "hatTricks": 1
+   },
+   {
+    "name": "Gergő Szebeni",
+    "goals": 4,
+    "matches": 3,
+    "hatTricks": 0
    },
    {
     "name": "Kozák Márton",
     "goals": 4,
     "matches": 2,
     "hatTricks": 1
-   },
-   {
-    "name": "Gergő Szebeni",
-    "goals": 3,
-    "matches": 2,
-    "hatTricks": 0
    },
    {
     "name": "Hegedüs Ákos László",
@@ -234,6 +275,12 @@
    },
    {
     "name": "Varga Zsombor",
+    "goals": 1,
+    "matches": 1,
+    "hatTricks": 0
+   },
+   {
+    "name": "Zalán Varga",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0

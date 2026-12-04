@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
+    "played": 9,
     "won": 2,
-    "drawn": 1,
+    "drawn": 2,
     "lost": 5,
-    "goalsFor": 33,
-    "goalsAgainst": 61,
-    "points": 7
+    "goalsFor": 37,
+    "goalsAgainst": 65,
+    "points": 8
    }
   }
  ],
@@ -128,6 +128,19 @@
     "goalsAgainst": 17,
     "points": 0
    }
+  },
+  {
+   "teamId": "156",
+   "name": "AttacKing",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 1,
+    "lost": 0,
+    "goalsFor": 4,
+    "goalsAgainst": 4,
+    "points": 1
+   }
   }
  ],
  "records": {
@@ -227,8 +240,8 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Fehér Bálint",

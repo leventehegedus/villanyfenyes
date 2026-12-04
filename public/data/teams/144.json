@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 7,
+    "played": 8,
     "won": 1,
     "drawn": 0,
-    "lost": 6,
-    "goalsFor": 21,
-    "goalsAgainst": 43,
+    "lost": 7,
+    "goalsFor": 25,
+    "goalsAgainst": 49,
     "points": 3
    }
   }
@@ -113,6 +113,19 @@
     "lost": 1,
     "goalsFor": 4,
     "goalsAgainst": 7,
+    "points": 0
+   }
+  },
+  {
+   "teamId": "51",
+   "name": "Beton FC",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 4,
+    "goalsAgainst": 6,
     "points": 0
    }
   }
@@ -214,8 +227,8 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
+  "playedMatches": 8,
+  "coveredMatches": 8,
   "rows": [
    {
     "name": "Füleki Tamás",

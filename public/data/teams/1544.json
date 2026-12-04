@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L5C",
    "finished": false,
-   "position": 2,
+   "position": 3,
    "teamsInLeague": 12,
-   "marker": "promotion",
+   "marker": null,
    "totals": {
-    "played": 8,
-    "won": 6,
+    "played": 9,
+    "won": 7,
     "drawn": 0,
     "lost": 2,
-    "goalsFor": 62,
-    "goalsAgainst": 40,
-    "points": 18
+    "goalsFor": 68,
+    "goalsAgainst": 41,
+    "points": 21
    }
   }
  ],
@@ -128,6 +128,19 @@
     "goalsAgainst": 2,
     "points": 3
    }
+  },
+  {
+   "teamId": "240",
+   "name": "DEG(eneráltak)",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 6,
+    "goalsAgainst": 1,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -227,14 +240,14 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Pálffy Tamás",
-    "goals": 26,
-    "matches": 6,
-    "hatTricks": 6
+    "goals": 30,
+    "matches": 7,
+    "hatTricks": 7
    },
    {
     "name": "Nagy Vince",
@@ -244,8 +257,8 @@
    },
    {
     "name": "Pados Szilárd Marcell",
-    "goals": 9,
-    "matches": 5,
+    "goals": 10,
+    "matches": 6,
     "hatTricks": 1
    },
    {
@@ -262,8 +275,8 @@
    },
    {
     "name": "Karsai Áron",
-    "goals": 3,
-    "matches": 1,
+    "goals": 4,
+    "matches": 2,
     "hatTricks": 1
    },
    {

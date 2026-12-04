@@ -5,14 +5,14 @@
  "sourceUrl": "https://villanyfenyesbajnoksag.hu/tabella?selected_season=55&league=L1",
  "teams": [
   {
-   "id": "142",
-   "siteId": 142,
-   "name": "Szponzorok helye:_____"
-  },
-  {
    "id": "69",
    "siteId": 69,
    "name": "Lokomotív MFC"
+  },
+  {
+   "id": "142",
+   "siteId": 142,
+   "name": "Szponzorok helye:_____"
   },
   {
    "id": "199",
@@ -68,6 +68,22 @@
  "standings": [
   {
    "position": 1,
+   "teamId": "69",
+   "played": 10,
+   "won": 8,
+   "drawn": 1,
+   "lost": 1,
+   "goalsFor": 60,
+   "goalsAgainst": 30,
+   "goalDiff": 30,
+   "points": 25,
+   "markers": [
+    "manyGoals",
+    "fewConceded"
+   ]
+  },
+  {
+   "position": 2,
    "teamId": "142",
    "played": 10,
    "won": 8,
@@ -79,23 +95,6 @@
    "points": 25,
    "markers": [
     "winStreak",
-    "fewConceded"
-   ]
-  },
-  {
-   "position": 2,
-   "teamId": "69",
-   "played": 9,
-   "won": 8,
-   "drawn": 0,
-   "lost": 1,
-   "goalsFor": 53,
-   "goalsAgainst": 23,
-   "goalDiff": 30,
-   "points": 24,
-   "markers": [
-    "winStreak",
-    "manyGoals",
     "fewConceded"
    ]
   },
@@ -132,14 +131,14 @@
   {
    "position": 5,
    "teamId": "90",
-   "played": 9,
-   "won": 5,
+   "played": 10,
+   "won": 6,
    "drawn": 0,
    "lost": 4,
-   "goalsFor": 44,
+   "goalsFor": 49,
    "goalsAgainst": 36,
-   "goalDiff": 8,
-   "points": 15,
+   "goalDiff": 13,
+   "points": 18,
    "markers": [
     "winStreak"
    ]
@@ -147,17 +146,15 @@
   {
    "position": 6,
    "teamId": "93",
-   "played": 9,
-   "won": 4,
+   "played": 10,
+   "won": 5,
    "drawn": 1,
    "lost": 4,
-   "goalsFor": 39,
-   "goalsAgainst": 40,
-   "goalDiff": -1,
-   "points": 13,
-   "markers": [
-    "lossStreak"
-   ]
+   "goalsFor": 50,
+   "goalsAgainst": 44,
+   "goalDiff": 6,
+   "points": 16,
+   "markers": []
   },
   {
    "position": 7,
@@ -192,13 +189,13 @@
   {
    "position": 9,
    "teamId": "149",
-   "played": 9,
+   "played": 10,
    "won": 3,
    "drawn": 0,
-   "lost": 6,
-   "goalsFor": 19,
-   "goalsAgainst": 34,
-   "goalDiff": -15,
+   "lost": 7,
+   "goalsFor": 23,
+   "goalsAgainst": 45,
+   "goalDiff": -22,
    "points": 9,
    "markers": [
     "lossStreak",
@@ -208,14 +205,14 @@
   {
    "position": 10,
    "teamId": "108",
-   "played": 9,
+   "played": 10,
    "won": 1,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 5,
-   "goalsFor": 25,
-   "goalsAgainst": 35,
+   "goalsFor": 32,
+   "goalsAgainst": 42,
    "goalDiff": -10,
-   "points": 6,
+   "points": 7,
    "markers": [
     "relegation"
    ]
@@ -223,13 +220,13 @@
   {
    "position": 11,
    "teamId": "166",
-   "played": 9,
+   "played": 10,
    "won": 1,
    "drawn": 3,
-   "lost": 5,
+   "lost": 6,
    "goalsFor": 22,
-   "goalsAgainst": 41,
-   "goalDiff": -19,
+   "goalsAgainst": 46,
+   "goalDiff": -24,
    "points": 6,
    "markers": [
     "relegation"
@@ -2209,27 +2206,27 @@
    "awayTeamId": "69",
    "kickoff": "2026-11-25T18:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 7,
+   "awayGoals": 7,
+   "status": "played",
    "scorers": [
     {
      "name": "Mogyorósi Zoltán",
-     "teamId": "69",
-     "goals": 4
+     "goals": 4,
+     "teamId": "69"
     },
     {
      "name": "Pap Zsombor",
-     "teamId": "69",
-     "goals": 2
+     "goals": 2,
+     "teamId": "69"
     },
     {
      "name": "Kele Balázs",
-     "teamId": "69",
-     "goals": 1
+     "goals": 1,
+     "teamId": "69"
     }
    ],
-   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
+   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
   },
   {
    "id": "48355",
@@ -2238,11 +2235,11 @@
    "awayTeamId": "90",
    "kickoff": "2026-11-25T19:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 0,
+   "awayGoals": 5,
+   "status": "played",
    "scorers": [],
-   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
+   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
   },
   {
    "id": "48356",
@@ -2305,17 +2302,17 @@
    "awayTeamId": "93",
    "kickoff": "2026-11-26T18:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 4,
+   "awayGoals": 11,
+   "status": "played",
    "scorers": [
     {
      "name": "Markó Péter Dániel",
-     "teamId": "149",
-     "goals": 4
+     "goals": 4,
+     "teamId": "149"
     }
    ],
-   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
+   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
   },
   {
    "id": "48358",
@@ -2408,16 +2405,16 @@
    "scorers": [
     {
      "name": "Wolford Márk",
-     "teamId": "90",
-     "goals": 3
+     "goals": 3,
+     "teamId": "90"
     },
     {
      "name": "Németh Csaba",
-     "teamId": "90",
-     "goals": 1
+     "goals": 1,
+     "teamId": "90"
     }
    ],
-   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
+   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
   },
   {
    "id": "48295",
@@ -2429,8 +2426,34 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
+   "scorers": [
+    {
+     "name": "Bencze Mártom",
+     "goals": 2,
+     "teamId": "142"
+    },
+    {
+     "name": "Szigeti Balázs",
+     "goals": 1,
+     "teamId": "142"
+    },
+    {
+     "name": "Dudás Dániel",
+     "goals": 1,
+     "teamId": "142"
+    },
+    {
+     "name": "Barna Zsombor Bence",
+     "goals": 1,
+     "teamId": "142"
+    },
+    {
+     "name": "Andorka Kristóf",
+     "goals": 1,
+     "teamId": "142"
+    }
+   ],
+   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
   },
   {
    "id": "48296",
@@ -2443,11 +2466,11 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
+   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
   },
   {
-   "id": "x-55-L1-202612031800-banditak-2-zenesz",
-   "siteId": null,
+   "id": "48297",
+   "siteId": 48297,
    "homeTeamId": "107",
    "awayTeamId": "199",
    "kickoff": "2026-12-03T18:00:00.000Z",
@@ -2455,37 +2478,84 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": null,
-   "detailFetchedAt": null
+   "scorers": [
+    {
+     "name": "Raport Dániel",
+     "goals": 3,
+     "teamId": "199"
+    },
+    {
+     "name": "Gondos Andor",
+     "goals": 2,
+     "teamId": "199"
+    },
+    {
+     "name": "Dr. Garamvölgyi Bence",
+     "goals": 1,
+     "teamId": "199"
+    }
+   ],
+   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
   },
   {
-   "id": "x-55-L1-202612031900-gyermeklancfuresz-nagyon-fincsi",
-   "siteId": null,
+   "id": "48298",
+   "siteId": 48298,
    "homeTeamId": "100",
    "awayTeamId": "149",
    "kickoff": "2026-12-03T19:00:00.000Z",
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [
+    {
+     "name": "Füle András",
+     "goals": 5,
+     "teamId": "100"
+    },
+    {
+     "name": "Horváth Dávid",
+     "goals": 2,
+     "teamId": "100"
+    },
+    {
+     "name": "Horváth Bálint",
+     "goals": 1,
+     "teamId": "100"
+    },
+    {
+     "name": "Horváth Zalán",
+     "goals": 1,
+     "teamId": "100"
+    }
+   ],
+   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
   },
   {
-   "id": "x-55-L1-202612032000-jezus-tanitvanyai-milinte-te-szemet-club-de-football",
-   "siteId": null,
+   "id": "48299",
+   "siteId": 48299,
    "homeTeamId": "238",
    "awayTeamId": "93",
    "kickoff": "2026-12-03T20:00:00.000Z",
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
   }
  ],
  "summaries": [
+  {
+   "teamId": "69",
+   "bestLeague": "L1",
+   "topScorer": {
+    "name": "Mogyorósi Zoltán",
+    "goals": 12
+   },
+   "seasonsCount": 22,
+   "matchesPlayed": 10
+  },
   {
    "teamId": "142",
    "bestLeague": "L1",
@@ -2495,16 +2565,6 @@
    },
    "seasonsCount": 8,
    "matchesPlayed": 10
-  },
-  {
-   "teamId": "69",
-   "bestLeague": "L1",
-   "topScorer": {
-    "name": "Mogyorósi Zoltán",
-    "goals": 12
-   },
-   "seasonsCount": 22,
-   "matchesPlayed": 9
   },
   {
    "teamId": "199",
@@ -2534,7 +2594,7 @@
     "goals": 6
    },
    "seasonsCount": 7,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "93",
@@ -2544,7 +2604,7 @@
     "goals": 10
    },
    "seasonsCount": 24,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "94",
@@ -2574,7 +2634,7 @@
     "goals": 5
    },
    "seasonsCount": 9,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "108",
@@ -2584,7 +2644,7 @@
     "goals": 5
    },
    "seasonsCount": 10,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "166",
@@ -2594,7 +2654,7 @@
     "goals": 5
    },
    "seasonsCount": 9,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "107",

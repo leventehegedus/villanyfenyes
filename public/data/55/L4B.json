@@ -10,14 +10,14 @@
    "name": "Felizgatott Makarónik"
   },
   {
-   "id": "141",
-   "siteId": 141,
-   "name": "Asztalon Villa"
-  },
-  {
    "id": "1507",
    "siteId": 1507,
    "name": "Twisters"
+  },
+  {
+   "id": "141",
+   "siteId": 141,
+   "name": "Asztalon Villa"
   },
   {
    "id": "1508",
@@ -55,14 +55,14 @@
    "name": "VIKtory FC"
   },
   {
-   "id": "217",
-   "siteId": 217,
-   "name": "Délben Kocsma"
-  },
-  {
    "id": "54",
    "siteId": 54,
    "name": "Szürkemackók"
+  },
+  {
+   "id": "217",
+   "siteId": 217,
+   "name": "Délben Kocsma"
   }
  ],
  "standings": [
@@ -84,6 +84,24 @@
   },
   {
    "position": 2,
+   "teamId": "1507",
+   "played": 9,
+   "won": 7,
+   "drawn": 1,
+   "lost": 1,
+   "goalsFor": 62,
+   "goalsAgainst": 31,
+   "goalDiff": 31,
+   "points": 22,
+   "markers": [
+    "winStreak",
+    "manyGoals",
+    "fewConceded",
+    "promotion"
+   ]
+  },
+  {
+   "position": 3,
    "teamId": "141",
    "played": 9,
    "won": 7,
@@ -95,24 +113,6 @@
    "points": 21,
    "markers": [
     "winStreak",
-    "fewConceded",
-    "promotion"
-   ]
-  },
-  {
-   "position": 3,
-   "teamId": "1507",
-   "played": 8,
-   "won": 6,
-   "drawn": 1,
-   "lost": 1,
-   "goalsFor": 55,
-   "goalsAgainst": 27,
-   "goalDiff": 28,
-   "points": 19,
-   "markers": [
-    "winStreak",
-    "manyGoals",
     "fewConceded"
    ]
   },
@@ -134,15 +134,16 @@
   {
    "position": 5,
    "teamId": "62",
-   "played": 9,
-   "won": 5,
+   "played": 10,
+   "won": 6,
    "drawn": 1,
    "lost": 3,
-   "goalsFor": 53,
-   "goalsAgainst": 40,
-   "goalDiff": 13,
-   "points": 16,
+   "goalsFor": 58,
+   "goalsAgainst": 43,
+   "goalDiff": 15,
+   "points": 19,
    "markers": [
+    "winStreak",
     "manyGoals"
    ]
   },
@@ -158,7 +159,8 @@
    "goalDiff": 2,
    "points": 12,
    "markers": [
-    "winStreak"
+    "winStreak",
+    "fewConceded"
    ]
   },
   {
@@ -173,21 +175,24 @@
    "goalDiff": -9,
    "points": 10,
    "markers": [
-    "lossStreak"
+    "lossStreak",
+    "fewConceded"
    ]
   },
   {
    "position": 8,
    "teamId": "106",
-   "played": 8,
+   "played": 9,
    "won": 2,
    "drawn": 1,
-   "lost": 5,
-   "goalsFor": 24,
-   "goalsAgainst": 37,
-   "goalDiff": -13,
+   "lost": 6,
+   "goalsFor": 27,
+   "goalsAgainst": 42,
+   "goalDiff": -15,
    "points": 7,
-   "markers": []
+   "markers": [
+    "lossStreak"
+   ]
   },
   {
    "position": 9,
@@ -222,14 +227,14 @@
   },
   {
    "position": 11,
-   "teamId": "217",
-   "played": 8,
+   "teamId": "54",
+   "played": 9,
    "won": 1,
    "drawn": 1,
-   "lost": 6,
-   "goalsFor": 32,
-   "goalsAgainst": 56,
-   "goalDiff": -24,
+   "lost": 7,
+   "goalsFor": 41,
+   "goalsAgainst": 44,
+   "goalDiff": -3,
    "points": 4,
    "markers": [
     "relegation"
@@ -237,16 +242,17 @@
   },
   {
    "position": 12,
-   "teamId": "54",
-   "played": 7,
-   "won": 0,
+   "teamId": "217",
+   "played": 9,
+   "won": 1,
    "drawn": 1,
-   "lost": 6,
-   "goalsFor": 21,
-   "goalsAgainst": 33,
-   "goalDiff": -12,
-   "points": 1,
+   "lost": 7,
+   "goalsFor": 36,
+   "goalsAgainst": 72,
+   "goalDiff": -36,
+   "points": 4,
    "markers": [
+    "lossStreak",
     "relegation"
    ]
   }
@@ -2175,22 +2181,22 @@
    "awayTeamId": "106",
    "kickoff": "2026-11-26T20:00:00.000Z",
    "venue": "Bogdánfy_2",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 5,
+   "awayGoals": 3,
+   "status": "played",
    "scorers": [
     {
      "name": "Daniel collada nolent",
-     "teamId": "62",
-     "goals": 3
+     "goals": 3,
+     "teamId": "62"
     },
     {
      "name": "Matteo Signoretto",
-     "teamId": "62",
-     "goals": 2
+     "goals": 2,
+     "teamId": "62"
     }
    ],
-   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
+   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
   },
   {
    "id": "57475",
@@ -2203,7 +2209,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
+   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
   },
   {
    "id": "57490",
@@ -2275,7 +2281,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-03T17:18:41.502Z"
+   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
   },
   {
    "id": "x-55-L4B-202612041800-grund-se-asztalon-villa",
@@ -2356,12 +2362,12 @@
    "detailFetchedAt": null
   },
   {
-   "id": "x-55-L4B-202612162000-viktory-fc-asztalon-villa",
+   "id": "x-55-L4B-202612162000-twisters-haver-fc",
    "siteId": null,
-   "homeTeamId": "130",
-   "awayTeamId": "141",
+   "homeTeamId": "1507",
+   "awayTeamId": "1508",
    "kickoff": "2026-12-16T20:00:00.000Z",
-   "venue": "Bogdánfy_1",
+   "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
    "status": "scheduled",
@@ -2369,12 +2375,12 @@
    "detailFetchedAt": null
   },
   {
-   "id": "x-55-L4B-202612162000-twisters-haver-fc",
+   "id": "x-55-L4B-202612162000-viktory-fc-asztalon-villa",
    "siteId": null,
-   "homeTeamId": "1507",
-   "awayTeamId": "1508",
+   "homeTeamId": "130",
+   "awayTeamId": "141",
    "kickoff": "2026-12-16T20:00:00.000Z",
-   "venue": "Bogdánfy_4",
+   "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
    "status": "scheduled",
@@ -2420,6 +2426,16 @@
    "matchesPlayed": 9
   },
   {
+   "teamId": "1507",
+   "bestLeague": "L4B",
+   "topScorer": {
+    "name": "Nagy Dominik Zoltán",
+    "goals": 6
+   },
+   "seasonsCount": 2,
+   "matchesPlayed": 9
+  },
+  {
    "teamId": "141",
    "bestLeague": "L3A",
    "topScorer": {
@@ -2428,16 +2444,6 @@
    },
    "seasonsCount": 22,
    "matchesPlayed": 9
-  },
-  {
-   "teamId": "1507",
-   "bestLeague": "L4B",
-   "topScorer": {
-    "name": "Nagy Dominik Zoltán",
-    "goals": 6
-   },
-   "seasonsCount": 2,
-   "matchesPlayed": 8
   },
   {
    "teamId": "1508",
@@ -2457,7 +2463,7 @@
     "goals": 5
    },
    "seasonsCount": 5,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "32",
@@ -2487,7 +2493,7 @@
     "goals": 4
    },
    "seasonsCount": 13,
-   "matchesPlayed": 8
+   "matchesPlayed": 9
   },
   {
    "teamId": "102",
@@ -2510,16 +2516,6 @@
    "matchesPlayed": 8
   },
   {
-   "teamId": "217",
-   "bestLeague": "L4B",
-   "topScorer": {
-    "name": "Strang Patrik",
-    "goals": 6
-   },
-   "seasonsCount": 4,
-   "matchesPlayed": 8
-  },
-  {
    "teamId": "54",
    "bestLeague": "L3A",
    "topScorer": {
@@ -2527,7 +2523,17 @@
     "goals": 3
    },
    "seasonsCount": 27,
-   "matchesPlayed": 7
+   "matchesPlayed": 9
+  },
+  {
+   "teamId": "217",
+   "bestLeague": "L4B",
+   "topScorer": {
+    "name": "Strang Patrik",
+    "goals": 6
+   },
+   "seasonsCount": 4,
+   "matchesPlayed": 9
   }
  ]
 }

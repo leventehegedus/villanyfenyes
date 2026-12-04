@@ -10,16 +10,16 @@
    "label": "2026 - Ősz",
    "league": "L5F",
    "finished": false,
-   "position": 3,
+   "position": 4,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 7,
+    "played": 8,
     "won": 5,
     "drawn": 0,
-    "lost": 2,
+    "lost": 3,
     "goalsFor": 41,
-    "goalsAgainst": 20,
+    "goalsAgainst": 27,
     "points": 15
    }
   }
@@ -115,6 +115,19 @@
     "goalsAgainst": 8,
     "points": 0
    }
+  },
+  {
+   "teamId": "89",
+   "name": "Big bulls fc",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 0,
+    "goalsAgainst": 7,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -130,11 +143,11 @@
   "biggestDefeat": {
    "seasonId": 55,
    "league": "L5F",
-   "matchId": "57250",
-   "kickoff": "2026-11-11T20:00:00.000Z",
-   "opponentId": "157",
-   "goalsFor": 1,
-   "goalsAgainst": 8
+   "matchId": "57367",
+   "kickoff": "2026-11-26T20:00:00.000Z",
+   "opponentId": "89",
+   "goalsFor": 0,
+   "goalsAgainst": 7
   },
   "highestScoring": {
    "seasonId": 55,
@@ -190,7 +203,7 @@
    }
   },
   "loss": {
-   "length": 1,
+   "length": 2,
    "from": {
     "seasonId": 55,
     "league": "L5F",
@@ -203,19 +216,19 @@
    "to": {
     "seasonId": 55,
     "league": "L5F",
-    "matchId": "57250",
-    "kickoff": "2026-11-11T20:00:00.000Z",
-    "opponentId": "157",
-    "goalsFor": 1,
-    "goalsAgainst": 8
+    "matchId": "57367",
+    "kickoff": "2026-11-26T20:00:00.000Z",
+    "opponentId": "89",
+    "goalsFor": 0,
+    "goalsAgainst": 7
    }
   }
  },
  "cleanSheets": 2,
- "failedToScore": 0,
+ "failedToScore": 1,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
+  "playedMatches": 8,
+  "coveredMatches": 8,
   "rows": [
    {
     "name": "Nemeth Szilard",

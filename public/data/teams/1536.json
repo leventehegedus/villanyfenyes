@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
+    "played": 9,
     "won": 0,
     "drawn": 0,
-    "lost": 8,
-    "goalsFor": 24,
-    "goalsAgainst": 62,
+    "lost": 9,
+    "goalsFor": 25,
+    "goalsAgainst": 65,
     "points": 0
    }
   }
@@ -128,6 +128,19 @@
     "goalsAgainst": 11,
     "points": 0
    }
+  },
+  {
+   "teamId": "1561",
+   "name": "Team Red",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 1,
+    "goalsAgainst": 3,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -155,7 +168,7 @@
   "win": null,
   "unbeaten": null,
   "loss": {
-   "length": 8,
+   "length": 9,
    "from": {
     "seasonId": 55,
     "league": "L5E",
@@ -168,19 +181,19 @@
    "to": {
     "seasonId": 55,
     "league": "L5E",
-    "matchId": "57199",
-    "kickoff": "2026-11-02T19:00:00.000Z",
-    "opponentId": "163",
-    "goalsFor": 2,
-    "goalsAgainst": 11
+    "matchId": "57410",
+    "kickoff": "2026-11-24T20:00:00.000Z",
+    "opponentId": "1561",
+    "goalsFor": 1,
+    "goalsAgainst": 3
    }
   }
  },
  "cleanSheets": 0,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": []
  }
 }

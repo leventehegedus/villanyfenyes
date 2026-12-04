@@ -10,16 +10,16 @@
    "label": "2026 - Ősz",
    "league": "L5H",
    "finished": false,
-   "position": 10,
+   "position": 11,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 6,
+    "played": 7,
     "won": 1,
     "drawn": 0,
-    "lost": 5,
-    "goalsFor": 13,
-    "goalsAgainst": 30,
+    "lost": 6,
+    "goalsFor": 15,
+    "goalsAgainst": 36,
     "points": 3
    }
   }
@@ -101,6 +101,19 @@
     "goalsFor": 3,
     "goalsAgainst": 2,
     "points": 3
+   }
+  },
+  {
+   "teamId": "227",
+   "name": "Villanyfényes Szépség Das Originals.",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 2,
+    "goalsAgainst": 6,
+    "points": 0
    }
   }
  ],
@@ -201,8 +214,8 @@
  "cleanSheets": 0,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 6,
-  "coveredMatches": 6,
+  "playedMatches": 7,
+  "coveredMatches": 7,
   "rows": []
  }
 }

@@ -10,16 +10,16 @@
    "label": "2026 - Ősz",
    "league": "L3B",
    "finished": false,
-   "position": 8,
+   "position": 6,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 6,
+    "played": 7,
     "won": 3,
     "drawn": 0,
-    "lost": 3,
-    "goalsFor": 27,
-    "goalsAgainst": 34,
+    "lost": 4,
+    "goalsFor": 34,
+    "goalsAgainst": 43,
     "points": 9
    }
   }
@@ -102,6 +102,19 @@
     "goalsAgainst": 5,
     "points": 0
    }
+  },
+  {
+   "teamId": "98",
+   "name": "Calcio Budarossa",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 7,
+    "goalsAgainst": 9,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -126,11 +139,11 @@
   "highestScoring": {
    "seasonId": 55,
    "league": "L3B",
-   "matchId": "56774",
-   "kickoff": "2026-09-24T19:00:00.000Z",
-   "opponentId": "233",
-   "goalsFor": 8,
-   "goalsAgainst": 6
+   "matchId": "57389",
+   "kickoff": "2026-11-24T17:00:00.000Z",
+   "opponentId": "98",
+   "goalsFor": 7,
+   "goalsAgainst": 9
   }
  },
  "streaks": {
@@ -181,28 +194,28 @@
    "from": {
     "seasonId": 55,
     "league": "L3B",
-    "matchId": "56503",
-    "kickoff": "2026-09-15T20:00:00.000Z",
-    "opponentId": "119",
-    "goalsFor": 2,
-    "goalsAgainst": 12
+    "matchId": "57019",
+    "kickoff": "2026-10-20T18:00:00.000Z",
+    "opponentId": "190",
+    "goalsFor": 3,
+    "goalsAgainst": 5
    },
    "to": {
     "seasonId": 55,
     "league": "L3B",
-    "matchId": "56701",
-    "kickoff": "2026-09-16T18:00:00.000Z",
-    "opponentId": "30",
-    "goalsFor": 4,
-    "goalsAgainst": 7
+    "matchId": "57389",
+    "kickoff": "2026-11-24T17:00:00.000Z",
+    "opponentId": "98",
+    "goalsFor": 7,
+    "goalsAgainst": 9
    }
   }
  },
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 6,
-  "coveredMatches": 6,
+  "playedMatches": 7,
+  "coveredMatches": 7,
   "rows": [
    {
     "name": "Bálint Varga",
@@ -212,14 +225,14 @@
    },
    {
     "name": "Bakucz Dániel Attila",
-    "goals": 4,
-    "matches": 2,
-    "hatTricks": 0
+    "goals": 7,
+    "matches": 3,
+    "hatTricks": 1
    },
    {
     "name": "Theobald Bence",
-    "goals": 4,
-    "matches": 3,
+    "goals": 6,
+    "matches": 4,
     "hatTricks": 0
    },
    {
@@ -232,6 +245,12 @@
     "name": "Jarzombek Jan",
     "goals": 2,
     "matches": 2,
+    "hatTricks": 0
+   },
+   {
+    "name": "Szász Viktor",
+    "goals": 2,
+    "matches": 1,
     "hatTricks": 0
    }
   ]

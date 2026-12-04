@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L5H",
    "finished": false,
-   "position": 9,
+   "position": 7,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 7,
-    "won": 2,
+    "played": 8,
+    "won": 3,
     "drawn": 0,
     "lost": 5,
-    "goalsFor": 19,
-    "goalsAgainst": 30,
-    "points": 6
+    "goalsFor": 24,
+    "goalsAgainst": 34,
+    "points": 9
    }
   }
  ],
@@ -115,6 +115,19 @@
     "goalsAgainst": 5,
     "points": 0
    }
+  },
+  {
+   "teamId": "35",
+   "name": "Csimpanzini Bananini",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 4,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -152,20 +165,20 @@
    "from": {
     "seasonId": 55,
     "league": "L5H",
-    "matchId": "56979",
-    "kickoff": "2026-10-12T19:00:00.000Z",
-    "opponentId": "1553",
-    "goalsFor": 4,
-    "goalsAgainst": 1
+    "matchId": "57369",
+    "kickoff": "2026-11-26T18:00:00.000Z",
+    "opponentId": "35",
+    "goalsFor": 5,
+    "goalsAgainst": 4
    },
    "to": {
     "seasonId": 55,
     "league": "L5H",
-    "matchId": "56979",
-    "kickoff": "2026-10-12T19:00:00.000Z",
-    "opponentId": "1553",
-    "goalsFor": 4,
-    "goalsAgainst": 1
+    "matchId": "57369",
+    "kickoff": "2026-11-26T18:00:00.000Z",
+    "opponentId": "35",
+    "goalsFor": 5,
+    "goalsAgainst": 4
    }
   },
   "unbeaten": {
@@ -173,20 +186,20 @@
    "from": {
     "seasonId": 55,
     "league": "L5H",
-    "matchId": "56979",
-    "kickoff": "2026-10-12T19:00:00.000Z",
-    "opponentId": "1553",
-    "goalsFor": 4,
-    "goalsAgainst": 1
+    "matchId": "57369",
+    "kickoff": "2026-11-26T18:00:00.000Z",
+    "opponentId": "35",
+    "goalsFor": 5,
+    "goalsAgainst": 4
    },
    "to": {
     "seasonId": 55,
     "league": "L5H",
-    "matchId": "56979",
-    "kickoff": "2026-10-12T19:00:00.000Z",
-    "opponentId": "1553",
-    "goalsFor": 4,
-    "goalsAgainst": 1
+    "matchId": "57369",
+    "kickoff": "2026-11-26T18:00:00.000Z",
+    "opponentId": "35",
+    "goalsFor": 5,
+    "goalsAgainst": 4
    }
   },
   "loss": {
@@ -214,32 +227,32 @@
  "cleanSheets": 0,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
+  "playedMatches": 8,
+  "coveredMatches": 8,
   "rows": [
+   {
+    "name": "Oláh Boldizsár",
+    "goals": 5,
+    "matches": 3,
+    "hatTricks": 0
+   },
+   {
+    "name": "Rózsavölgyi Péter",
+    "goals": 5,
+    "matches": 3,
+    "hatTricks": 0
+   },
+   {
+    "name": "Farkas Bence",
+    "goals": 4,
+    "matches": 3,
+    "hatTricks": 0
+   },
    {
     "name": "Németh Zalán Barnabás",
     "goals": 4,
     "matches": 2,
     "hatTricks": 1
-   },
-   {
-    "name": "Farkas Bence",
-    "goals": 3,
-    "matches": 2,
-    "hatTricks": 0
-   },
-   {
-    "name": "Oláh Boldizsár",
-    "goals": 3,
-    "matches": 2,
-    "hatTricks": 0
-   },
-   {
-    "name": "Rózsavölgyi Péter",
-    "goals": 3,
-    "matches": 2,
-    "hatTricks": 0
    },
    {
     "name": "Németh Bertalan",

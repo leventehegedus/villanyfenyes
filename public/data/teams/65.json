@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L4D",
    "finished": false,
-   "position": 2,
+   "position": 3,
    "teamsInLeague": 12,
-   "marker": "promotion",
+   "marker": null,
    "totals": {
-    "played": 7,
+    "played": 8,
     "won": 4,
-    "drawn": 2,
+    "drawn": 3,
     "lost": 1,
-    "goalsFor": 29,
-    "goalsAgainst": 16,
-    "points": 14
+    "goalsFor": 31,
+    "goalsAgainst": 18,
+    "points": 15
    }
   }
  ],
@@ -115,6 +115,19 @@
     "goalsAgainst": 5,
     "points": 3
    }
+  },
+  {
+   "teamId": "1530",
+   "name": "FLEO RC",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 1,
+    "lost": 0,
+    "goalsFor": 2,
+    "goalsAgainst": 2,
+    "points": 1
+   }
   }
  ],
  "records": {
@@ -169,7 +182,7 @@
    }
   },
   "unbeaten": {
-   "length": 4,
+   "length": 5,
    "from": {
     "seasonId": 55,
     "league": "L4D",
@@ -182,11 +195,11 @@
    "to": {
     "seasonId": 55,
     "league": "L4D",
-    "matchId": "56488",
-    "kickoff": "2026-11-04T17:00:00.000Z",
-    "opponentId": "221",
-    "goalsFor": 7,
-    "goalsAgainst": 5
+    "matchId": "57406",
+    "kickoff": "2026-11-26T20:00:00.000Z",
+    "opponentId": "1530",
+    "goalsFor": 2,
+    "goalsAgainst": 2
    }
   },
   "loss": {
@@ -214,8 +227,8 @@
  "cleanSheets": 2,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
+  "playedMatches": 8,
+  "coveredMatches": 8,
   "rows": [
    {
     "name": "Mezei Adrián",

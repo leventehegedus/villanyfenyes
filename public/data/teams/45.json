@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
-    "won": 5,
+    "played": 9,
+    "won": 6,
     "drawn": 1,
     "lost": 2,
-    "goalsFor": 61,
-    "goalsAgainst": 40,
-    "points": 16
+    "goalsFor": 68,
+    "goalsAgainst": 43,
+    "points": 19
    }
   }
  ],
@@ -117,6 +117,19 @@
    }
   },
   {
+   "teamId": "48",
+   "name": "Együtt szárszóért",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 7,
+    "goalsAgainst": 3,
+    "points": 3
+   }
+  },
+  {
    "teamId": "188",
    "name": "Al Dubai",
    "totals": {
@@ -182,7 +195,7 @@
    }
   },
   "unbeaten": {
-   "length": 3,
+   "length": 4,
    "from": {
     "seasonId": 55,
     "league": "L2A",
@@ -195,10 +208,10 @@
    "to": {
     "seasonId": 55,
     "league": "L2A",
-    "matchId": "57318",
-    "kickoff": "2026-11-19T19:00:00.000Z",
-    "opponentId": "179",
-    "goalsFor": 6,
+    "matchId": "57652",
+    "kickoff": "2026-11-23T17:00:00.000Z",
+    "opponentId": "48",
+    "goalsFor": 7,
     "goalsAgainst": 3
    }
   },
@@ -227,19 +240,19 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Pintér Richárd",
-    "goals": 18,
-    "matches": 8,
+    "goals": 20,
+    "matches": 9,
     "hatTricks": 3
    },
    {
     "name": "Török Tamás",
-    "goals": 12,
-    "matches": 6,
+    "goals": 13,
+    "matches": 7,
     "hatTricks": 2
    },
    {
@@ -255,21 +268,21 @@
     "hatTricks": 0
    },
    {
+    "name": "Csorba Adrián",
+    "goals": 7,
+    "matches": 5,
+    "hatTricks": 1
+   },
+   {
     "name": "Hamburger Máté",
     "goals": 5,
     "matches": 4,
     "hatTricks": 0
    },
    {
-    "name": "Csorba Adrián",
+    "name": "Dr. Zováthi Örkény",
     "goals": 4,
     "matches": 4,
-    "hatTricks": 0
-   },
-   {
-    "name": "Dr. Zováthi Örkény",
-    "goals": 3,
-    "matches": 3,
     "hatTricks": 0
    }
   ]

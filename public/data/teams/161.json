@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L3A",
    "finished": false,
-   "position": 11,
+   "position": 6,
    "teamsInLeague": 12,
-   "marker": "relegation",
+   "marker": null,
    "totals": {
-    "played": 6,
-    "won": 2,
+    "played": 7,
+    "won": 3,
     "drawn": 1,
     "lost": 3,
-    "goalsFor": 33,
-    "goalsAgainst": 35,
-    "points": 7
+    "goalsFor": 45,
+    "goalsAgainst": 38,
+    "points": 10
    }
   },
   {
@@ -390,17 +390,30 @@
     "goalsAgainst": 5,
     "points": 3
    }
+  },
+  {
+   "teamId": "1479",
+   "name": "Light OS",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 12,
+    "goalsAgainst": 3,
+    "points": 3
+   }
   }
  ],
  "records": {
   "biggestWin": {
    "seasonId": 55,
    "league": "L3A",
-   "matchId": "57091",
-   "kickoff": "2026-10-27T17:00:00.000Z",
-   "opponentId": "82",
-   "goalsFor": 10,
-   "goalsAgainst": 4
+   "matchId": "57361",
+   "kickoff": "2026-11-24T19:00:00.000Z",
+   "opponentId": "1479",
+   "goalsFor": 12,
+   "goalsAgainst": 3
   },
   "biggestDefeat": {
    "seasonId": 10,
@@ -425,43 +438,43 @@
   "win": {
    "length": 3,
    "from": {
-    "seasonId": 12,
-    "league": "L1",
-    "matchId": "7695",
-    "kickoff": "2020-09-14T17:00:00.000Z",
+    "seasonId": 55,
+    "league": "L3A",
+    "matchId": "57091",
+    "kickoff": "2026-10-27T17:00:00.000Z",
     "opponentId": "82",
-    "goalsFor": 5,
-    "goalsAgainst": 3
+    "goalsFor": 10,
+    "goalsAgainst": 4
    },
    "to": {
-    "seasonId": 12,
-    "league": "L1",
-    "matchId": "7708",
-    "kickoff": "2020-10-05T17:00:00.000Z",
-    "opponentId": "394",
-    "goalsFor": 6,
-    "goalsAgainst": 2
+    "seasonId": 55,
+    "league": "L3A",
+    "matchId": "57361",
+    "kickoff": "2026-11-24T19:00:00.000Z",
+    "opponentId": "1479",
+    "goalsFor": 12,
+    "goalsAgainst": 3
    }
   },
   "unbeaten": {
    "length": 3,
    "from": {
-    "seasonId": 11,
-    "league": "L1",
-    "matchId": "6615",
-    "kickoff": "2021-10-27T17:00:00.000Z",
-    "opponentId": "199",
-    "goalsFor": 4,
+    "seasonId": 55,
+    "league": "L3A",
+    "matchId": "57091",
+    "kickoff": "2026-10-27T17:00:00.000Z",
+    "opponentId": "82",
+    "goalsFor": 10,
     "goalsAgainst": 4
    },
    "to": {
-    "seasonId": 11,
-    "league": "L1",
-    "matchId": "6627",
-    "kickoff": "2021-11-17T18:00:00.000Z",
-    "opponentId": "368",
-    "goalsFor": 5,
-    "goalsAgainst": 0
+    "seasonId": 55,
+    "league": "L3A",
+    "matchId": "57361",
+    "kickoff": "2026-11-24T19:00:00.000Z",
+    "opponentId": "1479",
+    "goalsFor": 12,
+    "goalsAgainst": 3
    }
   },
   "loss": {
@@ -489,14 +502,26 @@
  "cleanSheets": 1,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 38,
-  "coveredMatches": 38,
+  "playedMatches": 39,
+  "coveredMatches": 39,
   "rows": [
    {
     "name": "Kovács Kristóf",
+    "goals": 10,
+    "matches": 5,
+    "hatTricks": 1
+   },
+   {
+    "name": "Méhes Levente",
     "goals": 7,
-    "matches": 4,
-    "hatTricks": 0
+    "matches": 3,
+    "hatTricks": 1
+   },
+   {
+    "name": "Dányi Gellért",
+    "goals": 6,
+    "matches": 2,
+    "hatTricks": 1
    },
    {
     "name": "Maschek Bálint",
@@ -505,31 +530,19 @@
     "hatTricks": 1
    },
    {
-    "name": "Méhes Levente",
-    "goals": 5,
-    "matches": 2,
-    "hatTricks": 1
-   },
-   {
     "name": "Xeravits Domonkos",
-    "goals": 4,
-    "matches": 2,
+    "goals": 5,
+    "matches": 3,
     "hatTricks": 1
    },
    {
-    "name": "Dányi Gellért",
-    "goals": 2,
-    "matches": 1,
+    "name": "Zimányi Huba",
+    "goals": 3,
+    "matches": 2,
     "hatTricks": 0
    },
    {
     "name": "Vasas Balázs Barna",
-    "goals": 1,
-    "matches": 1,
-    "hatTricks": 0
-   },
-   {
-    "name": "Zimányi Huba",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0

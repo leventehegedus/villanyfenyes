@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 7,
+    "played": 8,
     "won": 2,
     "drawn": 2,
-    "lost": 3,
-    "goalsFor": 39,
-    "goalsAgainst": 53,
+    "lost": 4,
+    "goalsFor": 42,
+    "goalsAgainst": 65,
     "points": 8
    }
   }
@@ -115,6 +115,19 @@
     "goalsAgainst": 5,
     "points": 0
    }
+  },
+  {
+   "teamId": "161",
+   "name": "more czuczor more party",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 3,
+    "goalsAgainst": 12,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -190,7 +203,7 @@
    }
   },
   "loss": {
-   "length": 2,
+   "length": 3,
    "from": {
     "seasonId": 55,
     "league": "L3A",
@@ -203,19 +216,19 @@
    "to": {
     "seasonId": 55,
     "league": "L3A",
-    "matchId": "57243",
-    "kickoff": "2026-11-10T20:00:00.000Z",
-    "opponentId": "26",
-    "goalsFor": 0,
-    "goalsAgainst": 5
+    "matchId": "57361",
+    "kickoff": "2026-11-24T19:00:00.000Z",
+    "opponentId": "161",
+    "goalsFor": 3,
+    "goalsAgainst": 12
    }
   }
  },
  "cleanSheets": 0,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
+  "playedMatches": 8,
+  "coveredMatches": 8,
   "rows": [
    {
     "name": "Dari Balázs",

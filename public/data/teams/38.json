@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 5,
-    "won": 4,
+    "played": 6,
+    "won": 5,
     "drawn": 0,
     "lost": 1,
-    "goalsFor": 41,
-    "goalsAgainst": 21,
-    "points": 12
+    "goalsFor": 50,
+    "goalsAgainst": 23,
+    "points": 15
    }
   }
  ],
@@ -88,6 +88,19 @@
     "goalsFor": 8,
     "goalsAgainst": 9,
     "points": 0
+   }
+  },
+  {
+   "teamId": "170",
+   "name": "FC Gyulai Kolbászok powered by Vácszentlászló SC",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 9,
+    "goalsAgainst": 2,
+    "points": 3
    }
   }
  ],
@@ -188,20 +201,26 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 5,
-  "coveredMatches": 5,
+  "playedMatches": 6,
+  "coveredMatches": 6,
   "rows": [
    {
     "name": "Erdei Krisztián",
-    "goals": 11,
-    "matches": 5,
+    "goals": 13,
+    "matches": 6,
     "hatTricks": 1
    },
    {
     "name": "Lakatos István Levente",
-    "goals": 11,
-    "matches": 5,
+    "goals": 12,
+    "matches": 6,
     "hatTricks": 2
+   },
+   {
+    "name": "Tálas Artúr",
+    "goals": 6,
+    "matches": 5,
+    "hatTricks": 0
    },
    {
     "name": "Nádasy Márton Olivér",
@@ -210,16 +229,22 @@
     "hatTricks": 1
    },
    {
-    "name": "Tálas Artúr",
+    "name": "Romsics Péter",
     "goals": 5,
-    "matches": 4,
+    "matches": 3,
+    "hatTricks": 1
+   },
+   {
+    "name": "Pesti Ádám",
+    "goals": 3,
+    "matches": 3,
     "hatTricks": 0
    },
    {
-    "name": "Romsics Péter",
-    "goals": 4,
+    "name": "Hajas Ádám",
+    "goals": 2,
     "matches": 2,
-    "hatTricks": 1
+    "hatTricks": 0
    },
    {
     "name": "Mihályi Hunor",
@@ -228,14 +253,8 @@
     "hatTricks": 0
    },
    {
-    "name": "Pesti Ádám",
+    "name": "Szabadi Zalán",
     "goals": 2,
-    "matches": 2,
-    "hatTricks": 0
-   },
-   {
-    "name": "Hajas Ádám",
-    "goals": 1,
     "matches": 1,
     "hatTricks": 0
    }

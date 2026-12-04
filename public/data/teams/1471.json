@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 4,
     "drawn": 0,
-    "lost": 5,
-    "goalsFor": 39,
-    "goalsAgainst": 36,
+    "lost": 6,
+    "goalsFor": 41,
+    "goalsAgainst": 41,
     "points": 12
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 0,
     "points": 3
    }
+  },
+  {
+   "teamId": "1520",
+   "name": "Ibiza",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 2,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -240,20 +253,20 @@
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
+   {
+    "name": "Daróczi Péter",
+    "goals": 6,
+    "matches": 4,
+    "hatTricks": 1
+   },
    {
     "name": "Papp Zsombor István",
     "goals": 6,
     "matches": 2,
     "hatTricks": 2
-   },
-   {
-    "name": "Daróczi Péter",
-    "goals": 5,
-    "matches": 3,
-    "hatTricks": 1
    },
    {
     "name": "Bathó Bence",
@@ -298,13 +311,13 @@
     "hatTricks": 0
    },
    {
-    "name": "Hasanbegovic Sasa",
-    "goals": 1,
-    "matches": 1,
+    "name": "Vámosi Marcell",
+    "goals": 2,
+    "matches": 2,
     "hatTricks": 0
    },
    {
-    "name": "Vámosi Marcell",
+    "name": "Hasanbegovic Sasa",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0

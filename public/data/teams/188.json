@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L2A",
    "finished": false,
-   "position": 11,
+   "position": 7,
    "teamsInLeague": 12,
-   "marker": "relegation",
+   "marker": null,
    "totals": {
-    "played": 7,
-    "won": 2,
+    "played": 8,
+    "won": 3,
     "drawn": 0,
     "lost": 5,
-    "goalsFor": 26,
+    "goalsFor": 31,
     "goalsAgainst": 47,
-    "points": 6
+    "points": 9
    }
   }
  ],
@@ -104,6 +104,19 @@
    }
   },
   {
+   "teamId": "115",
+   "name": "Botladozó Fiúk",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 0,
+    "points": 3
+   }
+  },
+  {
    "teamId": "45",
    "name": "National Sechs",
    "totals": {
@@ -121,11 +134,11 @@
   "biggestWin": {
    "seasonId": 55,
    "league": "L2A",
-   "matchId": "57471",
-   "kickoff": "2026-11-30T19:00:00.000Z",
-   "opponentId": "45",
-   "goalsFor": 10,
-   "goalsAgainst": 7
+   "matchId": "57372",
+   "kickoff": "2026-11-24T20:00:00.000Z",
+   "opponentId": "115",
+   "goalsFor": 5,
+   "goalsAgainst": 0
   },
   "biggestDefeat": {
    "seasonId": 55,
@@ -148,15 +161,15 @@
  },
  "streaks": {
   "win": {
-   "length": 1,
+   "length": 2,
    "from": {
     "seasonId": 55,
     "league": "L2A",
-    "matchId": "57471",
-    "kickoff": "2026-11-30T19:00:00.000Z",
-    "opponentId": "45",
-    "goalsFor": 10,
-    "goalsAgainst": 7
+    "matchId": "57372",
+    "kickoff": "2026-11-24T20:00:00.000Z",
+    "opponentId": "115",
+    "goalsFor": 5,
+    "goalsAgainst": 0
    },
    "to": {
     "seasonId": 55,
@@ -169,15 +182,15 @@
    }
   },
   "unbeaten": {
-   "length": 1,
+   "length": 2,
    "from": {
     "seasonId": 55,
     "league": "L2A",
-    "matchId": "57471",
-    "kickoff": "2026-11-30T19:00:00.000Z",
-    "opponentId": "45",
-    "goalsFor": 10,
-    "goalsAgainst": 7
+    "matchId": "57372",
+    "kickoff": "2026-11-24T20:00:00.000Z",
+    "opponentId": "115",
+    "goalsFor": 5,
+    "goalsAgainst": 0
    },
    "to": {
     "seasonId": 55,
@@ -211,11 +224,11 @@
    }
   }
  },
- "cleanSheets": 1,
+ "cleanSheets": 2,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
+  "playedMatches": 8,
+  "coveredMatches": 8,
   "rows": [
    {
     "name": "Sali Roland",

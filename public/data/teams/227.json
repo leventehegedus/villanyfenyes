@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L5H",
    "finished": false,
-   "position": 12,
+   "position": 10,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 5,
-    "won": 0,
+    "played": 7,
+    "won": 2,
     "drawn": 0,
     "lost": 5,
-    "goalsFor": 17,
-    "goalsAgainst": 42,
-    "points": 0
+    "goalsFor": 28,
+    "goalsAgainst": 44,
+    "points": 6
    }
   }
  ],
@@ -89,10 +89,44 @@
     "goalsAgainst": 6,
     "points": 0
    }
+  },
+  {
+   "teamId": "225",
+   "name": "Vakok és gyengénjátszók",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 6,
+    "goalsAgainst": 2,
+    "points": 3
+   }
+  },
+  {
+   "teamId": "1563",
+   "name": "Móricz All Stars",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 0,
+    "points": 3
+   }
   }
  ],
  "records": {
-  "biggestWin": null,
+  "biggestWin": {
+   "seasonId": 55,
+   "league": "L5H",
+   "matchId": "57375",
+   "kickoff": "2026-11-25T20:00:00.000Z",
+   "opponentId": "1563",
+   "goalsFor": 5,
+   "goalsAgainst": 0
+  },
   "biggestDefeat": {
    "seasonId": 55,
    "league": "L5H",
@@ -113,8 +147,48 @@
   }
  },
  "streaks": {
-  "win": null,
-  "unbeaten": null,
+  "win": {
+   "length": 2,
+   "from": {
+    "seasonId": 55,
+    "league": "L5H",
+    "matchId": "57310",
+    "kickoff": "2026-11-20T19:00:00.000Z",
+    "opponentId": "225",
+    "goalsFor": 6,
+    "goalsAgainst": 2
+   },
+   "to": {
+    "seasonId": 55,
+    "league": "L5H",
+    "matchId": "57375",
+    "kickoff": "2026-11-25T20:00:00.000Z",
+    "opponentId": "1563",
+    "goalsFor": 5,
+    "goalsAgainst": 0
+   }
+  },
+  "unbeaten": {
+   "length": 2,
+   "from": {
+    "seasonId": 55,
+    "league": "L5H",
+    "matchId": "57310",
+    "kickoff": "2026-11-20T19:00:00.000Z",
+    "opponentId": "225",
+    "goalsFor": 6,
+    "goalsAgainst": 2
+   },
+   "to": {
+    "seasonId": 55,
+    "league": "L5H",
+    "matchId": "57375",
+    "kickoff": "2026-11-25T20:00:00.000Z",
+    "opponentId": "1563",
+    "goalsFor": 5,
+    "goalsAgainst": 0
+   }
+  },
   "loss": {
    "length": 5,
    "from": {
@@ -137,40 +211,40 @@
    }
   }
  },
- "cleanSheets": 0,
+ "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 5,
-  "coveredMatches": 5,
+  "playedMatches": 7,
+  "coveredMatches": 7,
   "rows": [
    {
+    "name": "Karvázy Ábel",
+    "goals": 9,
+    "matches": 4,
+    "hatTricks": 1
+   },
+   {
     "name": "Németh Bence",
-    "goals": 4,
-    "matches": 3,
+    "goals": 5,
+    "matches": 4,
     "hatTricks": 0
    },
    {
     "name": "Telek András",
-    "goals": 4,
-    "matches": 1,
+    "goals": 5,
+    "matches": 2,
     "hatTricks": 1
    },
    {
-    "name": "Karvázy Ábel",
-    "goals": 3,
-    "matches": 2,
-    "hatTricks": 0
-   },
-   {
     "name": "Kiss Benedek",
-    "goals": 2,
-    "matches": 2,
+    "goals": 3,
+    "matches": 3,
     "hatTricks": 0
    },
    {
     "name": "Vadas Gellért",
-    "goals": 1,
-    "matches": 1,
+    "goals": 3,
+    "matches": 2,
     "hatTricks": 0
    }
   ]
