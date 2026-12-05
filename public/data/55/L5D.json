@@ -10,14 +10,14 @@
    "name": "Barátok FC"
   },
   {
-   "id": "51",
-   "siteId": 51,
-   "name": "Beton FC"
-  },
-  {
    "id": "1575",
    "siteId": 1575,
    "name": "Homárok SC"
+  },
+  {
+   "id": "51",
+   "siteId": 51,
+   "name": "Beton FC"
   },
   {
    "id": "138",
@@ -86,6 +86,24 @@
   },
   {
    "position": 2,
+   "teamId": "1575",
+   "played": 10,
+   "won": 8,
+   "drawn": 1,
+   "lost": 1,
+   "goalsFor": 81,
+   "goalsAgainst": 29,
+   "goalDiff": 52,
+   "points": 25,
+   "markers": [
+    "winStreak",
+    "manyGoals",
+    "fewConceded",
+    "promotion"
+   ]
+  },
+  {
+   "position": 3,
    "teamId": "51",
    "played": 10,
    "won": 8,
@@ -96,24 +114,6 @@
    "goalDiff": 24,
    "points": 24,
    "markers": [
-    "manyGoals",
-    "fewConceded",
-    "promotion"
-   ]
-  },
-  {
-   "position": 3,
-   "teamId": "1575",
-   "played": 9,
-   "won": 7,
-   "drawn": 1,
-   "lost": 1,
-   "goalsFor": 73,
-   "goalsAgainst": 23,
-   "goalDiff": 50,
-   "points": 22,
-   "markers": [
-    "winStreak",
     "manyGoals",
     "fewConceded"
    ]
@@ -163,15 +163,16 @@
   {
    "position": 7,
    "teamId": "1522",
-   "played": 8,
+   "played": 9,
    "won": 4,
    "drawn": 0,
-   "lost": 4,
-   "goalsFor": 53,
-   "goalsAgainst": 62,
-   "goalDiff": -9,
+   "lost": 5,
+   "goalsFor": 59,
+   "goalsAgainst": 70,
+   "goalDiff": -11,
    "points": 12,
    "markers": [
+    "lossStreak",
     "manyGoals"
    ]
   },
@@ -2223,7 +2224,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-05T11:57:03.691Z"
+   "detailFetchedAt": "2026-12-05T20:29:19.079Z"
   },
   {
    "id": "57616",
@@ -2281,7 +2282,7 @@
      "teamId": "1560"
     }
    ],
-   "detailFetchedAt": "2026-12-05T11:57:03.691Z"
+   "detailFetchedAt": "2026-12-05T20:29:19.079Z"
   },
   {
    "id": "57448",
@@ -2290,11 +2291,32 @@
    "awayTeamId": "1575",
    "kickoff": "2026-12-04T19:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-05T11:57:03.691Z"
+   "homeGoals": 6,
+   "awayGoals": 8,
+   "status": "played",
+   "scorers": [
+    {
+     "name": "Kardos Kristóf",
+     "goals": 6,
+     "teamId": "1522"
+    },
+    {
+     "name": "Varga Domonkos",
+     "goals": 5,
+     "teamId": "1575"
+    },
+    {
+     "name": "Jeney Máté András",
+     "goals": 2,
+     "teamId": "1575"
+    },
+    {
+     "name": "Speer Bálint Bence",
+     "goals": 1,
+     "teamId": "1575"
+    }
+   ],
+   "detailFetchedAt": "2026-12-05T20:29:19.079Z"
   },
   {
    "id": "x-55-L5D-202612071900-csiki-sor-fc-gatya-fc",
@@ -2413,6 +2435,16 @@
    "matchesPlayed": 10
   },
   {
+   "teamId": "1575",
+   "bestLeague": "L5D",
+   "topScorer": {
+    "name": "Jeney Máté András",
+    "goals": 5
+   },
+   "seasonsCount": 1,
+   "matchesPlayed": 10
+  },
+  {
    "teamId": "51",
    "bestLeague": "L3A",
    "topScorer": {
@@ -2421,16 +2453,6 @@
    },
    "seasonsCount": 35,
    "matchesPlayed": 10
-  },
-  {
-   "teamId": "1575",
-   "bestLeague": "L5D",
-   "topScorer": {
-    "name": "Jeney Máté András",
-    "goals": 5
-   },
-   "seasonsCount": 1,
-   "matchesPlayed": 9
   },
   {
    "teamId": "138",
@@ -2470,7 +2492,7 @@
     "goals": 8
    },
    "seasonsCount": 3,
-   "matchesPlayed": 8
+   "matchesPlayed": 9
   },
   {
    "teamId": "155",
@@ -2516,7 +2538,7 @@
    "teamId": "1495",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Erdős Péter Zsombot",
+    "name": "Tóth Ábel Csongor",
     "goals": 2
    },
    "seasonsCount": 3,
