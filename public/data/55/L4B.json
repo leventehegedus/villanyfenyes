@@ -45,14 +45,14 @@
    "name": "Gyros FC"
   },
   {
-   "id": "102",
-   "siteId": 102,
-   "name": "Fröccskösök"
-  },
-  {
    "id": "130",
    "siteId": 130,
    "name": "VIKtory FC"
+  },
+  {
+   "id": "102",
+   "siteId": 102,
+   "name": "Fröccskösök"
   },
   {
    "id": "54",
@@ -166,17 +166,16 @@
   {
    "position": 7,
    "teamId": "80",
-   "played": 8,
+   "played": 9,
    "won": 3,
-   "drawn": 1,
+   "drawn": 2,
    "lost": 4,
-   "goalsFor": 26,
-   "goalsAgainst": 35,
+   "goalsFor": 32,
+   "goalsAgainst": 41,
    "goalDiff": -9,
-   "points": 10,
+   "points": 11,
    "markers": [
-    "lossStreak",
-    "fewConceded"
+    "lossStreak"
    ]
   },
   {
@@ -196,6 +195,21 @@
   },
   {
    "position": 9,
+   "teamId": "130",
+   "played": 9,
+   "won": 2,
+   "drawn": 1,
+   "lost": 6,
+   "goalsFor": 38,
+   "goalsAgainst": 62,
+   "goalDiff": -24,
+   "points": 7,
+   "markers": [
+    "relegation"
+   ]
+  },
+  {
+   "position": 10,
    "teamId": "102",
    "played": 9,
    "won": 2,
@@ -207,21 +221,6 @@
    "points": 6,
    "markers": [
     "lossStreak",
-    "relegation"
-   ]
-  },
-  {
-   "position": 10,
-   "teamId": "130",
-   "played": 8,
-   "won": 2,
-   "drawn": 0,
-   "lost": 6,
-   "goalsFor": 32,
-   "goalsAgainst": 56,
-   "goalDiff": -24,
-   "points": 6,
-   "markers": [
     "relegation"
    ]
   },
@@ -2209,7 +2208,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-04T23:47:43.242Z"
+   "detailFetchedAt": "2026-12-05T02:54:35.625Z"
   },
   {
    "id": "57490",
@@ -2281,7 +2280,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-04T23:47:43.242Z"
+   "detailFetchedAt": "2026-12-05T02:54:35.625Z"
   },
   {
    "id": "57498",
@@ -2305,7 +2304,7 @@
      "teamId": "141"
     }
    ],
-   "detailFetchedAt": "2026-12-04T23:47:43.242Z"
+   "detailFetchedAt": "2026-12-05T02:54:35.625Z"
   },
   {
    "id": "57472",
@@ -2318,7 +2317,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-04T23:47:43.242Z"
+   "detailFetchedAt": "2026-12-05T02:54:35.625Z"
   },
   {
    "id": "x-55-L4B-202612071900-szurkemackok-haver-fc",
@@ -2494,7 +2493,7 @@
     "goals": 5
    },
    "seasonsCount": 9,
-   "matchesPlayed": 8
+   "matchesPlayed": 9
   },
   {
    "teamId": "106",
@@ -2507,6 +2506,16 @@
    "matchesPlayed": 9
   },
   {
+   "teamId": "130",
+   "bestLeague": "L1",
+   "topScorer": {
+    "name": "Papp Bence Zsolt",
+    "goals": 6
+   },
+   "seasonsCount": 24,
+   "matchesPlayed": 9
+  },
+  {
    "teamId": "102",
    "bestLeague": "L4B",
    "topScorer": {
@@ -2515,16 +2524,6 @@
    },
    "seasonsCount": 4,
    "matchesPlayed": 9
-  },
-  {
-   "teamId": "130",
-   "bestLeague": "L1",
-   "topScorer": {
-    "name": "Papp Bence Zsolt",
-    "goals": 6
-   },
-   "seasonsCount": 24,
-   "matchesPlayed": 8
   },
   {
    "teamId": "54",
