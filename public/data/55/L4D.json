@@ -2484,7 +2484,7 @@
      "teamId": "1530"
     }
    ],
-   "detailFetchedAt": "2026-12-05T02:54:35.625Z"
+   "detailFetchedAt": "2026-12-05T11:57:03.691Z"
   },
   {
    "id": "57466",
@@ -2518,7 +2518,7 @@
      "teamId": "189"
     }
    ],
-   "detailFetchedAt": "2026-12-05T02:54:35.625Z"
+   "detailFetchedAt": "2026-12-05T11:57:03.691Z"
   },
   {
    "id": "57445",
@@ -2533,26 +2533,26 @@
    "scorers": [
     {
      "name": "Szauer Miklós",
-     "teamId": "1494",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1494"
     },
     {
      "name": "Schön Boldizsár",
-     "teamId": "1494",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1494"
     },
     {
      "name": "Nagy Levente",
-     "teamId": "1528",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1528"
     },
     {
      "name": "Gerencsér Máté",
-     "teamId": "1528",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1528"
     }
    ],
-   "detailFetchedAt": "2026-12-04T09:41:24.758Z"
+   "detailFetchedAt": "2026-12-05T11:57:03.691Z"
   },
   {
    "id": "57467",
@@ -2581,7 +2581,7 @@
      "teamId": "96"
     }
    ],
-   "detailFetchedAt": "2026-12-05T02:54:35.625Z"
+   "detailFetchedAt": "2026-12-05T11:57:03.691Z"
   },
   {
    "id": "x-55-L4D-202612072000-kaptalan-fleo-rc",
@@ -2706,7 +2706,7 @@
    "teamId": "1515",
    "bestLeague": "L4D",
    "topScorer": {
-    "name": "Scheibert Márton",
+    "name": "Makkos Gergely",
     "goals": 5
    },
    "seasonsCount": 2,
@@ -2736,7 +2736,7 @@
    "teamId": "221",
    "bestLeague": "L4D",
    "topScorer": {
-    "name": "Bangó-Fi Domonkos",
+    "name": "Marton Lázár",
     "goals": 6
    },
    "seasonsCount": 4,
@@ -2766,7 +2766,7 @@
    "teamId": "50",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Bakó Dávid",
+    "name": "Kálóczi István",
     "goals": 7
    },
    "seasonsCount": 7,
@@ -2816,7 +2816,7 @@
    "teamId": "1537",
    "bestLeague": "L4D",
    "topScorer": {
-    "name": "Bátori Péter Máté",
+    "name": "Szilágyi Bálint Zsolt",
     "goals": 5
    },
    "seasonsCount": 2,

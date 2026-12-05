@@ -2551,7 +2551,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-05T02:54:35.625Z"
+   "detailFetchedAt": "2026-12-05T11:57:03.691Z"
   },
   {
    "id": "57501",
@@ -2563,8 +2563,14 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-05T02:54:35.625Z"
+   "scorers": [
+    {
+     "name": "Kéri Donát",
+     "goals": 5,
+     "teamId": "197"
+    }
+   ],
+   "detailFetchedAt": "2026-12-05T11:57:03.691Z"
   },
   {
    "id": "x-55-L2B-202612071900-toilet-time-dzsum-dzsum",
@@ -2700,7 +2706,7 @@
    "teamId": "220",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Lontai Bendegúz",
+    "name": "Bertold Pék",
     "goals": 5
    },
    "seasonsCount": 16,
@@ -2760,7 +2766,7 @@
    "teamId": "31",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Hencsei Zsombor",
+    "name": "Szabó Gergely",
     "goals": 3
    },
    "seasonsCount": 16,

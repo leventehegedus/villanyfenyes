@@ -2353,7 +2353,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
+   "detailFetchedAt": "2026-12-05T11:57:03.691Z"
   },
   {
    "id": "57431",
@@ -2366,7 +2366,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
+   "detailFetchedAt": "2026-12-05T11:57:03.691Z"
   },
   {
    "id": "57489",
@@ -2379,7 +2379,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
+   "detailFetchedAt": "2026-12-05T11:57:03.691Z"
   },
   {
    "id": "57482",
@@ -2391,8 +2391,34 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
+   "scorers": [
+    {
+     "name": "Bakucz Dániel Attila",
+     "goals": 2,
+     "teamId": "43"
+    },
+    {
+     "name": "Szász Viktor",
+     "goals": 1,
+     "teamId": "43"
+    },
+    {
+     "name": "Bálint Varga",
+     "goals": 1,
+     "teamId": "43"
+    },
+    {
+     "name": "Himics Dávid",
+     "goals": 1,
+     "teamId": "43"
+    },
+    {
+     "name": "Kovács Áron",
+     "goals": 1,
+     "teamId": "43"
+    }
+   ],
+   "detailFetchedAt": "2026-12-05T11:57:03.691Z"
   },
   {
    "id": "x-55-L3B-202612072000-no-czuczor-no-party-budai-bombazok",

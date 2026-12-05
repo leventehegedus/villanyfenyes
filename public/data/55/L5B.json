@@ -2198,7 +2198,7 @@
      "teamId": "228"
     }
    ],
-   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
+   "detailFetchedAt": "2026-12-05T11:57:03.691Z"
   },
   {
    "id": "57487",
@@ -2211,7 +2211,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
+   "detailFetchedAt": "2026-12-05T11:57:03.691Z"
   },
   {
    "id": "57469",
@@ -2223,8 +2223,19 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
+   "scorers": [
+    {
+     "name": "Vámosi Márk",
+     "goals": 3,
+     "teamId": "1559"
+    },
+    {
+     "name": "Hudi Martin",
+     "goals": 1,
+     "teamId": "1559"
+    }
+   ],
+   "detailFetchedAt": "2026-12-05T11:57:03.691Z"
   },
   {
    "id": "x-55-L5B-202612071800-a-jo-a-rossz-es-a-dagadt-joga-bonito",
