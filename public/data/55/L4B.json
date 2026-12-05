@@ -2208,7 +2208,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-05T02:54:35.625Z"
+   "detailFetchedAt": "2026-12-05T23:02:06.845Z"
   },
   {
    "id": "57490",
@@ -2223,51 +2223,51 @@
    "scorers": [
     {
      "name": "Szita Dávid László",
-     "teamId": "54",
-     "goals": 2
+     "goals": 2,
+     "teamId": "54"
     },
     {
      "name": "Morvai Gábor",
-     "teamId": "54",
-     "goals": 1
+     "goals": 1,
+     "teamId": "54"
     },
     {
      "name": "Boa Benjámin Péter",
-     "teamId": "54",
-     "goals": 1
+     "goals": 1,
+     "teamId": "54"
     },
     {
      "name": "Szemes Péter",
-     "teamId": "54",
-     "goals": 1
+     "goals": 1,
+     "teamId": "54"
     },
     {
      "name": "Daniel collada nolent",
-     "teamId": "62",
-     "goals": 2
+     "goals": 2,
+     "teamId": "62"
     },
     {
      "name": "Németh Adrián",
-     "teamId": "62",
-     "goals": 1
+     "goals": 1,
+     "teamId": "62"
     },
     {
      "name": "Andrea Ragni",
-     "teamId": "62",
-     "goals": 1
+     "goals": 1,
+     "teamId": "62"
     },
     {
      "name": "Matteo Signoretto",
-     "teamId": "62",
-     "goals": 1
+     "goals": 1,
+     "teamId": "62"
     },
     {
      "name": "Pal Janos",
-     "teamId": "62",
-     "goals": 1
+     "goals": 1,
+     "teamId": "62"
     }
    ],
-   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
+   "detailFetchedAt": "2026-12-05T23:02:06.845Z"
   },
   {
    "id": "57438",
@@ -2280,7 +2280,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-05T02:54:35.625Z"
+   "detailFetchedAt": "2026-12-05T23:02:06.845Z"
   },
   {
    "id": "57498",
@@ -2304,7 +2304,7 @@
      "teamId": "141"
     }
    ],
-   "detailFetchedAt": "2026-12-05T02:54:35.625Z"
+   "detailFetchedAt": "2026-12-05T23:02:06.845Z"
   },
   {
    "id": "57472",
@@ -2317,7 +2317,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-05T02:54:35.625Z"
+   "detailFetchedAt": "2026-12-05T23:02:06.845Z"
   },
   {
    "id": "x-55-L4B-202612071900-szurkemackok-haver-fc",
@@ -2469,7 +2469,7 @@
    "teamId": "62",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Rafael Moreira de Souza",
+    "name": "Pusztai Bertalan",
     "goals": 5
    },
    "seasonsCount": 5,

@@ -2516,7 +2516,7 @@
      "teamId": "1534"
     }
    ],
-   "detailFetchedAt": "2026-12-05T20:29:19.079Z"
+   "detailFetchedAt": "2026-12-05T23:02:06.845Z"
   },
   {
    "id": "57464",
@@ -2545,7 +2545,7 @@
      "teamId": "1488"
     }
    ],
-   "detailFetchedAt": "2026-12-05T20:29:19.079Z"
+   "detailFetchedAt": "2026-12-05T23:02:06.845Z"
   },
   {
    "id": "57444",
@@ -2623,7 +2623,7 @@
      "teamId": "1570"
     }
    ],
-   "detailFetchedAt": "2026-12-05T20:29:19.079Z"
+   "detailFetchedAt": "2026-12-05T23:02:06.845Z"
   },
   {
    "id": "57500",
@@ -2635,8 +2635,29 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-05T20:29:19.079Z"
+   "scorers": [
+    {
+     "name": "Máté Bajomi",
+     "goals": 3,
+     "teamId": "1567"
+    },
+    {
+     "name": "Schuckert György",
+     "goals": 2,
+     "teamId": "1567"
+    },
+    {
+     "name": "Rivasz Balázs",
+     "goals": 2,
+     "teamId": "1567"
+    },
+    {
+     "name": "Varga Ádám",
+     "goals": 2,
+     "teamId": "1567"
+    }
+   ],
+   "detailFetchedAt": "2026-12-05T23:02:06.845Z"
   },
   {
    "id": "x-55-L5G-202612091900-she-said-she-was-5-1-gugugaga-gang",
@@ -2752,7 +2773,7 @@
    "teamId": "1557",
    "bestLeague": "L5G",
    "topScorer": {
-    "name": "Meixner Sándor Ferenc",
+    "name": "Barnabás Baczynski",
     "goals": 3
    },
    "seasonsCount": 1,
