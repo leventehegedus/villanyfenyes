@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 2,
     "drawn": 3,
-    "lost": 4,
-    "goalsFor": 41,
-    "goalsAgainst": 43,
+    "lost": 5,
+    "goalsFor": 44,
+    "goalsAgainst": 48,
     "points": 9
    }
   },
@@ -789,6 +789,19 @@
     "goalsAgainst": 4,
     "points": 1
    }
+  },
+  {
+   "teamId": "133",
+   "name": "Crooks",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 3,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -888,19 +901,19 @@
  "cleanSheets": 13,
  "failedToScore": 13,
  "scorers": {
-  "playedMatches": 116,
-  "coveredMatches": 116,
+  "playedMatches": 117,
+  "coveredMatches": 117,
   "rows": [
    {
     "name": "Németh Krisztofer",
-    "goals": 12,
-    "matches": 7,
+    "goals": 13,
+    "matches": 8,
     "hatTricks": 1
    },
    {
     "name": "Langer Ákos",
-    "goals": 8,
-    "matches": 5,
+    "goals": 9,
+    "matches": 6,
     "hatTricks": 0
    },
    {
@@ -916,6 +929,12 @@
     "hatTricks": 0
    },
    {
+    "name": "Kiss Nimród",
+    "goals": 3,
+    "matches": 3,
+    "hatTricks": 0
+   },
+   {
     "name": "Varga Dávid",
     "goals": 3,
     "matches": 3,
@@ -923,12 +942,6 @@
    },
    {
     "name": "Dallos Ádám",
-    "goals": 2,
-    "matches": 2,
-    "hatTricks": 0
-   },
-   {
-    "name": "Kiss Nimród",
     "goals": 2,
     "matches": 2,
     "hatTricks": 0

@@ -2224,7 +2224,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-05T23:02:06.845Z"
+   "detailFetchedAt": "2026-12-06T02:20:58.703Z"
   },
   {
    "id": "57616",
@@ -2239,18 +2239,18 @@
    "scorers": [
     {
      "name": "Szilágyi Imre",
-     "goals": 1,
-     "teamId": "51"
+     "teamId": "51",
+     "goals": 1
     },
     {
      "name": "Galovich Máté",
-     "goals": 3,
-     "teamId": "1560"
+     "teamId": "1560",
+     "goals": 3
     },
     {
      "name": "Vigano Mario",
-     "goals": 1,
-     "teamId": "1560"
+     "teamId": "1560",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-05T23:02:06.845Z"
@@ -2282,7 +2282,7 @@
      "teamId": "1560"
     }
    ],
-   "detailFetchedAt": "2026-12-05T23:02:06.845Z"
+   "detailFetchedAt": "2026-12-06T02:20:58.703Z"
   },
   {
    "id": "57448",
@@ -2538,7 +2538,7 @@
    "teamId": "1495",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Szücs Máté",
+    "name": "Erdős Péter Zsombot",
     "goals": 2
    },
    "seasonsCount": 3,

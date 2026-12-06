@@ -127,9 +127,7 @@
    "goalsAgainst": 39,
    "goalDiff": 14,
    "points": 19,
-   "markers": [
-    "manyGoals"
-   ]
+   "markers": []
   },
   {
    "position": 5,
@@ -2208,7 +2206,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-05T23:02:06.845Z"
+   "detailFetchedAt": "2026-12-06T02:20:58.703Z"
   },
   {
    "id": "57490",
@@ -2223,48 +2221,48 @@
    "scorers": [
     {
      "name": "Szita Dávid László",
-     "goals": 2,
-     "teamId": "54"
+     "teamId": "54",
+     "goals": 2
     },
     {
      "name": "Morvai Gábor",
-     "goals": 1,
-     "teamId": "54"
+     "teamId": "54",
+     "goals": 1
     },
     {
      "name": "Boa Benjámin Péter",
-     "goals": 1,
-     "teamId": "54"
+     "teamId": "54",
+     "goals": 1
     },
     {
      "name": "Szemes Péter",
-     "goals": 1,
-     "teamId": "54"
+     "teamId": "54",
+     "goals": 1
     },
     {
      "name": "Daniel collada nolent",
-     "goals": 2,
-     "teamId": "62"
+     "teamId": "62",
+     "goals": 2
     },
     {
      "name": "Németh Adrián",
-     "goals": 1,
-     "teamId": "62"
+     "teamId": "62",
+     "goals": 1
     },
     {
      "name": "Andrea Ragni",
-     "goals": 1,
-     "teamId": "62"
+     "teamId": "62",
+     "goals": 1
     },
     {
      "name": "Matteo Signoretto",
-     "goals": 1,
-     "teamId": "62"
+     "teamId": "62",
+     "goals": 1
     },
     {
      "name": "Pal Janos",
-     "goals": 1,
-     "teamId": "62"
+     "teamId": "62",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-05T23:02:06.845Z"
@@ -2280,7 +2278,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-05T23:02:06.845Z"
+   "detailFetchedAt": "2026-12-06T02:20:58.703Z"
   },
   {
    "id": "57498",
@@ -2304,7 +2302,7 @@
      "teamId": "141"
     }
    ],
-   "detailFetchedAt": "2026-12-05T23:02:06.845Z"
+   "detailFetchedAt": "2026-12-06T02:20:58.703Z"
   },
   {
    "id": "57472",
@@ -2317,7 +2315,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-05T23:02:06.845Z"
+   "detailFetchedAt": "2026-12-06T02:20:58.703Z"
   },
   {
    "id": "x-55-L4B-202612071900-szurkemackok-haver-fc",

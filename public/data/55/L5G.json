@@ -69,14 +69,14 @@
   {
    "position": 1,
    "teamId": "1534",
-   "played": 9,
-   "won": 9,
+   "played": 10,
+   "won": 10,
    "drawn": 0,
    "lost": 0,
-   "goalsFor": 75,
-   "goalsAgainst": 18,
-   "goalDiff": 57,
-   "points": 27,
+   "goalsFor": 90,
+   "goalsAgainst": 20,
+   "goalDiff": 70,
+   "points": 30,
    "markers": [
     "winStreak",
     "manyGoals",
@@ -164,15 +164,17 @@
   {
    "position": 7,
    "teamId": "1529",
-   "played": 7,
+   "played": 8,
    "won": 3,
    "drawn": 1,
-   "lost": 3,
-   "goalsFor": 33,
-   "goalsAgainst": 45,
-   "goalDiff": -12,
+   "lost": 4,
+   "goalsFor": 35,
+   "goalsAgainst": 60,
+   "goalDiff": -25,
    "points": 10,
-   "markers": []
+   "markers": [
+    "lossStreak"
+   ]
   },
   {
    "position": 8,
@@ -2486,9 +2488,9 @@
    "awayTeamId": "1534",
    "kickoff": "2026-11-30T19:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 2,
+   "awayGoals": 15,
+   "status": "played",
    "scorers": [
     {
      "name": "Sárán Tamás",
@@ -2516,7 +2518,7 @@
      "teamId": "1534"
     }
    ],
-   "detailFetchedAt": "2026-12-05T23:02:06.845Z"
+   "detailFetchedAt": "2026-12-06T02:20:58.703Z"
   },
   {
    "id": "57464",
@@ -2545,7 +2547,7 @@
      "teamId": "1488"
     }
    ],
-   "detailFetchedAt": "2026-12-05T23:02:06.845Z"
+   "detailFetchedAt": "2026-12-06T02:20:58.703Z"
   },
   {
    "id": "57444",
@@ -2623,7 +2625,7 @@
      "teamId": "1570"
     }
    ],
-   "detailFetchedAt": "2026-12-05T23:02:06.845Z"
+   "detailFetchedAt": "2026-12-06T02:20:58.703Z"
   },
   {
    "id": "57500",
@@ -2657,7 +2659,7 @@
      "teamId": "1567"
     }
    ],
-   "detailFetchedAt": "2026-12-05T23:02:06.845Z"
+   "detailFetchedAt": "2026-12-06T02:20:58.703Z"
   },
   {
    "id": "x-55-L5G-202612091900-she-said-she-was-5-1-gugugaga-gang",
@@ -2747,7 +2749,7 @@
     "goals": 7
    },
    "seasonsCount": 2,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "1567",
@@ -2807,7 +2809,7 @@
     "goals": 5
    },
    "seasonsCount": 2,
-   "matchesPlayed": 7
+   "matchesPlayed": 8
   },
   {
    "teamId": "1518",

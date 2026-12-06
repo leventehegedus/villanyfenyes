@@ -55,14 +55,14 @@
    "name": "KFC Light"
   },
   {
-   "id": "1523",
-   "siteId": 1523,
-   "name": "Entspannter Team"
-  },
-  {
    "id": "34",
    "siteId": 34,
    "name": "Semmi DADDA"
+  },
+  {
+   "id": "1523",
+   "siteId": 1523,
+   "name": "Entspannter Team"
   }
  ],
  "standings": [
@@ -87,13 +87,13 @@
   {
    "position": 2,
    "teamId": "121",
-   "played": 9,
+   "played": 10,
    "won": 7,
    "drawn": 1,
-   "lost": 1,
-   "goalsFor": 50,
-   "goalsAgainst": 29,
-   "goalDiff": 21,
+   "lost": 2,
+   "goalsFor": 53,
+   "goalsAgainst": 33,
+   "goalDiff": 20,
    "points": 22,
    "markers": [
     "fewConceded",
@@ -223,6 +223,21 @@
   },
   {
    "position": 11,
+   "teamId": "34",
+   "played": 8,
+   "won": 2,
+   "drawn": 0,
+   "lost": 6,
+   "goalsFor": 31,
+   "goalsAgainst": 53,
+   "goalDiff": -22,
+   "points": 6,
+   "markers": [
+    "relegation"
+   ]
+  },
+  {
+   "position": 12,
    "teamId": "1523",
    "played": 9,
    "won": 1,
@@ -231,22 +246,6 @@
    "goalsFor": 27,
    "goalsAgainst": 53,
    "goalDiff": -26,
-   "points": 3,
-   "markers": [
-    "lossStreak",
-    "relegation"
-   ]
-  },
-  {
-   "position": 12,
-   "teamId": "34",
-   "played": 7,
-   "won": 1,
-   "drawn": 0,
-   "lost": 6,
-   "goalsFor": 27,
-   "goalsAgainst": 50,
-   "goalDiff": -23,
    "points": 3,
    "markers": [
     "lossStreak",
@@ -2328,7 +2327,7 @@
      "teamId": "34"
     }
    ],
-   "detailFetchedAt": "2026-12-05T20:29:19.079Z"
+   "detailFetchedAt": "2026-12-06T02:20:58.703Z"
   },
   {
    "id": "x-55-L4A-202612071700-kek-labdak-havankapus6-5",
@@ -2454,13 +2453,13 @@
     "goals": 7
    },
    "seasonsCount": 7,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "126",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Ádám Zsuga",
+    "name": "Himics Dávid",
     "goals": 6
    },
    "seasonsCount": 10,
@@ -2490,7 +2489,7 @@
    "teamId": "36",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Sziráki Tamás",
+    "name": "Fazakas Csaba",
     "goals": 5
    },
    "seasonsCount": 5,
@@ -2500,7 +2499,7 @@
    "teamId": "1471",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Szabó Tamás",
+    "name": "Daróczi Péter",
     "goals": 3
    },
    "seasonsCount": 4,
@@ -2537,6 +2536,16 @@
    "matchesPlayed": 9
   },
   {
+   "teamId": "34",
+   "bestLeague": "L2B",
+   "topScorer": {
+    "name": "Rajnai Gábor",
+    "goals": 5
+   },
+   "seasonsCount": 13,
+   "matchesPlayed": 8
+  },
+  {
    "teamId": "1523",
    "bestLeague": "L4A",
    "topScorer": {
@@ -2545,16 +2554,6 @@
    },
    "seasonsCount": 2,
    "matchesPlayed": 9
-  },
-  {
-   "teamId": "34",
-   "bestLeague": "L2B",
-   "topScorer": {
-    "name": "Farkas Márton",
-    "goals": 5
-   },
-   "seasonsCount": 13,
-   "matchesPlayed": 7
   }
  ]
 }

@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L3C",
    "finished": false,
-   "position": 7,
+   "position": 5,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
-    "won": 4,
+    "played": 10,
+    "won": 5,
     "drawn": 0,
     "lost": 5,
-    "goalsFor": 31,
-    "goalsAgainst": 42,
-    "points": 12
+    "goalsFor": 36,
+    "goalsAgainst": 45,
+    "points": 15
    }
   }
  ],
@@ -141,6 +141,19 @@
     "goalsAgainst": 3,
     "points": 3
    }
+  },
+  {
+   "teamId": "124",
+   "name": "Esélyetek SE",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 3,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -174,7 +187,7 @@
  },
  "streaks": {
   "win": {
-   "length": 2,
+   "length": 3,
    "from": {
     "seasonId": 55,
     "league": "L3C",
@@ -187,15 +200,15 @@
    "to": {
     "seasonId": 55,
     "league": "L3C",
-    "matchId": "57383",
-    "kickoff": "2026-11-24T18:00:00.000Z",
-    "opponentId": "202",
+    "matchId": "57480",
+    "kickoff": "2026-11-30T18:00:00.000Z",
+    "opponentId": "124",
     "goalsFor": 5,
     "goalsAgainst": 3
    }
   },
   "unbeaten": {
-   "length": 2,
+   "length": 3,
    "from": {
     "seasonId": 55,
     "league": "L3C",
@@ -208,9 +221,9 @@
    "to": {
     "seasonId": 55,
     "league": "L3C",
-    "matchId": "57383",
-    "kickoff": "2026-11-24T18:00:00.000Z",
-    "opponentId": "202",
+    "matchId": "57480",
+    "kickoff": "2026-11-30T18:00:00.000Z",
+    "opponentId": "124",
     "goalsFor": 5,
     "goalsAgainst": 3
    }
@@ -240,8 +253,8 @@
  "cleanSheets": 0,
  "failedToScore": 2,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": []
  }
 }

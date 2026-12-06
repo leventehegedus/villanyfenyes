@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 4,
-    "drawn": 1,
+    "drawn": 2,
     "lost": 4,
-    "goalsFor": 45,
-    "goalsAgainst": 51,
-    "points": 13
+    "goalsFor": 51,
+    "goalsAgainst": 57,
+    "points": 14
    }
   }
  ],
@@ -141,6 +141,19 @@
     "goalsAgainst": 6,
     "points": 0
    }
+  },
+  {
+   "teamId": "198",
+   "name": "KungFuci",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 1,
+    "lost": 0,
+    "goalsFor": 6,
+    "goalsAgainst": 6,
+    "points": 1
+   }
   }
  ],
  "records": {
@@ -240,14 +253,20 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Bartha Gyula Gergely",
-    "goals": 8,
-    "matches": 4,
+    "goals": 10,
+    "matches": 5,
     "hatTricks": 1
+   },
+   {
+    "name": "Pap Zsombor",
+    "goals": 9,
+    "matches": 3,
+    "hatTricks": 2
    },
    {
     "name": "Hevér Bence",
@@ -257,20 +276,14 @@
    },
    {
     "name": "Krisztián Dávid",
-    "goals": 7,
-    "matches": 3,
+    "goals": 8,
+    "matches": 4,
     "hatTricks": 2
    },
    {
     "name": "Németh Norbert",
     "goals": 7,
     "matches": 4,
-    "hatTricks": 1
-   },
-   {
-    "name": "Pap Zsombor",
-    "goals": 6,
-    "matches": 2,
     "hatTricks": 1
    },
    {

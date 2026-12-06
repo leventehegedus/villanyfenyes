@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
+    "played": 9,
     "won": 3,
     "drawn": 1,
-    "lost": 4,
-    "goalsFor": 52,
-    "goalsAgainst": 57,
+    "lost": 5,
+    "goalsFor": 57,
+    "goalsAgainst": 66,
     "points": 10
    }
   }
@@ -128,6 +128,19 @@
     "goalsAgainst": 5,
     "points": 3
    }
+  },
+  {
+   "teamId": "1486",
+   "name": "Oso FC",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 5,
+    "goalsAgainst": 9,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -227,36 +240,36 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Simon Brúnó",
-    "goals": 11,
-    "matches": 5,
+    "goals": 12,
+    "matches": 6,
     "hatTricks": 2
    },
    {
     "name": "Vitényi Dávid",
-    "goals": 9,
-    "matches": 4,
+    "goals": 10,
+    "matches": 5,
     "hatTricks": 2
    },
    {
     "name": "Czövek Marcell",
-    "goals": 5,
+    "goals": 6,
+    "matches": 4,
+    "hatTricks": 0
+   },
+   {
+    "name": "Faludi Mátyás",
+    "goals": 4,
     "matches": 3,
     "hatTricks": 0
    },
    {
     "name": "Fulop Bertalan Tikovits",
     "goals": 4,
-    "matches": 2,
-    "hatTricks": 0
-   },
-   {
-    "name": "Faludi Mátyás",
-    "goals": 3,
     "matches": 2,
     "hatTricks": 0
    },
@@ -270,6 +283,12 @@
     "name": "Jónás Bence",
     "goals": 2,
     "matches": 2,
+    "hatTricks": 0
+   },
+   {
+    "name": "Ujjady Bálint László",
+    "goals": 2,
+    "matches": 1,
     "hatTricks": 0
    },
    {

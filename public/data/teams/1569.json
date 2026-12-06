@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L5E",
    "finished": false,
-   "position": 3,
+   "position": 2,
    "teamsInLeague": 12,
-   "marker": null,
+   "marker": "promotion",
    "totals": {
-    "played": 7,
-    "won": 5,
+    "played": 8,
+    "won": 6,
     "drawn": 1,
     "lost": 1,
-    "goalsFor": 42,
-    "goalsAgainst": 20,
-    "points": 16
+    "goalsFor": 49,
+    "goalsAgainst": 23,
+    "points": 19
    }
   }
  ],
@@ -115,6 +115,19 @@
     "goalsAgainst": 2,
     "points": 3
    }
+  },
+  {
+   "teamId": "171",
+   "name": "EKSCHÖN TÍM",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 7,
+    "goalsAgainst": 3,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -169,7 +182,7 @@
    }
   },
   "unbeaten": {
-   "length": 6,
+   "length": 7,
    "from": {
     "seasonId": 55,
     "league": "L5E",
@@ -182,11 +195,11 @@
    "to": {
     "seasonId": 55,
     "league": "L5E",
-    "matchId": "57238",
-    "kickoff": "2026-11-12T19:00:00.000Z",
-    "opponentId": "193",
-    "goalsFor": 6,
-    "goalsAgainst": 2
+    "matchId": "57454",
+    "kickoff": "2026-11-30T18:00:00.000Z",
+    "opponentId": "171",
+    "goalsFor": 7,
+    "goalsAgainst": 3
    }
   },
   "loss": {
@@ -214,26 +227,26 @@
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
+  "playedMatches": 8,
+  "coveredMatches": 8,
   "rows": [
    {
     "name": "Kemény András",
-    "goals": 15,
+    "goals": 19,
+    "matches": 6,
+    "hatTricks": 4
+   },
+   {
+    "name": "Tóth Norbert",
+    "goals": 8,
     "matches": 5,
-    "hatTricks": 3
+    "hatTricks": 1
    },
    {
     "name": "Gál Róbert",
     "goals": 7,
     "matches": 5,
     "hatTricks": 0
-   },
-   {
-    "name": "Tóth Norbert",
-    "goals": 7,
-    "matches": 4,
-    "hatTricks": 1
    },
    {
     "name": "Di Maggio Andrea",
@@ -255,6 +268,12 @@
    },
    {
     "name": "Könczöl János",
+    "goals": 2,
+    "matches": 2,
+    "hatTricks": 0
+   },
+   {
+    "name": "Gere Zsolt Tamás",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0

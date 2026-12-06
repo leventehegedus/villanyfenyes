@@ -15,14 +15,14 @@
    "name": "Kópészelet"
   },
   {
-   "id": "60",
-   "siteId": 60,
-   "name": "Domino Kijev"
-  },
-  {
    "id": "82",
    "siteId": 82,
    "name": "Berúg FC"
+  },
+  {
+   "id": "60",
+   "siteId": 60,
+   "name": "Domino Kijev"
   },
   {
    "id": "165",
@@ -104,6 +104,21 @@
   },
   {
    "position": 3,
+   "teamId": "82",
+   "played": 9,
+   "won": 6,
+   "drawn": 0,
+   "lost": 3,
+   "goalsFor": 58,
+   "goalsAgainst": 41,
+   "goalDiff": 17,
+   "points": 18,
+   "markers": [
+    "manyGoals"
+   ]
+  },
+  {
+   "position": 4,
    "teamId": "60",
    "played": 9,
    "won": 5,
@@ -118,32 +133,17 @@
    ]
   },
   {
-   "position": 4,
-   "teamId": "82",
-   "played": 8,
-   "won": 5,
-   "drawn": 0,
-   "lost": 3,
-   "goalsFor": 48,
-   "goalsAgainst": 37,
-   "goalDiff": 11,
-   "points": 15,
-   "markers": []
-  },
-  {
    "position": 5,
    "teamId": "165",
-   "played": 9,
+   "played": 10,
    "won": 4,
-   "drawn": 1,
+   "drawn": 2,
    "lost": 4,
-   "goalsFor": 45,
-   "goalsAgainst": 51,
+   "goalsFor": 51,
+   "goalsAgainst": 57,
    "goalDiff": -6,
-   "points": 13,
-   "markers": [
-    "lossStreak"
-   ]
+   "points": 14,
+   "markers": []
   },
   {
    "position": 6,
@@ -177,14 +177,14 @@
   {
    "position": 8,
    "teamId": "198",
-   "played": 9,
+   "played": 10,
    "won": 3,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 4,
-   "goalsFor": 53,
-   "goalsAgainst": 49,
+   "goalsFor": 59,
+   "goalsAgainst": 55,
    "goalDiff": 4,
-   "points": 11,
+   "points": 12,
    "markers": [
     "manyGoals"
    ]
@@ -213,9 +213,7 @@
    "goalsAgainst": 84,
    "goalDiff": -31,
    "points": 10,
-   "markers": [
-    "manyGoals"
-   ]
+   "markers": []
   },
   {
    "position": 11,
@@ -236,13 +234,13 @@
   {
    "position": 12,
    "teamId": "208",
-   "played": 8,
+   "played": 9,
    "won": 1,
    "drawn": 0,
-   "lost": 7,
-   "goalsFor": 39,
-   "goalsAgainst": 55,
-   "goalDiff": -16,
+   "lost": 8,
+   "goalsFor": 43,
+   "goalsAgainst": 65,
+   "goalDiff": -22,
    "points": 3,
    "markers": [
     "lossStreak",
@@ -2268,9 +2266,9 @@
    "awayTeamId": "208",
    "kickoff": "2026-11-30T18:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 10,
+   "awayGoals": 4,
+   "status": "played",
    "scorers": [
     {
      "name": "Rácz József",
@@ -2293,7 +2291,7 @@
      "teamId": "82"
     }
    ],
-   "detailFetchedAt": "2026-12-04T23:47:43.242Z"
+   "detailFetchedAt": "2026-12-06T02:20:58.703Z"
   },
   {
    "id": "57439",
@@ -2302,9 +2300,9 @@
    "awayTeamId": "198",
    "kickoff": "2026-11-30T18:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 6,
+   "awayGoals": 6,
+   "status": "played",
    "scorers": [
     {
      "name": "Pap Zsombor",
@@ -2342,7 +2340,7 @@
      "teamId": "198"
     }
    ],
-   "detailFetchedAt": "2026-12-04T23:47:43.242Z"
+   "detailFetchedAt": "2026-12-06T02:20:58.703Z"
   },
   {
    "id": "57470",
@@ -2425,7 +2423,7 @@
      "teamId": "1480"
     }
    ],
-   "detailFetchedAt": "2026-12-04T23:47:43.242Z"
+   "detailFetchedAt": "2026-12-06T02:20:58.703Z"
   },
   {
    "id": "57468",
@@ -2474,7 +2472,7 @@
      "teamId": "161"
     }
    ],
-   "detailFetchedAt": "2026-12-04T23:47:43.242Z"
+   "detailFetchedAt": "2026-12-06T02:20:58.703Z"
   },
   {
    "id": "x-55-L3A-202612071800-berug-fc-a-polgar-jeno",
@@ -2596,10 +2594,20 @@
    "teamId": "26",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Orosz Dávid",
+    "name": "Zsoldos Áron",
     "goals": 5
    },
    "seasonsCount": 9,
+   "matchesPlayed": 9
+  },
+  {
+   "teamId": "82",
+   "bestLeague": "L1",
+   "topScorer": {
+    "name": "Forró Jonatán",
+    "goals": 6
+   },
+   "seasonsCount": 31,
    "matchesPlayed": 9
   },
   {
@@ -2613,16 +2621,6 @@
    "matchesPlayed": 9
   },
   {
-   "teamId": "82",
-   "bestLeague": "L1",
-   "topScorer": {
-    "name": "Forró Jonatán",
-    "goals": 6
-   },
-   "seasonsCount": 31,
-   "matchesPlayed": 8
-  },
-  {
    "teamId": "165",
    "bestLeague": "L2A",
    "topScorer": {
@@ -2630,7 +2628,7 @@
     "goals": 9
    },
    "seasonsCount": 16,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "161",
@@ -2660,7 +2658,7 @@
     "goals": 5
    },
    "seasonsCount": 11,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "1479",
@@ -2700,7 +2698,7 @@
     "goals": 6
    },
    "seasonsCount": 24,
-   "matchesPlayed": 8
+   "matchesPlayed": 9
   }
  ]
 }

@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L3A",
    "finished": false,
-   "position": 4,
+   "position": 3,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
-    "won": 5,
+    "played": 9,
+    "won": 6,
     "drawn": 0,
     "lost": 3,
-    "goalsFor": 48,
-    "goalsAgainst": 37,
-    "points": 15
+    "goalsFor": 58,
+    "goalsAgainst": 41,
+    "points": 18
    }
   },
   {
@@ -486,6 +486,19 @@
     "goalsAgainst": 9,
     "points": 0
    }
+  },
+  {
+   "teamId": "208",
+   "name": "PÉNISZ LAND",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 10,
+    "goalsAgainst": 4,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -585,14 +598,20 @@
  "cleanSheets": 1,
  "failedToScore": 3,
  "scorers": {
-  "playedMatches": 49,
-  "coveredMatches": 49,
+  "playedMatches": 50,
+  "coveredMatches": 50,
   "rows": [
    {
     "name": "Forró Jonatán",
-    "goals": 16,
-    "matches": 4,
-    "hatTricks": 4
+    "goals": 19,
+    "matches": 5,
+    "hatTricks": 5
+   },
+   {
+    "name": "Rácz József",
+    "goals": 9,
+    "matches": 3,
+    "hatTricks": 2
    },
    {
     "name": "Tomasovszky Péter",
@@ -607,15 +626,15 @@
     "hatTricks": 1
    },
    {
+    "name": "Fauszt József",
+    "goals": 5,
+    "matches": 3,
+    "hatTricks": 0
+   },
+   {
     "name": "Komán Attila",
     "goals": 5,
     "matches": 3,
-    "hatTricks": 1
-   },
-   {
-    "name": "Rácz József",
-    "goals": 5,
-    "matches": 2,
     "hatTricks": 1
    },
    {
@@ -625,15 +644,9 @@
     "hatTricks": 1
    },
    {
-    "name": "Fauszt József",
-    "goals": 3,
-    "matches": 2,
-    "hatTricks": 0
-   },
-   {
     "name": "Viczián Ákos",
-    "goals": 3,
-    "matches": 2,
+    "goals": 4,
+    "matches": 3,
     "hatTricks": 0
    },
    {

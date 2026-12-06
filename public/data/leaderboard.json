@@ -486,8 +486,8 @@
    "name": "Berúg FC",
    "titles": 0,
    "l1Seasons": 4,
-   "won": 17,
-   "goalsFor": 198
+   "won": 18,
+   "goalsFor": 208
   },
   {
    "teamId": "67",
@@ -591,7 +591,7 @@
    "titles": 0,
    "l1Seasons": 10,
    "won": 40,
-   "goalsFor": 494
+   "goalsFor": 497
   },
   {
    "teamId": "647",
@@ -1055,7 +1055,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
-   "goalsFor": 45
+   "goalsFor": 51
   },
   {
    "teamId": "198",
@@ -1063,7 +1063,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 3,
-   "goalsFor": 44
+   "goalsFor": 50
   },
   {
    "teamId": "1479",
@@ -1095,7 +1095,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 1,
-   "goalsFor": 35
+   "goalsFor": 39
   },
   {
    "teamId": "98",
@@ -1222,8 +1222,8 @@
    "name": "Crooks",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 4,
-   "goalsFor": 31
+   "won": 5,
+   "goalsFor": 36
   },
   {
    "teamId": "202",
@@ -1410,16 +1410,16 @@
    "goalsFor": 22
   },
   {
-   "teamId": "1523",
-   "name": "Entspannter Team",
+   "teamId": "34",
+   "name": "Semmi DADDA",
    "titles": 0,
    "l1Seasons": 0,
    "won": 1,
    "goalsFor": 27
   },
   {
-   "teamId": "34",
-   "name": "Semmi DADDA",
+   "teamId": "1523",
+   "name": "Entspannter Team",
    "titles": 0,
    "l1Seasons": 0,
    "won": 1,
@@ -1698,6 +1698,14 @@
    "goalsFor": 43
   },
   {
+   "teamId": "19",
+   "name": "A kispad legjobbjai",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 8,
+   "goalsFor": 43
+  },
+  {
    "teamId": "1526",
    "name": "FC MENNYIVANMÉG",
    "titles": 0,
@@ -1714,20 +1722,12 @@
    "goalsFor": 71
   },
   {
-   "teamId": "19",
-   "name": "A kispad legjobbjai",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 7,
-   "goalsFor": 41
-  },
-  {
    "teamId": "1550",
    "name": "Elmarad FC",
    "titles": 0,
    "l1Seasons": 0,
    "won": 5,
-   "goalsFor": 41
+   "goalsFor": 42
   },
   {
    "teamId": "151",
@@ -2086,8 +2086,16 @@
    "name": "Oso FC",
    "titles": 0,
    "l1Seasons": 0,
+   "won": 7,
+   "goalsFor": 47
+  },
+  {
+   "teamId": "1569",
+   "name": "Stoplis tilos",
+   "titles": 0,
+   "l1Seasons": 0,
    "won": 6,
-   "goalsFor": 38
+   "goalsFor": 49
   },
   {
    "teamId": "163",
@@ -2095,15 +2103,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 6,
-   "goalsFor": 60
-  },
-  {
-   "teamId": "1569",
-   "name": "Stoplis tilos",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 5,
-   "goalsFor": 42
+   "goalsFor": 65
   },
   {
    "teamId": "1571",
@@ -2111,7 +2111,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
-   "goalsFor": 20
+   "goalsFor": 27
   },
   {
    "teamId": "171",
@@ -2119,7 +2119,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
-   "goalsFor": 39
+   "goalsFor": 42
   },
   {
    "teamId": "21",
@@ -2143,23 +2143,23 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 3,
-   "goalsFor": 52
+   "goalsFor": 57
   },
   {
    "teamId": "1532",
    "name": "Team 5",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 3,
-   "goalsFor": 36
+   "won": 4,
+   "goalsFor": 44
   },
   {
    "teamId": "63",
    "name": "Balo FC",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 2,
-   "goalsFor": 33
+   "won": 3,
+   "goalsFor": 41
   },
   {
    "teamId": "1561",
@@ -2278,8 +2278,8 @@
    "name": "George FC",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 8,
-   "goalsFor": 67
+   "won": 9,
+   "goalsFor": 82
   },
   {
    "teamId": "1567",
@@ -2327,7 +2327,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 3,
-   "goalsFor": 33
+   "goalsFor": 35
   },
   {
    "teamId": "1518",

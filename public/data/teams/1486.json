@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": "promotion",
    "totals": {
-    "played": 6,
-    "won": 6,
+    "played": 7,
+    "won": 7,
     "drawn": 0,
     "lost": 0,
-    "goalsFor": 38,
-    "goalsAgainst": 9,
-    "points": 18
+    "goalsFor": 47,
+    "goalsAgainst": 14,
+    "points": 21
    }
   }
  ],
@@ -102,6 +102,19 @@
     "goalsAgainst": 0,
     "points": 3
    }
+  },
+  {
+   "teamId": "1476",
+   "name": "Los Galacticos",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 9,
+    "goalsAgainst": 5,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -118,16 +131,16 @@
   "highestScoring": {
    "seasonId": 55,
    "league": "L5E",
-   "matchId": "56665",
-   "kickoff": "2026-09-14T16:00:00.000Z",
-   "opponentId": "193",
+   "matchId": "57460",
+   "kickoff": "2026-11-30T17:00:00.000Z",
+   "opponentId": "1476",
    "goalsFor": 9,
-   "goalsAgainst": 3
+   "goalsAgainst": 5
   }
  },
  "streaks": {
   "win": {
-   "length": 6,
+   "length": 7,
    "from": {
     "seasonId": 55,
     "league": "L5E",
@@ -140,15 +153,15 @@
    "to": {
     "seasonId": 55,
     "league": "L5E",
-    "matchId": "57133",
-    "kickoff": "2026-10-26T17:00:00.000Z",
-    "opponentId": "1561",
-    "goalsFor": 8,
-    "goalsAgainst": 0
+    "matchId": "57460",
+    "kickoff": "2026-11-30T17:00:00.000Z",
+    "opponentId": "1476",
+    "goalsFor": 9,
+    "goalsAgainst": 5
    }
   },
   "unbeaten": {
-   "length": 6,
+   "length": 7,
    "from": {
     "seasonId": 55,
     "league": "L5E",
@@ -161,11 +174,11 @@
    "to": {
     "seasonId": 55,
     "league": "L5E",
-    "matchId": "57133",
-    "kickoff": "2026-10-26T17:00:00.000Z",
-    "opponentId": "1561",
-    "goalsFor": 8,
-    "goalsAgainst": 0
+    "matchId": "57460",
+    "kickoff": "2026-11-30T17:00:00.000Z",
+    "opponentId": "1476",
+    "goalsFor": 9,
+    "goalsAgainst": 5
    }
   },
   "loss": null
@@ -173,13 +186,19 @@
  "cleanSheets": 2,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 6,
-  "coveredMatches": 6,
+  "playedMatches": 7,
+  "coveredMatches": 7,
   "rows": [
    {
     "name": "Farkas Zsombor",
-    "goals": 14,
-    "matches": 5,
+    "goals": 16,
+    "matches": 6,
+    "hatTricks": 2
+   },
+   {
+    "name": "Olgyay Benjámin",
+    "goals": 9,
+    "matches": 3,
     "hatTricks": 2
    },
    {
@@ -189,10 +208,10 @@
     "hatTricks": 1
    },
    {
-    "name": "Olgyay Benjámin",
+    "name": "Józsa István Roland",
     "goals": 5,
-    "matches": 2,
-    "hatTricks": 1
+    "matches": 4,
+    "hatTricks": 0
    },
    {
     "name": "Tóth Gergő Andor",
@@ -201,13 +220,13 @@
     "hatTricks": 0
    },
    {
-    "name": "Józsa István Roland",
-    "goals": 3,
-    "matches": 3,
+    "name": "Patonai Zalán",
+    "goals": 2,
+    "matches": 2,
     "hatTricks": 0
    },
    {
-    "name": "Patonai Zalán",
+    "name": "Török Gergő",
     "goals": 2,
     "matches": 2,
     "hatTricks": 0
@@ -220,12 +239,6 @@
    },
    {
     "name": "Kis Sándor",
-    "goals": 1,
-    "matches": 1,
-    "hatTricks": 0
-   },
-   {
-    "name": "Török Gergő",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0

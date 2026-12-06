@@ -112,7 +112,6 @@
    "points": 19,
    "markers": [
     "winStreak",
-    "manyGoals",
     "fewConceded"
    ]
   },
@@ -2504,38 +2503,38 @@
    "scorers": [
     {
      "name": "Biró Botond",
-     "goals": 3,
-     "teamId": "81"
+     "teamId": "81",
+     "goals": 3
     },
     {
      "name": "Horváth Ákos",
-     "goals": 1,
-     "teamId": "81"
+     "teamId": "81",
+     "goals": 1
     },
     {
      "name": "Lajtos Levente",
-     "goals": 1,
-     "teamId": "81"
+     "teamId": "81",
+     "goals": 1
     },
     {
      "name": "Kiss Bence",
-     "goals": 1,
-     "teamId": "81"
+     "teamId": "81",
+     "goals": 1
     },
     {
      "name": "Török Máté",
-     "goals": 2,
-     "teamId": "116"
+     "teamId": "116",
+     "goals": 2
     },
     {
      "name": "Mészáros László",
-     "goals": 1,
-     "teamId": "116"
+     "teamId": "116",
+     "goals": 1
     },
     {
      "name": "Duda",
-     "goals": 1,
-     "teamId": "116"
+     "teamId": "116",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-05T23:02:06.845Z"
@@ -2551,7 +2550,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-05T23:02:06.845Z"
+   "detailFetchedAt": "2026-12-06T02:20:58.703Z"
   },
   {
    "id": "57501",
@@ -2570,7 +2569,7 @@
      "teamId": "197"
     }
    ],
-   "detailFetchedAt": "2026-12-05T23:02:06.845Z"
+   "detailFetchedAt": "2026-12-06T02:20:58.703Z"
   },
   {
    "id": "x-55-L2B-202612071900-toilet-time-dzsum-dzsum",
@@ -2706,7 +2705,7 @@
    "teamId": "220",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Bertold Pék",
+    "name": "Lontai Bendegúz",
     "goals": 5
    },
    "seasonsCount": 16,
@@ -2766,7 +2765,7 @@
    "teamId": "31",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Kovács Bence",
+    "name": "Hencsei Zsombor",
     "goals": 3
    },
    "seasonsCount": 16,

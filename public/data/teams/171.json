@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
+    "played": 9,
     "won": 4,
     "drawn": 2,
-    "lost": 2,
-    "goalsFor": 39,
-    "goalsAgainst": 30,
+    "lost": 3,
+    "goalsFor": 42,
+    "goalsAgainst": 37,
     "points": 14
    }
   }
@@ -128,6 +128,19 @@
     "goalsAgainst": 8,
     "points": 0
    }
+  },
+  {
+   "teamId": "1569",
+   "name": "Stoplis tilos",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 3,
+    "goalsAgainst": 7,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -143,11 +156,11 @@
   "biggestDefeat": {
    "seasonId": 55,
    "league": "L5E",
-   "matchId": "57264",
-   "kickoff": "2026-11-09T19:00:00.000Z",
-   "opponentId": "163",
-   "goalsFor": 5,
-   "goalsAgainst": 8
+   "matchId": "57454",
+   "kickoff": "2026-11-30T18:00:00.000Z",
+   "opponentId": "1569",
+   "goalsFor": 3,
+   "goalsAgainst": 7
   },
   "highestScoring": {
    "seasonId": 55,
@@ -203,7 +216,7 @@
    }
   },
   "loss": {
-   "length": 1,
+   "length": 2,
    "from": {
     "seasonId": 55,
     "league": "L5E",
@@ -216,19 +229,19 @@
    "to": {
     "seasonId": 55,
     "league": "L5E",
-    "matchId": "57264",
-    "kickoff": "2026-11-09T19:00:00.000Z",
-    "opponentId": "163",
-    "goalsFor": 5,
-    "goalsAgainst": 8
+    "matchId": "57454",
+    "kickoff": "2026-11-30T18:00:00.000Z",
+    "opponentId": "1569",
+    "goalsFor": 3,
+    "goalsAgainst": 7
    }
   }
  },
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Kányádi Richárd",

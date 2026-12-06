@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 7,
+    "played": 8,
     "won": 3,
     "drawn": 1,
-    "lost": 3,
-    "goalsFor": 33,
-    "goalsAgainst": 45,
+    "lost": 4,
+    "goalsFor": 35,
+    "goalsAgainst": 60,
     "points": 10
    }
   }
@@ -115,6 +115,19 @@
     "goalsAgainst": 12,
     "points": 0
    }
+  },
+  {
+   "teamId": "1534",
+   "name": "George FC",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 2,
+    "goalsAgainst": 15,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -130,11 +143,11 @@
   "biggestDefeat": {
    "seasonId": 55,
    "league": "L5G",
-   "matchId": "57076",
-   "kickoff": "2026-10-28T18:00:00.000Z",
-   "opponentId": "212",
-   "goalsFor": 6,
-   "goalsAgainst": 12
+   "matchId": "57462",
+   "kickoff": "2026-11-30T19:00:00.000Z",
+   "opponentId": "1534",
+   "goalsFor": 2,
+   "goalsAgainst": 15
   },
   "highestScoring": {
    "seasonId": 55,
@@ -190,7 +203,7 @@
    }
   },
   "loss": {
-   "length": 1,
+   "length": 2,
    "from": {
     "seasonId": 55,
     "league": "L5G",
@@ -203,19 +216,19 @@
    "to": {
     "seasonId": 55,
     "league": "L5G",
-    "matchId": "57076",
-    "kickoff": "2026-10-28T18:00:00.000Z",
-    "opponentId": "212",
-    "goalsFor": 6,
-    "goalsAgainst": 12
+    "matchId": "57462",
+    "kickoff": "2026-11-30T19:00:00.000Z",
+    "opponentId": "1534",
+    "goalsFor": 2,
+    "goalsAgainst": 15
    }
   }
  },
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
+  "playedMatches": 8,
+  "coveredMatches": 8,
   "rows": [
    {
     "name": "Fábián Barnabás",
