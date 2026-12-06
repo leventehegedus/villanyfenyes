@@ -2351,8 +2351,19 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-06T02:20:58.703Z"
+   "scorers": [
+    {
+     "name": "Kovács Dorián",
+     "goals": 1,
+     "teamId": "233"
+    },
+    {
+     "name": "Csizmarik Ádám",
+     "goals": 1,
+     "teamId": "233"
+    }
+   ],
+   "detailFetchedAt": "2026-12-06T11:53:38.527Z"
   },
   {
    "id": "57431",
@@ -2365,7 +2376,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-06T02:20:58.703Z"
+   "detailFetchedAt": "2026-12-06T11:53:38.527Z"
   },
   {
    "id": "57489",
@@ -2378,7 +2389,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-06T02:20:58.703Z"
+   "detailFetchedAt": "2026-12-06T11:53:38.527Z"
   },
   {
    "id": "57482",
@@ -2417,7 +2428,7 @@
      "teamId": "43"
     }
    ],
-   "detailFetchedAt": "2026-12-06T02:20:58.703Z"
+   "detailFetchedAt": "2026-12-06T11:53:38.527Z"
   },
   {
    "id": "x-55-L3B-202612072000-no-czuczor-no-party-budai-bombazok",
@@ -2546,7 +2557,7 @@
    "teamId": "146",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Mándi Ferenc",
+    "name": "Alács Mihály",
     "goals": 5
    },
    "seasonsCount": 12,
@@ -2626,7 +2637,7 @@
    "teamId": "72",
    "bestLeague": "L3B",
    "topScorer": {
-    "name": "Schütz Ádám",
+    "name": "Stirling Balázs",
     "goals": 5
    },
    "seasonsCount": 4,

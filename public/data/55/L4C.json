@@ -2339,7 +2339,7 @@
      "teamId": "147"
     }
    ],
-   "detailFetchedAt": "2026-12-06T02:20:58.703Z"
+   "detailFetchedAt": "2026-12-06T11:53:38.527Z"
   },
   {
    "id": "57450",
@@ -2361,9 +2361,24 @@
      "name": "Pellet Dávid",
      "goals": 1,
      "teamId": "86"
+    },
+    {
+     "name": "Wochna Bence",
+     "goals": 4,
+     "teamId": "210"
+    },
+    {
+     "name": "Miksa Tordai",
+     "goals": 2,
+     "teamId": "210"
+    },
+    {
+     "name": "Kristóf Horváth",
+     "goals": 2,
+     "teamId": "210"
     }
    ],
-   "detailFetchedAt": "2026-12-06T02:20:58.703Z"
+   "detailFetchedAt": "2026-12-06T11:53:38.527Z"
   },
   {
    "id": "57459",
@@ -2397,7 +2412,7 @@
      "teamId": "101"
     }
    ],
-   "detailFetchedAt": "2026-12-06T02:20:58.703Z"
+   "detailFetchedAt": "2026-12-06T11:53:38.527Z"
   },
   {
    "id": "x-55-L4C-202612071700-pite-fc-fenyev-fc",
@@ -2569,7 +2584,7 @@
    "teamId": "1504",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Pothóczki Ábel",
+    "name": "Purosz Leonidasz",
     "goals": 5
    },
    "seasonsCount": 3,
