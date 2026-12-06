@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L3B",
    "finished": false,
-   "position": 5,
+   "position": 4,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
-    "won": 4,
+    "played": 9,
+    "won": 5,
     "drawn": 2,
     "lost": 2,
-    "goalsFor": 34,
+    "goalsFor": 37,
     "goalsAgainst": 28,
-    "points": 14
+    "points": 17
    }
   }
  ],
@@ -128,6 +128,19 @@
     "goalsAgainst": 2,
     "points": 1
    }
+  },
+  {
+   "teamId": "119",
+   "name": "Egri Különítmény",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 3,
+    "goalsAgainst": 0,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -182,7 +195,7 @@
    }
   },
   "unbeaten": {
-   "length": 3,
+   "length": 4,
    "from": {
     "seasonId": 55,
     "league": "L3B",
@@ -195,11 +208,11 @@
    "to": {
     "seasonId": 55,
     "league": "L3B",
-    "matchId": "57311",
-    "kickoff": "2026-11-16T18:00:00.000Z",
-    "opponentId": "30",
-    "goalsFor": 2,
-    "goalsAgainst": 2
+    "matchId": "57489",
+    "kickoff": "2026-12-04T17:00:00.000Z",
+    "opponentId": "119",
+    "goalsFor": 3,
+    "goalsAgainst": 0
    }
   },
   "loss": {
@@ -224,12 +237,18 @@
    }
   }
  },
- "cleanSheets": 0,
+ "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
+   {
+    "name": "Sörös Balázs",
+    "goals": 8,
+    "matches": 5,
+    "hatTricks": 1
+   },
    {
     "name": "Zsidai László",
     "goals": 8,
@@ -240,12 +259,6 @@
     "name": "Dr. Kádár István",
     "goals": 7,
     "matches": 5,
-    "hatTricks": 0
-   },
-   {
-    "name": "Sörös Balázs",
-    "goals": 5,
-    "matches": 4,
     "hatTricks": 0
    },
    {

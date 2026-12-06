@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 6,
     "drawn": 0,
-    "lost": 3,
+    "lost": 4,
     "goalsFor": 56,
-    "goalsAgainst": 32,
+    "goalsAgainst": 35,
     "points": 18
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 5,
     "points": 3
    }
+  },
+  {
+   "teamId": "190",
+   "name": "Csibészek",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 0,
+    "goalsAgainst": 3,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -238,10 +251,10 @@
   }
  },
  "cleanSheets": 1,
- "failedToScore": 0,
+ "failedToScore": 1,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Halász Dominik",

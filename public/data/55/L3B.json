@@ -20,14 +20,14 @@
    "name": "Egri Különítmény"
   },
   {
-   "id": "146",
-   "siteId": 146,
-   "name": "Lokomotív Akadémia"
-  },
-  {
    "id": "190",
    "siteId": 190,
    "name": "Csibészek"
+  },
+  {
+   "id": "146",
+   "siteId": 146,
+   "name": "Lokomotív Akadémia"
   },
   {
    "id": "43",
@@ -101,13 +101,13 @@
   {
    "position": 3,
    "teamId": "119",
-   "played": 9,
+   "played": 10,
    "won": 6,
    "drawn": 0,
-   "lost": 3,
+   "lost": 4,
    "goalsFor": 56,
-   "goalsAgainst": 32,
-   "goalDiff": 24,
+   "goalsAgainst": 35,
+   "goalDiff": 21,
    "points": 18,
    "markers": [
     "manyGoals",
@@ -116,6 +116,21 @@
   },
   {
    "position": 4,
+   "teamId": "190",
+   "played": 9,
+   "won": 5,
+   "drawn": 2,
+   "lost": 2,
+   "goalsFor": 37,
+   "goalsAgainst": 28,
+   "goalDiff": 9,
+   "points": 17,
+   "markers": [
+    "fewConceded"
+   ]
+  },
+  {
+   "position": 5,
    "teamId": "146",
    "played": 10,
    "won": 5,
@@ -128,21 +143,6 @@
    "markers": [
     "winStreak",
     "manyGoals"
-   ]
-  },
-  {
-   "position": 5,
-   "teamId": "190",
-   "played": 8,
-   "won": 4,
-   "drawn": 2,
-   "lost": 2,
-   "goalsFor": 34,
-   "goalsAgainst": 28,
-   "goalDiff": 6,
-   "points": 14,
-   "markers": [
-    "fewConceded"
    ]
   },
   {
@@ -2363,7 +2363,7 @@
      "teamId": "233"
     }
    ],
-   "detailFetchedAt": "2026-12-06T11:53:38.527Z"
+   "detailFetchedAt": "2026-12-06T20:30:27.937Z"
   },
   {
    "id": "57431",
@@ -2376,7 +2376,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-06T11:53:38.527Z"
+   "detailFetchedAt": "2026-12-06T20:30:27.937Z"
   },
   {
    "id": "57489",
@@ -2385,11 +2385,17 @@
    "awayTeamId": "190",
    "kickoff": "2026-12-04T17:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-06T11:53:38.527Z"
+   "homeGoals": 0,
+   "awayGoals": 3,
+   "status": "played",
+   "scorers": [
+    {
+     "name": "Sörös Balázs",
+     "goals": 3,
+     "teamId": "190"
+    }
+   ],
+   "detailFetchedAt": "2026-12-06T20:30:27.937Z"
   },
   {
    "id": "57482",
@@ -2428,7 +2434,7 @@
      "teamId": "43"
     }
    ],
-   "detailFetchedAt": "2026-12-06T11:53:38.527Z"
+   "detailFetchedAt": "2026-12-06T20:30:27.937Z"
   },
   {
    "id": "x-55-L3B-202612072000-no-czuczor-no-party-budai-bombazok",
@@ -2551,6 +2557,16 @@
     "goals": 6
    },
    "seasonsCount": 4,
+   "matchesPlayed": 10
+  },
+  {
+   "teamId": "190",
+   "bestLeague": "L2A",
+   "topScorer": {
+    "name": "Sörös Balázs",
+    "goals": 6
+   },
+   "seasonsCount": 23,
    "matchesPlayed": 9
   },
   {
@@ -2562,16 +2578,6 @@
    },
    "seasonsCount": 12,
    "matchesPlayed": 10
-  },
-  {
-   "teamId": "190",
-   "bestLeague": "L2A",
-   "topScorer": {
-    "name": "Sörös Balázs",
-    "goals": 6
-   },
-   "seasonsCount": 23,
-   "matchesPlayed": 8
   },
   {
    "teamId": "43",
