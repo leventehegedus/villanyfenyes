@@ -2363,7 +2363,7 @@
      "teamId": "233"
     }
    ],
-   "detailFetchedAt": "2026-12-06T20:30:27.937Z"
+   "detailFetchedAt": "2026-12-06T23:13:01.948Z"
   },
   {
    "id": "57431",
@@ -2376,7 +2376,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-06T20:30:27.937Z"
+   "detailFetchedAt": "2026-12-06T23:13:01.948Z"
   },
   {
    "id": "57489",
@@ -2391,8 +2391,8 @@
    "scorers": [
     {
      "name": "Sörös Balázs",
-     "goals": 3,
-     "teamId": "190"
+     "teamId": "190",
+     "goals": 3
     }
    ],
    "detailFetchedAt": "2026-12-06T20:30:27.937Z"
@@ -2434,7 +2434,7 @@
      "teamId": "43"
     }
    ],
-   "detailFetchedAt": "2026-12-06T20:30:27.937Z"
+   "detailFetchedAt": "2026-12-06T23:13:01.948Z"
   },
   {
    "id": "x-55-L3B-202612072000-no-czuczor-no-party-budai-bombazok",
@@ -2643,7 +2643,7 @@
    "teamId": "72",
    "bestLeague": "L3B",
    "topScorer": {
-    "name": "Stirling Balázs",
+    "name": "Zsinka László István",
     "goals": 5
    },
    "seasonsCount": 4,

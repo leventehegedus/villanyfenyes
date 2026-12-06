@@ -2484,7 +2484,7 @@
      "teamId": "1530"
     }
    ],
-   "detailFetchedAt": "2026-12-06T20:30:27.937Z"
+   "detailFetchedAt": "2026-12-06T23:13:01.948Z"
   },
   {
    "id": "57466",
@@ -2518,7 +2518,7 @@
      "teamId": "189"
     }
    ],
-   "detailFetchedAt": "2026-12-06T20:30:27.937Z"
+   "detailFetchedAt": "2026-12-06T23:13:01.948Z"
   },
   {
    "id": "57445",
@@ -2533,23 +2533,23 @@
    "scorers": [
     {
      "name": "Szauer Miklós",
-     "goals": 2,
-     "teamId": "1494"
+     "teamId": "1494",
+     "goals": 2
     },
     {
      "name": "Schön Boldizsár",
-     "goals": 1,
-     "teamId": "1494"
+     "teamId": "1494",
+     "goals": 1
     },
     {
      "name": "Nagy Levente",
-     "goals": 2,
-     "teamId": "1528"
+     "teamId": "1528",
+     "goals": 2
     },
     {
      "name": "Gerencsér Máté",
-     "goals": 1,
-     "teamId": "1528"
+     "teamId": "1528",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-06T20:30:27.937Z"
@@ -2581,7 +2581,7 @@
      "teamId": "96"
     }
    ],
-   "detailFetchedAt": "2026-12-06T20:30:27.937Z"
+   "detailFetchedAt": "2026-12-06T23:13:01.948Z"
   },
   {
    "id": "x-55-L4D-202612072000-kaptalan-fleo-rc",
@@ -2736,7 +2736,7 @@
    "teamId": "221",
    "bestLeague": "L4D",
    "topScorer": {
-    "name": "Marton Lázár",
+    "name": "Bangó-Fi Domonkos",
     "goals": 6
    },
    "seasonsCount": 4,

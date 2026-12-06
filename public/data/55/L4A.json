@@ -2240,28 +2240,28 @@
    "scorers": [
     {
      "name": "Daróczi Péter",
-     "goals": 1,
-     "teamId": "1471"
+     "teamId": "1471",
+     "goals": 1
     },
     {
      "name": "Vámosi Marcell",
-     "goals": 1,
-     "teamId": "1471"
+     "teamId": "1471",
+     "goals": 1
     },
     {
      "name": "Klein Patrik",
-     "goals": 3,
-     "teamId": "1520"
+     "teamId": "1520",
+     "goals": 3
     },
     {
      "name": "Fatuska Benedek",
-     "goals": 1,
-     "teamId": "1520"
+     "teamId": "1520",
+     "goals": 1
     },
     {
      "name": "Lupu-Maár Endre",
-     "goals": 1,
-     "teamId": "1520"
+     "teamId": "1520",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-06T20:30:27.937Z"
@@ -2279,28 +2279,28 @@
    "scorers": [
     {
      "name": "Fazakas Csaba",
-     "goals": 1,
-     "teamId": "36"
+     "teamId": "36",
+     "goals": 1
     },
     {
      "name": "Végső Bence Levente",
-     "goals": 1,
-     "teamId": "36"
+     "teamId": "36",
+     "goals": 1
     },
     {
      "name": "Tuska Tomaj",
-     "goals": 1,
-     "teamId": "36"
+     "teamId": "36",
+     "goals": 1
     },
     {
      "name": "Mike Dániel János",
-     "goals": 1,
-     "teamId": "205"
+     "teamId": "205",
+     "goals": 1
     },
     {
      "name": "Szemeti Gellért",
-     "goals": 1,
-     "teamId": "205"
+     "teamId": "205",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-06T20:30:27.937Z"
@@ -2327,7 +2327,7 @@
      "teamId": "34"
     }
    ],
-   "detailFetchedAt": "2026-12-06T20:30:27.937Z"
+   "detailFetchedAt": "2026-12-06T23:13:01.948Z"
   },
   {
    "id": "x-55-L4A-202612071700-kek-labdak-havankapus6-5",
@@ -2499,7 +2499,7 @@
    "teamId": "1471",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Papp Zsombor István",
+    "name": "Daróczi Péter",
     "goals": 3
    },
    "seasonsCount": 4,
@@ -2539,7 +2539,7 @@
    "teamId": "34",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Farkas Márton",
+    "name": "Rajnai Gábor",
     "goals": 5
    },
    "seasonsCount": 13,

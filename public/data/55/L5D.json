@@ -2245,7 +2245,7 @@
      "teamId": "144"
     }
    ],
-   "detailFetchedAt": "2026-12-06T20:30:27.937Z"
+   "detailFetchedAt": "2026-12-06T23:13:01.948Z"
   },
   {
    "id": "57616",
@@ -2303,7 +2303,7 @@
      "teamId": "1560"
     }
    ],
-   "detailFetchedAt": "2026-12-06T20:30:27.937Z"
+   "detailFetchedAt": "2026-12-06T23:13:01.948Z"
   },
   {
    "id": "57448",
@@ -2318,23 +2318,23 @@
    "scorers": [
     {
      "name": "Kardos Kristóf",
-     "goals": 6,
-     "teamId": "1522"
+     "teamId": "1522",
+     "goals": 6
     },
     {
      "name": "Varga Domonkos",
-     "goals": 5,
-     "teamId": "1575"
+     "teamId": "1575",
+     "goals": 5
     },
     {
      "name": "Jeney Máté András",
-     "goals": 2,
-     "teamId": "1575"
+     "teamId": "1575",
+     "goals": 2
     },
     {
      "name": "Speer Bálint Bence",
-     "goals": 1,
-     "teamId": "1575"
+     "teamId": "1575",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-06T20:30:27.937Z"
@@ -2549,7 +2549,7 @@
    "teamId": "144",
    "bestLeague": "L3B",
    "topScorer": {
-    "name": "Gégény Bálint",
+    "name": "Deák Gergő",
     "goals": 4
    },
    "seasonsCount": 6,
