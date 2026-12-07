@@ -25,14 +25,14 @@
    "name": "Elmarad FC"
   },
   {
-   "id": "1493",
-   "siteId": 1493,
-   "name": "Keverton Klub"
-  },
-  {
    "id": "151",
    "siteId": 151,
    "name": "Csokihiány"
+  },
+  {
+   "id": "1493",
+   "siteId": 1493,
+   "name": "Keverton Klub"
   },
   {
    "id": "44",
@@ -45,14 +45,14 @@
    "name": "CF Calma"
   },
   {
-   "id": "120",
-   "siteId": 120,
-   "name": "Massive attack"
-  },
-  {
    "id": "56",
    "siteId": 56,
    "name": "ZártOsztály"
+  },
+  {
+   "id": "120",
+   "siteId": 120,
+   "name": "Massive attack"
   },
   {
    "id": "169",
@@ -133,6 +133,21 @@
   },
   {
    "position": 5,
+   "teamId": "151",
+   "played": 10,
+   "won": 4,
+   "drawn": 1,
+   "lost": 5,
+   "goalsFor": 45,
+   "goalsAgainst": 56,
+   "goalDiff": -11,
+   "points": 13,
+   "markers": [
+    "winStreak"
+   ]
+  },
+  {
+   "position": 6,
    "teamId": "1493",
    "played": 8,
    "won": 4,
@@ -145,19 +160,6 @@
    "markers": [
     "fewConceded"
    ]
-  },
-  {
-   "position": 6,
-   "teamId": "151",
-   "played": 9,
-   "won": 3,
-   "drawn": 1,
-   "lost": 5,
-   "goalsFor": 40,
-   "goalsAgainst": 56,
-   "goalDiff": -16,
-   "points": 10,
-   "markers": []
   },
   {
    "position": 7,
@@ -189,21 +191,6 @@
   },
   {
    "position": 9,
-   "teamId": "120",
-   "played": 7,
-   "won": 2,
-   "drawn": 1,
-   "lost": 4,
-   "goalsFor": 24,
-   "goalsAgainst": 31,
-   "goalDiff": -7,
-   "points": 7,
-   "markers": [
-    "fewConceded"
-   ]
-  },
-  {
-   "position": 10,
    "teamId": "56",
    "played": 8,
    "won": 2,
@@ -215,6 +202,21 @@
    "points": 7,
    "markers": [
     "lossStreak"
+   ]
+  },
+  {
+   "position": 10,
+   "teamId": "120",
+   "played": 8,
+   "won": 2,
+   "drawn": 1,
+   "lost": 5,
+   "goalsFor": 24,
+   "goalsAgainst": 36,
+   "goalDiff": -12,
+   "points": 7,
+   "markers": [
+    "fewConceded"
    ]
   },
   {
@@ -2318,7 +2320,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-07T02:33:07.891Z"
+   "detailFetchedAt": "2026-12-07T13:25:15.714Z"
   },
   {
    "id": "56520",
@@ -2381,23 +2383,23 @@
    "scorers": [
     {
      "name": "Aizenpreisz Lázár",
-     "goals": 3,
-     "teamId": "44"
+     "teamId": "44",
+     "goals": 3
     },
     {
      "name": "Szántai Mátyás Levente",
-     "goals": 1,
-     "teamId": "44"
+     "teamId": "44",
+     "goals": 1
     },
     {
      "name": "Márialigeti Sebestyén",
-     "goals": 1,
-     "teamId": "44"
+     "teamId": "44",
+     "goals": 1
     },
     {
      "name": "Lökkös Gergő",
-     "goals": 1,
-     "teamId": "44"
+     "teamId": "44",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-07T02:33:07.891Z"
@@ -2444,7 +2446,7 @@
      "teamId": "209"
     }
    ],
-   "detailFetchedAt": "2026-12-07T02:33:07.891Z"
+   "detailFetchedAt": "2026-12-07T13:25:15.714Z"
   },
   {
    "id": "57455",
@@ -2453,11 +2455,37 @@
    "awayTeamId": "151",
    "kickoff": "2026-12-04T19:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-07T02:33:07.891Z"
+   "homeGoals": 0,
+   "awayGoals": 5,
+   "status": "played",
+   "scorers": [
+    {
+     "name": "Kozma Márton",
+     "goals": 1,
+     "teamId": "151"
+    },
+    {
+     "name": "Dobos-Kovács Mihály",
+     "goals": 1,
+     "teamId": "151"
+    },
+    {
+     "name": "Kozma-Bognár Levente",
+     "goals": 1,
+     "teamId": "151"
+    },
+    {
+     "name": "Horváth János András",
+     "goals": 1,
+     "teamId": "151"
+    },
+    {
+     "name": "Bodroghy Kristóf",
+     "goals": 1,
+     "teamId": "151"
+    }
+   ],
+   "detailFetchedAt": "2026-12-07T13:25:15.714Z"
   },
   {
    "id": "x-55-L5A-202612091800-zartosztaly-massive-attack",
@@ -2593,6 +2621,16 @@
    "matchesPlayed": 10
   },
   {
+   "teamId": "151",
+   "bestLeague": "L4A",
+   "topScorer": {
+    "name": "Horváth János András",
+    "goals": 10
+   },
+   "seasonsCount": 18,
+   "matchesPlayed": 10
+  },
+  {
    "teamId": "1493",
    "bestLeague": "L5A",
    "topScorer": {
@@ -2601,16 +2639,6 @@
    },
    "seasonsCount": 3,
    "matchesPlayed": 8
-  },
-  {
-   "teamId": "151",
-   "bestLeague": "L4A",
-   "topScorer": {
-    "name": "Horváth János András",
-    "goals": 10
-   },
-   "seasonsCount": 18,
-   "matchesPlayed": 9
   },
   {
    "teamId": "44",
@@ -2633,16 +2661,6 @@
    "matchesPlayed": 9
   },
   {
-   "teamId": "120",
-   "bestLeague": "L3A",
-   "topScorer": {
-    "name": "Gór Viktor",
-    "goals": 3
-   },
-   "seasonsCount": 26,
-   "matchesPlayed": 7
-  },
-  {
    "teamId": "56",
    "bestLeague": "L3D",
    "topScorer": {
@@ -2650,6 +2668,16 @@
     "goals": 6
    },
    "seasonsCount": 12,
+   "matchesPlayed": 8
+  },
+  {
+   "teamId": "120",
+   "bestLeague": "L3A",
+   "topScorer": {
+    "name": "Gór Viktor",
+    "goals": 3
+   },
+   "seasonsCount": 26,
    "matchesPlayed": 8
   },
   {

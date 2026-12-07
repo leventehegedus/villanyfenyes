@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
+    "played": 9,
     "won": 4,
     "drawn": 0,
-    "lost": 4,
-    "goalsFor": 35,
-    "goalsAgainst": 34,
+    "lost": 5,
+    "goalsFor": 37,
+    "goalsAgainst": 39,
     "points": 12
    }
   }
@@ -128,6 +128,19 @@
     "goalsAgainst": 0,
     "points": 3
    }
+  },
+  {
+   "teamId": "1509",
+   "name": "PINATINAIKOS",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 2,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -227,8 +240,8 @@
  "cleanSheets": 2,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Hajdu Dominik",
@@ -238,8 +251,8 @@
    },
    {
     "name": "dr. Filipszki Gábor",
-    "goals": 6,
-    "matches": 5,
+    "goals": 7,
+    "matches": 6,
     "hatTricks": 0
    },
    {
@@ -280,6 +293,12 @@
    },
    {
     "name": "Hajgató Ákos",
+    "goals": 1,
+    "matches": 1,
+    "hatTricks": 0
+   },
+   {
+    "name": "Menyhért Bence",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0

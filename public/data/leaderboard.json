@@ -1514,20 +1514,20 @@
    "goalsFor": 32
   },
   {
+   "teamId": "147",
+   "name": "GABSZK",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 8,
+   "goalsFor": 44
+  },
+  {
    "teamId": "101",
    "name": "Squadra",
    "titles": 0,
    "l1Seasons": 0,
    "won": 8,
    "goalsFor": 58
-  },
-  {
-   "teamId": "147",
-   "name": "GABSZK",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 7,
-   "goalsFor": 41
   },
   {
    "teamId": "47",
@@ -1567,7 +1567,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
-   "goalsFor": 39
+   "goalsFor": 40
   },
   {
    "teamId": "131",
@@ -1730,20 +1730,20 @@
    "goalsFor": 42
   },
   {
+   "teamId": "151",
+   "name": "Csokihiány",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 4,
+   "goalsFor": 45
+  },
+  {
    "teamId": "1493",
    "name": "Keverton Klub",
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
    "goalsFor": 42
-  },
-  {
-   "teamId": "151",
-   "name": "Csokihiány",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 3,
-   "goalsFor": 40
   },
   {
    "teamId": "44",
@@ -1762,20 +1762,20 @@
    "goalsFor": 24
   },
   {
-   "teamId": "120",
-   "name": "Massive attack",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 2,
-   "goalsFor": 24
-  },
-  {
    "teamId": "56",
    "name": "ZártOsztály",
    "titles": 0,
    "l1Seasons": 0,
    "won": 2,
    "goalsFor": 33
+  },
+  {
+   "teamId": "120",
+   "name": "Massive attack",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 2,
+   "goalsFor": 24
   },
   {
    "teamId": "169",
@@ -1802,20 +1802,20 @@
    "goalsFor": 59
   },
   {
+   "teamId": "228",
+   "name": "Energeng",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 7,
+   "goalsFor": 42
+  },
+  {
    "teamId": "24",
    "name": "A jó, a rossz és a dagadt",
    "titles": 0,
    "l1Seasons": 0,
    "won": 6,
    "goalsFor": 54
-  },
-  {
-   "teamId": "228",
-   "name": "Energeng",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 6,
-   "goalsFor": 38
   },
   {
    "teamId": "105",
@@ -1855,7 +1855,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 2,
-   "goalsFor": 27
+   "goalsFor": 28
   },
   {
    "teamId": "1559",
@@ -1914,12 +1914,12 @@
    "goalsFor": 68
   },
   {
-   "teamId": "216",
-   "name": "ESZKFC",
+   "teamId": "1509",
+   "name": "PINATINAIKOS",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 5,
-   "goalsFor": 51
+   "won": 6,
+   "goalsFor": 66
   },
   {
    "teamId": "1531",
@@ -1930,6 +1930,14 @@
    "goalsFor": 56
   },
   {
+   "teamId": "216",
+   "name": "ESZKFC",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 5,
+   "goalsFor": 51
+  },
+  {
    "teamId": "240",
    "name": "DEG(eneráltak)",
    "titles": 0,
@@ -1938,20 +1946,12 @@
    "goalsFor": 34
   },
   {
-   "teamId": "1509",
-   "name": "PINATINAIKOS",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 5,
-   "goalsFor": 61
-  },
-  {
    "teamId": "181",
    "name": "Brazilok",
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
-   "goalsFor": 35
+   "goalsFor": 37
   },
   {
    "teamId": "1565",

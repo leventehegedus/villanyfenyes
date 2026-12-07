@@ -10,16 +10,16 @@
    "label": "2026 - Ősz",
    "league": "L5A",
    "finished": false,
-   "position": 9,
+   "position": 10,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 7,
+    "played": 8,
     "won": 2,
     "drawn": 1,
-    "lost": 4,
+    "lost": 5,
     "goalsFor": 24,
-    "goalsAgainst": 31,
+    "goalsAgainst": 36,
     "points": 7
    }
   }
@@ -115,6 +115,19 @@
     "goalsAgainst": 2,
     "points": 1
    }
+  },
+  {
+   "teamId": "151",
+   "name": "Csokihiány",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 0,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -130,9 +143,9 @@
   "biggestDefeat": {
    "seasonId": 55,
    "league": "L5A",
-   "matchId": "56863",
-   "kickoff": "2026-10-12T20:00:00.000Z",
-   "opponentId": "1526",
+   "matchId": "57455",
+   "kickoff": "2026-12-04T19:00:00.000Z",
+   "opponentId": "151",
    "goalsFor": 0,
    "goalsAgainst": 5
   },
@@ -212,10 +225,10 @@
   }
  },
  "cleanSheets": 0,
- "failedToScore": 1,
+ "failedToScore": 2,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
+  "playedMatches": 8,
+  "coveredMatches": 8,
   "rows": [
    {
     "name": "Fűrész Márton",

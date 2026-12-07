@@ -96,6 +96,7 @@
    "points": 22,
    "markers": [
     "manyGoals",
+    "fewConceded",
     "promotion"
    ]
   },
@@ -2550,7 +2551,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-07T02:33:07.891Z"
+   "detailFetchedAt": "2026-12-07T13:25:15.714Z"
   },
   {
    "id": "57501",
@@ -2569,7 +2570,7 @@
      "teamId": "197"
     }
    ],
-   "detailFetchedAt": "2026-12-07T02:33:07.891Z"
+   "detailFetchedAt": "2026-12-07T13:25:15.714Z"
   },
   {
    "id": "x-55-L2B-202612071900-toilet-time-dzsum-dzsum",
@@ -2705,7 +2706,7 @@
    "teamId": "220",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Vörös László",
+    "name": "Bertold Pék",
     "goals": 5
    },
    "seasonsCount": 16,
@@ -2765,7 +2766,7 @@
    "teamId": "31",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Hencsei Zsombor",
+    "name": "Husznai Albert József",
     "goals": 3
    },
    "seasonsCount": 16,

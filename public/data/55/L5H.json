@@ -229,7 +229,9 @@
    "goalsAgainst": 36,
    "goalDiff": -21,
    "points": 3,
-   "markers": []
+   "markers": [
+    "fewConceded"
+   ]
   },
   {
    "position": 12,
@@ -2116,13 +2118,13 @@
    "scorers": [
     {
      "name": "Koller Aron",
-     "goals": 5,
-     "teamId": "1577"
+     "teamId": "1577",
+     "goals": 5
     },
     {
      "name": "Pékó Zalán Bendegúz",
-     "goals": 1,
-     "teamId": "1577"
+     "teamId": "1577",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-07T02:33:07.891Z"
@@ -2138,7 +2140,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-07T02:33:07.891Z"
+   "detailFetchedAt": "2026-12-07T13:25:15.714Z"
   },
   {
    "id": "57473",
@@ -2151,7 +2153,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-07T02:33:07.891Z"
+   "detailFetchedAt": "2026-12-07T13:25:15.714Z"
   },
   {
    "id": "x-55-L5H-202612081800-csimpanzini-bananini-moricz-all-stars",
@@ -2349,7 +2351,7 @@
    "teamId": "232",
    "bestLeague": "L5E",
    "topScorer": {
-    "name": "Oláh Boldizsár",
+    "name": "Krahling Illés",
     "goals": 4
    },
    "seasonsCount": 4,
@@ -2359,7 +2361,7 @@
    "teamId": "35",
    "bestLeague": "L3C",
    "topScorer": {
-    "name": "Kész Roland",
+    "name": "Mórocz Bence",
     "goals": 6
    },
    "seasonsCount": 6,
@@ -2389,7 +2391,7 @@
    "teamId": "225",
    "bestLeague": "L5C",
    "topScorer": {
-    "name": "Komáromy Áron",
+    "name": "Kozma Boldizsár",
     "goals": 2
    },
    "seasonsCount": 4,

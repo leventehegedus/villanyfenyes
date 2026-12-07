@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 4,
     "drawn": 1,
-    "lost": 5,
-    "goalsFor": 39,
-    "goalsAgainst": 43,
+    "lost": 6,
+    "goalsFor": 40,
+    "goalsAgainst": 46,
     "points": 13
    }
   }
@@ -154,6 +154,19 @@
     "goalsAgainst": 5,
     "points": 0
    }
+  },
+  {
+   "teamId": "147",
+   "name": "GABSZK",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 1,
+    "goalsAgainst": 3,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -233,28 +246,28 @@
    "from": {
     "seasonId": 55,
     "league": "L4C",
-    "matchId": "56913",
-    "kickoff": "2026-10-06T18:00:00.000Z",
-    "opponentId": "1513",
-    "goalsFor": 5,
-    "goalsAgainst": 9
+    "matchId": "56550",
+    "kickoff": "2026-11-23T16:00:00.000Z",
+    "opponentId": "153",
+    "goalsFor": 1,
+    "goalsAgainst": 5
    },
    "to": {
     "seasonId": 55,
     "league": "L4C",
-    "matchId": "56946",
-    "kickoff": "2026-10-12T18:00:00.000Z",
-    "opponentId": "86",
-    "goalsFor": 2,
-    "goalsAgainst": 4
+    "matchId": "57463",
+    "kickoff": "2026-12-02T17:00:00.000Z",
+    "opponentId": "147",
+    "goalsFor": 1,
+    "goalsAgainst": 3
    }
   }
  },
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Péter Adrián",
@@ -287,15 +300,15 @@
     "hatTricks": 0
    },
    {
-    "name": "Kurucz Dániel",
+    "name": "Argyelán Balázs",
     "goals": 3,
     "matches": 3,
     "hatTricks": 0
    },
    {
-    "name": "Argyelán Balázs",
-    "goals": 2,
-    "matches": 2,
+    "name": "Kurucz Dániel",
+    "goals": 3,
+    "matches": 3,
     "hatTricks": 0
    },
    {

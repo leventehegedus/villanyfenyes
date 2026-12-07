@@ -10,14 +10,14 @@
    "name": "Sördögök"
   },
   {
-   "id": "24",
-   "siteId": 24,
-   "name": "A jó, a rossz és a dagadt"
-  },
-  {
    "id": "228",
    "siteId": 228,
    "name": "Energeng"
+  },
+  {
+   "id": "24",
+   "siteId": 24,
+   "name": "A jó, a rossz és a dagadt"
   },
   {
    "id": "105",
@@ -84,6 +84,22 @@
   },
   {
    "position": 2,
+   "teamId": "228",
+   "played": 9,
+   "won": 7,
+   "drawn": 0,
+   "lost": 2,
+   "goalsFor": 42,
+   "goalsAgainst": 27,
+   "goalDiff": 15,
+   "points": 21,
+   "markers": [
+    "fewConceded",
+    "promotion"
+   ]
+  },
+  {
+   "position": 3,
    "teamId": "24",
    "played": 9,
    "won": 6,
@@ -93,25 +109,7 @@
    "goalsAgainst": 45,
    "goalDiff": 9,
    "points": 19,
-   "markers": [
-    "manyGoals",
-    "promotion"
-   ]
-  },
-  {
-   "position": 3,
-   "teamId": "228",
-   "played": 8,
-   "won": 6,
-   "drawn": 0,
-   "lost": 2,
-   "goalsFor": 38,
-   "goalsAgainst": 26,
-   "goalDiff": 12,
-   "points": 18,
-   "markers": [
-    "fewConceded"
-   ]
+   "markers": []
   },
   {
    "position": 4,
@@ -175,13 +173,13 @@
   {
    "position": 8,
    "teamId": "58",
-   "played": 7,
+   "played": 8,
    "won": 2,
    "drawn": 2,
-   "lost": 3,
-   "goalsFor": 27,
-   "goalsAgainst": 31,
-   "goalDiff": -4,
+   "lost": 4,
+   "goalsFor": 28,
+   "goalsAgainst": 35,
+   "goalDiff": -7,
    "points": 8,
    "markers": [
     "fewConceded"
@@ -2188,17 +2186,22 @@
    "awayTeamId": "228",
    "kickoff": "2026-12-03T19:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 1,
+   "awayGoals": 4,
+   "status": "played",
    "scorers": [
+    {
+     "name": "Németh Bence",
+     "goals": 1,
+     "teamId": "58"
+    },
     {
      "name": "Hoós Marcell",
      "goals": 4,
      "teamId": "228"
     }
    ],
-   "detailFetchedAt": "2026-12-07T02:33:07.891Z"
+   "detailFetchedAt": "2026-12-07T13:25:15.714Z"
   },
   {
    "id": "57487",
@@ -2210,8 +2213,34 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-07T02:33:07.891Z"
+   "scorers": [
+    {
+     "name": "Tar Marcell",
+     "goals": 4,
+     "teamId": "125"
+    },
+    {
+     "name": "Tóth Bence",
+     "goals": 1,
+     "teamId": "125"
+    },
+    {
+     "name": "Szalai Bence",
+     "goals": 1,
+     "teamId": "125"
+    },
+    {
+     "name": "Bator Simon",
+     "goals": 1,
+     "teamId": "125"
+    },
+    {
+     "name": "Tóth Kristóf",
+     "goals": 1,
+     "teamId": "125"
+    }
+   ],
+   "detailFetchedAt": "2026-12-07T13:25:15.714Z"
   },
   {
    "id": "57469",
@@ -2235,7 +2264,7 @@
      "teamId": "1559"
     }
    ],
-   "detailFetchedAt": "2026-12-07T02:33:07.891Z"
+   "detailFetchedAt": "2026-12-07T13:25:15.714Z"
   },
   {
    "id": "x-55-L5B-202612071800-a-jo-a-rossz-es-a-dagadt-joga-bonito",
@@ -2380,6 +2409,16 @@
    "matchesPlayed": 9
   },
   {
+   "teamId": "228",
+   "bestLeague": "L3B",
+   "topScorer": {
+    "name": "Balogh Ádám Imre",
+    "goals": 11
+   },
+   "seasonsCount": 33,
+   "matchesPlayed": 9
+  },
+  {
    "teamId": "24",
    "bestLeague": "L3B",
    "topScorer": {
@@ -2388,16 +2427,6 @@
    },
    "seasonsCount": 23,
    "matchesPlayed": 9
-  },
-  {
-   "teamId": "228",
-   "bestLeague": "L3B",
-   "topScorer": {
-    "name": "Balogh Ádám Imre",
-    "goals": 11
-   },
-   "seasonsCount": 33,
-   "matchesPlayed": 8
   },
   {
    "teamId": "105",
@@ -2447,13 +2476,13 @@
     "goals": 6
    },
    "seasonsCount": 22,
-   "matchesPlayed": 7
+   "matchesPlayed": 8
   },
   {
    "teamId": "1559",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Loósz Benedek",
+    "name": "Hudi Martin",
     "goals": 3
    },
    "seasonsCount": 1,

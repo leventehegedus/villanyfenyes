@@ -5,14 +5,14 @@
  "sourceUrl": "https://villanyfenyesbajnoksag.hu/tabella?selected_season=55&league=L4C",
  "teams": [
   {
-   "id": "101",
-   "siteId": 101,
-   "name": "Squadra"
-  },
-  {
    "id": "147",
    "siteId": 147,
    "name": "GABSZK"
+  },
+  {
+   "id": "101",
+   "siteId": 101,
+   "name": "Squadra"
   },
   {
    "id": "153",
@@ -68,6 +68,23 @@
  "standings": [
   {
    "position": 1,
+   "teamId": "147",
+   "played": 10,
+   "won": 8,
+   "drawn": 1,
+   "lost": 1,
+   "goalsFor": 44,
+   "goalsAgainst": 21,
+   "goalDiff": 23,
+   "points": 25,
+   "markers": [
+    "winStreak",
+    "fewConceded",
+    "promotion"
+   ]
+  },
+  {
+   "position": 2,
    "teamId": "101",
    "played": 10,
    "won": 8,
@@ -80,21 +97,6 @@
    "markers": [
     "winStreak",
     "manyGoals",
-    "promotion"
-   ]
-  },
-  {
-   "position": 2,
-   "teamId": "147",
-   "played": 9,
-   "won": 7,
-   "drawn": 1,
-   "lost": 1,
-   "goalsFor": 41,
-   "goalsAgainst": 20,
-   "goalDiff": 21,
-   "points": 22,
-   "markers": [
     "fewConceded",
     "promotion"
    ]
@@ -112,7 +114,8 @@
    "points": 18,
    "markers": [
     "winStreak",
-    "manyGoals"
+    "manyGoals",
+    "fewConceded"
    ]
   },
   {
@@ -174,15 +177,17 @@
   {
    "position": 8,
    "teamId": "1512",
-   "played": 10,
+   "played": 11,
    "won": 4,
    "drawn": 1,
-   "lost": 5,
-   "goalsFor": 39,
-   "goalsAgainst": 43,
-   "goalDiff": -4,
+   "lost": 6,
+   "goalsFor": 40,
+   "goalsAgainst": 46,
+   "goalDiff": -6,
    "points": 13,
-   "markers": []
+   "markers": [
+    "lossStreak"
+   ]
   },
   {
    "position": 9,
@@ -2319,9 +2324,9 @@
    "awayTeamId": "1512",
    "kickoff": "2026-12-02T17:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 3,
+   "awayGoals": 1,
+   "status": "played",
    "scorers": [
     {
      "name": "Denke Mátyás",
@@ -2337,9 +2342,14 @@
      "name": "Nagy Gábor",
      "goals": 1,
      "teamId": "147"
+    },
+    {
+     "name": "Argyelán Balázs",
+     "goals": 1,
+     "teamId": "1512"
     }
    ],
-   "detailFetchedAt": "2026-12-06T23:13:01.948Z"
+   "detailFetchedAt": "2026-12-07T13:25:15.714Z"
   },
   {
    "id": "57450",
@@ -2378,7 +2388,7 @@
      "teamId": "210"
     }
    ],
-   "detailFetchedAt": "2026-12-06T23:13:01.948Z"
+   "detailFetchedAt": "2026-12-07T13:25:15.714Z"
   },
   {
    "id": "57459",
@@ -2412,7 +2422,7 @@
      "teamId": "101"
     }
    ],
-   "detailFetchedAt": "2026-12-06T23:13:01.948Z"
+   "detailFetchedAt": "2026-12-07T13:25:15.714Z"
   },
   {
    "id": "x-55-L4C-202612071700-pite-fc-fenyev-fc",
@@ -2521,6 +2531,16 @@
  ],
  "summaries": [
   {
+   "teamId": "147",
+   "bestLeague": "L3C",
+   "topScorer": {
+    "name": "Tulipánt Ervin",
+    "goals": 5
+   },
+   "seasonsCount": 5,
+   "matchesPlayed": 10
+  },
+  {
    "teamId": "101",
    "bestLeague": "L4B",
    "topScorer": {
@@ -2529,16 +2549,6 @@
    },
    "seasonsCount": 5,
    "matchesPlayed": 10
-  },
-  {
-   "teamId": "147",
-   "bestLeague": "L3C",
-   "topScorer": {
-    "name": "Tulipánt Ervin",
-    "goals": 5
-   },
-   "seasonsCount": 5,
-   "matchesPlayed": 9
   },
   {
    "teamId": "153",
@@ -2584,7 +2594,7 @@
    "teamId": "1504",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Pothóczki Ábel",
+    "name": "Purosz Leonidasz",
     "goals": 5
    },
    "seasonsCount": 3,
@@ -2594,11 +2604,11 @@
    "teamId": "1512",
    "bestLeague": "L4C",
    "topScorer": {
-    "name": "Péter Adrián",
+    "name": "Tóth Domonkos",
     "goals": 4
    },
    "seasonsCount": 2,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "131",

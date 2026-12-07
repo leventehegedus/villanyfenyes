@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L5C",
    "finished": false,
-   "position": 7,
+   "position": 4,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
-    "won": 5,
+    "played": 9,
+    "won": 6,
     "drawn": 0,
     "lost": 3,
-    "goalsFor": 61,
-    "goalsAgainst": 32,
-    "points": 15
+    "goalsFor": 66,
+    "goalsAgainst": 34,
+    "points": 18
    }
   }
  ],
@@ -128,6 +128,19 @@
     "goalsAgainst": 5,
     "points": 0
    }
+  },
+  {
+   "teamId": "181",
+   "name": "Brazilok",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 2,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -227,25 +240,25 @@
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Teklits Vince",
-    "goals": 29,
-    "matches": 7,
+    "goals": 30,
+    "matches": 8,
     "hatTricks": 6
+   },
+   {
+    "name": "Vass Dániel",
+    "goals": 8,
+    "matches": 5,
+    "hatTricks": 1
    },
    {
     "name": "Mátyás Terebesi",
     "goals": 7,
     "matches": 3,
-    "hatTricks": 1
-   },
-   {
-    "name": "Vass Dániel",
-    "goals": 7,
-    "matches": 4,
     "hatTricks": 1
    },
    {
@@ -270,6 +283,18 @@
     "name": "Nagy Nimród",
     "goals": 2,
     "matches": 2,
+    "hatTricks": 0
+   },
+   {
+    "name": "Virág Roland",
+    "goals": 2,
+    "matches": 1,
+    "hatTricks": 0
+   },
+   {
+    "name": "Andai Márk",
+    "goals": 1,
+    "matches": 1,
     "hatTricks": 0
    },
    {

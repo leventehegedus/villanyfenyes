@@ -20,9 +20,9 @@
    "name": "Stoczek Wanderers FC"
   },
   {
-   "id": "216",
-   "siteId": 216,
-   "name": "ESZKFC"
+   "id": "1509",
+   "siteId": 1509,
+   "name": "PINATINAIKOS"
   },
   {
    "id": "1531",
@@ -30,14 +30,14 @@
    "name": "FC Bárkalona"
   },
   {
+   "id": "216",
+   "siteId": 216,
+   "name": "ESZKFC"
+  },
+  {
    "id": "240",
    "siteId": 240,
    "name": "DEG(eneráltak)"
-  },
-  {
-   "id": "1509",
-   "siteId": 1509,
-   "name": "PINATINAIKOS"
   },
   {
    "id": "181",
@@ -118,16 +118,19 @@
   },
   {
    "position": 4,
-   "teamId": "216",
+   "teamId": "1509",
    "played": 9,
-   "won": 5,
+   "won": 6,
    "drawn": 0,
-   "lost": 4,
-   "goalsFor": 51,
-   "goalsAgainst": 51,
-   "goalDiff": 0,
-   "points": 15,
-   "markers": []
+   "lost": 3,
+   "goalsFor": 66,
+   "goalsAgainst": 34,
+   "goalDiff": 32,
+   "points": 18,
+   "markers": [
+    "manyGoals",
+    "fewConceded"
+   ]
   },
   {
    "position": 5,
@@ -147,6 +150,19 @@
   },
   {
    "position": 6,
+   "teamId": "216",
+   "played": 9,
+   "won": 5,
+   "drawn": 0,
+   "lost": 4,
+   "goalsFor": 51,
+   "goalsAgainst": 51,
+   "goalDiff": 0,
+   "points": 15,
+   "markers": []
+  },
+  {
+   "position": 7,
    "teamId": "240",
    "played": 9,
    "won": 5,
@@ -159,35 +175,17 @@
    "markers": []
   },
   {
-   "position": 7,
-   "teamId": "1509",
-   "played": 8,
-   "won": 5,
-   "drawn": 0,
-   "lost": 3,
-   "goalsFor": 61,
-   "goalsAgainst": 32,
-   "goalDiff": 29,
-   "points": 15,
-   "markers": [
-    "manyGoals",
-    "fewConceded"
-   ]
-  },
-  {
    "position": 8,
    "teamId": "181",
-   "played": 9,
+   "played": 10,
    "won": 5,
    "drawn": 0,
-   "lost": 4,
-   "goalsFor": 44,
-   "goalsAgainst": 36,
-   "goalDiff": 8,
+   "lost": 5,
+   "goalsFor": 46,
+   "goalsAgainst": 41,
+   "goalDiff": 5,
    "points": 15,
-   "markers": [
-    "winStreak"
-   ]
+   "markers": []
   },
   {
    "position": 9,
@@ -2436,7 +2434,7 @@
      "teamId": "1544"
     }
    ],
-   "detailFetchedAt": "2026-12-06T23:13:01.948Z"
+   "detailFetchedAt": "2026-12-07T13:25:15.714Z"
   },
   {
    "id": "57446",
@@ -2445,10 +2443,20 @@
    "awayTeamId": "1509",
    "kickoff": "2026-12-02T20:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 2,
+   "awayGoals": 5,
+   "status": "played",
    "scorers": [
+    {
+     "name": "dr. Filipszki Gábor",
+     "goals": 1,
+     "teamId": "181"
+    },
+    {
+     "name": "Menyhért Bence",
+     "goals": 1,
+     "teamId": "181"
+    },
     {
      "name": "Virág Roland",
      "goals": 2,
@@ -2470,7 +2478,7 @@
      "teamId": "1509"
     }
    ],
-   "detailFetchedAt": "2026-12-06T23:13:01.948Z"
+   "detailFetchedAt": "2026-12-07T13:25:15.714Z"
   },
   {
    "id": "57442",
@@ -2483,7 +2491,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-06T23:13:01.948Z"
+   "detailFetchedAt": "2026-12-07T13:25:15.714Z"
   },
   {
    "id": "x-55-L5C-202612071700-pinatinaikos-szopokas-poverad",
@@ -2622,13 +2630,13 @@
    "matchesPlayed": 9
   },
   {
-   "teamId": "216",
-   "bestLeague": "L4C",
+   "teamId": "1509",
+   "bestLeague": "L5C",
    "topScorer": {
-    "name": "Agárdi Antal",
-    "goals": 5
+    "name": "Teklits Vince",
+    "goals": 6
    },
-   "seasonsCount": 12,
+   "seasonsCount": 2,
    "matchesPlayed": 9
   },
   {
@@ -2642,6 +2650,16 @@
    "matchesPlayed": 10
   },
   {
+   "teamId": "216",
+   "bestLeague": "L4C",
+   "topScorer": {
+    "name": "Agárdi Antal",
+    "goals": 5
+   },
+   "seasonsCount": 12,
+   "matchesPlayed": 9
+  },
+  {
    "teamId": "240",
    "bestLeague": "L5A",
    "topScorer": {
@@ -2652,16 +2670,6 @@
    "matchesPlayed": 9
   },
   {
-   "teamId": "1509",
-   "bestLeague": "L5C",
-   "topScorer": {
-    "name": "Teklits Vince",
-    "goals": 6
-   },
-   "seasonsCount": 2,
-   "matchesPlayed": 8
-  },
-  {
    "teamId": "181",
    "bestLeague": "L3B",
    "topScorer": {
@@ -2669,13 +2677,13 @@
     "goals": 5
    },
    "seasonsCount": 9,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "1565",
    "bestLeague": "L5C",
    "topScorer": {
-    "name": "Maradi Bene",
+    "name": "Berhes Istvan Botond",
     "goals": 4
    },
    "seasonsCount": 1,
@@ -2685,7 +2693,7 @@
    "teamId": "1473",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Tóth Martin",
+    "name": "Szekeres Kornél",
     "goals": 3
    },
    "seasonsCount": 4,

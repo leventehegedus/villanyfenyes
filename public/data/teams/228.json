@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L5B",
    "finished": false,
-   "position": 3,
+   "position": 2,
    "teamsInLeague": 12,
-   "marker": null,
+   "marker": "promotion",
    "totals": {
-    "played": 8,
-    "won": 6,
+    "played": 9,
+    "won": 7,
     "drawn": 0,
     "lost": 2,
-    "goalsFor": 38,
-    "goalsAgainst": 26,
-    "points": 18
+    "goalsFor": 42,
+    "goalsAgainst": 27,
+    "points": 21
    }
   }
  ],
@@ -128,6 +128,19 @@
     "goalsAgainst": 3,
     "points": 0
    }
+  },
+  {
+   "teamId": "58",
+   "name": "Jó az X",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 4,
+    "goalsAgainst": 1,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -227,8 +240,8 @@
  "cleanSheets": 0,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Simon Péter",
@@ -262,9 +275,9 @@
    },
    {
     "name": "Hoós Marcell",
-    "goals": 1,
-    "matches": 1,
-    "hatTricks": 0
+    "goals": 5,
+    "matches": 2,
+    "hatTricks": 1
    }
   ]
  }

@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 7,
+    "played": 8,
     "won": 2,
     "drawn": 2,
-    "lost": 3,
-    "goalsFor": 27,
-    "goalsAgainst": 31,
+    "lost": 4,
+    "goalsFor": 28,
+    "goalsAgainst": 35,
     "points": 8
    }
   }
@@ -115,6 +115,19 @@
     "goalsAgainst": 3,
     "points": 1
    }
+  },
+  {
+   "teamId": "228",
+   "name": "Energeng",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 1,
+    "goalsAgainst": 4,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -194,28 +207,28 @@
    "from": {
     "seasonId": 55,
     "league": "L5B",
-    "matchId": "56561",
-    "kickoff": "2026-11-03T19:00:00.000Z",
-    "opponentId": "125",
-    "goalsFor": 6,
-    "goalsAgainst": 8
+    "matchId": "57435",
+    "kickoff": "2026-12-03T19:00:00.000Z",
+    "opponentId": "228",
+    "goalsFor": 1,
+    "goalsAgainst": 4
    },
    "to": {
     "seasonId": 55,
     "league": "L5B",
-    "matchId": "56561",
-    "kickoff": "2026-11-03T19:00:00.000Z",
-    "opponentId": "125",
-    "goalsFor": 6,
-    "goalsAgainst": 8
+    "matchId": "57435",
+    "kickoff": "2026-12-03T19:00:00.000Z",
+    "opponentId": "228",
+    "goalsFor": 1,
+    "goalsAgainst": 4
    }
   }
  },
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
+  "playedMatches": 8,
+  "coveredMatches": 8,
   "rows": [
    {
     "name": "Tóth Ákos",
@@ -237,8 +250,8 @@
    },
    {
     "name": "Németh Bence",
-    "goals": 3,
-    "matches": 3,
+    "goals": 4,
+    "matches": 4,
     "hatTricks": 0
    },
    {

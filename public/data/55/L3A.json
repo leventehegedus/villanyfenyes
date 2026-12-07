@@ -97,7 +97,6 @@
    "points": 21,
    "markers": [
     "winStreak",
-    "manyGoals",
     "fewConceded",
     "promotion"
    ]
@@ -2397,33 +2396,33 @@
    "scorers": [
     {
      "name": "Vizkeleti Alex",
-     "goals": 2,
-     "teamId": "1480"
+     "teamId": "1480",
+     "goals": 2
     },
     {
      "name": "Vozár Ákos",
-     "goals": 2,
-     "teamId": "1480"
+     "teamId": "1480",
+     "goals": 2
     },
     {
      "name": "Nagy Patrik",
-     "goals": 1,
-     "teamId": "1480"
+     "teamId": "1480",
+     "goals": 1
     },
     {
      "name": "Popucza Mihály",
-     "goals": 1,
-     "teamId": "1480"
+     "teamId": "1480",
+     "goals": 1
     },
     {
      "name": "Varga Roland",
-     "goals": 1,
-     "teamId": "1480"
+     "teamId": "1480",
+     "goals": 1
     },
     {
      "name": "Molnár Martin",
-     "goals": 1,
-     "teamId": "1480"
+     "teamId": "1480",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-07T02:33:07.891Z"
@@ -2441,38 +2440,38 @@
    "scorers": [
     {
      "name": "Molnár Tamás",
-     "goals": 3,
-     "teamId": "60"
+     "teamId": "60",
+     "goals": 3
     },
     {
      "name": "Makai Kristóf",
-     "goals": 1,
-     "teamId": "60"
+     "teamId": "60",
+     "goals": 1
     },
     {
      "name": "Nagy Márton",
-     "goals": 1,
-     "teamId": "60"
+     "teamId": "60",
+     "goals": 1
     },
     {
      "name": "Pavlics László",
-     "goals": 1,
-     "teamId": "60"
+     "teamId": "60",
+     "goals": 1
     },
     {
      "name": "Takács Máté",
-     "goals": 1,
-     "teamId": "60"
+     "teamId": "60",
+     "goals": 1
     },
     {
      "name": "Dányi Gellért",
-     "goals": 3,
-     "teamId": "161"
+     "teamId": "161",
+     "goals": 3
     },
     {
      "name": "Zimányi Huba",
-     "goals": 1,
-     "teamId": "161"
+     "teamId": "161",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-07T02:33:07.891Z"

@@ -2354,13 +2354,13 @@
    "scorers": [
     {
      "name": "Kovács Dorián",
-     "goals": 1,
-     "teamId": "233"
+     "teamId": "233",
+     "goals": 1
     },
     {
      "name": "Csizmarik Ádám",
-     "goals": 1,
-     "teamId": "233"
+     "teamId": "233",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-07T02:33:07.891Z"
@@ -2376,7 +2376,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-07T02:33:07.891Z"
+   "detailFetchedAt": "2026-12-07T13:25:15.714Z"
   },
   {
    "id": "57489",
@@ -2434,7 +2434,7 @@
      "teamId": "43"
     }
    ],
-   "detailFetchedAt": "2026-12-07T02:33:07.891Z"
+   "detailFetchedAt": "2026-12-07T13:25:15.714Z"
   },
   {
    "id": "x-55-L3B-202612072000-no-czuczor-no-party-budai-bombazok",
@@ -2543,7 +2543,7 @@
    "teamId": "30",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Méhes Levente",
+    "name": "Stift Máté Kálmán",
     "goals": 4
    },
    "seasonsCount": 20,
