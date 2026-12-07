@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
-    "won": 6,
+    "played": 9,
+    "won": 7,
     "drawn": 0,
     "lost": 2,
-    "goalsFor": 43,
+    "goalsFor": 49,
     "goalsAgainst": 34,
-    "points": 18
+    "points": 21
    }
   }
  ],
@@ -128,17 +128,30 @@
     "goalsAgainst": 7,
     "points": 0
    }
+  },
+  {
+   "teamId": "1553",
+   "name": "Szamaras SE",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 6,
+    "goalsAgainst": 0,
+    "points": 3
+   }
   }
  ],
  "records": {
   "biggestWin": {
    "seasonId": 55,
    "league": "L5H",
-   "matchId": "56884",
-   "kickoff": "2026-10-07T17:00:00.000Z",
-   "opponentId": "225",
+   "matchId": "57430",
+   "kickoff": "2026-12-01T17:00:00.000Z",
+   "opponentId": "1553",
    "goalsFor": 6,
-   "goalsAgainst": 2
+   "goalsAgainst": 0
   },
   "biggestDefeat": {
    "seasonId": 55,
@@ -224,17 +237,17 @@
    }
   }
  },
- "cleanSheets": 0,
+ "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Koller Aron",
-    "goals": 15,
-    "matches": 6,
-    "hatTricks": 2
+    "goals": 20,
+    "matches": 7,
+    "hatTricks": 3
    },
    {
     "name": "Antalffy-Zsiros Attila",
@@ -269,6 +282,12 @@
    {
     "name": "Sárosi Gábor Zsolt",
     "goals": 2,
+    "matches": 1,
+    "hatTricks": 0
+   },
+   {
+    "name": "Pékó Zalán Bendegúz",
+    "goals": 1,
     "matches": 1,
     "hatTricks": 0
    }

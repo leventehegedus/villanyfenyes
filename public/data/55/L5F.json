@@ -69,14 +69,14 @@
   {
    "position": 1,
    "teamId": "1527",
-   "played": 8,
-   "won": 8,
+   "played": 9,
+   "won": 9,
    "drawn": 0,
    "lost": 0,
-   "goalsFor": 62,
-   "goalsAgainst": 16,
-   "goalDiff": 46,
-   "points": 24,
+   "goalsFor": 69,
+   "goalsAgainst": 19,
+   "goalDiff": 50,
+   "points": 27,
    "markers": [
     "winStreak",
     "manyGoals",
@@ -191,15 +191,17 @@
   {
    "position": 9,
    "teamId": "201",
-   "played": 9,
+   "played": 10,
    "won": 2,
    "drawn": 3,
-   "lost": 4,
-   "goalsFor": 45,
-   "goalsAgainst": 51,
-   "goalDiff": -6,
+   "lost": 5,
+   "goalsFor": 48,
+   "goalsAgainst": 58,
+   "goalDiff": -10,
    "points": 9,
-   "markers": []
+   "markers": [
+    "lossStreak"
+   ]
   },
   {
    "position": 10,
@@ -1855,9 +1857,9 @@
    "awayTeamId": "1527",
    "kickoff": "2026-12-01T20:00:00.000Z",
    "venue": "Bogdánfy_2",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 3,
+   "awayGoals": 7,
+   "status": "played",
    "scorers": [
     {
      "name": "Fábián Bence",
@@ -1880,7 +1882,7 @@
      "teamId": "1527"
     }
    ],
-   "detailFetchedAt": "2026-12-06T23:13:01.948Z"
+   "detailFetchedAt": "2026-12-07T02:33:07.891Z"
   },
   {
    "id": "57456",
@@ -1893,7 +1895,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-06T23:13:01.948Z"
+   "detailFetchedAt": "2026-12-07T02:33:07.891Z"
   },
   {
    "id": "57458",
@@ -1906,7 +1908,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-06T23:13:01.948Z"
+   "detailFetchedAt": "2026-12-07T02:33:07.891Z"
   },
   {
    "id": "57484",
@@ -1919,7 +1921,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-06T23:13:01.948Z"
+   "detailFetchedAt": "2026-12-07T02:33:07.891Z"
   },
   {
    "id": "x-55-L5F-202612092000-droidhadsereg-football-fanatix",
@@ -2022,13 +2024,13 @@
     "goals": 6
    },
    "seasonsCount": 2,
-   "matchesPlayed": 8
+   "matchesPlayed": 9
   },
   {
    "teamId": "1552",
    "bestLeague": "L5F",
    "topScorer": {
-    "name": "Kocsis Mátyás",
+    "name": "Varga Bálint",
     "goals": 4
    },
    "seasonsCount": 1,
@@ -2099,7 +2101,7 @@
    "bestLeague": "L5E",
    "topScorer": null,
    "seasonsCount": 4,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "122",

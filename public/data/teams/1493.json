@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L5A",
    "finished": false,
-   "position": 7,
+   "position": 5,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 6,
-    "won": 3,
+    "played": 7,
+    "won": 4,
     "drawn": 0,
     "lost": 3,
-    "goalsFor": 33,
-    "goalsAgainst": 26,
-    "points": 9
+    "goalsFor": 42,
+    "goalsAgainst": 32,
+    "points": 12
    }
   }
  ],
@@ -102,6 +102,19 @@
     "goalsAgainst": 2,
     "points": 0
    }
+  },
+  {
+   "teamId": "44",
+   "name": "BKG",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 9,
+    "goalsAgainst": 6,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -126,11 +139,11 @@
   "highestScoring": {
    "seasonId": 55,
    "league": "L5A",
-   "matchId": "56792",
-   "kickoff": "2026-09-25T19:00:00.000Z",
-   "opponentId": "1562",
-   "goalsFor": 13,
-   "goalsAgainst": 1
+   "matchId": "57479",
+   "kickoff": "2026-12-01T18:00:00.000Z",
+   "opponentId": "44",
+   "goalsFor": 9,
+   "goalsAgainst": 6
   }
  },
  "streaks": {
@@ -201,8 +214,8 @@
  "cleanSheets": 0,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 6,
-  "coveredMatches": 6,
+  "playedMatches": 7,
+  "coveredMatches": 7,
   "rows": [
    {
     "name": "Ragó Vince",

@@ -5,14 +5,14 @@
  "sourceUrl": "https://villanyfenyesbajnoksag.hu/tabella?selected_season=55&league=L4D",
  "teams": [
   {
-   "id": "1515",
-   "siteId": 1515,
-   "name": "Seskoffender"
-  },
-  {
    "id": "1530",
    "siteId": 1530,
    "name": "FLEO RC"
+  },
+  {
+   "id": "1515",
+   "siteId": 1515,
+   "name": "Seskoffender"
   },
   {
    "id": "65",
@@ -68,6 +68,22 @@
  "standings": [
   {
    "position": 1,
+   "teamId": "1530",
+   "played": 10,
+   "won": 7,
+   "drawn": 2,
+   "lost": 1,
+   "goalsFor": 85,
+   "goalsAgainst": 39,
+   "goalDiff": 46,
+   "points": 23,
+   "markers": [
+    "manyGoals",
+    "promotion"
+   ]
+  },
+  {
+   "position": 2,
    "teamId": "1515",
    "played": 10,
    "won": 7,
@@ -80,23 +96,6 @@
    "markers": [
     "winStreak",
     "manyGoals",
-    "promotion"
-   ]
-  },
-  {
-   "position": 2,
-   "teamId": "1530",
-   "played": 9,
-   "won": 6,
-   "drawn": 2,
-   "lost": 1,
-   "goalsFor": 73,
-   "goalsAgainst": 35,
-   "goalDiff": 38,
-   "points": 20,
-   "markers": [
-    "manyGoals",
-    "fewConceded",
     "promotion"
    ]
   },
@@ -222,13 +221,13 @@
   {
    "position": 11,
    "teamId": "71",
-   "played": 8,
+   "played": 9,
    "won": 2,
    "drawn": 2,
-   "lost": 4,
-   "goalsFor": 37,
-   "goalsAgainst": 42,
-   "goalDiff": -5,
+   "lost": 5,
+   "goalsFor": 41,
+   "goalsAgainst": 54,
+   "goalDiff": -13,
    "points": 8,
    "markers": [
     "lossStreak",
@@ -2454,9 +2453,9 @@
    "awayTeamId": "1530",
    "kickoff": "2026-12-01T20:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 4,
+   "awayGoals": 12,
+   "status": "played",
    "scorers": [
     {
      "name": "Dudás Viktor",
@@ -2484,7 +2483,7 @@
      "teamId": "1530"
     }
    ],
-   "detailFetchedAt": "2026-12-06T23:13:01.948Z"
+   "detailFetchedAt": "2026-12-07T02:33:07.891Z"
   },
   {
    "id": "57466",
@@ -2518,7 +2517,7 @@
      "teamId": "189"
     }
    ],
-   "detailFetchedAt": "2026-12-06T23:13:01.948Z"
+   "detailFetchedAt": "2026-12-07T02:33:07.891Z"
   },
   {
    "id": "57445",
@@ -2581,7 +2580,7 @@
      "teamId": "96"
     }
    ],
-   "detailFetchedAt": "2026-12-06T23:13:01.948Z"
+   "detailFetchedAt": "2026-12-07T02:33:07.891Z"
   },
   {
    "id": "x-55-L4D-202612072000-kaptalan-fleo-rc",
@@ -2703,6 +2702,16 @@
  ],
  "summaries": [
   {
+   "teamId": "1530",
+   "bestLeague": "L4D",
+   "topScorer": {
+    "name": "Vigh Balázs",
+    "goals": 5
+   },
+   "seasonsCount": 2,
+   "matchesPlayed": 10
+  },
+  {
    "teamId": "1515",
    "bestLeague": "L4D",
    "topScorer": {
@@ -2711,16 +2720,6 @@
    },
    "seasonsCount": 2,
    "matchesPlayed": 10
-  },
-  {
-   "teamId": "1530",
-   "bestLeague": "L4D",
-   "topScorer": {
-    "name": "Vigh Balázs",
-    "goals": 5
-   },
-   "seasonsCount": 2,
-   "matchesPlayed": 9
   },
   {
    "teamId": "65",
@@ -2810,7 +2809,7 @@
     "goals": 6
    },
    "seasonsCount": 15,
-   "matchesPlayed": 8
+   "matchesPlayed": 9
   },
   {
    "teamId": "1537",

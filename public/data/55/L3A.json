@@ -15,14 +15,14 @@
    "name": "Kópészelet"
   },
   {
-   "id": "82",
-   "siteId": 82,
-   "name": "Berúg FC"
-  },
-  {
    "id": "60",
    "siteId": 60,
    "name": "Domino Kijev"
+  },
+  {
+   "id": "82",
+   "siteId": 82,
+   "name": "Berúg FC"
   },
   {
    "id": "165",
@@ -69,14 +69,14 @@
   {
    "position": 1,
    "teamId": "1480",
-   "played": 8,
-   "won": 8,
+   "played": 9,
+   "won": 9,
    "drawn": 0,
    "lost": 0,
-   "goalsFor": 57,
-   "goalsAgainst": 26,
-   "goalDiff": 31,
-   "points": 24,
+   "goalsFor": 65,
+   "goalsAgainst": 30,
+   "goalDiff": 35,
+   "points": 27,
    "markers": [
     "winStreak",
     "manyGoals",
@@ -104,6 +104,22 @@
   },
   {
    "position": 3,
+   "teamId": "60",
+   "played": 10,
+   "won": 6,
+   "drawn": 1,
+   "lost": 3,
+   "goalsFor": 65,
+   "goalsAgainst": 42,
+   "goalDiff": 23,
+   "points": 19,
+   "markers": [
+    "winStreak",
+    "manyGoals"
+   ]
+  },
+  {
+   "position": 4,
    "teamId": "82",
    "played": 9,
    "won": 6,
@@ -113,21 +129,6 @@
    "goalsAgainst": 41,
    "goalDiff": 17,
    "points": 18,
-   "markers": [
-    "manyGoals"
-   ]
-  },
-  {
-   "position": 4,
-   "teamId": "60",
-   "played": 9,
-   "won": 5,
-   "drawn": 1,
-   "lost": 3,
-   "goalsFor": 58,
-   "goalsAgainst": 38,
-   "goalDiff": 20,
-   "points": 16,
    "markers": [
     "manyGoals"
    ]
@@ -148,16 +149,15 @@
   {
    "position": 6,
    "teamId": "161",
-   "played": 8,
+   "played": 9,
    "won": 4,
    "drawn": 1,
-   "lost": 3,
-   "goalsFor": 58,
-   "goalsAgainst": 47,
-   "goalDiff": 11,
+   "lost": 4,
+   "goalsFor": 62,
+   "goalsAgainst": 54,
+   "goalDiff": 8,
    "points": 13,
    "markers": [
-    "winStreak",
     "manyGoals"
    ]
   },
@@ -192,15 +192,18 @@
   {
    "position": 9,
    "teamId": "1479",
-   "played": 10,
+   "played": 11,
    "won": 3,
    "drawn": 2,
-   "lost": 5,
-   "goalsFor": 51,
-   "goalsAgainst": 81,
-   "goalDiff": -30,
+   "lost": 6,
+   "goalsFor": 55,
+   "goalsAgainst": 89,
+   "goalDiff": -34,
    "points": 11,
-   "markers": []
+   "markers": [
+    "lossStreak",
+    "manyGoals"
+   ]
   },
   {
    "position": 10,
@@ -2388,9 +2391,9 @@
    "awayTeamId": "1480",
    "kickoff": "2026-12-01T20:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 4,
+   "awayGoals": 8,
+   "status": "played",
    "scorers": [
     {
      "name": "Vizkeleti Alex",
@@ -2423,7 +2426,7 @@
      "teamId": "1480"
     }
    ],
-   "detailFetchedAt": "2026-12-06T20:30:27.937Z"
+   "detailFetchedAt": "2026-12-07T02:33:07.891Z"
   },
   {
    "id": "57468",
@@ -2432,9 +2435,9 @@
    "awayTeamId": "161",
    "kickoff": "2026-12-01T20:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 7,
+   "awayGoals": 4,
+   "status": "played",
    "scorers": [
     {
      "name": "Molnár Tamás",
@@ -2472,7 +2475,7 @@
      "teamId": "161"
     }
    ],
-   "detailFetchedAt": "2026-12-06T20:30:27.937Z"
+   "detailFetchedAt": "2026-12-07T02:33:07.891Z"
   },
   {
    "id": "x-55-L3A-202612071800-berug-fc-a-polgar-jeno",
@@ -2588,26 +2591,16 @@
     "goals": 15
    },
    "seasonsCount": 3,
-   "matchesPlayed": 8
+   "matchesPlayed": 9
   },
   {
    "teamId": "26",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Orosz Dávid",
+    "name": "Zsoldos Áron",
     "goals": 5
    },
    "seasonsCount": 9,
-   "matchesPlayed": 9
-  },
-  {
-   "teamId": "82",
-   "bestLeague": "L1",
-   "topScorer": {
-    "name": "Forró Jonatán",
-    "goals": 6
-   },
-   "seasonsCount": 31,
    "matchesPlayed": 9
   },
   {
@@ -2618,6 +2611,16 @@
     "goals": 5
    },
    "seasonsCount": 38,
+   "matchesPlayed": 10
+  },
+  {
+   "teamId": "82",
+   "bestLeague": "L1",
+   "topScorer": {
+    "name": "Forró Jonatán",
+    "goals": 6
+   },
+   "seasonsCount": 31,
    "matchesPlayed": 9
   },
   {
@@ -2638,7 +2641,7 @@
     "goals": 7
    },
    "seasonsCount": 18,
-   "matchesPlayed": 8
+   "matchesPlayed": 9
   },
   {
    "teamId": "18",
@@ -2668,7 +2671,7 @@
     "goals": 8
    },
    "seasonsCount": 3,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "95",

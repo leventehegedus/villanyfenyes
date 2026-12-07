@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L4B",
    "finished": false,
-   "position": 7,
+   "position": 6,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
-    "won": 3,
+    "played": 9,
+    "won": 4,
     "drawn": 1,
     "lost": 4,
-    "goalsFor": 26,
+    "goalsFor": 31,
     "goalsAgainst": 35,
-    "points": 10
+    "points": 13
    }
   }
  ],
@@ -128,15 +128,28 @@
     "goalsAgainst": 3,
     "points": 0
    }
+  },
+  {
+   "teamId": "102",
+   "name": "Fröccskösök",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 0,
+    "points": 3
+   }
   }
  ],
  "records": {
   "biggestWin": {
    "seasonId": 55,
    "league": "L4B",
-   "matchId": "56529",
-   "kickoff": "2026-10-16T16:00:00.000Z",
-   "opponentId": "106",
+   "matchId": "57438",
+   "kickoff": "2026-12-01T18:00:00.000Z",
+   "opponentId": "102",
    "goalsFor": 5,
    "goalsAgainst": 0
   },
@@ -224,11 +237,11 @@
    }
   }
  },
- "cleanSheets": 1,
+ "cleanSheets": 2,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Szöllősi Bálint",

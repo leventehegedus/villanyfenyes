@@ -20,14 +20,14 @@
    "name": "Húslovagok"
   },
   {
-   "id": "104",
-   "siteId": 104,
-   "name": "Basket Case"
-  },
-  {
    "id": "1511",
    "siteId": 1511,
    "name": "Élő Ige"
+  },
+  {
+   "id": "104",
+   "siteId": 104,
+   "name": "Basket Case"
   },
   {
    "id": "84",
@@ -116,6 +116,22 @@
   },
   {
    "position": 4,
+   "teamId": "1511",
+   "played": 9,
+   "won": 5,
+   "drawn": 2,
+   "lost": 2,
+   "goalsFor": 70,
+   "goalsAgainst": 50,
+   "goalDiff": 20,
+   "points": 17,
+   "markers": [
+    "winStreak",
+    "manyGoals"
+   ]
+  },
+  {
+   "position": 5,
    "teamId": "104",
    "played": 10,
    "won": 5,
@@ -125,21 +141,6 @@
    "goalsAgainst": 49,
    "goalDiff": 16,
    "points": 15,
-   "markers": [
-    "manyGoals"
-   ]
-  },
-  {
-   "position": 5,
-   "teamId": "1511",
-   "played": 8,
-   "won": 4,
-   "drawn": 2,
-   "lost": 2,
-   "goalsFor": 65,
-   "goalsAgainst": 50,
-   "goalDiff": 15,
-   "points": 14,
    "markers": [
     "manyGoals"
    ]
@@ -218,13 +219,13 @@
   {
    "position": 11,
    "teamId": "175",
-   "played": 9,
+   "played": 10,
    "won": 2,
    "drawn": 0,
-   "lost": 7,
+   "lost": 8,
    "goalsFor": 34,
-   "goalsAgainst": 48,
-   "goalDiff": -14,
+   "goalsAgainst": 53,
+   "goalDiff": -19,
    "points": 6,
    "markers": [
     "relegation"
@@ -2478,11 +2479,11 @@
    "awayTeamId": "1511",
    "kickoff": "2026-12-01T17:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 0,
+   "awayGoals": 5,
+   "status": "played",
    "scorers": [],
-   "detailFetchedAt": "2026-12-06T23:13:01.948Z"
+   "detailFetchedAt": "2026-12-07T02:33:07.891Z"
   },
   {
    "id": "57485",
@@ -2730,6 +2731,16 @@
    "matchesPlayed": 11
   },
   {
+   "teamId": "1511",
+   "bestLeague": "L3D",
+   "topScorer": {
+    "name": "Peter Salamon",
+    "goals": 6
+   },
+   "seasonsCount": 2,
+   "matchesPlayed": 9
+  },
+  {
    "teamId": "104",
    "bestLeague": "L2A",
    "topScorer": {
@@ -2738,16 +2749,6 @@
    },
    "seasonsCount": 14,
    "matchesPlayed": 10
-  },
-  {
-   "teamId": "1511",
-   "bestLeague": "L3D",
-   "topScorer": {
-    "name": "Peter Salamon",
-    "goals": 6
-   },
-   "seasonsCount": 2,
-   "matchesPlayed": 8
   },
   {
    "teamId": "84",
@@ -2807,7 +2808,7 @@
     "goals": 5
    },
    "seasonsCount": 9,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "194",

@@ -430,8 +430,8 @@
    "name": "Domino Kijev",
    "titles": 0,
    "l1Seasons": 6,
-   "won": 23,
-   "goalsFor": 254
+   "won": 24,
+   "goalsFor": 261
   },
   {
    "teamId": "760",
@@ -711,7 +711,7 @@
    "titles": 0,
    "l1Seasons": 3,
    "won": 16,
-   "goalsFor": 166
+   "goalsFor": 170
   },
   {
    "teamId": "197",
@@ -1038,8 +1038,8 @@
    "name": "A Polgár Jenő",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 8,
-   "goalsFor": 57
+   "won": 9,
+   "goalsFor": 65
   },
   {
    "teamId": "26",
@@ -1071,7 +1071,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 2,
-   "goalsFor": 42
+   "goalsFor": 46
   },
   {
    "teamId": "95",
@@ -1130,6 +1130,14 @@
    "goalsFor": 37
   },
   {
+   "teamId": "233",
+   "name": "ReLazio",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 4,
+   "goalsFor": 55
+  },
+  {
    "teamId": "146",
    "name": "Lokomotív Akadémia",
    "titles": 0,
@@ -1138,28 +1146,20 @@
    "goalsFor": 52
   },
   {
-   "teamId": "43",
-   "name": "FE-C FC",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 3,
-   "goalsFor": 34
-  },
-  {
-   "teamId": "233",
-   "name": "ReLazio",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 3,
-   "goalsFor": 53
-  },
-  {
    "teamId": "162",
    "name": "Szikla",
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
    "goalsFor": 39
+  },
+  {
+   "teamId": "43",
+   "name": "FE-C FC",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 3,
+   "goalsFor": 34
   },
   {
    "teamId": "27",
@@ -1274,19 +1274,19 @@
    "goalsFor": 78
   },
   {
+   "teamId": "1511",
+   "name": "Élő Ige",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 5,
+   "goalsFor": 70
+  },
+  {
    "teamId": "104",
    "name": "Basket Case",
    "titles": 0,
    "l1Seasons": 0,
    "won": 5,
-   "goalsFor": 65
-  },
-  {
-   "teamId": "1511",
-   "name": "Élő Ige",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 4,
    "goalsFor": 65
   },
   {
@@ -1466,20 +1466,20 @@
    "goalsFor": 58
   },
   {
+   "teamId": "80",
+   "name": "SZIG Stars",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 4,
+   "goalsFor": 31
+  },
+  {
    "teamId": "32",
    "name": "Grund SE",
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
    "goalsFor": 34
-  },
-  {
-   "teamId": "80",
-   "name": "SZIG Stars",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 3,
-   "goalsFor": 26
   },
   {
    "teamId": "106",
@@ -1602,20 +1602,20 @@
    "goalsFor": 19
   },
   {
+   "teamId": "1530",
+   "name": "FLEO RC",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 5,
+   "goalsFor": 59
+  },
+  {
    "teamId": "1515",
    "name": "Seskoffender",
    "titles": 0,
    "l1Seasons": 0,
    "won": 6,
    "goalsFor": 61
-  },
-  {
-   "teamId": "1530",
-   "name": "FLEO RC",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 4,
-   "goalsFor": 47
   },
   {
    "teamId": "65",
@@ -1687,7 +1687,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 2,
-   "goalsFor": 37
+   "goalsFor": 41
   },
   {
    "teamId": "1537",
@@ -1730,6 +1730,14 @@
    "goalsFor": 42
   },
   {
+   "teamId": "1493",
+   "name": "Keverton Klub",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 4,
+   "goalsFor": 42
+  },
+  {
    "teamId": "151",
    "name": "Csokihiány",
    "titles": 0,
@@ -1743,15 +1751,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 3,
-   "goalsFor": 38
-  },
-  {
-   "teamId": "1493",
-   "name": "Keverton Klub",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 3,
-   "goalsFor": 33
+   "goalsFor": 44
   },
   {
    "teamId": "1562",
@@ -2050,6 +2050,14 @@
    "goalsFor": 37
   },
   {
+   "teamId": "144",
+   "name": "InfLazio",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 2,
+   "goalsFor": 35
+  },
+  {
    "teamId": "83",
    "name": "Csíki Sör FC",
    "titles": 0,
@@ -2066,20 +2074,12 @@
    "goalsFor": 34
   },
   {
-   "teamId": "144",
-   "name": "InfLazio",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 1,
-   "goalsFor": 25
-  },
-  {
    "teamId": "1495",
    "name": "Töki Taka FC",
    "titles": 0,
    "l1Seasons": 0,
    "won": 1,
-   "goalsFor": 28
+   "goalsFor": 30
   },
   {
    "teamId": "1486",
@@ -2182,8 +2182,8 @@
    "name": "John Pork's eleven",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 8,
-   "goalsFor": 62
+   "won": 9,
+   "goalsFor": 69
   },
   {
    "teamId": "1552",
@@ -2247,7 +2247,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 1,
-   "goalsFor": 27
+   "goalsFor": 30
   },
   {
    "teamId": "122",
@@ -2390,8 +2390,8 @@
    "name": "Rosario Juniors",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 6,
-   "goalsFor": 43
+   "won": 7,
+   "goalsFor": 49
   },
   {
    "teamId": "91",

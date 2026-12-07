@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 7,
+    "played": 8,
     "won": 2,
     "drawn": 2,
-    "lost": 3,
-    "goalsFor": 37,
-    "goalsAgainst": 33,
+    "lost": 4,
+    "goalsFor": 41,
+    "goalsAgainst": 45,
     "points": 8
    }
   }
@@ -115,6 +115,19 @@
     "goalsAgainst": 8,
     "points": 0
    }
+  },
+  {
+   "teamId": "1530",
+   "name": "FLEO RC",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 4,
+    "goalsAgainst": 12,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -130,20 +143,20 @@
   "biggestDefeat": {
    "seasonId": 55,
    "league": "L4D",
-   "matchId": "56556",
-   "kickoff": "2026-11-06T20:00:00.000Z",
-   "opponentId": "1515",
-   "goalsFor": 5,
-   "goalsAgainst": 8
+   "matchId": "57477",
+   "kickoff": "2026-12-01T20:00:00.000Z",
+   "opponentId": "1530",
+   "goalsFor": 4,
+   "goalsAgainst": 12
   },
   "highestScoring": {
    "seasonId": 55,
    "league": "L4D",
-   "matchId": "57033",
-   "kickoff": "2026-10-20T16:00:00.000Z",
-   "opponentId": "189",
-   "goalsFor": 11,
-   "goalsAgainst": 3
+   "matchId": "57477",
+   "kickoff": "2026-12-01T20:00:00.000Z",
+   "opponentId": "1530",
+   "goalsFor": 4,
+   "goalsAgainst": 12
   }
  },
  "streaks": {
@@ -190,7 +203,7 @@
    }
   },
   "loss": {
-   "length": 1,
+   "length": 2,
    "from": {
     "seasonId": 55,
     "league": "L4D",
@@ -203,19 +216,19 @@
    "to": {
     "seasonId": 55,
     "league": "L4D",
-    "matchId": "56556",
-    "kickoff": "2026-11-06T20:00:00.000Z",
-    "opponentId": "1515",
-    "goalsFor": 5,
-    "goalsAgainst": 8
+    "matchId": "57477",
+    "kickoff": "2026-12-01T20:00:00.000Z",
+    "opponentId": "1530",
+    "goalsFor": 4,
+    "goalsAgainst": 12
    }
   }
  },
  "cleanSheets": 0,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
+  "playedMatches": 8,
+  "coveredMatches": 8,
   "rows": [
    {
     "name": "Madas Balázs Gergely",

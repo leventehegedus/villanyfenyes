@@ -30,14 +30,14 @@
    "name": "Whiskey Tango Foxtrot"
   },
   {
-   "id": "32",
-   "siteId": 32,
-   "name": "Grund SE"
-  },
-  {
    "id": "80",
    "siteId": 80,
    "name": "SZIG Stars"
+  },
+  {
+   "id": "32",
+   "siteId": 32,
+   "name": "Grund SE"
   },
   {
    "id": "106",
@@ -147,6 +147,19 @@
   },
   {
    "position": 6,
+   "teamId": "80",
+   "played": 10,
+   "won": 4,
+   "drawn": 2,
+   "lost": 4,
+   "goalsFor": 37,
+   "goalsAgainst": 41,
+   "goalDiff": -4,
+   "points": 14,
+   "markers": []
+  },
+  {
+   "position": 7,
    "teamId": "32",
    "played": 8,
    "won": 4,
@@ -159,21 +172,6 @@
    "markers": [
     "winStreak",
     "fewConceded"
-   ]
-  },
-  {
-   "position": 7,
-   "teamId": "80",
-   "played": 9,
-   "won": 3,
-   "drawn": 2,
-   "lost": 4,
-   "goalsFor": 32,
-   "goalsAgainst": 41,
-   "goalDiff": -9,
-   "points": 11,
-   "markers": [
-    "lossStreak"
    ]
   },
   {
@@ -209,13 +207,13 @@
   {
    "position": 10,
    "teamId": "102",
-   "played": 9,
+   "played": 10,
    "won": 2,
    "drawn": 0,
-   "lost": 7,
+   "lost": 8,
    "goalsFor": 35,
-   "goalsAgainst": 48,
-   "goalDiff": -13,
+   "goalsAgainst": 53,
+   "goalDiff": -18,
    "points": 6,
    "markers": [
     "lossStreak",
@@ -2206,7 +2204,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-06T23:13:01.948Z"
+   "detailFetchedAt": "2026-12-07T02:33:07.891Z"
   },
   {
    "id": "57490",
@@ -2274,11 +2272,11 @@
    "awayTeamId": "102",
    "kickoff": "2026-12-01T18:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 5,
+   "awayGoals": 0,
+   "status": "played",
    "scorers": [],
-   "detailFetchedAt": "2026-12-06T23:13:01.948Z"
+   "detailFetchedAt": "2026-12-07T02:33:07.891Z"
   },
   {
    "id": "57498",
@@ -2302,7 +2300,7 @@
      "teamId": "141"
     }
    ],
-   "detailFetchedAt": "2026-12-06T23:13:01.948Z"
+   "detailFetchedAt": "2026-12-07T02:33:07.891Z"
   },
   {
    "id": "57472",
@@ -2315,7 +2313,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-06T23:13:01.948Z"
+   "detailFetchedAt": "2026-12-07T02:33:07.891Z"
   },
   {
    "id": "x-55-L4B-202612071900-szurkemackok-haver-fc",
@@ -2396,12 +2394,12 @@
    "detailFetchedAt": null
   },
   {
-   "id": "x-55-L4B-202612181800-grund-se-szurkemackok",
+   "id": "x-55-L4B-202612181800-szig-stars-delben-kocsma",
    "siteId": null,
-   "homeTeamId": "32",
-   "awayTeamId": "54",
+   "homeTeamId": "80",
+   "awayTeamId": "217",
    "kickoff": "2026-12-18T18:00:00.000Z",
-   "venue": "Bogdánfy_3",
+   "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
    "status": "scheduled",
@@ -2409,12 +2407,12 @@
    "detailFetchedAt": null
   },
   {
-   "id": "x-55-L4B-202612181800-szig-stars-delben-kocsma",
+   "id": "x-55-L4B-202612181800-grund-se-szurkemackok",
    "siteId": null,
-   "homeTeamId": "80",
-   "awayTeamId": "217",
+   "homeTeamId": "32",
+   "awayTeamId": "54",
    "kickoff": "2026-12-18T18:00:00.000Z",
-   "venue": "Bogdánfy_2",
+   "venue": "Bogdánfy_3",
    "homeGoals": null,
    "awayGoals": null,
    "status": "scheduled",
@@ -2467,10 +2465,20 @@
    "teamId": "62",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Rafael Moreira de Souza",
+    "name": "Pusztai Bertalan",
     "goals": 5
    },
    "seasonsCount": 5,
+   "matchesPlayed": 10
+  },
+  {
+   "teamId": "80",
+   "bestLeague": "L4A",
+   "topScorer": {
+    "name": "Szöllősi Bálint",
+    "goals": 5
+   },
+   "seasonsCount": 9,
    "matchesPlayed": 10
   },
   {
@@ -2482,16 +2490,6 @@
    },
    "seasonsCount": 8,
    "matchesPlayed": 8
-  },
-  {
-   "teamId": "80",
-   "bestLeague": "L4A",
-   "topScorer": {
-    "name": "Szöllősi Bálint",
-    "goals": 5
-   },
-   "seasonsCount": 9,
-   "matchesPlayed": 9
   },
   {
    "teamId": "106",
@@ -2521,7 +2519,7 @@
     "goals": 5
    },
    "seasonsCount": 4,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "54",

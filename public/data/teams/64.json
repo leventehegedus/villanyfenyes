@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 7,
+    "played": 8,
     "won": 4,
     "drawn": 0,
-    "lost": 3,
+    "lost": 4,
     "goalsFor": 24,
-    "goalsAgainst": 29,
+    "goalsAgainst": 31,
     "points": 12
    }
   },
@@ -263,6 +263,19 @@
     "goalsAgainst": 2,
     "points": 3
    }
+  },
+  {
+   "teamId": "233",
+   "name": "ReLazio",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 0,
+    "goalsAgainst": 2,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -360,10 +373,10 @@
   }
  },
  "cleanSheets": 0,
- "failedToScore": 1,
+ "failedToScore": 2,
  "scorers": {
-  "playedMatches": 17,
-  "coveredMatches": 17,
+  "playedMatches": 18,
+  "coveredMatches": 18,
   "rows": [
    {
     "name": "Cservenák Csaba",

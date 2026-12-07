@@ -25,6 +25,11 @@
    "name": "Elmarad FC"
   },
   {
+   "id": "1493",
+   "siteId": 1493,
+   "name": "Keverton Klub"
+  },
+  {
    "id": "151",
    "siteId": 151,
    "name": "Csokihiány"
@@ -33,11 +38,6 @@
    "id": "44",
    "siteId": 44,
    "name": "BKG"
-  },
-  {
-   "id": "1493",
-   "siteId": 1493,
-   "name": "Keverton Klub"
   },
   {
    "id": "1562",
@@ -133,6 +133,21 @@
   },
   {
    "position": 5,
+   "teamId": "1493",
+   "played": 8,
+   "won": 4,
+   "drawn": 0,
+   "lost": 4,
+   "goalsFor": 43,
+   "goalsAgainst": 34,
+   "goalDiff": 9,
+   "points": 12,
+   "markers": [
+    "fewConceded"
+   ]
+  },
+  {
+   "position": 6,
    "teamId": "151",
    "played": 9,
    "won": 3,
@@ -145,34 +160,18 @@
    "markers": []
   },
   {
-   "position": 6,
+   "position": 7,
    "teamId": "44",
-   "played": 9,
+   "played": 10,
    "won": 3,
    "drawn": 1,
-   "lost": 5,
-   "goalsFor": 42,
-   "goalsAgainst": 41,
-   "goalDiff": 1,
+   "lost": 6,
+   "goalsFor": 48,
+   "goalsAgainst": 50,
+   "goalDiff": -2,
    "points": 10,
    "markers": [
     "lossStreak"
-   ]
-  },
-  {
-   "position": 7,
-   "teamId": "1493",
-   "played": 7,
-   "won": 3,
-   "drawn": 0,
-   "lost": 4,
-   "goalsFor": 34,
-   "goalsAgainst": 28,
-   "goalDiff": 6,
-   "points": 9,
-   "markers": [
-    "lossStreak",
-    "fewConceded"
    ]
   },
   {
@@ -2319,7 +2318,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-06T11:53:38.527Z"
+   "detailFetchedAt": "2026-12-07T02:33:07.891Z"
   },
   {
    "id": "56520",
@@ -2376,9 +2375,9 @@
    "awayTeamId": "1493",
    "kickoff": "2026-12-01T18:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 6,
+   "awayGoals": 9,
+   "status": "played",
    "scorers": [
     {
      "name": "Aizenpreisz Lázár",
@@ -2401,7 +2400,7 @@
      "teamId": "44"
     }
    ],
-   "detailFetchedAt": "2026-12-06T11:53:38.527Z"
+   "detailFetchedAt": "2026-12-07T02:33:07.891Z"
   },
   {
    "id": "57457",
@@ -2445,7 +2444,7 @@
      "teamId": "209"
     }
    ],
-   "detailFetchedAt": "2026-12-06T11:53:38.527Z"
+   "detailFetchedAt": "2026-12-07T02:33:07.891Z"
   },
   {
    "id": "57455",
@@ -2458,7 +2457,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-06T11:53:38.527Z"
+   "detailFetchedAt": "2026-12-07T02:33:07.891Z"
   },
   {
    "id": "x-55-L5A-202612091800-zartosztaly-massive-attack",
@@ -2594,6 +2593,16 @@
    "matchesPlayed": 10
   },
   {
+   "teamId": "1493",
+   "bestLeague": "L5A",
+   "topScorer": {
+    "name": "Popovics Zente",
+    "goals": 19
+   },
+   "seasonsCount": 3,
+   "matchesPlayed": 8
+  },
+  {
    "teamId": "151",
    "bestLeague": "L4A",
    "topScorer": {
@@ -2611,17 +2620,7 @@
     "goals": 6
    },
    "seasonsCount": 34,
-   "matchesPlayed": 9
-  },
-  {
-   "teamId": "1493",
-   "bestLeague": "L5A",
-   "topScorer": {
-    "name": "Popovics Zente",
-    "goals": 19
-   },
-   "seasonsCount": 3,
-   "matchesPlayed": 7
+   "matchesPlayed": 10
   },
   {
    "teamId": "1562",

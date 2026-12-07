@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L3A",
    "finished": false,
-   "position": 4,
+   "position": 3,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
-    "won": 4,
+    "played": 9,
+    "won": 5,
     "drawn": 1,
     "lost": 3,
-    "goalsFor": 44,
-    "goalsAgainst": 33,
-    "points": 13
+    "goalsFor": 51,
+    "goalsAgainst": 37,
+    "points": 16
    }
   },
   {
@@ -652,6 +652,19 @@
     "goalsAgainst": 5,
     "points": 3
    }
+  },
+  {
+   "teamId": "161",
+   "name": "more czuczor more party",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 7,
+    "goalsAgainst": 4,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -706,7 +719,7 @@
    }
   },
   "unbeaten": {
-   "length": 3,
+   "length": 4,
    "from": {
     "seasonId": 55,
     "league": "L3A",
@@ -719,11 +732,11 @@
    "to": {
     "seasonId": 55,
     "league": "L3A",
-    "matchId": "57627",
-    "kickoff": "2026-11-19T21:00:00.000Z",
-    "opponentId": "165",
-    "goalsFor": 6,
-    "goalsAgainst": 5
+    "matchId": "57468",
+    "kickoff": "2026-12-01T20:00:00.000Z",
+    "opponentId": "161",
+    "goalsFor": 7,
+    "goalsAgainst": 4
    }
   },
   "loss": {
@@ -751,11 +764,23 @@
  "cleanSheets": 2,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 74,
-  "coveredMatches": 74,
+  "playedMatches": 75,
+  "coveredMatches": 75,
   "rows": [
    {
     "name": "Nagy Márton",
+    "goals": 9,
+    "matches": 5,
+    "hatTricks": 1
+   },
+   {
+    "name": "Makai Kristóf",
+    "goals": 8,
+    "matches": 5,
+    "hatTricks": 1
+   },
+   {
+    "name": "Molnár Tamás",
     "goals": 8,
     "matches": 4,
     "hatTricks": 1
@@ -767,27 +792,15 @@
     "hatTricks": 1
    },
    {
-    "name": "Makai Kristóf",
-    "goals": 7,
-    "matches": 4,
-    "hatTricks": 1
-   },
-   {
     "name": "Takács Máté",
-    "goals": 6,
-    "matches": 4,
-    "hatTricks": 0
-   },
-   {
-    "name": "Molnár Tamás",
-    "goals": 5,
-    "matches": 3,
+    "goals": 7,
+    "matches": 5,
     "hatTricks": 0
    },
    {
     "name": "Pavlics László",
-    "goals": 5,
-    "matches": 3,
+    "goals": 6,
+    "matches": 4,
     "hatTricks": 0
    },
    {

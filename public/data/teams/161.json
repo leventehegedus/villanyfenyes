@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 7,
+    "played": 8,
     "won": 3,
     "drawn": 1,
-    "lost": 3,
-    "goalsFor": 45,
-    "goalsAgainst": 38,
+    "lost": 4,
+    "goalsFor": 49,
+    "goalsAgainst": 45,
     "points": 10
    }
   },
@@ -403,6 +403,19 @@
     "goalsAgainst": 3,
     "points": 3
    }
+  },
+  {
+   "teamId": "60",
+   "name": "Domino Kijev",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 4,
+    "goalsAgainst": 7,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -502,8 +515,8 @@
  "cleanSheets": 1,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 39,
-  "coveredMatches": 39,
+  "playedMatches": 40,
+  "coveredMatches": 40,
   "rows": [
    {
     "name": "Kovács Kristóf",
@@ -512,15 +525,15 @@
     "hatTricks": 1
    },
    {
+    "name": "Dányi Gellért",
+    "goals": 9,
+    "matches": 3,
+    "hatTricks": 2
+   },
+   {
     "name": "Méhes Levente",
     "goals": 7,
     "matches": 3,
-    "hatTricks": 1
-   },
-   {
-    "name": "Dányi Gellért",
-    "goals": 6,
-    "matches": 2,
     "hatTricks": 1
    },
    {
@@ -537,8 +550,8 @@
    },
    {
     "name": "Zimányi Huba",
-    "goals": 3,
-    "matches": 2,
+    "goals": 4,
+    "matches": 3,
     "hatTricks": 0
    },
    {

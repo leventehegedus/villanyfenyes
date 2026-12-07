@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": "promotion",
    "totals": {
-    "played": 8,
-    "won": 8,
+    "played": 9,
+    "won": 9,
     "drawn": 0,
     "lost": 0,
-    "goalsFor": 62,
-    "goalsAgainst": 16,
-    "points": 24
+    "goalsFor": 69,
+    "goalsAgainst": 19,
+    "points": 27
    }
   }
  ],
@@ -128,6 +128,19 @@
     "goalsAgainst": 3,
     "points": 3
    }
+  },
+  {
+   "teamId": "201",
+   "name": "Fontolva Harapók",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 7,
+    "goalsAgainst": 3,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -153,7 +166,7 @@
  },
  "streaks": {
   "win": {
-   "length": 8,
+   "length": 9,
    "from": {
     "seasonId": 55,
     "league": "L5F",
@@ -166,15 +179,15 @@
    "to": {
     "seasonId": 55,
     "league": "L5F",
-    "matchId": "56528",
-    "kickoff": "2026-11-24T21:00:00.000Z",
-    "opponentId": "1549",
-    "goalsFor": 8,
+    "matchId": "57488",
+    "kickoff": "2026-12-01T20:00:00.000Z",
+    "opponentId": "201",
+    "goalsFor": 7,
     "goalsAgainst": 3
    }
   },
   "unbeaten": {
-   "length": 8,
+   "length": 9,
    "from": {
     "seasonId": 55,
     "league": "L5F",
@@ -187,10 +200,10 @@
    "to": {
     "seasonId": 55,
     "league": "L5F",
-    "matchId": "56528",
-    "kickoff": "2026-11-24T21:00:00.000Z",
-    "opponentId": "1549",
-    "goalsFor": 8,
+    "matchId": "57488",
+    "kickoff": "2026-12-01T20:00:00.000Z",
+    "opponentId": "201",
+    "goalsFor": 7,
     "goalsAgainst": 3
    }
   },
@@ -199,26 +212,26 @@
  "cleanSheets": 3,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Erdősi Márk",
-    "goals": 15,
-    "matches": 5,
+    "goals": 17,
+    "matches": 6,
     "hatTricks": 3
    },
    {
     "name": "Szabó Dávid",
-    "goals": 13,
-    "matches": 4,
+    "goals": 14,
+    "matches": 5,
     "hatTricks": 2
    },
    {
     "name": "Fábián Bence",
-    "goals": 9,
-    "matches": 6,
-    "hatTricks": 1
+    "goals": 12,
+    "matches": 7,
+    "hatTricks": 2
    },
    {
     "name": "Németh Botond Mór",
@@ -228,8 +241,8 @@
    },
    {
     "name": "Fejes Olivér",
-    "goals": 4,
-    "matches": 3,
+    "goals": 5,
+    "matches": 4,
     "hatTricks": 0
    },
    {

@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L3D",
    "finished": false,
-   "position": 5,
+   "position": 4,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
-    "won": 4,
+    "played": 9,
+    "won": 5,
     "drawn": 2,
     "lost": 2,
-    "goalsFor": 65,
+    "goalsFor": 70,
     "goalsAgainst": 50,
-    "points": 14
+    "points": 17
    }
   }
  ],
@@ -128,6 +128,19 @@
     "goalsAgainst": 0,
     "points": 3
    }
+  },
+  {
+   "teamId": "175",
+   "name": "Nagykirályok",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 0,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -165,20 +178,20 @@
    "from": {
     "seasonId": 55,
     "league": "L3D",
-    "matchId": "56878",
-    "kickoff": "2026-10-06T16:00:00.000Z",
-    "opponentId": "1489",
-    "goalsFor": 13,
-    "goalsAgainst": 5
+    "matchId": "57404",
+    "kickoff": "2026-11-24T19:00:00.000Z",
+    "opponentId": "194",
+    "goalsFor": 5,
+    "goalsAgainst": 0
    },
    "to": {
     "seasonId": 55,
     "league": "L3D",
-    "matchId": "57013",
-    "kickoff": "2026-10-12T16:00:00.000Z",
-    "opponentId": "67",
-    "goalsFor": 11,
-    "goalsAgainst": 4
+    "matchId": "57492",
+    "kickoff": "2026-12-01T17:00:00.000Z",
+    "opponentId": "175",
+    "goalsFor": 5,
+    "goalsAgainst": 0
    }
   },
   "unbeaten": {
@@ -224,11 +237,11 @@
    }
   }
  },
- "cleanSheets": 1,
+ "cleanSheets": 2,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Hegyi József Gergely",
