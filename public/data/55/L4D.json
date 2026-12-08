@@ -2499,33 +2499,33 @@
    "scorers": [
     {
      "name": "Roland Reményi",
-     "goals": 3,
-     "teamId": "189"
+     "teamId": "189",
+     "goals": 3
     },
     {
      "name": "Kiss Balázs",
-     "goals": 2,
-     "teamId": "189"
+     "teamId": "189",
+     "goals": 2
     },
     {
      "name": "Márton Tamássy",
-     "goals": 2,
-     "teamId": "189"
+     "teamId": "189",
+     "goals": 2
     },
     {
      "name": "Oroszlán Gábor",
-     "goals": 1,
-     "teamId": "189"
+     "teamId": "189",
+     "goals": 1
     },
     {
      "name": "Mátyus Attila",
-     "goals": 3,
-     "teamId": "221"
+     "teamId": "221",
+     "goals": 3
     },
     {
      "name": "Bangó-Fi Domonkos",
-     "goals": 3,
-     "teamId": "221"
+     "teamId": "221",
+     "goals": 3
     }
    ],
    "detailFetchedAt": "2026-12-08T04:23:53.334Z"
@@ -2577,18 +2577,18 @@
    "scorers": [
     {
      "name": "Lukács Krisztián",
-     "goals": 3,
-     "teamId": "96"
+     "teamId": "96",
+     "goals": 3
     },
     {
      "name": "Rideg Viktor",
-     "goals": 2,
-     "teamId": "96"
+     "teamId": "96",
+     "goals": 2
     },
     {
      "name": "Lukács Zénó",
-     "goals": 1,
-     "teamId": "96"
+     "teamId": "96",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-08T04:23:53.334Z"
@@ -2746,7 +2746,7 @@
    "teamId": "221",
    "bestLeague": "L4D",
    "topScorer": {
-    "name": "Bangó-Fi Domonkos",
+    "name": "Marton Lázár",
     "goals": 6
    },
    "seasonsCount": 4,
@@ -2776,7 +2776,7 @@
    "teamId": "50",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Bakó Dávid",
+    "name": "Kálóczi István",
     "goals": 7
    },
    "seasonsCount": 7,
@@ -2826,7 +2826,7 @@
    "teamId": "1537",
    "bestLeague": "L4D",
    "topScorer": {
-    "name": "Lukács Gergő",
+    "name": "Szilágyi Bálint Zsolt",
     "goals": 5
    },
    "seasonsCount": 2,

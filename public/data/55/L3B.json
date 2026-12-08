@@ -2393,8 +2393,8 @@
    "scorers": [
     {
      "name": "Sörös Balázs",
-     "goals": 3,
-     "teamId": "190"
+     "teamId": "190",
+     "goals": 3
     }
    ],
    "detailFetchedAt": "2026-12-08T04:23:53.334Z"
@@ -2412,28 +2412,28 @@
    "scorers": [
     {
      "name": "Bakucz Dániel Attila",
-     "goals": 2,
-     "teamId": "43"
+     "teamId": "43",
+     "goals": 2
     },
     {
      "name": "Szász Viktor",
-     "goals": 1,
-     "teamId": "43"
+     "teamId": "43",
+     "goals": 1
     },
     {
      "name": "Bálint Varga",
-     "goals": 1,
-     "teamId": "43"
+     "teamId": "43",
+     "goals": 1
     },
     {
      "name": "Himics Dávid",
-     "goals": 1,
-     "teamId": "43"
+     "teamId": "43",
+     "goals": 1
     },
     {
      "name": "Kovács Áron",
-     "goals": 1,
-     "teamId": "43"
+     "teamId": "43",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-08T04:23:53.334Z"
@@ -2645,7 +2645,7 @@
    "teamId": "72",
    "bestLeague": "L3B",
    "topScorer": {
-    "name": "Zsinka László István",
+    "name": "Stirling Balázs",
     "goals": 5
    },
    "seasonsCount": 4,

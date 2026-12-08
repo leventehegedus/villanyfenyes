@@ -2566,8 +2566,8 @@
    "scorers": [
     {
      "name": "Kéri Donát",
-     "goals": 5,
-     "teamId": "197"
+     "teamId": "197",
+     "goals": 5
     }
    ],
    "detailFetchedAt": "2026-12-08T04:23:53.334Z"
@@ -2766,7 +2766,7 @@
    "teamId": "31",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Szabó Gergely",
+    "name": "Kovács Bence",
     "goals": 3
    },
    "seasonsCount": 16,

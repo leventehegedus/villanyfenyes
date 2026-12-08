@@ -2214,28 +2214,28 @@
    "scorers": [
     {
      "name": "Tar Marcell",
-     "goals": 4,
-     "teamId": "125"
+     "teamId": "125",
+     "goals": 4
     },
     {
      "name": "Tóth Bence",
-     "goals": 1,
-     "teamId": "125"
+     "teamId": "125",
+     "goals": 1
     },
     {
      "name": "Szalai Bence",
-     "goals": 1,
-     "teamId": "125"
+     "teamId": "125",
+     "goals": 1
     },
     {
      "name": "Bator Simon",
-     "goals": 1,
-     "teamId": "125"
+     "teamId": "125",
+     "goals": 1
     },
     {
      "name": "Tóth Kristóf",
-     "goals": 1,
-     "teamId": "125"
+     "teamId": "125",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-08T04:23:53.334Z"
@@ -2253,33 +2253,33 @@
    "scorers": [
     {
      "name": "Vámosi Márk",
-     "goals": 3,
-     "teamId": "1559"
+     "teamId": "1559",
+     "goals": 3
     },
     {
      "name": "Hudi Martin",
-     "goals": 1,
-     "teamId": "1559"
+     "teamId": "1559",
+     "goals": 1
     },
     {
      "name": "Biró Tamás",
-     "goals": 3,
-     "teamId": "1564"
+     "teamId": "1564",
+     "goals": 3
     },
     {
      "name": "Mogyorósi Áron",
-     "goals": 3,
-     "teamId": "1564"
+     "teamId": "1564",
+     "goals": 3
     },
     {
      "name": "Takáts Mátyás",
-     "goals": 1,
-     "teamId": "1564"
+     "teamId": "1564",
+     "goals": 1
     },
     {
      "name": "ádám szakács",
-     "goals": 1,
-     "teamId": "1564"
+     "teamId": "1564",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-08T04:23:53.334Z"
@@ -2500,7 +2500,7 @@
    "teamId": "1559",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Hudi Martin",
+    "name": "Loósz Benedek",
     "goals": 3
    },
    "seasonsCount": 1,
@@ -2520,7 +2520,7 @@
    "teamId": "1564",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Biró Tamás",
+    "name": "Mogyorósi Áron",
     "goals": 3
    },
    "seasonsCount": 1,

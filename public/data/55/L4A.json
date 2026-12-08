@@ -2281,28 +2281,28 @@
    "scorers": [
     {
      "name": "Fazakas Csaba",
-     "goals": 1,
-     "teamId": "36"
+     "teamId": "36",
+     "goals": 1
     },
     {
      "name": "Végső Bence Levente",
-     "goals": 1,
-     "teamId": "36"
+     "teamId": "36",
+     "goals": 1
     },
     {
      "name": "Tuska Tomaj",
-     "goals": 1,
-     "teamId": "36"
+     "teamId": "36",
+     "goals": 1
     },
     {
      "name": "Mike Dániel János",
-     "goals": 1,
-     "teamId": "205"
+     "teamId": "205",
+     "goals": 1
     },
     {
      "name": "Szemeti Gellért",
-     "goals": 1,
-     "teamId": "205"
+     "teamId": "205",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-08T04:23:53.334Z"
@@ -2320,13 +2320,13 @@
    "scorers": [
     {
      "name": "Weibl Gergely",
-     "goals": 3,
-     "teamId": "34"
+     "teamId": "34",
+     "goals": 3
     },
     {
      "name": "Rajnai Gábor",
-     "goals": 2,
-     "teamId": "34"
+     "teamId": "34",
+     "goals": 2
     }
    ],
    "detailFetchedAt": "2026-12-08T04:23:53.334Z"
