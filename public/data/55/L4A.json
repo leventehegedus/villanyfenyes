@@ -2281,31 +2281,31 @@
    "scorers": [
     {
      "name": "Fazakas Csaba",
-     "teamId": "36",
-     "goals": 1
+     "goals": 1,
+     "teamId": "36"
     },
     {
      "name": "Végső Bence Levente",
-     "teamId": "36",
-     "goals": 1
+     "goals": 1,
+     "teamId": "36"
     },
     {
      "name": "Tuska Tomaj",
-     "teamId": "36",
-     "goals": 1
+     "goals": 1,
+     "teamId": "36"
     },
     {
      "name": "Mike Dániel János",
-     "teamId": "205",
-     "goals": 1
+     "goals": 1,
+     "teamId": "205"
     },
     {
      "name": "Szemeti Gellért",
-     "teamId": "205",
-     "goals": 1
+     "goals": 1,
+     "teamId": "205"
     }
    ],
-   "detailFetchedAt": "2026-12-06T20:30:27.937Z"
+   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
   },
   {
    "id": "57476",
@@ -2329,20 +2329,20 @@
      "teamId": "34"
     }
    ],
-   "detailFetchedAt": "2026-12-07T13:25:15.714Z"
+   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
   },
   {
-   "id": "x-55-L4A-202612071700-kek-labdak-havankapus6-5",
-   "siteId": null,
+   "id": "57509",
+   "siteId": 57509,
    "homeTeamId": "121",
    "awayTeamId": "126",
    "kickoff": "2026-12-07T17:00:00.000Z",
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
   },
   {
    "id": "x-55-L4A-202612082000-semmi-dadda-gabriel-jesus",
@@ -2541,7 +2541,7 @@
    "teamId": "34",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Farkas Márton",
+    "name": "Rajnai Gábor",
     "goals": 5
    },
    "seasonsCount": 13,

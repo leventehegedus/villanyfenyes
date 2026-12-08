@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 4,
-    "drawn": 0,
+    "drawn": 1,
     "lost": 6,
-    "goalsFor": 45,
-    "goalsAgainst": 54,
-    "points": 12
+    "goalsFor": 52,
+    "goalsAgainst": 61,
+    "points": 13
    }
   },
   {
@@ -473,6 +473,19 @@
     "goalsAgainst": 5,
     "points": 3
    }
+  },
+  {
+   "teamId": "166",
+   "name": "Borg",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 1,
+    "lost": 0,
+    "goalsFor": 7,
+    "goalsAgainst": 7,
+    "points": 1
+   }
   }
  ],
  "records": {
@@ -572,14 +585,20 @@
  "cleanSheets": 4,
  "failedToScore": 5,
  "scorers": {
-  "playedMatches": 54,
-  "coveredMatches": 54,
+  "playedMatches": 55,
+  "coveredMatches": 55,
   "rows": [
    {
     "name": "Dikasz Csanád",
     "goals": 23,
     "matches": 11,
     "hatTricks": 4
+   },
+   {
+    "name": "Sugár Soma",
+    "goals": 21,
+    "matches": 7,
+    "hatTricks": 5
    },
    {
     "name": "Benyovszki Patrik",
@@ -592,12 +611,6 @@
     "goals": 18,
     "matches": 10,
     "hatTricks": 2
-   },
-   {
-    "name": "Sugár Soma",
-    "goals": 16,
-    "matches": 6,
-    "hatTricks": 4
    },
    {
     "name": "Csokonay László",
@@ -624,22 +637,22 @@
     "hatTricks": 0
    },
    {
-    "name": "Langer Ákos",
-    "goals": 5,
-    "matches": 3,
-    "hatTricks": 1
-   },
-   {
     "name": "Kántor Tibor",
-    "goals": 4,
-    "matches": 3,
+    "goals": 5,
+    "matches": 4,
     "hatTricks": 0
    },
    {
     "name": "Kiséry Máté Soma",
-    "goals": 4,
-    "matches": 2,
+    "goals": 5,
+    "matches": 3,
     "hatTricks": 0
+   },
+   {
+    "name": "Langer Ákos",
+    "goals": 5,
+    "matches": 3,
+    "hatTricks": 1
    },
    {
     "name": "Stift Máté Kálmán",

@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": "promotion",
    "totals": {
-    "played": 7,
-    "won": 6,
+    "played": 8,
+    "won": 7,
     "drawn": 0,
     "lost": 1,
-    "goalsFor": 42,
+    "goalsFor": 47,
     "goalsAgainst": 15,
-    "points": 18
+    "points": 21
    }
   }
  ],
@@ -113,6 +113,19 @@
     "lost": 0,
     "goalsFor": 3,
     "goalsAgainst": 1,
+    "points": 3
+   }
+  },
+  {
+   "teamId": "1549",
+   "name": "Kecsap",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 0,
     "points": 3
    }
   }
@@ -211,11 +224,11 @@
    }
   }
  },
- "cleanSheets": 1,
+ "cleanSheets": 2,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
+  "playedMatches": 8,
+  "coveredMatches": 8,
   "rows": [
    {
     "name": "Varga Bálint",

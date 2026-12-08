@@ -55,14 +55,14 @@
    "name": "Csendes FIFA"
   },
   {
-   "id": "57",
-   "siteId": 57,
-   "name": "Zomboss"
-  },
-  {
    "id": "1564",
    "siteId": 1564,
    "name": "Husvilla tona klubb"
+  },
+  {
+   "id": "57",
+   "siteId": 57,
+   "name": "Zomboss"
   }
  ],
  "standings": [
@@ -188,17 +188,15 @@
   {
    "position": 9,
    "teamId": "1559",
-   "played": 9,
+   "played": 10,
    "won": 2,
    "drawn": 2,
-   "lost": 5,
-   "goalsFor": 36,
-   "goalsAgainst": 47,
-   "goalDiff": -11,
+   "lost": 6,
+   "goalsFor": 40,
+   "goalsAgainst": 55,
+   "goalDiff": -15,
    "points": 8,
-   "markers": [
-    "winStreak"
-   ]
+   "markers": []
   },
   {
    "position": 10,
@@ -217,6 +215,19 @@
   },
   {
    "position": 11,
+   "teamId": "1564",
+   "played": 9,
+   "won": 2,
+   "drawn": 1,
+   "lost": 6,
+   "goalsFor": 43,
+   "goalsAgainst": 51,
+   "goalDiff": -8,
+   "points": 7,
+   "markers": []
+  },
+  {
+   "position": 12,
    "teamId": "57",
    "played": 8,
    "won": 2,
@@ -229,19 +240,6 @@
    "markers": [
     "lossStreak"
    ]
-  },
-  {
-   "position": 12,
-   "teamId": "1564",
-   "played": 8,
-   "won": 1,
-   "drawn": 1,
-   "lost": 6,
-   "goalsFor": 35,
-   "goalsAgainst": 47,
-   "goalDiff": -12,
-   "points": 4,
-   "markers": []
   }
  ],
  "matches": [
@@ -2192,13 +2190,13 @@
    "scorers": [
     {
      "name": "Németh Bence",
-     "goals": 1,
-     "teamId": "58"
+     "teamId": "58",
+     "goals": 1
     },
     {
      "name": "Hoós Marcell",
-     "goals": 4,
-     "teamId": "228"
+     "teamId": "228",
+     "goals": 4
     }
    ],
    "detailFetchedAt": "2026-12-07T13:25:15.714Z"
@@ -2240,7 +2238,7 @@
      "teamId": "125"
     }
    ],
-   "detailFetchedAt": "2026-12-07T13:25:15.714Z"
+   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
   },
   {
    "id": "57469",
@@ -2249,9 +2247,9 @@
    "awayTeamId": "1564",
    "kickoff": "2026-12-04T17:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 4,
+   "awayGoals": 8,
+   "status": "played",
    "scorers": [
     {
      "name": "Vámosi Márk",
@@ -2262,22 +2260,42 @@
      "name": "Hudi Martin",
      "goals": 1,
      "teamId": "1559"
+    },
+    {
+     "name": "Biró Tamás",
+     "goals": 3,
+     "teamId": "1564"
+    },
+    {
+     "name": "Mogyorósi Áron",
+     "goals": 3,
+     "teamId": "1564"
+    },
+    {
+     "name": "Takáts Mátyás",
+     "goals": 1,
+     "teamId": "1564"
+    },
+    {
+     "name": "ádám szakács",
+     "goals": 1,
+     "teamId": "1564"
     }
    ],
-   "detailFetchedAt": "2026-12-07T13:25:15.714Z"
+   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
   },
   {
-   "id": "x-55-L5B-202612071800-a-jo-a-rossz-es-a-dagadt-joga-bonito",
-   "siteId": null,
+   "id": "57578",
+   "siteId": 57578,
    "homeTeamId": "24",
    "awayTeamId": "105",
    "kickoff": "2026-12-07T18:00:00.000Z",
    "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
   },
   {
    "id": "x-55-L5B-202612091800-alibi-fc-sordogok",
@@ -2486,7 +2504,7 @@
     "goals": 3
    },
    "seasonsCount": 1,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "215",
@@ -2499,16 +2517,6 @@
    "matchesPlayed": 8
   },
   {
-   "teamId": "57",
-   "bestLeague": "L4B",
-   "topScorer": {
-    "name": "Takács Dániel András",
-    "goals": 4
-   },
-   "seasonsCount": 23,
-   "matchesPlayed": 8
-  },
-  {
    "teamId": "1564",
    "bestLeague": "L5B",
    "topScorer": {
@@ -2516,6 +2524,16 @@
     "goals": 3
    },
    "seasonsCount": 1,
+   "matchesPlayed": 9
+  },
+  {
+   "teamId": "57",
+   "bestLeague": "L4B",
+   "topScorer": {
+    "name": "Takács Dániel András",
+    "goals": 4
+   },
+   "seasonsCount": 23,
    "matchesPlayed": 8
   }
  ]

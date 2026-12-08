@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L1",
    "finished": false,
-   "position": 10,
+   "position": 9,
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 10,
-    "won": 1,
+    "played": 11,
+    "won": 2,
     "drawn": 4,
     "lost": 5,
-    "goalsFor": 32,
-    "goalsAgainst": 42,
-    "points": 7
+    "goalsFor": 38,
+    "goalsAgainst": 46,
+    "points": 10
    }
   }
  ],
@@ -154,17 +154,30 @@
     "goalsAgainst": 7,
     "points": 1
    }
+  },
+  {
+   "teamId": "90",
+   "name": "Invincibles",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 6,
+    "goalsAgainst": 4,
+    "points": 3
+   }
   }
  ],
  "records": {
   "biggestWin": {
    "seasonId": 55,
    "league": "L1",
-   "matchId": "48315",
-   "kickoff": "2026-10-08T17:00:00.000Z",
-   "opponentId": "199",
-   "goalsFor": 4,
-   "goalsAgainst": 2
+   "matchId": "48294",
+   "kickoff": "2026-12-02T18:00:00.000Z",
+   "opponentId": "90",
+   "goalsFor": 6,
+   "goalsAgainst": 4
   },
   "biggestDefeat": {
    "seasonId": 55,
@@ -191,24 +204,24 @@
    "from": {
     "seasonId": 55,
     "league": "L1",
-    "matchId": "48315",
-    "kickoff": "2026-10-08T17:00:00.000Z",
-    "opponentId": "199",
-    "goalsFor": 4,
-    "goalsAgainst": 2
+    "matchId": "48294",
+    "kickoff": "2026-12-02T18:00:00.000Z",
+    "opponentId": "90",
+    "goalsFor": 6,
+    "goalsAgainst": 4
    },
    "to": {
     "seasonId": 55,
     "league": "L1",
-    "matchId": "48315",
-    "kickoff": "2026-10-08T17:00:00.000Z",
-    "opponentId": "199",
-    "goalsFor": 4,
-    "goalsAgainst": 2
+    "matchId": "48294",
+    "kickoff": "2026-12-02T18:00:00.000Z",
+    "opponentId": "90",
+    "goalsFor": 6,
+    "goalsAgainst": 4
    }
   },
   "unbeaten": {
-   "length": 3,
+   "length": 4,
    "from": {
     "seasonId": 55,
     "league": "L1",
@@ -221,11 +234,11 @@
    "to": {
     "seasonId": 55,
     "league": "L1",
-    "matchId": "48354",
-    "kickoff": "2026-11-25T18:00:00.000Z",
-    "opponentId": "69",
-    "goalsFor": 7,
-    "goalsAgainst": 7
+    "matchId": "48294",
+    "kickoff": "2026-12-02T18:00:00.000Z",
+    "opponentId": "90",
+    "goalsFor": 6,
+    "goalsAgainst": 4
    }
   },
   "loss": {
@@ -253,8 +266,8 @@
  "cleanSheets": 0,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Halász Bertalan",

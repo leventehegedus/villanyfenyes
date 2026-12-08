@@ -136,15 +136,17 @@
   {
    "position": 5,
    "teamId": "1488",
-   "played": 8,
-   "won": 3,
+   "played": 9,
+   "won": 4,
    "drawn": 2,
    "lost": 3,
-   "goalsFor": 44,
-   "goalsAgainst": 50,
-   "goalDiff": -6,
-   "points": 11,
-   "markers": []
+   "goalsFor": 59,
+   "goalsAgainst": 55,
+   "goalDiff": 4,
+   "points": 14,
+   "markers": [
+    "manyGoals"
+   ]
   },
   {
    "position": 6,
@@ -192,13 +194,13 @@
   {
    "position": 9,
    "teamId": "135",
-   "played": 8,
+   "played": 9,
    "won": 3,
    "drawn": 0,
-   "lost": 5,
-   "goalsFor": 34,
-   "goalsAgainst": 50,
-   "goalDiff": -16,
+   "lost": 6,
+   "goalsFor": 39,
+   "goalsAgainst": 65,
+   "goalDiff": -26,
    "points": 9,
    "markers": []
   },
@@ -2527,9 +2529,9 @@
    "awayTeamId": "1488",
    "kickoff": "2026-12-02T18:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 5,
+   "awayGoals": 15,
+   "status": "played",
    "scorers": [
     {
      "name": "Dékány Péter",
@@ -2547,7 +2549,7 @@
      "teamId": "1488"
     }
    ],
-   "detailFetchedAt": "2026-12-07T13:25:15.714Z"
+   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
   },
   {
    "id": "57444",
@@ -2562,21 +2564,21 @@
    "scorers": [
     {
      "name": "Kakas Norbert",
-     "teamId": "59",
-     "goals": 1
+     "goals": 1,
+     "teamId": "59"
     },
     {
      "name": "Novozánszki Zsombor",
-     "teamId": "1469",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1469"
     },
     {
      "name": "Fülöp Márk",
-     "teamId": "1469",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1469"
     }
    ],
-   "detailFetchedAt": "2026-12-06T20:30:27.937Z"
+   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
   },
   {
    "id": "57486",
@@ -2625,7 +2627,7 @@
      "teamId": "1570"
     }
    ],
-   "detailFetchedAt": "2026-12-07T13:25:15.714Z"
+   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
   },
   {
    "id": "57500",
@@ -2659,7 +2661,7 @@
      "teamId": "1567"
     }
    ],
-   "detailFetchedAt": "2026-12-07T13:25:15.714Z"
+   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
   },
   {
    "id": "x-55-L5G-202612091900-she-said-she-was-5-1-gugugaga-gang",
@@ -2789,7 +2791,7 @@
     "goals": 5
    },
    "seasonsCount": 3,
-   "matchesPlayed": 8
+   "matchesPlayed": 9
   },
   {
    "teamId": "212",
@@ -2829,7 +2831,7 @@
     "goals": 15
    },
    "seasonsCount": 7,
-   "matchesPlayed": 8
+   "matchesPlayed": 9
   },
   {
    "teamId": "59",

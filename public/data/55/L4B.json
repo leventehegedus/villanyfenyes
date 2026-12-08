@@ -5,14 +5,14 @@
  "sourceUrl": "https://villanyfenyesbajnoksag.hu/tabella?selected_season=55&league=L4B",
  "teams": [
   {
-   "id": "1482",
-   "siteId": 1482,
-   "name": "Felizgatott Makarónik"
-  },
-  {
    "id": "1507",
    "siteId": 1507,
    "name": "Twisters"
+  },
+  {
+   "id": "1482",
+   "siteId": 1482,
+   "name": "Felizgatott Makarónik"
   },
   {
    "id": "141",
@@ -68,34 +68,34 @@
  "standings": [
   {
    "position": 1,
-   "teamId": "1482",
-   "played": 9,
+   "teamId": "1507",
+   "played": 10,
    "won": 8,
    "drawn": 1,
-   "lost": 0,
-   "goalsFor": 43,
-   "goalsAgainst": 21,
-   "goalDiff": 22,
+   "lost": 1,
+   "goalsFor": 66,
+   "goalsAgainst": 32,
+   "goalDiff": 34,
    "points": 25,
    "markers": [
+    "winStreak",
+    "manyGoals",
     "fewConceded",
     "promotion"
    ]
   },
   {
    "position": 2,
-   "teamId": "1507",
-   "played": 9,
-   "won": 7,
+   "teamId": "1482",
+   "played": 10,
+   "won": 8,
    "drawn": 1,
    "lost": 1,
-   "goalsFor": 62,
-   "goalsAgainst": 31,
-   "goalDiff": 31,
-   "points": 22,
+   "goalsFor": 44,
+   "goalsAgainst": 25,
+   "goalDiff": 19,
+   "points": 25,
    "markers": [
-    "winStreak",
-    "manyGoals",
     "fewConceded",
     "promotion"
    ]
@@ -2200,11 +2200,32 @@
    "awayTeamId": "1507",
    "kickoff": "2026-12-01T18:00:00.000Z",
    "venue": "Bogdánfy_2",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-07T02:33:07.891Z"
+   "homeGoals": 1,
+   "awayGoals": 4,
+   "status": "played",
+   "scorers": [
+    {
+     "name": "Hurubás Kende",
+     "goals": 1,
+     "teamId": "1507"
+    },
+    {
+     "name": "Nagy Dominik Zoltán",
+     "goals": 1,
+     "teamId": "1507"
+    },
+    {
+     "name": "Lőrincz Gergely Attila",
+     "goals": 1,
+     "teamId": "1507"
+    },
+    {
+     "name": "Szűcs András Gábor",
+     "goals": 1,
+     "teamId": "1507"
+    }
+   ],
+   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
   },
   {
    "id": "57490",
@@ -2300,7 +2321,7 @@
      "teamId": "141"
     }
    ],
-   "detailFetchedAt": "2026-12-07T02:33:07.891Z"
+   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
   },
   {
    "id": "57472",
@@ -2313,20 +2334,20 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-07T02:33:07.891Z"
+   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
   },
   {
-   "id": "x-55-L4B-202612071900-szurkemackok-haver-fc",
-   "siteId": null,
+   "id": "57516",
+   "siteId": 57516,
    "homeTeamId": "54",
    "awayTeamId": "1508",
    "kickoff": "2026-12-07T19:00:00.000Z",
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
   },
   {
    "id": "x-55-L4B-202612081900-viktory-fc-felizgatott-makaronik",
@@ -2422,16 +2443,6 @@
  ],
  "summaries": [
   {
-   "teamId": "1482",
-   "bestLeague": "L4B",
-   "topScorer": {
-    "name": "Benedek Kinyó",
-    "goals": 5
-   },
-   "seasonsCount": 3,
-   "matchesPlayed": 9
-  },
-  {
    "teamId": "1507",
    "bestLeague": "L4B",
    "topScorer": {
@@ -2439,7 +2450,17 @@
     "goals": 6
    },
    "seasonsCount": 2,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
+  },
+  {
+   "teamId": "1482",
+   "bestLeague": "L4B",
+   "topScorer": {
+    "name": "Benedek Kinyó",
+    "goals": 5
+   },
+   "seasonsCount": 3,
+   "matchesPlayed": 10
   },
   {
    "teamId": "141",

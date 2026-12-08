@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 7,
+    "played": 8,
     "won": 2,
     "drawn": 1,
-    "lost": 4,
+    "lost": 5,
     "goalsFor": 24,
-    "goalsAgainst": 27,
+    "goalsAgainst": 29,
     "points": 7
    }
   }
@@ -114,6 +114,19 @@
     "goalsFor": 5,
     "goalsAgainst": 3,
     "points": 3
+   }
+  },
+  {
+   "teamId": "86",
+   "name": "Sörfoci",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 0,
+    "goalsAgainst": 2,
+    "points": 0
    }
   }
  ],
@@ -212,22 +225,22 @@
   }
  },
  "cleanSheets": 0,
- "failedToScore": 0,
+ "failedToScore": 1,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
+  "playedMatches": 8,
+  "coveredMatches": 8,
   "rows": [
    {
-    "name": "Kristóf Horváth",
-    "goals": 5,
-    "matches": 2,
+    "name": "Wochna Bence",
+    "goals": 9,
+    "matches": 5,
     "hatTricks": 1
    },
    {
-    "name": "Wochna Bence",
-    "goals": 5,
-    "matches": 4,
-    "hatTricks": 0
+    "name": "Kristóf Horváth",
+    "goals": 7,
+    "matches": 3,
+    "hatTricks": 1
    },
    {
     "name": "Hornisch Márton",
@@ -251,6 +264,12 @@
     "name": "Kása Csaba",
     "goals": 2,
     "matches": 2,
+    "hatTricks": 0
+   },
+   {
+    "name": "Miksa Tordai",
+    "goals": 2,
+    "matches": 1,
     "hatTricks": 0
    },
    {

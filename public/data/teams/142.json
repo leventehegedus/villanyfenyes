@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L1",
    "finished": false,
-   "position": 2,
+   "position": 1,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
-    "won": 8,
+    "played": 11,
+    "won": 9,
     "drawn": 1,
     "lost": 1,
-    "goalsFor": 43,
-    "goalsAgainst": 21,
-    "points": 25
+    "goalsFor": 49,
+    "goalsAgainst": 24,
+    "points": 28
    }
   },
   {
@@ -171,13 +171,13 @@
    "teamId": "69",
    "name": "Lokomotív MFC",
    "totals": {
-    "played": 5,
-    "won": 2,
+    "played": 6,
+    "won": 3,
     "drawn": 2,
     "lost": 1,
-    "goalsFor": 13,
-    "goalsAgainst": 12,
-    "points": 8
+    "goalsFor": 19,
+    "goalsAgainst": 15,
+    "points": 11
    }
   },
   {
@@ -590,13 +590,13 @@
  "cleanSheets": 9,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 65,
-  "coveredMatches": 65,
+  "playedMatches": 66,
+  "coveredMatches": 66,
   "rows": [
    {
     "name": "Szigeti Balázs",
-    "goals": 37,
-    "matches": 22,
+    "goals": 38,
+    "matches": 23,
     "hatTricks": 3
    },
    {
@@ -606,21 +606,27 @@
     "hatTricks": 0
    },
    {
+    "name": "Andorka Kristóf",
+    "goals": 14,
+    "matches": 8,
+    "hatTricks": 1
+   },
+   {
+    "name": "Dudás Dániel",
+    "goals": 14,
+    "matches": 12,
+    "hatTricks": 0
+   },
+   {
     "name": "Fodor Dàniel",
     "goals": 14,
     "matches": 10,
     "hatTricks": 0
    },
    {
-    "name": "Andorka Kristóf",
-    "goals": 13,
-    "matches": 7,
-    "hatTricks": 1
-   },
-   {
-    "name": "Dudás Dániel",
-    "goals": 13,
-    "matches": 11,
+    "name": "Barna Zsombor Bence",
+    "goals": 10,
+    "matches": 8,
     "hatTricks": 0
    },
    {
@@ -636,15 +642,9 @@
     "hatTricks": 0
    },
    {
-    "name": "Barna Zsombor Bence",
-    "goals": 9,
-    "matches": 7,
-    "hatTricks": 0
-   },
-   {
     "name": "Bencze Mártom",
-    "goals": 7,
-    "matches": 5,
+    "goals": 9,
+    "matches": 6,
     "hatTricks": 0
    },
    {

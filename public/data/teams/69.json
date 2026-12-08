@@ -10,16 +10,16 @@
    "label": "2026 - Ősz",
    "league": "L1",
    "finished": false,
-   "position": 1,
+   "position": 2,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 8,
     "drawn": 1,
-    "lost": 1,
-    "goalsFor": 60,
-    "goalsAgainst": 30,
+    "lost": 2,
+    "goalsFor": 63,
+    "goalsAgainst": 36,
     "points": 25
    }
   },
@@ -433,12 +433,12 @@
    "teamId": "142",
    "name": "Szponzorok helye:_____",
    "totals": {
-    "played": 5,
+    "played": 6,
     "won": 1,
     "drawn": 2,
-    "lost": 2,
-    "goalsFor": 12,
-    "goalsAgainst": 13,
+    "lost": 3,
+    "goalsFor": 15,
+    "goalsAgainst": 19,
     "points": 5
    }
   },
@@ -761,8 +761,8 @@
  "cleanSheets": 9,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 98,
-  "coveredMatches": 98,
+  "playedMatches": 99,
+  "coveredMatches": 99,
   "rows": [
    {
     "name": "Kele Balázs",

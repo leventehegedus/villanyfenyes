@@ -2320,7 +2320,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-07T13:25:15.714Z"
+   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
   },
   {
    "id": "56520",
@@ -2446,7 +2446,7 @@
      "teamId": "209"
     }
    ],
-   "detailFetchedAt": "2026-12-07T13:25:15.714Z"
+   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
   },
   {
    "id": "57455",
@@ -2461,28 +2461,28 @@
    "scorers": [
     {
      "name": "Kozma Márton",
-     "goals": 1,
-     "teamId": "151"
+     "teamId": "151",
+     "goals": 1
     },
     {
      "name": "Dobos-Kovács Mihály",
-     "goals": 1,
-     "teamId": "151"
+     "teamId": "151",
+     "goals": 1
     },
     {
      "name": "Kozma-Bognár Levente",
-     "goals": 1,
-     "teamId": "151"
+     "teamId": "151",
+     "goals": 1
     },
     {
      "name": "Horváth János András",
-     "goals": 1,
-     "teamId": "151"
+     "teamId": "151",
+     "goals": 1
     },
     {
      "name": "Bodroghy Kristóf",
-     "goals": 1,
-     "teamId": "151"
+     "teamId": "151",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-07T13:25:15.714Z"

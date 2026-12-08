@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L4B",
    "finished": false,
-   "position": 2,
+   "position": 1,
    "teamsInLeague": 12,
    "marker": "promotion",
    "totals": {
-    "played": 8,
-    "won": 6,
+    "played": 9,
+    "won": 7,
     "drawn": 1,
     "lost": 1,
-    "goalsFor": 55,
-    "goalsAgainst": 27,
-    "points": 19
+    "goalsFor": 59,
+    "goalsAgainst": 28,
+    "points": 22
    }
   }
  ],
@@ -128,6 +128,19 @@
     "goalsAgainst": 5,
     "points": 3
    }
+  },
+  {
+   "teamId": "1482",
+   "name": "Felizgatott Makarónik",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 4,
+    "goalsAgainst": 1,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -161,7 +174,7 @@
  },
  "streaks": {
   "win": {
-   "length": 4,
+   "length": 5,
    "from": {
     "seasonId": 55,
     "league": "L4B",
@@ -174,15 +187,15 @@
    "to": {
     "seasonId": 55,
     "league": "L4B",
-    "matchId": "57158",
-    "kickoff": "2026-11-04T20:00:00.000Z",
-    "opponentId": "80",
-    "goalsFor": 15,
-    "goalsAgainst": 5
+    "matchId": "57475",
+    "kickoff": "2026-12-01T18:00:00.000Z",
+    "opponentId": "1482",
+    "goalsFor": 4,
+    "goalsAgainst": 1
    }
   },
   "unbeaten": {
-   "length": 4,
+   "length": 5,
    "from": {
     "seasonId": 55,
     "league": "L4B",
@@ -195,11 +208,11 @@
    "to": {
     "seasonId": 55,
     "league": "L4B",
-    "matchId": "57158",
-    "kickoff": "2026-11-04T20:00:00.000Z",
-    "opponentId": "80",
-    "goalsFor": 15,
-    "goalsAgainst": 5
+    "matchId": "57475",
+    "kickoff": "2026-12-01T18:00:00.000Z",
+    "opponentId": "1482",
+    "goalsFor": 4,
+    "goalsAgainst": 1
    }
   },
   "loss": {
@@ -227,31 +240,31 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Nagy Dominik Zoltán",
-    "goals": 14,
-    "matches": 6,
+    "goals": 15,
+    "matches": 7,
     "hatTricks": 2
    },
    {
     "name": "Szűcs András Gábor",
-    "goals": 9,
-    "matches": 4,
+    "goals": 10,
+    "matches": 5,
     "hatTricks": 2
    },
    {
     "name": "Hurubás Kende",
-    "goals": 8,
-    "matches": 5,
+    "goals": 9,
+    "matches": 6,
     "hatTricks": 1
    },
    {
     "name": "Lőrincz Gergely Attila",
-    "goals": 6,
-    "matches": 4,
+    "goals": 7,
+    "matches": 5,
     "hatTricks": 1
    },
    {

@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L5B",
    "finished": false,
-   "position": 12,
+   "position": 11,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
-    "won": 1,
+    "played": 9,
+    "won": 2,
     "drawn": 1,
     "lost": 6,
-    "goalsFor": 35,
-    "goalsAgainst": 47,
-    "points": 4
+    "goalsFor": 43,
+    "goalsAgainst": 51,
+    "points": 7
    }
   }
  ],
@@ -128,17 +128,30 @@
     "goalsAgainst": 3,
     "points": 1
    }
+  },
+  {
+   "teamId": "1559",
+   "name": "Alíz Utca FC",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 8,
+    "goalsAgainst": 4,
+    "points": 3
+   }
   }
  ],
  "records": {
   "biggestWin": {
    "seasonId": 55,
    "league": "L5B",
-   "matchId": "57129",
-   "kickoff": "2026-10-27T17:00:00.000Z",
-   "opponentId": "1483",
-   "goalsFor": 6,
-   "goalsAgainst": 5
+   "matchId": "57469",
+   "kickoff": "2026-12-04T17:00:00.000Z",
+   "opponentId": "1559",
+   "goalsFor": 8,
+   "goalsAgainst": 4
   },
   "biggestDefeat": {
    "seasonId": 55,
@@ -165,24 +178,24 @@
    "from": {
     "seasonId": 55,
     "league": "L5B",
-    "matchId": "57129",
-    "kickoff": "2026-10-27T17:00:00.000Z",
-    "opponentId": "1483",
-    "goalsFor": 6,
-    "goalsAgainst": 5
+    "matchId": "57469",
+    "kickoff": "2026-12-04T17:00:00.000Z",
+    "opponentId": "1559",
+    "goalsFor": 8,
+    "goalsAgainst": 4
    },
    "to": {
     "seasonId": 55,
     "league": "L5B",
-    "matchId": "57129",
-    "kickoff": "2026-10-27T17:00:00.000Z",
-    "opponentId": "1483",
-    "goalsFor": 6,
-    "goalsAgainst": 5
+    "matchId": "57469",
+    "kickoff": "2026-12-04T17:00:00.000Z",
+    "opponentId": "1559",
+    "goalsFor": 8,
+    "goalsAgainst": 4
    }
   },
   "unbeaten": {
-   "length": 1,
+   "length": 2,
    "from": {
     "seasonId": 55,
     "league": "L5B",
@@ -195,11 +208,11 @@
    "to": {
     "seasonId": 55,
     "league": "L5B",
-    "matchId": "57222",
-    "kickoff": "2026-11-11T20:00:00.000Z",
-    "opponentId": "58",
-    "goalsFor": 3,
-    "goalsAgainst": 3
+    "matchId": "57469",
+    "kickoff": "2026-12-04T17:00:00.000Z",
+    "opponentId": "1559",
+    "goalsFor": 8,
+    "goalsAgainst": 4
    }
   },
   "loss": {
@@ -227,25 +240,25 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Biró Tamás",
+    "goals": 11,
+    "matches": 5,
+    "hatTricks": 3
+   },
+   {
+    "name": "Mogyorósi Áron",
     "goals": 8,
     "matches": 4,
-    "hatTricks": 2
+    "hatTricks": 1
    },
    {
     "name": "Bruckner Kristóf",
     "goals": 7,
     "matches": 4,
-    "hatTricks": 0
-   },
-   {
-    "name": "Mogyorósi Áron",
-    "goals": 5,
-    "matches": 3,
     "hatTricks": 0
    },
    {
@@ -267,6 +280,12 @@
     "hatTricks": 0
    },
    {
+    "name": "ádám szakács",
+    "goals": 1,
+    "matches": 1,
+    "hatTricks": 0
+   },
+   {
     "name": "Baross Csaba",
     "goals": 1,
     "matches": 1,
@@ -274,6 +293,12 @@
    },
    {
     "name": "Burján Benjámin",
+    "goals": 1,
+    "matches": 1,
+    "hatTricks": 0
+   },
+   {
+    "name": "Takáts Mátyás",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0

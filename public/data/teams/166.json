@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 1,
-    "drawn": 3,
+    "drawn": 4,
     "lost": 6,
-    "goalsFor": 22,
-    "goalsAgainst": 46,
-    "points": 6
+    "goalsFor": 29,
+    "goalsAgainst": 53,
+    "points": 7
    }
   }
  ],
@@ -154,6 +154,19 @@
     "goalsAgainst": 5,
     "points": 0
    }
+  },
+  {
+   "teamId": "94",
+   "name": "Turbo Nitro Super Team",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 1,
+    "lost": 0,
+    "goalsFor": 7,
+    "goalsAgainst": 7,
+    "points": 1
+   }
   }
  ],
  "records": {
@@ -178,11 +191,11 @@
   "highestScoring": {
    "seasonId": 55,
    "league": "L1",
-   "matchId": "48318",
-   "kickoff": "2026-10-14T17:00:00.000Z",
-   "opponentId": "69",
-   "goalsFor": 3,
-   "goalsAgainst": 10
+   "matchId": "48296",
+   "kickoff": "2026-12-02T20:00:00.000Z",
+   "opponentId": "94",
+   "goalsFor": 7,
+   "goalsAgainst": 7
   }
  },
  "streaks": {
@@ -253,8 +266,8 @@
  "cleanSheets": 0,
  "failedToScore": 2,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Grigorszky Péter",

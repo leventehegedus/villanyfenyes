@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 6,
     "drawn": 0,
-    "lost": 4,
-    "goalsFor": 49,
-    "goalsAgainst": 36,
+    "lost": 5,
+    "goalsFor": 53,
+    "goalsAgainst": 42,
     "points": 18
    }
   },
@@ -281,6 +281,19 @@
     "goalsAgainst": 0,
     "points": 3
    }
+  },
+  {
+   "teamId": "108",
+   "name": "Szia Uram!",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 4,
+    "goalsAgainst": 6,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -380,13 +393,13 @@
  "cleanSheets": 5,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 32,
-  "coveredMatches": 32,
+  "playedMatches": 33,
+  "coveredMatches": 33,
   "rows": [
    {
     "name": "Németh Csaba",
-    "goals": 43,
-    "matches": 19,
+    "goals": 44,
+    "matches": 20,
     "hatTricks": 5
    },
    {
@@ -397,9 +410,9 @@
    },
    {
     "name": "Wolford Márk",
-    "goals": 18,
-    "matches": 14,
-    "hatTricks": 0
+    "goals": 21,
+    "matches": 15,
+    "hatTricks": 1
    },
    {
     "name": "Mucsi Mihály",

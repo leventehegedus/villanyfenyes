@@ -163,15 +163,17 @@
   {
    "position": 7,
    "teamId": "162",
-   "played": 8,
+   "played": 9,
    "won": 4,
    "drawn": 0,
-   "lost": 4,
+   "lost": 5,
    "goalsFor": 39,
-   "goalsAgainst": 42,
-   "goalDiff": -3,
+   "goalsAgainst": 47,
+   "goalDiff": -8,
    "points": 12,
-   "markers": []
+   "markers": [
+    "lossStreak"
+   ]
   },
   {
    "position": 8,
@@ -204,14 +206,14 @@
   {
    "position": 10,
    "teamId": "27",
-   "played": 9,
-   "won": 2,
+   "played": 10,
+   "won": 3,
    "drawn": 2,
    "lost": 5,
-   "goalsFor": 25,
+   "goalsFor": 30,
    "goalsAgainst": 39,
-   "goalDiff": -14,
-   "points": 8,
+   "goalDiff": -9,
+   "points": 11,
    "markers": []
   },
   {
@@ -2372,11 +2374,11 @@
    "awayTeamId": "162",
    "kickoff": "2026-12-02T18:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 5,
+   "awayGoals": 0,
+   "status": "played",
    "scorers": [],
-   "detailFetchedAt": "2026-12-07T13:25:15.714Z"
+   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
   },
   {
    "id": "57489",
@@ -2391,11 +2393,11 @@
    "scorers": [
     {
      "name": "Sörös Balázs",
-     "teamId": "190",
-     "goals": 3
+     "goals": 3,
+     "teamId": "190"
     }
    ],
-   "detailFetchedAt": "2026-12-06T20:30:27.937Z"
+   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
   },
   {
    "id": "57482",
@@ -2434,20 +2436,20 @@
      "teamId": "43"
     }
    ],
-   "detailFetchedAt": "2026-12-07T13:25:15.714Z"
+   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
   },
   {
-   "id": "x-55-L3B-202612072000-no-czuczor-no-party-budai-bombazok",
-   "siteId": null,
+   "id": "57528",
+   "siteId": 57528,
    "homeTeamId": "30",
    "awayTeamId": "72",
    "kickoff": "2026-12-07T20:00:00.000Z",
    "venue": "Bogdánfy_3",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
   },
   {
    "id": "x-55-L3B-202612081700-calcio-budarossa-lokomotiv-akademia",
@@ -2597,7 +2599,7 @@
     "goals": 4
    },
    "seasonsCount": 23,
-   "matchesPlayed": 8
+   "matchesPlayed": 9
   },
   {
    "teamId": "43",
@@ -2627,7 +2629,7 @@
     "goals": 8
    },
    "seasonsCount": 9,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "168",

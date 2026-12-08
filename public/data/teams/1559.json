@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 2,
     "drawn": 2,
-    "lost": 5,
-    "goalsFor": 36,
-    "goalsAgainst": 47,
+    "lost": 6,
+    "goalsFor": 40,
+    "goalsAgainst": 55,
     "points": 8
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 3,
     "points": 3
    }
+  },
+  {
+   "teamId": "1564",
+   "name": "Husvilla tona klubb",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 4,
+    "goalsAgainst": 8,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -240,9 +253,15 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
+   {
+    "name": "Hudi Martin",
+    "goals": 9,
+    "matches": 6,
+    "hatTricks": 1
+   },
    {
     "name": "Budai Bálint",
     "goals": 8,
@@ -250,16 +269,10 @@
     "hatTricks": 1
    },
    {
-    "name": "Hudi Martin",
-    "goals": 8,
-    "matches": 5,
-    "hatTricks": 1
-   },
-   {
     "name": "Vámosi Márk",
-    "goals": 4,
-    "matches": 2,
-    "hatTricks": 1
+    "goals": 7,
+    "matches": 3,
+    "hatTricks": 2
    },
    {
     "name": "Loósz Benedek",

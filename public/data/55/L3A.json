@@ -2477,17 +2477,17 @@
    "detailFetchedAt": "2026-12-07T02:33:07.891Z"
   },
   {
-   "id": "x-55-L3A-202612071800-berug-fc-a-polgar-jeno",
-   "siteId": null,
+   "id": "57519",
+   "siteId": 57519,
    "homeTeamId": "82",
    "awayTeamId": "1480",
    "kickoff": "2026-12-07T18:00:00.000Z",
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
   },
   {
    "id": "x-55-L3A-202612081900-more-czuczor-more-party-penisz-land",
@@ -2596,7 +2596,7 @@
    "teamId": "26",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Zsoldos Áron",
+    "name": "Orosz Dávid",
     "goals": 5
    },
    "seasonsCount": 9,

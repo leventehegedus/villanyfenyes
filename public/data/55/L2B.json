@@ -2551,7 +2551,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-07T13:25:15.714Z"
+   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
   },
   {
    "id": "57501",
@@ -2570,20 +2570,20 @@
      "teamId": "197"
     }
    ],
-   "detailFetchedAt": "2026-12-07T13:25:15.714Z"
+   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
   },
   {
-   "id": "x-55-L2B-202612071900-toilet-time-dzsum-dzsum",
-   "siteId": null,
+   "id": "57534",
+   "siteId": 57534,
    "homeTeamId": "116",
    "awayTeamId": "123",
    "kickoff": "2026-12-07T19:00:00.000Z",
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
   },
   {
    "id": "x-55-L2B-202612111800-szikertelem-ridomil-sc",
@@ -2766,7 +2766,7 @@
    "teamId": "31",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Husznai Albert József",
+    "name": "Szabó Gergely",
     "goals": 3
    },
    "seasonsCount": 16,

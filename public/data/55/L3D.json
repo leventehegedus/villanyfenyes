@@ -2542,36 +2542,36 @@
    "scorers": [
     {
      "name": "Horváth Soma",
-     "teamId": "67",
-     "goals": 1
+     "goals": 1,
+     "teamId": "67"
     },
     {
      "name": "Dr. Csillag Gergely",
-     "teamId": "67",
-     "goals": 1
+     "goals": 1,
+     "teamId": "67"
     },
     {
      "name": "Kovács Olivér",
-     "teamId": "67",
-     "goals": 1
+     "goals": 1,
+     "teamId": "67"
     },
     {
      "name": "Horvath Karoly Zamanbek",
-     "teamId": "67",
-     "goals": 1
+     "goals": 1,
+     "teamId": "67"
     },
     {
      "name": "Áprily Gergő",
-     "teamId": "1489",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1489"
     },
     {
      "name": "Kiss László Bende",
-     "teamId": "1489",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1489"
     }
    ],
-   "detailFetchedAt": "2026-12-06T20:30:27.937Z"
+   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
   },
   {
    "id": "57453",
@@ -2586,39 +2586,39 @@
    "scorers": [
     {
      "name": "Tóth Artúr Benedek",
-     "teamId": "84",
-     "goals": 3
+     "goals": 3,
+     "teamId": "84"
     },
     {
      "name": "Gönczi László",
-     "teamId": "84",
-     "goals": 2
+     "goals": 2,
+     "teamId": "84"
     },
     {
      "name": "toth dani",
-     "teamId": "196",
-     "goals": 2
+     "goals": 2,
+     "teamId": "196"
     },
     {
      "name": "Csanaki Péter",
-     "teamId": "196",
-     "goals": 2
+     "goals": 2,
+     "teamId": "196"
     }
    ],
-   "detailFetchedAt": "2026-12-06T20:30:27.937Z"
+   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
   },
   {
-   "id": "x-55-L3D-202612071700-veresiktas-fc-basket-case",
-   "siteId": null,
+   "id": "57568",
+   "siteId": 57568,
    "homeTeamId": "39",
    "awayTeamId": "104",
    "kickoff": "2026-12-07T17:00:00.000Z",
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
   },
   {
    "id": "x-55-L3D-202612081800-koma-sutra-elo-ige",
@@ -2714,7 +2714,7 @@
    "teamId": "85",
    "bestLeague": "L3B",
    "topScorer": {
-    "name": "Horváth Péter",
+    "name": "Novozánszki Zsombor",
     "goals": 6
    },
    "seasonsCount": 14,
@@ -2754,7 +2754,7 @@
    "teamId": "84",
    "bestLeague": "L3C",
    "topScorer": {
-    "name": "Tóth Artúr Benedek",
+    "name": "Grósz Bence",
     "goals": 5
    },
    "seasonsCount": 7,

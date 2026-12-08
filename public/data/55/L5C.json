@@ -5,6 +5,11 @@
  "sourceUrl": "https://villanyfenyesbajnoksag.hu/tabella?selected_season=55&league=L5C",
  "teams": [
   {
+   "id": "1544",
+   "siteId": 1544,
+   "name": "Stoczek Wanderers FC"
+  },
+  {
    "id": "241",
    "siteId": 241,
    "name": "Bomboclaat FC"
@@ -13,11 +18,6 @@
    "id": "132",
    "siteId": 132,
    "name": "Ment Mellé is"
-  },
-  {
-   "id": "1544",
-   "siteId": 1544,
-   "name": "Stoczek Wanderers FC"
   },
   {
    "id": "1509",
@@ -68,6 +68,23 @@
  "standings": [
   {
    "position": 1,
+   "teamId": "1544",
+   "played": 10,
+   "won": 8,
+   "drawn": 0,
+   "lost": 2,
+   "goalsFor": 80,
+   "goalsAgainst": 44,
+   "goalDiff": 36,
+   "points": 24,
+   "markers": [
+    "winStreak",
+    "manyGoals",
+    "promotion"
+   ]
+  },
+  {
+   "position": 2,
    "teamId": "241",
    "played": 9,
    "won": 7,
@@ -85,7 +102,7 @@
    ]
   },
   {
-   "position": 2,
+   "position": 3,
    "teamId": "132",
    "played": 9,
    "won": 7,
@@ -96,23 +113,6 @@
    "goalDiff": 13,
    "points": 21,
    "markers": [
-    "manyGoals",
-    "promotion"
-   ]
-  },
-  {
-   "position": 3,
-   "teamId": "1544",
-   "played": 9,
-   "won": 7,
-   "drawn": 0,
-   "lost": 2,
-   "goalsFor": 68,
-   "goalsAgainst": 41,
-   "goalDiff": 27,
-   "points": 21,
-   "markers": [
-    "winStreak",
     "manyGoals"
    ]
   },
@@ -203,13 +203,13 @@
   {
    "position": 10,
    "teamId": "1473",
-   "played": 9,
+   "played": 10,
    "won": 2,
    "drawn": 1,
-   "lost": 6,
-   "goalsFor": 37,
-   "goalsAgainst": 71,
-   "goalDiff": -34,
+   "lost": 7,
+   "goalsFor": 40,
+   "goalsAgainst": 83,
+   "goalDiff": -43,
    "points": 7,
    "markers": [
     "lossStreak"
@@ -2404,9 +2404,9 @@
    "awayTeamId": "1544",
    "kickoff": "2026-12-02T19:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 3,
+   "awayGoals": 12,
+   "status": "played",
    "scorers": [
     {
      "name": "Pálffy Tamás",
@@ -2434,7 +2434,7 @@
      "teamId": "1544"
     }
    ],
-   "detailFetchedAt": "2026-12-07T13:25:15.714Z"
+   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
   },
   {
    "id": "57446",
@@ -2449,33 +2449,33 @@
    "scorers": [
     {
      "name": "dr. Filipszki Gábor",
-     "goals": 1,
-     "teamId": "181"
+     "teamId": "181",
+     "goals": 1
     },
     {
      "name": "Menyhért Bence",
-     "goals": 1,
-     "teamId": "181"
+     "teamId": "181",
+     "goals": 1
     },
     {
      "name": "Virág Roland",
-     "goals": 2,
-     "teamId": "1509"
+     "teamId": "1509",
+     "goals": 2
     },
     {
      "name": "Vass Dániel",
-     "goals": 1,
-     "teamId": "1509"
+     "teamId": "1509",
+     "goals": 1
     },
     {
      "name": "Teklits Vince",
-     "goals": 1,
-     "teamId": "1509"
+     "teamId": "1509",
+     "goals": 1
     },
     {
      "name": "Andai Márk",
-     "goals": 1,
-     "teamId": "1509"
+     "teamId": "1509",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-07T13:25:15.714Z"
@@ -2491,33 +2491,33 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-07T13:25:15.714Z"
+   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
   },
   {
-   "id": "x-55-L5C-202612071700-pinatinaikos-szopokas-poverad",
-   "siteId": null,
+   "id": "57550",
+   "siteId": 57550,
    "homeTeamId": "1509",
    "awayTeamId": "1565",
    "kickoff": "2026-12-07T17:00:00.000Z",
    "venue": "Bogdánfy_3",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
   },
   {
-   "id": "x-55-L5C-202612072000-coce-fc-eszkfc",
-   "siteId": null,
+   "id": "57512",
+   "siteId": 57512,
    "homeTeamId": "113",
    "awayTeamId": "216",
    "kickoff": "2026-12-07T20:00:00.000Z",
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
   },
   {
    "id": "x-55-L5C-202612082000-deg-eneraltak-el-westham-united",
@@ -2600,10 +2600,20 @@
  ],
  "summaries": [
   {
+   "teamId": "1544",
+   "bestLeague": "L3D",
+   "topScorer": {
+    "name": "Pálffy Tamás",
+    "goals": 7
+   },
+   "seasonsCount": 2,
+   "matchesPlayed": 10
+  },
+  {
    "teamId": "241",
    "bestLeague": "L5A",
    "topScorer": {
-    "name": "Elekes Dániel",
+    "name": "Péntek Péter",
     "goals": 6
    },
    "seasonsCount": 3,
@@ -2617,16 +2627,6 @@
     "goals": 5
    },
    "seasonsCount": 5,
-   "matchesPlayed": 9
-  },
-  {
-   "teamId": "1544",
-   "bestLeague": "L3D",
-   "topScorer": {
-    "name": "Pálffy Tamás",
-    "goals": 7
-   },
-   "seasonsCount": 2,
    "matchesPlayed": 9
   },
   {
@@ -2683,7 +2683,7 @@
    "teamId": "1565",
    "bestLeague": "L5C",
    "topScorer": {
-    "name": "Berhes Istvan Botond",
+    "name": "Maradi Bene",
     "goals": 4
    },
    "seasonsCount": 1,
@@ -2697,7 +2697,7 @@
     "goals": 3
    },
    "seasonsCount": 4,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "75",

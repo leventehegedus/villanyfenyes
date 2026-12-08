@@ -703,7 +703,7 @@
    "titles": 0,
    "l1Seasons": 5,
    "won": 21,
-   "goalsFor": 231
+   "goalsFor": 238
   },
   {
    "teamId": "161",
@@ -735,7 +735,7 @@
    "titles": 1,
    "l1Seasons": 9,
    "won": 69,
-   "goalsFor": 563
+   "goalsFor": 566
   },
   {
    "teamId": "107",
@@ -806,8 +806,8 @@
    "name": "Szponzorok helye:_____",
    "titles": 3,
    "l1Seasons": 6,
-   "won": 49,
-   "goalsFor": 284
+   "won": 50,
+   "goalsFor": 290
   },
   {
    "teamId": "37",
@@ -871,7 +871,7 @@
    "titles": 0,
    "l1Seasons": 3,
    "won": 14,
-   "goalsFor": 151
+   "goalsFor": 155
   },
   {
    "teamId": "29",
@@ -958,8 +958,8 @@
    "name": "Szia Uram!",
    "titles": 0,
    "l1Seasons": 1,
-   "won": 1,
-   "goalsFor": 32
+   "won": 2,
+   "goalsFor": 38
   },
   {
    "teamId": "166",
@@ -967,7 +967,7 @@
    "titles": 0,
    "l1Seasons": 1,
    "won": 1,
-   "goalsFor": 22
+   "goalsFor": 29
   },
   {
    "teamId": "45",
@@ -1166,8 +1166,8 @@
    "name": "Minden héten háború",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 0,
-   "goalsFor": 16
+   "won": 1,
+   "goalsFor": 21
   },
   {
    "teamId": "168",
@@ -1426,20 +1426,20 @@
    "goalsFor": 27
   },
   {
+   "teamId": "1507",
+   "name": "Twisters",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 7,
+   "goalsFor": 59
+  },
+  {
    "teamId": "1482",
    "name": "Felizgatott Makarónik",
    "titles": 0,
    "l1Seasons": 0,
    "won": 8,
-   "goalsFor": 43
-  },
-  {
-   "teamId": "1507",
-   "name": "Twisters",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 6,
-   "goalsFor": 55
+   "goalsFor": 44
   },
   {
    "teamId": "141",
@@ -1514,6 +1514,14 @@
    "goalsFor": 32
   },
   {
+   "teamId": "101",
+   "name": "Squadra",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 9,
+   "goalsFor": 64
+  },
+  {
    "teamId": "147",
    "name": "GABSZK",
    "titles": 0,
@@ -1522,12 +1530,12 @@
    "goalsFor": 44
   },
   {
-   "teamId": "101",
-   "name": "Squadra",
+   "teamId": "86",
+   "name": "Sörfoci",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 8,
-   "goalsFor": 58
+   "won": 6,
+   "goalsFor": 41
   },
   {
    "teamId": "47",
@@ -1536,14 +1544,6 @@
    "l1Seasons": 0,
    "won": 4,
    "goalsFor": 51
-  },
-  {
-   "teamId": "86",
-   "name": "Sörfoci",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 5,
-   "goalsFor": 39
   },
   {
    "teamId": "1513",
@@ -1559,7 +1559,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
-   "goalsFor": 37
+   "goalsFor": 42
   },
   {
    "teamId": "1512",
@@ -1631,7 +1631,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
-   "goalsFor": 32
+   "goalsFor": 38
   },
   {
    "teamId": "1528",
@@ -1658,6 +1658,14 @@
    "goalsFor": 65
   },
   {
+   "teamId": "189",
+   "name": "Al-Kaloida",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 3,
+   "goalsFor": 42
+  },
+  {
    "teamId": "1494",
    "name": "FCB",
    "titles": 0,
@@ -1672,14 +1680,6 @@
    "l1Seasons": 0,
    "won": 3,
    "goalsFor": 28
-  },
-  {
-   "teamId": "189",
-   "name": "Al-Kaloida",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 2,
-   "goalsFor": 34
   },
   {
    "teamId": "71",
@@ -1863,7 +1863,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 2,
-   "goalsFor": 36
+   "goalsFor": 40
   },
   {
    "teamId": "215",
@@ -1874,6 +1874,14 @@
    "goalsFor": 24
   },
   {
+   "teamId": "1564",
+   "name": "Husvilla tona klubb",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 2,
+   "goalsFor": 43
+  },
+  {
    "teamId": "57",
    "name": "Zomboss",
    "titles": 0,
@@ -1882,12 +1890,12 @@
    "goalsFor": 24
   },
   {
-   "teamId": "1564",
-   "name": "Husvilla tona klubb",
+   "teamId": "1544",
+   "name": "Stoczek Wanderers FC",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 1,
-   "goalsFor": 35
+   "won": 8,
+   "goalsFor": 80
   },
   {
    "teamId": "241",
@@ -1904,14 +1912,6 @@
    "l1Seasons": 0,
    "won": 7,
    "goalsFor": 53
-  },
-  {
-   "teamId": "1544",
-   "name": "Stoczek Wanderers FC",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 7,
-   "goalsFor": 68
   },
   {
    "teamId": "1509",
@@ -1967,7 +1967,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 2,
-   "goalsFor": 36
+   "goalsFor": 39
   },
   {
    "teamId": "75",
@@ -2190,8 +2190,8 @@
    "name": "Football Fanatix",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 6,
-   "goalsFor": 42
+   "won": 7,
+   "goalsFor": 47
   },
   {
    "teamId": "157",
@@ -2310,8 +2310,8 @@
    "name": "she said she was 5+1",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 3,
-   "goalsFor": 44
+   "won": 4,
+   "goalsFor": 59
   },
   {
    "teamId": "212",
@@ -2343,7 +2343,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 3,
-   "goalsFor": 28
+   "goalsFor": 33
   },
   {
    "teamId": "59",

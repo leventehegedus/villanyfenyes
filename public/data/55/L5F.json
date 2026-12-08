@@ -87,14 +87,14 @@
   {
    "position": 2,
    "teamId": "1552",
-   "played": 8,
-   "won": 7,
+   "played": 9,
+   "won": 8,
    "drawn": 0,
    "lost": 1,
-   "goalsFor": 47,
+   "goalsFor": 52,
    "goalsAgainst": 15,
-   "goalDiff": 32,
-   "points": 21,
+   "goalDiff": 37,
+   "points": 24,
    "markers": [
     "winStreak",
     "fewConceded",
@@ -236,13 +236,13 @@
   {
    "position": 12,
    "teamId": "1549",
-   "played": 8,
+   "played": 9,
    "won": 1,
    "drawn": 1,
-   "lost": 6,
+   "lost": 7,
    "goalsFor": 24,
-   "goalsAgainst": 48,
-   "goalDiff": -24,
+   "goalsAgainst": 53,
+   "goalDiff": -29,
    "points": 4,
    "markers": []
   }
@@ -1895,7 +1895,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-07T13:25:15.714Z"
+   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
   },
   {
    "id": "57458",
@@ -1904,11 +1904,11 @@
    "awayTeamId": "1552",
    "kickoff": "2026-12-02T20:00:00.000Z",
    "venue": "Bogdánfy_2",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 0,
+   "awayGoals": 5,
+   "status": "played",
    "scorers": [],
-   "detailFetchedAt": "2026-12-07T13:25:15.714Z"
+   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
   },
   {
    "id": "57484",
@@ -1921,7 +1921,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-07T13:25:15.714Z"
+   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
   },
   {
    "id": "x-55-L5F-202612092000-droidhadsereg-football-fanatix",
@@ -2034,7 +2034,7 @@
     "goals": 4
    },
    "seasonsCount": 1,
-   "matchesPlayed": 8
+   "matchesPlayed": 9
   },
   {
    "teamId": "157",
@@ -2131,7 +2131,7 @@
     "goals": 5
    },
    "seasonsCount": 1,
-   "matchesPlayed": 8
+   "matchesPlayed": 9
   }
  ]
 }
