@@ -2446,8 +2446,14 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
+   "scorers": [
+    {
+     "name": "Purosz Leonidasz",
+     "goals": 1,
+     "teamId": "1504"
+    }
+   ],
+   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
   },
   {
    "id": "x-55-L4C-202612082000-bce-phd-goalbreakers-gabszk",
@@ -2616,7 +2622,7 @@
    "teamId": "1512",
    "bestLeague": "L4C",
    "topScorer": {
-    "name": "Kis Ádám",
+    "name": "Péter Adrián",
     "goals": 4
    },
    "seasonsCount": 2,

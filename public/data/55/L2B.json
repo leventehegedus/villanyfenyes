@@ -10,14 +10,14 @@
    "name": "CF Babinénik"
   },
   {
-   "id": "116",
-   "siteId": 116,
-   "name": "Toilet Time"
-  },
-  {
    "id": "123",
    "siteId": 123,
    "name": "Dzsum Dzsum"
+  },
+  {
+   "id": "116",
+   "siteId": 116,
+   "name": "Toilet Time"
   },
   {
    "id": "28",
@@ -85,16 +85,17 @@
   },
   {
    "position": 2,
-   "teamId": "116",
-   "played": 10,
+   "teamId": "123",
+   "played": 9,
    "won": 7,
    "drawn": 1,
-   "lost": 2,
-   "goalsFor": 61,
-   "goalsAgainst": 36,
-   "goalDiff": 25,
+   "lost": 1,
+   "goalsFor": 58,
+   "goalsAgainst": 31,
+   "goalDiff": 27,
    "points": 22,
    "markers": [
+    "winStreak",
     "manyGoals",
     "fewConceded",
     "promotion"
@@ -102,18 +103,18 @@
   },
   {
    "position": 3,
-   "teamId": "123",
-   "played": 8,
-   "won": 6,
+   "teamId": "116",
+   "played": 11,
+   "won": 7,
    "drawn": 1,
-   "lost": 1,
-   "goalsFor": 53,
-   "goalsAgainst": 29,
-   "goalDiff": 24,
-   "points": 19,
+   "lost": 3,
+   "goalsFor": 63,
+   "goalsAgainst": 41,
+   "goalDiff": 22,
+   "points": 22,
    "markers": [
-    "winStreak",
-    "fewConceded"
+    "lossStreak",
+    "manyGoals"
    ]
   },
   {
@@ -2551,7 +2552,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
+   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
   },
   {
    "id": "57501",
@@ -2566,11 +2567,11 @@
    "scorers": [
     {
      "name": "Kéri Donát",
-     "teamId": "197",
-     "goals": 5
+     "goals": 5,
+     "teamId": "197"
     }
    ],
-   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
+   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
   },
   {
    "id": "57534",
@@ -2579,11 +2580,42 @@
    "awayTeamId": "123",
    "kickoff": "2026-12-07T19:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
+   "homeGoals": 2,
+   "awayGoals": 5,
+   "status": "played",
+   "scorers": [
+    {
+     "name": "Pusztai Dániel",
+     "goals": 1,
+     "teamId": "116"
+    },
+    {
+     "name": "Zelman Dávid",
+     "goals": 1,
+     "teamId": "116"
+    },
+    {
+     "name": "Mendebaba Szásá",
+     "goals": 2,
+     "teamId": "123"
+    },
+    {
+     "name": "Mucsi Mihály",
+     "goals": 1,
+     "teamId": "123"
+    },
+    {
+     "name": "Barna Zsombor Bence",
+     "goals": 1,
+     "teamId": "123"
+    },
+    {
+     "name": "Kecskeméti Róbert Zoltán",
+     "goals": 1,
+     "teamId": "123"
+    }
+   ],
+   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
   },
   {
    "id": "x-55-L2B-202612111800-szikertelem-ridomil-sc",
@@ -2663,16 +2695,6 @@
    "matchesPlayed": 11
   },
   {
-   "teamId": "116",
-   "bestLeague": "L1",
-   "topScorer": {
-    "name": "Luk Féreg",
-    "goals": 6
-   },
-   "seasonsCount": 9,
-   "matchesPlayed": 10
-  },
-  {
    "teamId": "123",
    "bestLeague": "L2A",
    "topScorer": {
@@ -2680,7 +2702,17 @@
     "goals": 16
    },
    "seasonsCount": 10,
-   "matchesPlayed": 8
+   "matchesPlayed": 9
+  },
+  {
+   "teamId": "116",
+   "bestLeague": "L1",
+   "topScorer": {
+    "name": "Luk Féreg",
+    "goals": 6
+   },
+   "seasonsCount": 9,
+   "matchesPlayed": 11
   },
   {
    "teamId": "28",
@@ -2766,7 +2798,7 @@
    "teamId": "31",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Kovács Bence",
+    "name": "Szabó Gergely",
     "goals": 3
    },
    "seasonsCount": 16,

@@ -2312,16 +2312,16 @@
    "scorers": [
     {
      "name": "Takács Gábor",
-     "teamId": "141",
-     "goals": 3
+     "goals": 3,
+     "teamId": "141"
     },
     {
      "name": "András Halasi",
-     "teamId": "141",
-     "goals": 2
+     "goals": 2,
+     "teamId": "141"
     }
    ],
-   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
+   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
   },
   {
    "id": "57472",
@@ -2334,7 +2334,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
+   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
   },
   {
    "id": "57516",
@@ -2346,8 +2346,29 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
+   "scorers": [
+    {
+     "name": "Olgyay Benjámin",
+     "goals": 2,
+     "teamId": "1508"
+    },
+    {
+     "name": "Borsos Bence",
+     "goals": 1,
+     "teamId": "1508"
+    },
+    {
+     "name": "Tóth Marcell",
+     "goals": 1,
+     "teamId": "1508"
+    },
+    {
+     "name": "Mocsári Zétény",
+     "goals": 1,
+     "teamId": "1508"
+    }
+   ],
+   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
   },
   {
    "id": "x-55-L4B-202612081900-viktory-fc-felizgatott-makaronik",
@@ -2486,7 +2507,7 @@
    "teamId": "62",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Pusztai Bertalan",
+    "name": "Rafael Moreira de Souza",
     "goals": 5
    },
    "seasonsCount": 5,

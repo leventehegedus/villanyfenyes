@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": "promotion",
    "totals": {
-    "played": 7,
-    "won": 7,
+    "played": 8,
+    "won": 8,
     "drawn": 0,
     "lost": 0,
-    "goalsFor": 47,
-    "goalsAgainst": 14,
-    "points": 21
+    "goalsFor": 54,
+    "goalsAgainst": 15,
+    "points": 24
    }
   }
  ],
@@ -115,6 +115,19 @@
     "goalsAgainst": 5,
     "points": 3
    }
+  },
+  {
+   "teamId": "63",
+   "name": "Balo FC",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 7,
+    "goalsAgainst": 1,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -140,7 +153,7 @@
  },
  "streaks": {
   "win": {
-   "length": 7,
+   "length": 8,
    "from": {
     "seasonId": 55,
     "league": "L5E",
@@ -153,15 +166,15 @@
    "to": {
     "seasonId": 55,
     "league": "L5E",
-    "matchId": "57460",
-    "kickoff": "2026-11-30T17:00:00.000Z",
-    "opponentId": "1476",
-    "goalsFor": 9,
-    "goalsAgainst": 5
+    "matchId": "57564",
+    "kickoff": "2026-12-07T19:00:00.000Z",
+    "opponentId": "63",
+    "goalsFor": 7,
+    "goalsAgainst": 1
    }
   },
   "unbeaten": {
-   "length": 7,
+   "length": 8,
    "from": {
     "seasonId": 55,
     "league": "L5E",
@@ -174,11 +187,11 @@
    "to": {
     "seasonId": 55,
     "league": "L5E",
-    "matchId": "57460",
-    "kickoff": "2026-11-30T17:00:00.000Z",
-    "opponentId": "1476",
-    "goalsFor": 9,
-    "goalsAgainst": 5
+    "matchId": "57564",
+    "kickoff": "2026-12-07T19:00:00.000Z",
+    "opponentId": "63",
+    "goalsFor": 7,
+    "goalsAgainst": 1
    }
   },
   "loss": null
@@ -186,14 +199,14 @@
  "cleanSheets": 2,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
+  "playedMatches": 8,
+  "coveredMatches": 8,
   "rows": [
    {
     "name": "Farkas Zsombor",
-    "goals": 16,
-    "matches": 6,
-    "hatTricks": 2
+    "goals": 19,
+    "matches": 7,
+    "hatTricks": 3
    },
    {
     "name": "Olgyay Benjámin",
@@ -203,14 +216,14 @@
    },
    {
     "name": "Guti Gergely",
-    "goals": 6,
-    "matches": 3,
+    "goals": 7,
+    "matches": 4,
     "hatTricks": 1
    },
    {
     "name": "Józsa István Roland",
-    "goals": 5,
-    "matches": 4,
+    "goals": 7,
+    "matches": 5,
     "hatTricks": 0
    },
    {
@@ -221,8 +234,8 @@
    },
    {
     "name": "Patonai Zalán",
-    "goals": 2,
-    "matches": 2,
+    "goals": 3,
+    "matches": 3,
     "hatTricks": 0
    },
    {

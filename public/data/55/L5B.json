@@ -2190,16 +2190,16 @@
    "scorers": [
     {
      "name": "Németh Bence",
-     "teamId": "58",
-     "goals": 1
+     "goals": 1,
+     "teamId": "58"
     },
     {
      "name": "Hoós Marcell",
-     "teamId": "228",
-     "goals": 4
+     "goals": 4,
+     "teamId": "228"
     }
    ],
-   "detailFetchedAt": "2026-12-07T13:25:15.714Z"
+   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
   },
   {
    "id": "57487",
@@ -2214,31 +2214,31 @@
    "scorers": [
     {
      "name": "Tar Marcell",
-     "teamId": "125",
-     "goals": 4
+     "goals": 4,
+     "teamId": "125"
     },
     {
      "name": "Tóth Bence",
-     "teamId": "125",
-     "goals": 1
+     "goals": 1,
+     "teamId": "125"
     },
     {
      "name": "Szalai Bence",
-     "teamId": "125",
-     "goals": 1
+     "goals": 1,
+     "teamId": "125"
     },
     {
      "name": "Bator Simon",
-     "teamId": "125",
-     "goals": 1
+     "goals": 1,
+     "teamId": "125"
     },
     {
      "name": "Tóth Kristóf",
-     "teamId": "125",
-     "goals": 1
+     "goals": 1,
+     "teamId": "125"
     }
    ],
-   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
+   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
   },
   {
    "id": "57469",
@@ -2294,8 +2294,19 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
+   "scorers": [
+    {
+     "name": "Luter Alfonz Balázs",
+     "goals": 2,
+     "teamId": "105"
+    },
+    {
+     "name": "Sárvári Tamás",
+     "goals": 2,
+     "teamId": "105"
+    }
+   ],
+   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
   },
   {
    "id": "x-55-L5B-202612091800-alibi-fc-sordogok",
@@ -2500,7 +2511,7 @@
    "teamId": "1559",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Loósz Benedek",
+    "name": "Hudi Martin",
     "goals": 3
    },
    "seasonsCount": 1,
@@ -2520,7 +2531,7 @@
    "teamId": "1564",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Mogyorósi Áron",
+    "name": "Biró Tamás",
     "goals": 3
    },
    "seasonsCount": 1,

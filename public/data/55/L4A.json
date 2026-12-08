@@ -2320,16 +2320,16 @@
    "scorers": [
     {
      "name": "Weibl Gergely",
-     "teamId": "34",
-     "goals": 3
+     "goals": 3,
+     "teamId": "34"
     },
     {
      "name": "Rajnai Gábor",
-     "teamId": "34",
-     "goals": 2
+     "goals": 2,
+     "teamId": "34"
     }
    ],
-   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
+   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
   },
   {
    "id": "57509",
@@ -2342,7 +2342,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
+   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
   },
   {
    "id": "x-55-L4A-202612082000-semmi-dadda-gabriel-jesus",

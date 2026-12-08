@@ -2412,31 +2412,31 @@
    "scorers": [
     {
      "name": "Bakucz Dániel Attila",
-     "teamId": "43",
-     "goals": 2
+     "goals": 2,
+     "teamId": "43"
     },
     {
      "name": "Szász Viktor",
-     "teamId": "43",
-     "goals": 1
+     "goals": 1,
+     "teamId": "43"
     },
     {
      "name": "Bálint Varga",
-     "teamId": "43",
-     "goals": 1
+     "goals": 1,
+     "teamId": "43"
     },
     {
      "name": "Himics Dávid",
-     "teamId": "43",
-     "goals": 1
+     "goals": 1,
+     "teamId": "43"
     },
     {
      "name": "Kovács Áron",
-     "teamId": "43",
-     "goals": 1
+     "goals": 1,
+     "teamId": "43"
     }
    ],
-   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
+   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
   },
   {
    "id": "57528",
@@ -2449,7 +2449,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
+   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
   },
   {
    "id": "x-55-L3B-202612081700-calcio-budarossa-lokomotiv-akademia",
@@ -2460,7 +2460,7 @@
    "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
+   "status": "unknown",
    "scorers": null,
    "detailFetchedAt": null
   },
@@ -2473,7 +2473,7 @@
    "venue": "Bogdánfy_3",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
+   "status": "unknown",
    "scorers": null,
    "detailFetchedAt": null
   },
@@ -2585,7 +2585,7 @@
    "teamId": "146",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Alács Mihály",
+    "name": "Mándi Ferenc",
     "goals": 5
    },
    "seasonsCount": 12,
@@ -2645,7 +2645,7 @@
    "teamId": "72",
    "bestLeague": "L3B",
    "topScorer": {
-    "name": "Stirling Balázs",
+    "name": "Schütz Ádám",
     "goals": 5
    },
    "seasonsCount": 4,

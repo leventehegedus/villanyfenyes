@@ -2486,8 +2486,29 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
+   "scorers": [
+    {
+     "name": "Fauszt József",
+     "goals": 2,
+     "teamId": "82"
+    },
+    {
+     "name": "Nagy Patrik",
+     "goals": 2,
+     "teamId": "1480"
+    },
+    {
+     "name": "Molnár Martin",
+     "goals": 2,
+     "teamId": "1480"
+    },
+    {
+     "name": "Vizkeleti Alex",
+     "goals": 1,
+     "teamId": "1480"
+    }
+   ],
+   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
   },
   {
    "id": "x-55-L3A-202612081900-more-czuczor-more-party-penisz-land",
@@ -2596,7 +2617,7 @@
    "teamId": "26",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Németh Richárd",
+    "name": "Zsoldos Áron",
     "goals": 5
    },
    "seasonsCount": 9,
@@ -2616,7 +2637,7 @@
    "teamId": "82",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Forró Jonatán",
+    "name": "Anka Vince",
     "goals": 6
    },
    "seasonsCount": 31,

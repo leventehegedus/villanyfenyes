@@ -2537,26 +2537,26 @@
    "scorers": [
     {
      "name": "Füle András",
-     "teamId": "100",
-     "goals": 5
+     "goals": 5,
+     "teamId": "100"
     },
     {
      "name": "Horváth Dávid",
-     "teamId": "100",
-     "goals": 2
+     "goals": 2,
+     "teamId": "100"
     },
     {
      "name": "Horváth Bálint",
-     "teamId": "100",
-     "goals": 1
+     "goals": 1,
+     "teamId": "100"
     },
     {
      "name": "Horváth Zalán",
-     "teamId": "100",
-     "goals": 1
+     "goals": 1,
+     "teamId": "100"
     }
    ],
-   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
+   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
   },
   {
    "id": "48299",
@@ -2571,31 +2571,31 @@
    "scorers": [
     {
      "name": "Gelics Márton",
-     "teamId": "238",
-     "goals": 2
+     "goals": 2,
+     "teamId": "238"
     },
     {
      "name": "Rimóczi Tamás",
-     "teamId": "238",
-     "goals": 1
+     "goals": 1,
+     "teamId": "238"
     },
     {
      "name": "Mlecsenkov Mátyás",
-     "teamId": "238",
-     "goals": 1
+     "goals": 1,
+     "teamId": "238"
     },
     {
      "name": "Gauzer Levente",
-     "teamId": "238",
-     "goals": 1
+     "goals": 1,
+     "teamId": "238"
     },
     {
      "name": "Szűcs Balázs",
-     "teamId": "238",
-     "goals": 1
+     "goals": 1,
+     "teamId": "238"
     }
    ],
-   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
+   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
   }
  ],
  "summaries": [

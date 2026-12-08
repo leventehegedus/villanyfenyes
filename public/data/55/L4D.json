@@ -2577,21 +2577,21 @@
    "scorers": [
     {
      "name": "Lukács Krisztián",
-     "teamId": "96",
-     "goals": 3
+     "goals": 3,
+     "teamId": "96"
     },
     {
      "name": "Rideg Viktor",
-     "teamId": "96",
-     "goals": 2
+     "goals": 2,
+     "teamId": "96"
     },
     {
      "name": "Lukács Zénó",
-     "teamId": "96",
-     "goals": 1
+     "goals": 1,
+     "teamId": "96"
     }
    ],
-   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
+   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
   },
   {
    "id": "57571",
@@ -2604,7 +2604,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
+   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
   },
   {
    "id": "x-55-L4D-202612081700-al-kaloida-a-focicsapat",
@@ -2615,7 +2615,7 @@
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
+   "status": "unknown",
    "scorers": null,
    "detailFetchedAt": null
   },
@@ -2776,7 +2776,7 @@
    "teamId": "50",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Kálóczi István",
+    "name": "Bakó Dávid",
     "goals": 7
    },
    "seasonsCount": 7,
@@ -2826,7 +2826,7 @@
    "teamId": "1537",
    "bestLeague": "L4D",
    "topScorer": {
-    "name": "Szilágyi Bálint Zsolt",
+    "name": "Lukács Gergő",
     "goals": 5
    },
    "seasonsCount": 2,

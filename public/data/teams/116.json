@@ -10,16 +10,16 @@
    "label": "2026 - Ősz",
    "league": "L2B",
    "finished": false,
-   "position": 2,
+   "position": 3,
    "teamsInLeague": 12,
-   "marker": "promotion",
+   "marker": null,
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 7,
     "drawn": 1,
-    "lost": 2,
-    "goalsFor": 61,
-    "goalsAgainst": 36,
+    "lost": 3,
+    "goalsFor": 63,
+    "goalsAgainst": 41,
     "points": 22
    }
   },
@@ -198,6 +198,19 @@
     "goalsAgainst": 6,
     "points": 0
    }
+  },
+  {
+   "teamId": "123",
+   "name": "Dzsum Dzsum",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 2,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -297,8 +310,8 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 15,
-  "coveredMatches": 15,
+  "playedMatches": 16,
+  "coveredMatches": 16,
   "rows": [
    {
     "name": "Pusztai Bertalan",
@@ -308,8 +321,8 @@
    },
    {
     "name": "Zelman Dávid",
-    "goals": 12,
-    "matches": 8,
+    "goals": 13,
+    "matches": 9,
     "hatTricks": 1
    },
    {
@@ -338,8 +351,8 @@
    },
    {
     "name": "Pusztai Dániel",
-    "goals": 6,
-    "matches": 4,
+    "goals": 7,
+    "matches": 5,
     "hatTricks": 0
    },
    {

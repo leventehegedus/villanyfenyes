@@ -2593,41 +2593,41 @@
    "scorers": [
     {
      "name": "Tomaj Hajdu",
-     "teamId": "1570",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1570"
     },
     {
      "name": "Frey Máté",
-     "teamId": "1570",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1570"
     },
     {
      "name": "Szekeres Kornél",
-     "teamId": "1570",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1570"
     },
     {
      "name": "Pleschinger Norbert Gyula",
-     "teamId": "1570",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1570"
     },
     {
      "name": "Blénessy Áron",
-     "teamId": "1570",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1570"
     },
     {
      "name": "Szépvölgyi Márton",
-     "teamId": "1570",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1570"
     },
     {
      "name": "Milán Pollák",
-     "teamId": "1570",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1570"
     }
    ],
-   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
+   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
   },
   {
    "id": "57500",
@@ -2642,26 +2642,26 @@
    "scorers": [
     {
      "name": "Máté Bajomi",
-     "teamId": "1567",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1567"
     },
     {
      "name": "Schuckert György",
-     "teamId": "1567",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1567"
     },
     {
      "name": "Rivasz Balázs",
-     "teamId": "1567",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1567"
     },
     {
      "name": "Varga Ádám",
-     "teamId": "1567",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1567"
     }
    ],
-   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
+   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
   },
   {
    "id": "x-55-L5G-202612091900-she-said-she-was-5-1-gugugaga-gang",
@@ -2787,7 +2787,7 @@
    "teamId": "1488",
    "bestLeague": "L5D",
    "topScorer": {
-    "name": "Márki Levente Zalán",
+    "name": "Dékány Péter",
     "goals": 5
    },
    "seasonsCount": 3,
@@ -2797,7 +2797,7 @@
    "teamId": "212",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Gecsei Bendegúz István",
+    "name": "Hámori Miklós",
     "goals": 4
    },
    "seasonsCount": 8,
@@ -2817,7 +2817,7 @@
    "teamId": "1518",
    "bestLeague": "L5G",
    "topScorer": {
-    "name": "Székács Kristóf",
+    "name": "Hegedűs András",
     "goals": 4
    },
    "seasonsCount": 2,
@@ -2857,7 +2857,7 @@
    "teamId": "1572",
    "bestLeague": "L5G",
    "topScorer": {
-    "name": "Nádudvari Patrik",
+    "name": "Sabáli Soma",
     "goals": 2
    },
    "seasonsCount": 1,

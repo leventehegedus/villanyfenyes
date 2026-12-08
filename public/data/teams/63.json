@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 3,
     "drawn": 2,
-    "lost": 4,
-    "goalsFor": 41,
-    "goalsAgainst": 39,
+    "lost": 5,
+    "goalsFor": 42,
+    "goalsAgainst": 46,
     "points": 11
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 5,
     "points": 3
    }
+  },
+  {
+   "teamId": "1486",
+   "name": "Oso FC",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 1,
+    "goalsAgainst": 7,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -156,11 +169,11 @@
   "biggestDefeat": {
    "seasonId": 55,
    "league": "L5E",
-   "matchId": "57088",
-   "kickoff": "2026-10-28T18:00:00.000Z",
-   "opponentId": "171",
+   "matchId": "57564",
+   "kickoff": "2026-12-07T19:00:00.000Z",
+   "opponentId": "1486",
    "goalsFor": 1,
-   "goalsAgainst": 4
+   "goalsAgainst": 7
   },
   "highestScoring": {
    "seasonId": 55,
@@ -240,8 +253,8 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Ezer Ádám",
@@ -256,15 +269,15 @@
     "hatTricks": 1
    },
    {
-    "name": "Németh Dávid",
+    "name": "Hompot Bálint",
     "goals": 4,
     "matches": 4,
     "hatTricks": 0
    },
    {
-    "name": "Hompot Bálint",
-    "goals": 3,
-    "matches": 3,
+    "name": "Németh Dávid",
+    "goals": 4,
+    "matches": 4,
     "hatTricks": 0
    },
    {
