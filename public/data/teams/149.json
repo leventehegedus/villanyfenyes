@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 3,
     "drawn": 0,
-    "lost": 7,
-    "goalsFor": 23,
-    "goalsAgainst": 45,
+    "lost": 8,
+    "goalsFor": 25,
+    "goalsAgainst": 54,
     "points": 9
    }
   },
@@ -200,12 +200,12 @@
    "teamId": "100",
    "name": "Gyermekláncfűrész",
    "totals": {
-    "played": 3,
+    "played": 4,
     "won": 1,
     "drawn": 0,
-    "lost": 2,
-    "goalsFor": 7,
-    "goalsAgainst": 12,
+    "lost": 3,
+    "goalsFor": 9,
+    "goalsAgainst": 21,
     "points": 3
    }
   },
@@ -450,8 +450,8 @@
  "cleanSheets": 1,
  "failedToScore": 2,
  "scorers": {
-  "playedMatches": 43,
-  "coveredMatches": 43,
+  "playedMatches": 44,
+  "coveredMatches": 44,
   "rows": [
    {
     "name": "Szabó Koppány",

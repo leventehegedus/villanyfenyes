@@ -2552,7 +2552,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
    "id": "57501",
@@ -2571,7 +2571,7 @@
      "teamId": "197"
     }
    ],
-   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
    "id": "57534",
@@ -2586,33 +2586,33 @@
    "scorers": [
     {
      "name": "Pusztai Dániel",
-     "goals": 1,
-     "teamId": "116"
+     "teamId": "116",
+     "goals": 1
     },
     {
      "name": "Zelman Dávid",
-     "goals": 1,
-     "teamId": "116"
+     "teamId": "116",
+     "goals": 1
     },
     {
      "name": "Mendebaba Szásá",
-     "goals": 2,
-     "teamId": "123"
+     "teamId": "123",
+     "goals": 2
     },
     {
      "name": "Mucsi Mihály",
-     "goals": 1,
-     "teamId": "123"
+     "teamId": "123",
+     "goals": 1
     },
     {
      "name": "Barna Zsombor Bence",
-     "goals": 1,
-     "teamId": "123"
+     "teamId": "123",
+     "goals": 1
     },
     {
      "name": "Kecskeméti Róbert Zoltán",
-     "goals": 1,
-     "teamId": "123"
+     "teamId": "123",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-08T18:25:08.592Z"

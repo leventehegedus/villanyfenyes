@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
-    "won": 5,
+    "played": 10,
+    "won": 6,
     "drawn": 2,
     "lost": 2,
-    "goalsFor": 68,
-    "goalsAgainst": 50,
-    "points": 17
+    "goalsFor": 73,
+    "goalsAgainst": 51,
+    "points": 20
    }
   }
  ],
@@ -141,6 +141,19 @@
     "goalsAgainst": 17,
     "points": 0
    }
+  },
+  {
+   "teamId": "1524",
+   "name": "Futball Pisták",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 1,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -240,8 +253,8 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Horváth Kristóf",
@@ -250,16 +263,16 @@
     "hatTricks": 3
    },
    {
-    "name": "Szelényi Dániel",
-    "goals": 10,
+    "name": "Kiss Krisztián",
+    "goals": 11,
     "matches": 2,
     "hatTricks": 2
    },
    {
-    "name": "Kiss Krisztián",
-    "goals": 8,
-    "matches": 1,
-    "hatTricks": 1
+    "name": "Szelényi Dániel",
+    "goals": 11,
+    "matches": 3,
+    "hatTricks": 2
    },
    {
     "name": "Németh Péter",
@@ -305,6 +318,12 @@
    },
    {
     "name": "Havasi Gergely",
+    "goals": 1,
+    "matches": 1,
+    "hatTricks": 0
+   },
+   {
+    "name": "Mészáros Balázs",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0

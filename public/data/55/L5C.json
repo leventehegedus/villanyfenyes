@@ -112,9 +112,7 @@
    "goalsAgainst": 42,
    "goalDiff": 13,
    "points": 21,
-   "markers": [
-    "manyGoals"
-   ]
+   "markers": []
   },
   {
    "position": 4,
@@ -2491,7 +2489,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
    "id": "57550",
@@ -2504,7 +2502,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
    "id": "57512",
@@ -2517,20 +2515,20 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
-   "id": "x-55-L5C-202612082000-deg-eneraltak-el-westham-united",
-   "siteId": null,
+   "id": "57511",
+   "siteId": 57511,
    "homeTeamId": "240",
    "awayTeamId": "1473",
    "kickoff": "2026-12-08T20:00:00.000Z",
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
    "id": "x-55-L5C-202612091900-ment-melle-is-fc-barkalona",
@@ -2613,7 +2611,7 @@
    "teamId": "241",
    "bestLeague": "L5A",
    "topScorer": {
-    "name": "Péntek Péter",
+    "name": "Elekes Dániel",
     "goals": 6
    },
    "seasonsCount": 3,
@@ -2693,7 +2691,7 @@
    "teamId": "1473",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Szekeres Kornél",
+    "name": "Tóth Martin",
     "goals": 3
    },
    "seasonsCount": 4,

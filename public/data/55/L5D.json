@@ -69,14 +69,14 @@
   {
    "position": 1,
    "teamId": "1560",
-   "played": 10,
-   "won": 10,
+   "played": 11,
+   "won": 11,
    "drawn": 0,
    "lost": 0,
-   "goalsFor": 89,
-   "goalsAgainst": 31,
-   "goalDiff": 58,
-   "points": 30,
+   "goalsFor": 95,
+   "goalsAgainst": 35,
+   "goalDiff": 60,
+   "points": 33,
    "markers": [
     "winStreak",
     "manyGoals",
@@ -147,13 +147,13 @@
   {
    "position": 6,
    "teamId": "1484",
-   "played": 8,
+   "played": 9,
    "won": 4,
    "drawn": 0,
-   "lost": 4,
-   "goalsFor": 39,
-   "goalsAgainst": 28,
-   "goalDiff": 11,
+   "lost": 5,
+   "goalsFor": 43,
+   "goalsAgainst": 34,
+   "goalDiff": 9,
    "points": 12,
    "markers": [
     "lossStreak",
@@ -2283,9 +2283,9 @@
    "awayTeamId": "1560",
    "kickoff": "2026-12-03T20:00:00.000Z",
    "venue": "Bogdánfy_2",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 4,
+   "awayGoals": 6,
+   "status": "played",
    "scorers": [
     {
      "name": "Galovich Máté",
@@ -2303,7 +2303,7 @@
      "teamId": "1560"
     }
    ],
-   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
    "id": "57448",
@@ -2350,11 +2350,11 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
-   "id": "x-55-L5D-202612081700-k-fc-labazati-hibak",
-   "siteId": null,
+   "id": "57548",
+   "siteId": 57548,
    "homeTeamId": "155",
    "awayTeamId": "1484",
    "kickoff": "2026-12-08T17:00:00.000Z",
@@ -2362,21 +2362,37 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": null,
-   "detailFetchedAt": null
+   "scorers": [],
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
-   "id": "x-55-L5D-202612081900-inflazio-kokany-es-mokany-bt",
-   "siteId": null,
+   "id": "57295",
+   "siteId": 57295,
    "homeTeamId": "144",
    "awayTeamId": "1522",
    "kickoff": "2026-12-08T19:00:00.000Z",
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [
+    {
+     "name": "Deák Gergő",
+     "goals": 3,
+     "teamId": "144"
+    },
+    {
+     "name": "Lovász Benjámin",
+     "goals": 3,
+     "teamId": "144"
+    },
+    {
+     "name": "Balázs Encs",
+     "goals": 1,
+     "teamId": "144"
+    }
+   ],
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
    "id": "x-55-L5D-202612092000-bozok-cf-attacking",
@@ -2453,7 +2469,7 @@
     "goals": 5
    },
    "seasonsCount": 1,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "1575",
@@ -2503,7 +2519,7 @@
     "goals": 14
    },
    "seasonsCount": 3,
-   "matchesPlayed": 8
+   "matchesPlayed": 9
   },
   {
    "teamId": "1522",
@@ -2559,7 +2575,7 @@
    "teamId": "1495",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Szücs Máté",
+    "name": "Erdős Péter Zsombot",
     "goals": 2
    },
    "seasonsCount": 3,

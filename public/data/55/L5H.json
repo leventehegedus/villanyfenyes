@@ -120,14 +120,14 @@
   {
    "position": 4,
    "teamId": "91",
-   "played": 9,
-   "won": 5,
+   "played": 10,
+   "won": 6,
    "drawn": 2,
    "lost": 2,
-   "goalsFor": 68,
-   "goalsAgainst": 50,
-   "goalDiff": 18,
-   "points": 17,
+   "goalsFor": 73,
+   "goalsAgainst": 51,
+   "goalDiff": 22,
+   "points": 20,
    "markers": [
     "manyGoals"
    ]
@@ -236,13 +236,13 @@
   {
    "position": 12,
    "teamId": "1524",
-   "played": 8,
+   "played": 9,
    "won": 0,
    "drawn": 1,
-   "lost": 7,
-   "goalsFor": 23,
-   "goalsAgainst": 43,
-   "goalDiff": -20,
+   "lost": 8,
+   "goalsFor": 24,
+   "goalsAgainst": 48,
+   "goalDiff": -24,
    "points": 1,
    "markers": [
     "lossStreak"
@@ -2140,7 +2140,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
    "id": "57473",
@@ -2149,9 +2149,9 @@
    "awayTeamId": "1524",
    "kickoff": "2026-12-03T17:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 5,
+   "awayGoals": 1,
+   "status": "played",
    "scorers": [
     {
      "name": "Kiss Krisztián",
@@ -2169,11 +2169,11 @@
      "teamId": "91"
     }
    ],
-   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
-   "id": "x-55-L5H-202612081800-csimpanzini-bananini-moricz-all-stars",
-   "siteId": null,
+   "id": "57514",
+   "siteId": 57514,
    "homeTeamId": "35",
    "awayTeamId": "1563",
    "kickoff": "2026-12-08T18:00:00.000Z",
@@ -2181,21 +2181,21 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": null,
-   "detailFetchedAt": null
+   "scorers": [],
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
-   "id": "x-55-L5H-202612082000-villanyfenyes-szepseg-das-originals-futball-pistak",
-   "siteId": null,
+   "id": "57561",
+   "siteId": 57561,
    "homeTeamId": "227",
    "awayTeamId": "1524",
    "kickoff": "2026-12-08T20:00:00.000Z",
    "venue": "Bogdánfy_3",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
    "id": "x-55-L5H-202612091800-vakok-es-gyengenjatszok-fc-felvideki-brazilok",
@@ -2341,7 +2341,7 @@
     "goals": 8
    },
    "seasonsCount": 4,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "1563",
@@ -2367,7 +2367,7 @@
    "teamId": "232",
    "bestLeague": "L5E",
    "topScorer": {
-    "name": "Krahling Illés",
+    "name": "Oláh Boldizsár",
     "goals": 4
    },
    "seasonsCount": 4,
@@ -2377,7 +2377,7 @@
    "teamId": "35",
    "bestLeague": "L3C",
    "topScorer": {
-    "name": "Mórocz Bence",
+    "name": "Kész Roland",
     "goals": 6
    },
    "seasonsCount": 6,
@@ -2407,7 +2407,7 @@
    "teamId": "225",
    "bestLeague": "L5C",
    "topScorer": {
-    "name": "Kozma Boldizsár",
+    "name": "Komáromy Áron",
     "goals": 2
    },
    "seasonsCount": 4,
@@ -2421,7 +2421,7 @@
     "goals": 5
    },
    "seasonsCount": 2,
-   "matchesPlayed": 8
+   "matchesPlayed": 9
   }
  ]
 }

@@ -140,9 +140,7 @@
    "goalsAgainst": 55,
    "goalDiff": 0,
    "points": 15,
-   "markers": [
-    "manyGoals"
-   ]
+   "markers": []
   },
   {
    "position": 6,
@@ -2436,7 +2434,7 @@
      "teamId": "43"
     }
    ],
-   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
    "id": "57528",
@@ -2449,11 +2447,11 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
-   "id": "x-55-L3B-202612081700-calcio-budarossa-lokomotiv-akademia",
-   "siteId": null,
+   "id": "57530",
+   "siteId": 57530,
    "homeTeamId": "98",
    "awayTeamId": "146",
    "kickoff": "2026-12-08T17:00:00.000Z",
@@ -2461,12 +2459,28 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": null,
-   "detailFetchedAt": null
+   "scorers": [
+    {
+     "name": "Kerkovits Ágoston",
+     "goals": 2,
+     "teamId": "146"
+    },
+    {
+     "name": "Alács Mihály",
+     "goals": 1,
+     "teamId": "146"
+    },
+    {
+     "name": "Tucsek Dávid",
+     "goals": 1,
+     "teamId": "146"
+    }
+   ],
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
-   "id": "x-55-L3B-202612081800-szikla-csibeszek",
-   "siteId": null,
+   "id": "57505",
+   "siteId": 57505,
    "homeTeamId": "162",
    "awayTeamId": "190",
    "kickoff": "2026-12-08T18:00:00.000Z",
@@ -2474,8 +2488,29 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": null,
-   "detailFetchedAt": null
+   "scorers": [
+    {
+     "name": "Szalai Ádám",
+     "goals": 3,
+     "teamId": "190"
+    },
+    {
+     "name": "Zsidai László",
+     "goals": 3,
+     "teamId": "190"
+    },
+    {
+     "name": "Nagy Krisztián",
+     "goals": 2,
+     "teamId": "190"
+    },
+    {
+     "name": "Dr. Kádár István",
+     "goals": 1,
+     "teamId": "190"
+    }
+   ],
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
    "id": "x-55-L3B-202612141700-budai-bombazok-egri-kulonitmeny",
@@ -2585,7 +2620,7 @@
    "teamId": "146",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Mándi Ferenc",
+    "name": "Alács Mihály",
     "goals": 5
    },
    "seasonsCount": 12,
@@ -2645,7 +2680,7 @@
    "teamId": "72",
    "bestLeague": "L3B",
    "topScorer": {
-    "name": "Schütz Ádám",
+    "name": "Zsinka László István",
     "goals": 5
    },
    "seasonsCount": 4,

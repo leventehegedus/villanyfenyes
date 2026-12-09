@@ -15,6 +15,11 @@
    "name": "Seskoffender"
   },
   {
+   "id": "96",
+   "siteId": 96,
+   "name": "Egyenlők"
+  },
+  {
    "id": "65",
    "siteId": 65,
    "name": "Polak Kiddos"
@@ -28,11 +33,6 @@
    "id": "1528",
    "siteId": 1528,
    "name": "A Focicsapat"
-  },
-  {
-   "id": "96",
-   "siteId": 96,
-   "name": "Egyenlők"
   },
   {
    "id": "50",
@@ -101,21 +101,37 @@
   },
   {
    "position": 3,
-   "teamId": "65",
+   "teamId": "96",
    "played": 9,
    "won": 4,
    "drawn": 3,
    "lost": 2,
-   "goalsFor": 35,
-   "goalsAgainst": 24,
-   "goalDiff": 11,
+   "goalsFor": 55,
+   "goalsAgainst": 33,
+   "goalDiff": 22,
+   "points": 15,
+   "markers": [
+    "winStreak",
+    "fewConceded"
+   ]
+  },
+  {
+   "position": 4,
+   "teamId": "65",
+   "played": 10,
+   "won": 4,
+   "drawn": 3,
+   "lost": 3,
+   "goalsFor": 38,
+   "goalsAgainst": 30,
+   "goalDiff": 8,
    "points": 15,
    "markers": [
     "fewConceded"
    ]
   },
   {
-   "position": 4,
+   "position": 5,
    "teamId": "221",
    "played": 9,
    "won": 4,
@@ -130,7 +146,7 @@
    ]
   },
   {
-   "position": 5,
+   "position": 6,
    "teamId": "1528",
    "played": 9,
    "won": 4,
@@ -141,21 +157,6 @@
    "goalDiff": -14,
    "points": 13,
    "markers": []
-  },
-  {
-   "position": 6,
-   "teamId": "96",
-   "played": 8,
-   "won": 3,
-   "drawn": 3,
-   "lost": 2,
-   "goalsFor": 49,
-   "goalsAgainst": 30,
-   "goalDiff": 19,
-   "points": 12,
-   "markers": [
-    "fewConceded"
-   ]
   },
   {
    "position": 7,
@@ -184,8 +185,7 @@
    "goalDiff": -13,
    "points": 12,
    "markers": [
-    "winStreak",
-    "manyGoals"
+    "winStreak"
    ]
   },
   {
@@ -2571,9 +2571,9 @@
    "awayTeamId": "96",
    "kickoff": "2026-12-03T18:00:00.000Z",
    "venue": "Bogdánfy_2",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 3,
+   "awayGoals": 6,
+   "status": "played",
    "scorers": [
     {
      "name": "Lukács Krisztián",
@@ -2591,7 +2591,7 @@
      "teamId": "96"
     }
    ],
-   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
    "id": "57571",
@@ -2604,11 +2604,11 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
-   "id": "x-55-L4D-202612081700-al-kaloida-a-focicsapat",
-   "siteId": null,
+   "id": "57526",
+   "siteId": 57526,
    "homeTeamId": "189",
    "awayTeamId": "1528",
    "kickoff": "2026-12-08T17:00:00.000Z",
@@ -2616,8 +2616,8 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": null,
-   "detailFetchedAt": null
+   "scorers": [],
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
    "id": "x-55-L4D-202612091700-pasaref-fcb",
@@ -2733,6 +2733,16 @@
    "matchesPlayed": 10
   },
   {
+   "teamId": "96",
+   "bestLeague": "L2A",
+   "topScorer": {
+    "name": "Lukács Zénó",
+    "goals": 7
+   },
+   "seasonsCount": 15,
+   "matchesPlayed": 9
+  },
+  {
    "teamId": "65",
    "bestLeague": "L3A",
    "topScorer": {
@@ -2740,7 +2750,7 @@
     "goals": 3
    },
    "seasonsCount": 15,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "221",
@@ -2763,20 +2773,10 @@
    "matchesPlayed": 9
   },
   {
-   "teamId": "96",
-   "bestLeague": "L2A",
-   "topScorer": {
-    "name": "Lukács Zénó",
-    "goals": 7
-   },
-   "seasonsCount": 15,
-   "matchesPlayed": 8
-  },
-  {
    "teamId": "50",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Bakó Dávid",
+    "name": "Kálóczi István",
     "goals": 7
    },
    "seasonsCount": 7,
@@ -2826,7 +2826,7 @@
    "teamId": "1537",
    "bestLeague": "L4D",
    "topScorer": {
-    "name": "Lukács Gergő",
+    "name": "Szilágyi Bálint Zsolt",
     "goals": 5
    },
    "seasonsCount": 2,

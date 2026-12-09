@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
-    "won": 6,
+    "played": 11,
+    "won": 7,
     "drawn": 1,
     "lost": 3,
-    "goalsFor": 38,
-    "goalsAgainst": 30,
-    "points": 19
+    "goalsFor": 47,
+    "goalsAgainst": 32,
+    "points": 22
    }
   },
   {
@@ -537,13 +537,13 @@
    "teamId": "149",
    "name": "Nagyon fincsi",
    "totals": {
-    "played": 3,
-    "won": 2,
+    "played": 4,
+    "won": 3,
     "drawn": 0,
     "lost": 1,
-    "goalsFor": 12,
-    "goalsAgainst": 7,
-    "points": 6
+    "goalsFor": 21,
+    "goalsAgainst": 9,
+    "points": 9
    }
   },
   {
@@ -761,25 +761,25 @@
  "cleanSheets": 2,
  "failedToScore": 2,
  "scorers": {
-  "playedMatches": 98,
-  "coveredMatches": 98,
+  "playedMatches": 99,
+  "coveredMatches": 99,
   "rows": [
    {
     "name": "Füle András",
-    "goals": 92,
-    "matches": 34,
-    "hatTricks": 16
+    "goals": 97,
+    "matches": 35,
+    "hatTricks": 17
    },
    {
     "name": "Horváth Bálint",
-    "goals": 35,
-    "matches": 21,
+    "goals": 36,
+    "matches": 22,
     "hatTricks": 2
    },
    {
     "name": "Horváth Dávid",
-    "goals": 24,
-    "matches": 17,
+    "goals": 26,
+    "matches": 18,
     "hatTricks": 1
    },
    {
@@ -795,6 +795,12 @@
     "hatTricks": 0
    },
    {
+    "name": "Horváth Zalán",
+    "goals": 7,
+    "matches": 4,
+    "hatTricks": 1
+   },
+   {
     "name": "Kovacsics Márk Bence",
     "goals": 7,
     "matches": 5,
@@ -805,12 +811,6 @@
     "goals": 7,
     "matches": 5,
     "hatTricks": 0
-   },
-   {
-    "name": "Horváth Zalán",
-    "goals": 6,
-    "matches": 3,
-    "hatTricks": 1
    },
    {
     "name": "Fülöp Gergő",

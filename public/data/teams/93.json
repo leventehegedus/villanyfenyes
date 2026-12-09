@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 5,
-    "drawn": 1,
+    "drawn": 2,
     "lost": 4,
-    "goalsFor": 50,
-    "goalsAgainst": 44,
-    "points": 16
+    "goalsFor": 56,
+    "goalsAgainst": 50,
+    "points": 17
    }
   },
   {
@@ -434,6 +434,19 @@
     "goalsAgainst": 4,
     "points": 3
    }
+  },
+  {
+   "teamId": "238",
+   "name": "Jézus tanítványai",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 1,
+    "lost": 0,
+    "goalsFor": 6,
+    "goalsAgainst": 6,
+    "points": 1
+   }
   }
  ],
  "records": {
@@ -533,8 +546,8 @@
  "cleanSheets": 2,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 53,
-  "coveredMatches": 53,
+  "playedMatches": 54,
+  "coveredMatches": 54,
   "rows": [
    {
     "name": "Horváth Olivér",

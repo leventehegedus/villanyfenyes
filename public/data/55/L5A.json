@@ -55,14 +55,14 @@
    "name": "Massive attack"
   },
   {
-   "id": "169",
-   "siteId": 169,
-   "name": "Se Villa Se Kanál"
-  },
-  {
    "id": "209",
    "siteId": 209,
    "name": "FC SÖR"
+  },
+  {
+   "id": "169",
+   "siteId": 169,
+   "name": "Se Villa Se Kanál"
   }
  ],
  "standings": [
@@ -221,31 +221,31 @@
   },
   {
    "position": 11,
-   "teamId": "169",
+   "teamId": "209",
    "played": 9,
    "won": 1,
    "drawn": 2,
    "lost": 6,
-   "goalsFor": 28,
-   "goalsAgainst": 60,
-   "goalDiff": -32,
+   "goalsFor": 32,
+   "goalsAgainst": 41,
+   "goalDiff": -9,
+   "points": 5,
+   "markers": []
+  },
+  {
+   "position": 12,
+   "teamId": "169",
+   "played": 10,
+   "won": 1,
+   "drawn": 2,
+   "lost": 7,
+   "goalsFor": 31,
+   "goalsAgainst": 68,
+   "goalDiff": -37,
    "points": 5,
    "markers": [
     "lossStreak"
    ]
-  },
-  {
-   "position": 12,
-   "teamId": "209",
-   "played": 8,
-   "won": 0,
-   "drawn": 2,
-   "lost": 6,
-   "goalsFor": 24,
-   "goalsAgainst": 38,
-   "goalDiff": -14,
-   "points": 2,
-   "markers": []
   }
  ],
  "matches": [
@@ -2320,7 +2320,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
    "id": "56520",
@@ -2411,9 +2411,9 @@
    "awayTeamId": "209",
    "kickoff": "2026-12-03T18:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 3,
+   "awayGoals": 8,
+   "status": "played",
    "scorers": [
     {
      "name": "Nérer Donát",
@@ -2446,7 +2446,7 @@
      "teamId": "209"
     }
    ],
-   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
    "id": "57455",
@@ -2461,28 +2461,28 @@
    "scorers": [
     {
      "name": "Kozma Márton",
-     "goals": 1,
-     "teamId": "151"
+     "teamId": "151",
+     "goals": 1
     },
     {
      "name": "Dobos-Kovács Mihály",
-     "goals": 1,
-     "teamId": "151"
+     "teamId": "151",
+     "goals": 1
     },
     {
      "name": "Kozma-Bognár Levente",
-     "goals": 1,
-     "teamId": "151"
+     "teamId": "151",
+     "goals": 1
     },
     {
      "name": "Horváth János András",
-     "goals": 1,
-     "teamId": "151"
+     "teamId": "151",
+     "goals": 1
     },
     {
      "name": "Bodroghy Kristóf",
-     "goals": 1,
-     "teamId": "151"
+     "teamId": "151",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-08T18:25:08.592Z"
@@ -2681,16 +2681,6 @@
    "matchesPlayed": 8
   },
   {
-   "teamId": "169",
-   "bestLeague": "L5A",
-   "topScorer": {
-    "name": "Madarász viktor",
-    "goals": 4
-   },
-   "seasonsCount": 4,
-   "matchesPlayed": 9
-  },
-  {
    "teamId": "209",
    "bestLeague": "L3A",
    "topScorer": {
@@ -2698,7 +2688,17 @@
     "goals": 5
    },
    "seasonsCount": 5,
-   "matchesPlayed": 8
+   "matchesPlayed": 9
+  },
+  {
+   "teamId": "169",
+   "bestLeague": "L5A",
+   "topScorer": {
+    "name": "Madarász viktor",
+    "goals": 4
+   },
+   "seasonsCount": 4,
+   "matchesPlayed": 10
   }
  ]
 }

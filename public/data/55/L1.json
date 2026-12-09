@@ -116,14 +116,14 @@
   {
    "position": 4,
    "teamId": "100",
-   "played": 10,
-   "won": 6,
+   "played": 11,
+   "won": 7,
    "drawn": 1,
    "lost": 3,
-   "goalsFor": 38,
-   "goalsAgainst": 30,
-   "goalDiff": 8,
-   "points": 19,
+   "goalsFor": 47,
+   "goalsAgainst": 32,
+   "goalDiff": 15,
+   "points": 22,
    "markers": [
     "fewConceded"
    ]
@@ -144,15 +144,17 @@
   {
    "position": 6,
    "teamId": "93",
-   "played": 10,
+   "played": 11,
    "won": 5,
-   "drawn": 1,
+   "drawn": 2,
    "lost": 4,
-   "goalsFor": 50,
-   "goalsAgainst": 44,
+   "goalsFor": 56,
+   "goalsAgainst": 50,
    "goalDiff": 6,
-   "points": 16,
-   "markers": []
+   "points": 17,
+   "markers": [
+    "manyGoals"
+   ]
   },
   {
    "position": 7,
@@ -170,17 +172,15 @@
   {
    "position": 8,
    "teamId": "238",
-   "played": 10,
+   "played": 11,
    "won": 4,
-   "drawn": 0,
+   "drawn": 1,
    "lost": 6,
-   "goalsFor": 36,
-   "goalsAgainst": 48,
+   "goalsFor": 42,
+   "goalsAgainst": 54,
    "goalDiff": -12,
-   "points": 12,
-   "markers": [
-    "lossStreak"
-   ]
+   "points": 13,
+   "markers": []
   },
   {
    "position": 9,
@@ -200,13 +200,13 @@
   {
    "position": 10,
    "teamId": "149",
-   "played": 10,
+   "played": 11,
    "won": 3,
    "drawn": 0,
-   "lost": 7,
-   "goalsFor": 23,
-   "goalsAgainst": 45,
-   "goalDiff": -22,
+   "lost": 8,
+   "goalsFor": 25,
+   "goalsAgainst": 54,
+   "goalDiff": -29,
    "points": 9,
    "markers": [
     "lossStreak",
@@ -2531,9 +2531,9 @@
    "awayTeamId": "149",
    "kickoff": "2026-12-03T19:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 9,
+   "awayGoals": 2,
+   "status": "played",
    "scorers": [
     {
      "name": "Füle András",
@@ -2556,7 +2556,7 @@
      "teamId": "100"
     }
    ],
-   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
    "id": "48299",
@@ -2565,9 +2565,9 @@
    "awayTeamId": "93",
    "kickoff": "2026-12-03T20:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 6,
+   "awayGoals": 6,
+   "status": "played",
    "scorers": [
     {
      "name": "Gelics Márton",
@@ -2595,7 +2595,7 @@
      "teamId": "238"
     }
    ],
-   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   }
  ],
  "summaries": [
@@ -2637,7 +2637,7 @@
     "goals": 8
    },
    "seasonsCount": 21,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "90",
@@ -2657,7 +2657,7 @@
     "goals": 10
    },
    "seasonsCount": 24,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "94",
@@ -2677,7 +2677,7 @@
     "goals": 10
    },
    "seasonsCount": 7,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "108",
@@ -2697,7 +2697,7 @@
     "goals": 5
    },
    "seasonsCount": 9,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "166",

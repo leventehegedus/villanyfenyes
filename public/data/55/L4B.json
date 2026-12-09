@@ -2321,7 +2321,7 @@
      "teamId": "141"
     }
    ],
-   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
    "id": "57472",
@@ -2334,7 +2334,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
    "id": "57516",
@@ -2368,20 +2368,41 @@
      "teamId": "1508"
     }
    ],
-   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
-   "id": "x-55-L4B-202612081900-viktory-fc-felizgatott-makaronik",
-   "siteId": null,
+   "id": "57559",
+   "siteId": 57559,
    "homeTeamId": "130",
    "awayTeamId": "1482",
    "kickoff": "2026-12-08T19:00:00.000Z",
    "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [
+    {
+     "name": "Pusztai Dániel",
+     "goals": 4,
+     "teamId": "1482"
+    },
+    {
+     "name": "Csupor Albert Dezső",
+     "goals": 3,
+     "teamId": "1482"
+    },
+    {
+     "name": "Kenéz Holczer",
+     "goals": 2,
+     "teamId": "1482"
+    },
+    {
+     "name": "Szőllősy Tamás",
+     "goals": 1,
+     "teamId": "1482"
+    }
+   ],
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
    "id": "x-55-L4B-202612111900-grund-se-whiskey-tango-foxtrot",

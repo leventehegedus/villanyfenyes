@@ -40,6 +40,11 @@
    "name": "EjakuLazio"
   },
   {
+   "id": "118",
+   "siteId": 118,
+   "name": "Atletico Vasutas SE"
+  },
+  {
    "id": "202",
    "siteId": 202,
    "name": "Szupermegaistencsászárüber"
@@ -53,11 +58,6 @@
    "id": "124",
    "siteId": 124,
    "name": "Esélyetek SE"
-  },
-  {
-   "id": "118",
-   "siteId": 118,
-   "name": "Atletico Vasutas SE"
   },
   {
    "id": "159",
@@ -162,21 +162,31 @@
   {
    "position": 7,
    "teamId": "230",
-   "played": 8,
+   "played": 9,
    "won": 4,
    "drawn": 0,
-   "lost": 4,
-   "goalsFor": 27,
-   "goalsAgainst": 33,
-   "goalDiff": -6,
+   "lost": 5,
+   "goalsFor": 32,
+   "goalsAgainst": 39,
+   "goalDiff": -7,
    "points": 12,
-   "markers": [
-    "winStreak",
-    "fewConceded"
-   ]
+   "markers": []
   },
   {
    "position": 8,
+   "teamId": "118",
+   "played": 9,
+   "won": 3,
+   "drawn": 2,
+   "lost": 4,
+   "goalsFor": 46,
+   "goalsAgainst": 51,
+   "goalDiff": -5,
+   "points": 11,
+   "markers": []
+  },
+  {
+   "position": 9,
    "teamId": "202",
    "played": 9,
    "won": 3,
@@ -191,7 +201,7 @@
    ]
   },
   {
-   "position": 9,
+   "position": 10,
    "teamId": "77",
    "played": 10,
    "won": 3,
@@ -206,7 +216,7 @@
    ]
   },
   {
-   "position": 10,
+   "position": 11,
    "teamId": "124",
    "played": 10,
    "won": 2,
@@ -216,19 +226,6 @@
    "goalsAgainst": 48,
    "goalDiff": -4,
    "points": 9,
-   "markers": []
-  },
-  {
-   "position": 11,
-   "teamId": "118",
-   "played": 8,
-   "won": 2,
-   "drawn": 2,
-   "lost": 4,
-   "goalsFor": 40,
-   "goalsAgainst": 46,
-   "goalDiff": -6,
-   "points": 8,
    "markers": [
     "relegation"
    ]
@@ -2203,7 +2200,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
    "id": "57447",
@@ -2212,9 +2209,9 @@
    "awayTeamId": "230",
    "kickoff": "2026-12-03T20:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 6,
+   "awayGoals": 5,
+   "status": "played",
    "scorers": [
     {
      "name": "Fehér András",
@@ -2237,11 +2234,11 @@
      "teamId": "118"
     }
    ],
-   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
-   "id": "x-55-L3C-202612081700-ejakulazio-troger-fc",
-   "siteId": null,
+   "id": "57545",
+   "siteId": 57545,
    "homeTeamId": "230",
    "awayTeamId": "1496",
    "kickoff": "2026-12-08T17:00:00.000Z",
@@ -2249,8 +2246,8 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": null,
-   "detailFetchedAt": null
+   "scorers": [],
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
    "id": "x-55-L3C-202612091700-szupermegaistencsaszaruber-susu-fc",
@@ -2426,7 +2423,17 @@
     "goals": 4
    },
    "seasonsCount": 37,
-   "matchesPlayed": 8
+   "matchesPlayed": 9
+  },
+  {
+   "teamId": "118",
+   "bestLeague": "L3C",
+   "topScorer": {
+    "name": "Zámbó Bence",
+    "goals": 8
+   },
+   "seasonsCount": 8,
+   "matchesPlayed": 9
   },
   {
    "teamId": "202",
@@ -2457,16 +2464,6 @@
    },
    "seasonsCount": 24,
    "matchesPlayed": 10
-  },
-  {
-   "teamId": "118",
-   "bestLeague": "L3C",
-   "topScorer": {
-    "name": "Zámbó Bence",
-    "goals": 8
-   },
-   "seasonsCount": 8,
-   "matchesPlayed": 8
   },
   {
    "teamId": "159",

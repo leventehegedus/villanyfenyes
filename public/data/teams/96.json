@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L4D",
    "finished": false,
-   "position": 6,
+   "position": 3,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 7,
-    "won": 2,
+    "played": 8,
+    "won": 3,
     "drawn": 3,
     "lost": 2,
-    "goalsFor": 40,
-    "goalsAgainst": 30,
-    "points": 9
+    "goalsFor": 46,
+    "goalsAgainst": 33,
+    "points": 12
    }
   }
  ],
@@ -115,6 +115,19 @@
     "goalsAgainst": 4,
     "points": 0
    }
+  },
+  {
+   "teamId": "65",
+   "name": "Polak Kiddos",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 6,
+    "goalsAgainst": 3,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -152,19 +165,19 @@
    "from": {
     "seasonId": 55,
     "league": "L4D",
-    "matchId": "57165",
-    "kickoff": "2026-11-03T17:00:00.000Z",
-    "opponentId": "189",
-    "goalsFor": 5,
+    "matchId": "57467",
+    "kickoff": "2026-12-03T18:00:00.000Z",
+    "opponentId": "65",
+    "goalsFor": 6,
     "goalsAgainst": 3
    },
    "to": {
     "seasonId": 55,
     "league": "L4D",
-    "matchId": "57165",
-    "kickoff": "2026-11-03T17:00:00.000Z",
-    "opponentId": "189",
-    "goalsFor": 5,
+    "matchId": "57467",
+    "kickoff": "2026-12-03T18:00:00.000Z",
+    "opponentId": "65",
+    "goalsFor": 6,
     "goalsAgainst": 3
    }
   },
@@ -214,19 +227,25 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
+  "playedMatches": 8,
+  "coveredMatches": 8,
   "rows": [
    {
     "name": "Lukács Zénó",
-    "goals": 10,
-    "matches": 4,
+    "goals": 11,
+    "matches": 5,
     "hatTricks": 2
    },
    {
     "name": "Dr. Csokonay Gergő",
     "goals": 7,
     "matches": 5,
+    "hatTricks": 1
+   },
+   {
+    "name": "Lukács Krisztián",
+    "goals": 6,
+    "matches": 4,
     "hatTricks": 1
    },
    {
@@ -254,19 +273,13 @@
     "hatTricks": 0
    },
    {
-    "name": "Lukács Krisztián",
+    "name": "Rideg Viktor",
     "goals": 3,
-    "matches": 3,
+    "matches": 2,
     "hatTricks": 0
    },
    {
     "name": "Dr. Sárai Bálint Zsombor",
-    "goals": 1,
-    "matches": 1,
-    "hatTricks": 0
-   },
-   {
-    "name": "Rideg Viktor",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0

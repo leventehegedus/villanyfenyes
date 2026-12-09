@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 4,
     "drawn": 1,
-    "lost": 4,
-    "goalsFor": 42,
-    "goalsAgainst": 45,
+    "lost": 5,
+    "goalsFor": 43,
+    "goalsAgainst": 50,
     "points": 13
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 6,
     "points": 0
    }
+  },
+  {
+   "teamId": "210",
+   "name": "PITE FC",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 1,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -240,8 +253,8 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Nádasdi Péter",
@@ -251,8 +264,8 @@
    },
    {
     "name": "Purosz Leonidasz",
-    "goals": 9,
-    "matches": 3,
+    "goals": 10,
+    "matches": 4,
     "hatTricks": 2
    },
    {

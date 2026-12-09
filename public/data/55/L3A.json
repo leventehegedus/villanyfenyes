@@ -200,8 +200,7 @@
    "goalDiff": -34,
    "points": 11,
    "markers": [
-    "lossStreak",
-    "manyGoals"
+    "lossStreak"
    ]
   },
   {
@@ -2508,20 +2507,20 @@
      "teamId": "1480"
     }
    ],
-   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
-   "id": "x-55-L3A-202612081900-more-czuczor-more-party-penisz-land",
-   "siteId": null,
+   "id": "57529",
+   "siteId": 57529,
    "homeTeamId": "161",
    "awayTeamId": "208",
    "kickoff": "2026-12-08T19:00:00.000Z",
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
    "id": "x-55-L3A-202612101800-100-as-odds-krumplivanelado",
@@ -2617,7 +2616,7 @@
    "teamId": "26",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Zsoldos Áron",
+    "name": "Orosz Dávid",
     "goals": 5
    },
    "seasonsCount": 9,

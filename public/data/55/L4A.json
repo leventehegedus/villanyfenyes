@@ -50,14 +50,14 @@
    "name": "Kispályások"
   },
   {
-   "id": "205",
-   "siteId": 205,
-   "name": "KFC Light"
-  },
-  {
    "id": "34",
    "siteId": 34,
    "name": "Semmi DADDA"
+  },
+  {
+   "id": "205",
+   "siteId": 205,
+   "name": "KFC Light"
   },
   {
    "id": "1523",
@@ -113,7 +113,6 @@
    "points": 22,
    "markers": [
     "winStreak",
-    "manyGoals",
     "fewConceded"
    ]
   },
@@ -144,9 +143,7 @@
    "goalsAgainst": 53,
    "goalDiff": 2,
    "points": 15,
-   "markers": [
-    "manyGoals"
-   ]
+   "markers": []
   },
   {
    "position": 6,
@@ -179,17 +176,16 @@
   {
    "position": 8,
    "teamId": "152",
-   "played": 9,
+   "played": 10,
    "won": 3,
    "drawn": 2,
-   "lost": 4,
-   "goalsFor": 28,
-   "goalsAgainst": 36,
-   "goalDiff": -8,
+   "lost": 5,
+   "goalsFor": 32,
+   "goalsAgainst": 41,
+   "goalDiff": -9,
    "points": 11,
    "markers": [
-    "lossStreak",
-    "fewConceded"
+    "lossStreak"
    ]
   },
   {
@@ -209,6 +205,22 @@
   },
   {
    "position": 10,
+   "teamId": "34",
+   "played": 9,
+   "won": 3,
+   "drawn": 0,
+   "lost": 6,
+   "goalsFor": 36,
+   "goalsAgainst": 57,
+   "goalDiff": -21,
+   "points": 9,
+   "markers": [
+    "winStreak",
+    "relegation"
+   ]
+  },
+  {
+   "position": 11,
    "teamId": "205",
    "played": 9,
    "won": 2,
@@ -220,21 +232,6 @@
    "points": 6,
    "markers": [
     "lossStreak",
-    "relegation"
-   ]
-  },
-  {
-   "position": 11,
-   "teamId": "34",
-   "played": 8,
-   "won": 2,
-   "drawn": 0,
-   "lost": 6,
-   "goalsFor": 31,
-   "goalsAgainst": 53,
-   "goalDiff": -22,
-   "points": 6,
-   "markers": [
     "relegation"
    ]
   },
@@ -2314,9 +2311,9 @@
    "awayTeamId": "152",
    "kickoff": "2026-12-03T17:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 5,
+   "awayGoals": 4,
+   "status": "played",
    "scorers": [
     {
      "name": "Weibl Gergely",
@@ -2329,7 +2326,7 @@
      "teamId": "34"
     }
    ],
-   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
    "id": "57509",
@@ -2342,20 +2339,20 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
-   "id": "x-55-L4A-202612082000-semmi-dadda-gabriel-jesus",
-   "siteId": null,
+   "id": "57541",
+   "siteId": 57541,
    "homeTeamId": "34",
    "awayTeamId": "36",
    "kickoff": "2026-12-08T20:00:00.000Z",
    "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
    "id": "x-55-L4A-202612101700-nocc-kanti-entspannter-team",
@@ -2501,7 +2498,7 @@
    "teamId": "1471",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Daróczi Péter",
+    "name": "Papp Zsombor István",
     "goals": 3
    },
    "seasonsCount": 4,
@@ -2515,7 +2512,7 @@
     "goals": 5
    },
    "seasonsCount": 22,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "20",
@@ -2528,6 +2525,16 @@
    "matchesPlayed": 10
   },
   {
+   "teamId": "34",
+   "bestLeague": "L2B",
+   "topScorer": {
+    "name": "Farkas Márton",
+    "goals": 5
+   },
+   "seasonsCount": 13,
+   "matchesPlayed": 9
+  },
+  {
    "teamId": "205",
    "bestLeague": "L3A",
    "topScorer": {
@@ -2536,16 +2543,6 @@
    },
    "seasonsCount": 6,
    "matchesPlayed": 9
-  },
-  {
-   "teamId": "34",
-   "bestLeague": "L2B",
-   "topScorer": {
-    "name": "Rajnai Gábor",
-    "goals": 5
-   },
-   "seasonsCount": 13,
-   "matchesPlayed": 8
   },
   {
    "teamId": "1523",

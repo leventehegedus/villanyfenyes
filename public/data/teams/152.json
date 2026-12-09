@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 3,
     "drawn": 2,
-    "lost": 4,
-    "goalsFor": 28,
-    "goalsAgainst": 36,
+    "lost": 5,
+    "goalsFor": 32,
+    "goalsAgainst": 41,
     "points": 11
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 5,
     "points": 0
    }
+  },
+  {
+   "teamId": "34",
+   "name": "Semmi DADDA",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 4,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -216,7 +229,7 @@
    }
   },
   "loss": {
-   "length": 3,
+   "length": 4,
    "from": {
     "seasonId": 55,
     "league": "L4A",
@@ -229,10 +242,10 @@
    "to": {
     "seasonId": 55,
     "league": "L4A",
-    "matchId": "57425",
-    "kickoff": "2026-11-27T17:00:00.000Z",
-    "opponentId": "1520",
-    "goalsFor": 0,
+    "matchId": "57476",
+    "kickoff": "2026-12-03T17:00:00.000Z",
+    "opponentId": "34",
+    "goalsFor": 4,
     "goalsAgainst": 5
    }
   }
@@ -240,8 +253,8 @@
  "cleanSheets": 0,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Kalenda Mihály",

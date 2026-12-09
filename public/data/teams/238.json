@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 4,
-    "drawn": 0,
+    "drawn": 1,
     "lost": 6,
-    "goalsFor": 36,
-    "goalsAgainst": 48,
-    "points": 12
+    "goalsFor": 42,
+    "goalsAgainst": 54,
+    "points": 13
    }
   }
  ],
@@ -154,6 +154,19 @@
     "goalsAgainst": 8,
     "points": 0
    }
+  },
+  {
+   "teamId": "93",
+   "name": "Milinte te szemét Club de Football",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 1,
+    "lost": 0,
+    "goalsFor": 6,
+    "goalsAgainst": 6,
+    "points": 1
+   }
   }
  ],
  "records": {
@@ -253,13 +266,19 @@
  "cleanSheets": 0,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Gauzer Levente",
-    "goals": 8,
-    "matches": 6,
+    "goals": 9,
+    "matches": 7,
+    "hatTricks": 0
+   },
+   {
+    "name": "Gelics Márton",
+    "goals": 9,
+    "matches": 7,
     "hatTricks": 0
    },
    {
@@ -269,15 +288,15 @@
     "hatTricks": 2
    },
    {
-    "name": "Gelics Márton",
-    "goals": 7,
-    "matches": 6,
-    "hatTricks": 0
-   },
-   {
     "name": "Maafi Dávid",
     "goals": 4,
     "matches": 3,
+    "hatTricks": 0
+   },
+   {
+    "name": "Szűcs Balázs",
+    "goals": 4,
+    "matches": 4,
     "hatTricks": 0
    },
    {
@@ -287,14 +306,14 @@
     "hatTricks": 0
    },
    {
-    "name": "Szűcs Balázs",
+    "name": "Rimóczi Tamás",
     "goals": 3,
-    "matches": 3,
+    "matches": 2,
     "hatTricks": 0
    },
    {
-    "name": "Rimóczi Tamás",
-    "goals": 2,
+    "name": "Mlecsenkov Mátyás",
+    "goals": 1,
     "matches": 1,
     "hatTricks": 0
    }

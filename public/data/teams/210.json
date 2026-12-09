@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 8,
-    "won": 2,
+    "played": 9,
+    "won": 3,
     "drawn": 1,
     "lost": 5,
-    "goalsFor": 24,
-    "goalsAgainst": 29,
-    "points": 7
+    "goalsFor": 29,
+    "goalsAgainst": 30,
+    "points": 10
    }
   }
  ],
@@ -128,17 +128,30 @@
     "goalsAgainst": 2,
     "points": 0
    }
+  },
+  {
+   "teamId": "1504",
+   "name": "Fényév FC",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 1,
+    "points": 3
+   }
   }
  ],
  "records": {
   "biggestWin": {
    "seasonId": 55,
    "league": "L4C",
-   "matchId": "56591",
-   "kickoff": "2026-09-07T19:00:00.000Z",
-   "opponentId": "1513",
-   "goalsFor": 8,
-   "goalsAgainst": 4
+   "matchId": "57569",
+   "kickoff": "2026-12-07T17:00:00.000Z",
+   "opponentId": "1504",
+   "goalsFor": 5,
+   "goalsAgainst": 1
   },
   "biggestDefeat": {
    "seasonId": 55,
@@ -165,20 +178,20 @@
    "from": {
     "seasonId": 55,
     "league": "L4C",
-    "matchId": "57145",
-    "kickoff": "2026-11-03T19:00:00.000Z",
-    "opponentId": "137",
+    "matchId": "57569",
+    "kickoff": "2026-12-07T17:00:00.000Z",
+    "opponentId": "1504",
     "goalsFor": 5,
-    "goalsAgainst": 3
+    "goalsAgainst": 1
    },
    "to": {
     "seasonId": 55,
     "league": "L4C",
-    "matchId": "57145",
-    "kickoff": "2026-11-03T19:00:00.000Z",
-    "opponentId": "137",
+    "matchId": "57569",
+    "kickoff": "2026-12-07T17:00:00.000Z",
+    "opponentId": "1504",
     "goalsFor": 5,
-    "goalsAgainst": 3
+    "goalsAgainst": 1
    }
   },
   "unbeaten": {
@@ -227,19 +240,19 @@
  "cleanSheets": 0,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Wochna Bence",
-    "goals": 9,
-    "matches": 5,
+    "goals": 11,
+    "matches": 6,
     "hatTricks": 1
    },
    {
     "name": "Kristóf Horváth",
-    "goals": 7,
-    "matches": 3,
+    "goals": 8,
+    "matches": 4,
     "hatTricks": 1
    },
    {
@@ -249,13 +262,13 @@
     "hatTricks": 0
    },
    {
-    "name": "Halász Balázs",
-    "goals": 2,
-    "matches": 1,
+    "name": "Jani Botond",
+    "goals": 4,
+    "matches": 2,
     "hatTricks": 0
    },
    {
-    "name": "Jani Botond",
+    "name": "Halász Balázs",
     "goals": 2,
     "matches": 1,
     "hatTricks": 0

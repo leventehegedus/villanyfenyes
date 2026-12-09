@@ -2634,11 +2634,11 @@
      "teamId": "39"
     }
    ],
-   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
-   "id": "x-55-L3D-202612081800-koma-sutra-elo-ige",
-   "siteId": null,
+   "id": "57515",
+   "siteId": 57515,
    "homeTeamId": "196",
    "awayTeamId": "1511",
    "kickoff": "2026-12-08T18:00:00.000Z",
@@ -2646,8 +2646,19 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": null,
-   "detailFetchedAt": null
+   "scorers": [
+    {
+     "name": "Hegyi József Gergely",
+     "goals": 3,
+     "teamId": "1511"
+    },
+    {
+     "name": "Tóth Bálint Tamás",
+     "goals": 2,
+     "teamId": "1511"
+    }
+   ],
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
    "id": "x-55-L3D-202612091700-nagykiralyok-alacsony-elvarasok",
@@ -2770,7 +2781,7 @@
    "teamId": "84",
    "bestLeague": "L3C",
    "topScorer": {
-    "name": "Tóth Artúr Benedek",
+    "name": "Grósz Bence",
     "goals": 5
    },
    "seasonsCount": 7,

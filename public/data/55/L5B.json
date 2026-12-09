@@ -153,8 +153,7 @@
    "goalDiff": 1,
    "points": 14,
    "markers": [
-    "winStreak",
-    "manyGoals"
+    "winStreak"
    ]
   },
   {
@@ -2190,13 +2189,13 @@
    "scorers": [
     {
      "name": "Németh Bence",
-     "goals": 1,
-     "teamId": "58"
+     "teamId": "58",
+     "goals": 1
     },
     {
      "name": "Hoós Marcell",
-     "goals": 4,
-     "teamId": "228"
+     "teamId": "228",
+     "goals": 4
     }
    ],
    "detailFetchedAt": "2026-12-08T18:25:08.592Z"
@@ -2238,7 +2237,7 @@
      "teamId": "125"
     }
    ],
-   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
    "id": "57469",
@@ -2306,7 +2305,7 @@
      "teamId": "105"
     }
    ],
-   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
    "id": "x-55-L5B-202612091800-alibi-fc-sordogok",
@@ -2511,7 +2510,7 @@
    "teamId": "1559",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Hudi Martin",
+    "name": "Budai Bálint",
     "goals": 3
    },
    "seasonsCount": 1,
@@ -2531,7 +2530,7 @@
    "teamId": "1564",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Biró Tamás",
+    "name": "Mogyorósi Áron",
     "goals": 3
    },
    "seasonsCount": 1,

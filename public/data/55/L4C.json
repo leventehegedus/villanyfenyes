@@ -128,7 +128,6 @@
    "points": 18,
    "markers": [
     "winStreak",
-    "manyGoals",
     "fewConceded"
    ]
   },
@@ -165,15 +164,17 @@
   {
    "position": 7,
    "teamId": "1504",
-   "played": 9,
+   "played": 10,
    "won": 4,
    "drawn": 1,
-   "lost": 4,
-   "goalsFor": 42,
-   "goalsAgainst": 45,
-   "goalDiff": -3,
+   "lost": 5,
+   "goalsFor": 43,
+   "goalsAgainst": 50,
+   "goalDiff": -7,
    "points": 13,
-   "markers": []
+   "markers": [
+    "lossStreak"
+   ]
   },
   {
    "position": 8,
@@ -208,16 +209,15 @@
   {
    "position": 10,
    "teamId": "210",
-   "played": 9,
-   "won": 2,
+   "played": 10,
+   "won": 3,
    "drawn": 1,
    "lost": 6,
-   "goalsFor": 28,
-   "goalsAgainst": 35,
-   "goalDiff": -7,
-   "points": 7,
+   "goalsFor": 33,
+   "goalsAgainst": 36,
+   "goalDiff": -3,
+   "points": 10,
    "markers": [
-    "lossStreak",
     "fewConceded",
     "relegation"
    ]
@@ -2443,30 +2443,45 @@
    "awayTeamId": "1504",
    "kickoff": "2026-12-07T17:00:00.000Z",
    "venue": "Bogdánfy_2",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 5,
+   "awayGoals": 1,
+   "status": "played",
    "scorers": [
+    {
+     "name": "Jani Botond",
+     "goals": 2,
+     "teamId": "210"
+    },
+    {
+     "name": "Wochna Bence",
+     "goals": 2,
+     "teamId": "210"
+    },
+    {
+     "name": "Kristóf Horváth",
+     "goals": 1,
+     "teamId": "210"
+    },
     {
      "name": "Purosz Leonidasz",
      "goals": 1,
      "teamId": "1504"
     }
    ],
-   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
-   "id": "x-55-L4C-202612082000-bce-phd-goalbreakers-gabszk",
-   "siteId": null,
+   "id": "57547",
+   "siteId": 57547,
    "homeTeamId": "137",
    "awayTeamId": "147",
    "kickoff": "2026-12-08T20:00:00.000Z",
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
   },
   {
    "id": "x-55-L4C-202612091900-sorfoci-tipszmiksz",
@@ -2612,17 +2627,17 @@
    "teamId": "1504",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Pothóczki Ábel",
+    "name": "Purosz Leonidasz",
     "goals": 5
    },
    "seasonsCount": 3,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "1512",
    "bestLeague": "L4C",
    "topScorer": {
-    "name": "Péter Adrián",
+    "name": "Kis Ádám",
     "goals": 4
    },
    "seasonsCount": 2,
@@ -2646,7 +2661,7 @@
     "goals": 5
    },
    "seasonsCount": 7,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "173",

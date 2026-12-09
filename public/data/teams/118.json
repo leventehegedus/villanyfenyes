@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L3C",
    "finished": false,
-   "position": 11,
+   "position": 8,
    "teamsInLeague": 12,
-   "marker": "relegation",
+   "marker": null,
    "totals": {
-    "played": 8,
-    "won": 2,
+    "played": 9,
+    "won": 3,
     "drawn": 2,
     "lost": 4,
-    "goalsFor": 40,
-    "goalsAgainst": 46,
-    "points": 8
+    "goalsFor": 46,
+    "goalsAgainst": 51,
+    "points": 11
    }
   }
  ],
@@ -128,6 +128,19 @@
     "goalsAgainst": 5,
     "points": 1
    }
+  },
+  {
+   "teamId": "230",
+   "name": "EjakuLazio",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 6,
+    "goalsAgainst": 5,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -186,20 +199,20 @@
    "from": {
     "seasonId": 55,
     "league": "L3C",
-    "matchId": "56710",
-    "kickoff": "2026-09-24T16:00:00.000Z",
-    "opponentId": "202",
-    "goalsFor": 10,
+    "matchId": "57296",
+    "kickoff": "2026-11-17T19:00:00.000Z",
+    "opponentId": "192",
+    "goalsFor": 5,
     "goalsAgainst": 5
    },
    "to": {
     "seasonId": 55,
     "league": "L3C",
-    "matchId": "56919",
-    "kickoff": "2026-10-05T16:00:00.000Z",
-    "opponentId": "124",
-    "goalsFor": 7,
-    "goalsAgainst": 6
+    "matchId": "57447",
+    "kickoff": "2026-12-03T20:00:00.000Z",
+    "opponentId": "230",
+    "goalsFor": 6,
+    "goalsAgainst": 5
    }
   },
   "loss": {
@@ -227,8 +240,8 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Szabó Fülöp",
@@ -238,20 +251,20 @@
    },
    {
     "name": "Fehér András",
-    "goals": 6,
-    "matches": 3,
+    "goals": 8,
+    "matches": 4,
     "hatTricks": 1
    },
    {
     "name": "Szabó Árpád",
-    "goals": 6,
-    "matches": 2,
+    "goals": 8,
+    "matches": 3,
     "hatTricks": 1
    },
    {
     "name": "Tóth Gergő",
-    "goals": 5,
-    "matches": 4,
+    "goals": 6,
+    "matches": 5,
     "hatTricks": 0
    },
    {
@@ -261,13 +274,13 @@
     "hatTricks": 0
    },
    {
-    "name": "Fehér Dávid",
-    "goals": 2,
-    "matches": 2,
+    "name": "Molnár Levente",
+    "goals": 3,
+    "matches": 3,
     "hatTricks": 0
    },
    {
-    "name": "Molnár Levente",
+    "name": "Fehér Dávid",
     "goals": 2,
     "matches": 2,
     "hatTricks": 0

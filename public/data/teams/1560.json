@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": "promotion",
    "totals": {
-    "played": 9,
-    "won": 9,
+    "played": 10,
+    "won": 10,
     "drawn": 0,
     "lost": 0,
-    "goalsFor": 82,
-    "goalsAgainst": 29,
-    "points": 27
+    "goalsFor": 88,
+    "goalsAgainst": 33,
+    "points": 30
    }
   }
  ],
@@ -141,6 +141,19 @@
     "goalsAgainst": 1,
     "points": 3
    }
+  },
+  {
+   "teamId": "1484",
+   "name": "Lábazati hibák",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 6,
+    "goalsAgainst": 4,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -166,7 +179,7 @@
  },
  "streaks": {
   "win": {
-   "length": 9,
+   "length": 10,
    "from": {
     "seasonId": 55,
     "league": "L5D",
@@ -179,15 +192,15 @@
    "to": {
     "seasonId": 55,
     "league": "L5D",
-    "matchId": "57616",
-    "kickoff": "2026-12-01T19:00:00.000Z",
-    "opponentId": "51",
-    "goalsFor": 4,
-    "goalsAgainst": 1
+    "matchId": "57465",
+    "kickoff": "2026-12-03T20:00:00.000Z",
+    "opponentId": "1484",
+    "goalsFor": 6,
+    "goalsAgainst": 4
    }
   },
   "unbeaten": {
-   "length": 9,
+   "length": 10,
    "from": {
     "seasonId": 55,
     "league": "L5D",
@@ -200,11 +213,11 @@
    "to": {
     "seasonId": 55,
     "league": "L5D",
-    "matchId": "57616",
-    "kickoff": "2026-12-01T19:00:00.000Z",
-    "opponentId": "51",
-    "goalsFor": 4,
-    "goalsAgainst": 1
+    "matchId": "57465",
+    "kickoff": "2026-12-03T20:00:00.000Z",
+    "opponentId": "1484",
+    "goalsFor": 6,
+    "goalsAgainst": 4
    }
   },
   "loss": null
@@ -212,19 +225,19 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Galovich Máté",
-    "goals": 20,
-    "matches": 6,
-    "hatTricks": 4
+    "goals": 23,
+    "matches": 7,
+    "hatTricks": 5
    },
    {
     "name": "Takács Ábel",
-    "goals": 14,
-    "matches": 6,
+    "goals": 16,
+    "matches": 7,
     "hatTricks": 3
    },
    {
@@ -241,8 +254,8 @@
    },
    {
     "name": "Páll Donát Domonkos",
-    "goals": 7,
-    "matches": 5,
+    "goals": 8,
+    "matches": 6,
     "hatTricks": 0
    },
    {

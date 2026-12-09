@@ -343,7 +343,7 @@
    "titles": 0,
    "l1Seasons": 13,
    "won": 53,
-   "goalsFor": 559
+   "goalsFor": 564
   },
   {
    "teamId": "964",
@@ -726,8 +726,8 @@
    "name": "Gyermekláncfűrész",
    "titles": 1,
    "l1Seasons": 9,
-   "won": 58,
-   "goalsFor": 528
+   "won": 59,
+   "goalsFor": 537
   },
   {
    "teamId": "69",
@@ -823,7 +823,7 @@
    "titles": 0,
    "l1Seasons": 5,
    "won": 26,
-   "goalsFor": 270
+   "goalsFor": 276
   },
   {
    "teamId": "246",
@@ -863,7 +863,7 @@
    "titles": 0,
    "l1Seasons": 4,
    "won": 16,
-   "goalsFor": 142
+   "goalsFor": 144
   },
   {
    "teamId": "90",
@@ -951,7 +951,7 @@
    "titles": 0,
    "l1Seasons": 1,
    "won": 4,
-   "goalsFor": 36
+   "goalsFor": 42
   },
   {
    "teamId": "108",
@@ -1226,20 +1226,20 @@
    "goalsFor": 36
   },
   {
+   "teamId": "118",
+   "name": "Atletico Vasutas SE",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 3,
+   "goalsFor": 46
+  },
+  {
    "teamId": "202",
    "name": "Szupermegaistencsászárüber",
    "titles": 0,
    "l1Seasons": 0,
    "won": 3,
    "goalsFor": 47
-  },
-  {
-   "teamId": "118",
-   "name": "Atletico Vasutas SE",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 2,
-   "goalsFor": 40
   },
   {
    "teamId": "159",
@@ -1391,7 +1391,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 3,
-   "goalsFor": 28
+   "goalsFor": 32
   },
   {
    "teamId": "20",
@@ -1402,20 +1402,20 @@
    "goalsFor": 28
   },
   {
+   "teamId": "34",
+   "name": "Semmi DADDA",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 2,
+   "goalsFor": 32
+  },
+  {
    "teamId": "205",
    "name": "KFC Light",
    "titles": 0,
    "l1Seasons": 0,
    "won": 2,
    "goalsFor": 22
-  },
-  {
-   "teamId": "34",
-   "name": "Semmi DADDA",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 1,
-   "goalsFor": 27
   },
   {
    "teamId": "1523",
@@ -1559,7 +1559,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
-   "goalsFor": 42
+   "goalsFor": 43
   },
   {
    "teamId": "1512",
@@ -1582,8 +1582,8 @@
    "name": "PITE FC",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 2,
-   "goalsFor": 24
+   "won": 3,
+   "goalsFor": 29
   },
   {
    "teamId": "173",
@@ -1618,12 +1618,20 @@
    "goalsFor": 61
   },
   {
+   "teamId": "96",
+   "name": "Egyenlők",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 3,
+   "goalsFor": 46
+  },
+  {
    "teamId": "65",
    "name": "Polak Kiddos",
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
-   "goalsFor": 31
+   "goalsFor": 34
   },
   {
    "teamId": "221",
@@ -1640,14 +1648,6 @@
    "l1Seasons": 0,
    "won": 4,
    "goalsFor": 31
-  },
-  {
-   "teamId": "96",
-   "name": "Egyenlők",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 2,
-   "goalsFor": 40
   },
   {
    "teamId": "50",
@@ -1778,20 +1778,20 @@
    "goalsFor": 24
   },
   {
+   "teamId": "209",
+   "name": "FC SÖR",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 1,
+   "goalsFor": 32
+  },
+  {
    "teamId": "169",
    "name": "Se Villa Se Kanál",
    "titles": 0,
    "l1Seasons": 0,
    "won": 1,
-   "goalsFor": 28
-  },
-  {
-   "teamId": "209",
-   "name": "FC SÖR",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 0,
-   "goalsFor": 24
+   "goalsFor": 31
   },
   {
    "teamId": "1533",
@@ -1990,8 +1990,8 @@
    "name": "Barátok FC",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 9,
-   "goalsFor": 82
+   "won": 10,
+   "goalsFor": 88
   },
   {
    "teamId": "1575",
@@ -2031,7 +2031,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
-   "goalsFor": 36
+   "goalsFor": 40
   },
   {
    "teamId": "1522",
@@ -2398,8 +2398,8 @@
    "name": "Dorsum",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 5,
-   "goalsFor": 68
+   "won": 6,
+   "goalsFor": 73
   },
   {
    "teamId": "1563",
@@ -2463,7 +2463,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 0,
-   "goalsFor": 19
+   "goalsFor": 20
   }
  ]
 }
