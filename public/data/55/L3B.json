@@ -2391,11 +2391,11 @@
    "scorers": [
     {
      "name": "Sörös Balázs",
-     "teamId": "190",
-     "goals": 3
+     "goals": 3,
+     "teamId": "190"
     }
    ],
-   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
+   "detailFetchedAt": "2026-12-09T05:45:12.821Z"
   },
   {
    "id": "57482",
@@ -2434,7 +2434,7 @@
      "teamId": "43"
     }
    ],
-   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
+   "detailFetchedAt": "2026-12-09T05:45:12.821Z"
   },
   {
    "id": "57528",
@@ -2447,7 +2447,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
+   "detailFetchedAt": "2026-12-09T05:45:12.821Z"
   },
   {
    "id": "57530",
@@ -2476,7 +2476,7 @@
      "teamId": "146"
     }
    ],
-   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
+   "detailFetchedAt": "2026-12-09T05:45:12.821Z"
   },
   {
    "id": "57505",
@@ -2510,7 +2510,7 @@
      "teamId": "190"
     }
    ],
-   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
+   "detailFetchedAt": "2026-12-09T05:45:12.821Z"
   },
   {
    "id": "x-55-L3B-202612141700-budai-bombazok-egri-kulonitmeny",

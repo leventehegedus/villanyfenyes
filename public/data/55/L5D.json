@@ -2289,18 +2289,18 @@
    "scorers": [
     {
      "name": "Galovich Máté",
-     "goals": 3,
-     "teamId": "1560"
+     "teamId": "1560",
+     "goals": 3
     },
     {
      "name": "Takács Ábel",
-     "goals": 2,
-     "teamId": "1560"
+     "teamId": "1560",
+     "goals": 2
     },
     {
      "name": "Páll Donát Domonkos",
-     "goals": 1,
-     "teamId": "1560"
+     "teamId": "1560",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-09T02:28:18.560Z"
@@ -2318,26 +2318,26 @@
    "scorers": [
     {
      "name": "Kardos Kristóf",
-     "teamId": "1522",
-     "goals": 6
+     "goals": 6,
+     "teamId": "1522"
     },
     {
      "name": "Varga Domonkos",
-     "teamId": "1575",
-     "goals": 5
+     "goals": 5,
+     "teamId": "1575"
     },
     {
      "name": "Jeney Máté András",
-     "teamId": "1575",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1575"
     },
     {
      "name": "Speer Bálint Bence",
-     "teamId": "1575",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1575"
     }
    ],
-   "detailFetchedAt": "2026-12-08T04:23:53.334Z"
+   "detailFetchedAt": "2026-12-09T05:45:12.821Z"
   },
   {
    "id": "57544",
@@ -2350,7 +2350,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
+   "detailFetchedAt": "2026-12-09T05:45:12.821Z"
   },
   {
    "id": "57548",
@@ -2363,7 +2363,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
+   "detailFetchedAt": "2026-12-09T05:45:12.821Z"
   },
   {
    "id": "57295",
@@ -2392,7 +2392,7 @@
      "teamId": "144"
     }
    ],
-   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
+   "detailFetchedAt": "2026-12-09T05:45:12.821Z"
   },
   {
    "id": "x-55-L5D-202612092000-bozok-cf-attacking",

@@ -2140,7 +2140,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
+   "detailFetchedAt": "2026-12-09T05:45:12.821Z"
   },
   {
    "id": "57473",
@@ -2155,18 +2155,18 @@
    "scorers": [
     {
      "name": "Kiss Krisztián",
-     "goals": 3,
-     "teamId": "91"
+     "teamId": "91",
+     "goals": 3
     },
     {
      "name": "Mészáros Balázs",
-     "goals": 1,
-     "teamId": "91"
+     "teamId": "91",
+     "goals": 1
     },
     {
      "name": "Szelényi Dániel",
-     "goals": 1,
-     "teamId": "91"
+     "teamId": "91",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-09T02:28:18.560Z"
@@ -2182,7 +2182,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
+   "detailFetchedAt": "2026-12-09T05:45:12.821Z"
   },
   {
    "id": "57561",
@@ -2195,7 +2195,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
+   "detailFetchedAt": "2026-12-09T05:45:12.821Z"
   },
   {
    "id": "x-55-L5H-202612091800-vakok-es-gyengenjatszok-fc-felvideki-brazilok",
@@ -2367,7 +2367,7 @@
    "teamId": "232",
    "bestLeague": "L5E",
    "topScorer": {
-    "name": "Oláh Boldizsár",
+    "name": "Krahling Illés",
     "goals": 4
    },
    "seasonsCount": 4,

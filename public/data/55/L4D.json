@@ -2577,18 +2577,18 @@
    "scorers": [
     {
      "name": "Lukács Krisztián",
-     "goals": 3,
-     "teamId": "96"
+     "teamId": "96",
+     "goals": 3
     },
     {
      "name": "Rideg Viktor",
-     "goals": 2,
-     "teamId": "96"
+     "teamId": "96",
+     "goals": 2
     },
     {
      "name": "Lukács Zénó",
-     "goals": 1,
-     "teamId": "96"
+     "teamId": "96",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-09T02:28:18.560Z"
@@ -2604,7 +2604,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
+   "detailFetchedAt": "2026-12-09T05:45:12.821Z"
   },
   {
    "id": "57526",
@@ -2617,7 +2617,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
+   "detailFetchedAt": "2026-12-09T05:45:12.821Z"
   },
   {
    "id": "x-55-L4D-202612091700-pasaref-fcb",
