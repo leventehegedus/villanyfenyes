@@ -2634,7 +2634,7 @@
      "teamId": "39"
     }
    ],
-   "detailFetchedAt": "2026-12-09T05:45:12.821Z"
+   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
   },
   {
    "id": "57515",
@@ -2658,20 +2658,20 @@
      "teamId": "1511"
     }
    ],
-   "detailFetchedAt": "2026-12-09T05:45:12.821Z"
+   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
   },
   {
-   "id": "x-55-L3D-202612091700-nagykiralyok-alacsony-elvarasok",
-   "siteId": null,
+   "id": "57546",
+   "siteId": 57546,
    "homeTeamId": "175",
    "awayTeamId": "194",
    "kickoff": "2026-12-09T17:00:00.000Z",
    "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
   },
   {
    "id": "x-55-L3D-202612091900-as-koma-kraken",
@@ -2682,7 +2682,7 @@
    "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
+   "status": "unknown",
    "scorers": null,
    "detailFetchedAt": null
   },
@@ -2781,7 +2781,7 @@
    "teamId": "84",
    "bestLeague": "L3C",
    "topScorer": {
-    "name": "Tóth Artúr Benedek",
+    "name": "Grósz Bence",
     "goals": 5
    },
    "seasonsCount": 7,

@@ -2237,7 +2237,7 @@
      "teamId": "125"
     }
    ],
-   "detailFetchedAt": "2026-12-09T05:45:12.821Z"
+   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
   },
   {
    "id": "57469",
@@ -2252,33 +2252,33 @@
    "scorers": [
     {
      "name": "Vámosi Márk",
-     "goals": 3,
-     "teamId": "1559"
+     "teamId": "1559",
+     "goals": 3
     },
     {
      "name": "Hudi Martin",
-     "goals": 1,
-     "teamId": "1559"
+     "teamId": "1559",
+     "goals": 1
     },
     {
      "name": "Biró Tamás",
-     "goals": 3,
-     "teamId": "1564"
+     "teamId": "1564",
+     "goals": 3
     },
     {
      "name": "Mogyorósi Áron",
-     "goals": 3,
-     "teamId": "1564"
+     "teamId": "1564",
+     "goals": 3
     },
     {
      "name": "Takáts Mátyás",
-     "goals": 1,
-     "teamId": "1564"
+     "teamId": "1564",
+     "goals": 1
     },
     {
      "name": "ádám szakács",
-     "goals": 1,
-     "teamId": "1564"
+     "teamId": "1564",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-09T05:45:12.821Z"
@@ -2295,6 +2295,21 @@
    "status": "unknown",
    "scorers": [
     {
+     "name": "Morvai Gábor",
+     "goals": 4,
+     "teamId": "24"
+    },
+    {
+     "name": "Szemes Péter",
+     "goals": 3,
+     "teamId": "24"
+    },
+    {
+     "name": "Beleznai Kornél",
+     "goals": 2,
+     "teamId": "24"
+    },
+    {
      "name": "Luter Alfonz Balázs",
      "goals": 2,
      "teamId": "105"
@@ -2305,33 +2320,33 @@
      "teamId": "105"
     }
    ],
-   "detailFetchedAt": "2026-12-09T05:45:12.821Z"
+   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
   },
   {
-   "id": "x-55-L5B-202612091800-alibi-fc-sordogok",
-   "siteId": null,
+   "id": "57531",
+   "siteId": 57531,
    "homeTeamId": "125",
    "awayTeamId": "1533",
    "kickoff": "2026-12-09T18:00:00.000Z",
    "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
   },
   {
-   "id": "x-55-L5B-202612091800-csendes-fifa-husvilla-tona-klubb",
-   "siteId": null,
+   "id": "57556",
+   "siteId": 57556,
    "homeTeamId": "215",
    "awayTeamId": "1564",
    "kickoff": "2026-12-09T18:00:00.000Z",
    "venue": "Bogdánfy_3",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
   },
   {
    "id": "x-55-L5B-202612101800-zomboss-energeng",
@@ -2450,7 +2465,7 @@
    "teamId": "24",
    "bestLeague": "L3B",
    "topScorer": {
-    "name": "Szemes Péter",
+    "name": "Morvai Gábor",
     "goals": 5
    },
    "seasonsCount": 23,

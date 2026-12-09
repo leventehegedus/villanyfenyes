@@ -1102,8 +1102,8 @@
    "name": "Calcio Budarossa",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 7,
-   "goalsFor": 62
+   "won": 8,
+   "goalsFor": 67
   },
   {
    "teamId": "30",
@@ -1130,6 +1130,14 @@
    "goalsFor": 37
   },
   {
+   "teamId": "146",
+   "name": "Lokomotív Akadémia",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 4,
+   "goalsFor": 56
+  },
+  {
    "teamId": "233",
    "name": "ReLazio",
    "titles": 0,
@@ -1138,12 +1146,12 @@
    "goalsFor": 55
   },
   {
-   "teamId": "146",
-   "name": "Lokomotív Akadémia",
+   "teamId": "43",
+   "name": "FE-C FC",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 4,
-   "goalsFor": 52
+   "won": 3,
+   "goalsFor": 34
   },
   {
    "teamId": "162",
@@ -1152,14 +1160,6 @@
    "l1Seasons": 0,
    "won": 4,
    "goalsFor": 39
-  },
-  {
-   "teamId": "43",
-   "name": "FE-C FC",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 3,
-   "goalsFor": 34
   },
   {
    "teamId": "27",
@@ -1530,6 +1530,14 @@
    "goalsFor": 44
   },
   {
+   "teamId": "47",
+   "name": "team miller",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 4,
+   "goalsFor": 51
+  },
+  {
    "teamId": "86",
    "name": "Sörfoci",
    "titles": 0,
@@ -1538,12 +1546,12 @@
    "goalsFor": 41
   },
   {
-   "teamId": "47",
-   "name": "team miller",
+   "teamId": "210",
+   "name": "PITE FC",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 4,
-   "goalsFor": 51
+   "won": 3,
+   "goalsFor": 29
   },
   {
    "teamId": "1513",
@@ -1576,14 +1584,6 @@
    "l1Seasons": 0,
    "won": 2,
    "goalsFor": 24
-  },
-  {
-   "teamId": "210",
-   "name": "PITE FC",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 3,
-   "goalsFor": 29
   },
   {
    "teamId": "173",
@@ -2026,20 +2026,20 @@
    "goalsFor": 31
   },
   {
+   "teamId": "1522",
+   "name": "Kókány És Mókány Bt.",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 4,
+   "goalsFor": 66
+  },
+  {
    "teamId": "1484",
    "name": "Lábazati hibák",
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
    "goalsFor": 40
-  },
-  {
-   "teamId": "1522",
-   "name": "Kókány És Mókány Bt.",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 4,
-   "goalsFor": 59
   },
   {
    "teamId": "155",
@@ -2055,7 +2055,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 2,
-   "goalsFor": 35
+   "goalsFor": 42
   },
   {
    "teamId": "83",

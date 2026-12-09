@@ -2603,8 +2603,29 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-09T05:45:12.821Z"
+   "scorers": [
+    {
+     "name": "Haag Domonkos",
+     "goals": 4,
+     "teamId": "1530"
+    },
+    {
+     "name": "Szabó Bence Péter",
+     "goals": 3,
+     "teamId": "1530"
+    },
+    {
+     "name": "Vigh Balázs",
+     "goals": 2,
+     "teamId": "1530"
+    },
+    {
+     "name": "Dudás Viktor",
+     "goals": 2,
+     "teamId": "1530"
+    }
+   ],
+   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
   },
   {
    "id": "57526",
@@ -2616,21 +2637,58 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-09T05:45:12.821Z"
+   "scorers": [
+    {
+     "name": "Kiss Balázs",
+     "goals": 5,
+     "teamId": "189"
+    },
+    {
+     "name": "Fodor András",
+     "goals": 3,
+     "teamId": "189"
+    },
+    {
+     "name": "Márton Tamássy",
+     "goals": 1,
+     "teamId": "189"
+    },
+    {
+     "name": "Roland Reményi",
+     "goals": 1,
+     "teamId": "189"
+    }
+   ],
+   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
   },
   {
-   "id": "x-55-L4D-202612091700-pasaref-fcb",
-   "siteId": null,
+   "id": "57517",
+   "siteId": 57517,
    "homeTeamId": "71",
    "awayTeamId": "1494",
    "kickoff": "2026-12-09T17:00:00.000Z",
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [
+    {
+     "name": "Szauer Miklós",
+     "goals": 3,
+     "teamId": "1494"
+    },
+    {
+     "name": "Schön Boldizsár",
+     "goals": 3,
+     "teamId": "1494"
+    },
+    {
+     "name": "Bayer Ákos",
+     "goals": 1,
+     "teamId": "1494"
+    }
+   ],
+   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
   },
   {
    "id": "x-55-L4D-202612101700-hoferovonat-egyenlok",
@@ -2746,7 +2804,7 @@
    "teamId": "65",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Mezei Adrián",
+    "name": "Molnár Máté",
     "goals": 3
    },
    "seasonsCount": 15,
@@ -2756,7 +2814,7 @@
    "teamId": "221",
    "bestLeague": "L4D",
    "topScorer": {
-    "name": "Marton Lázár",
+    "name": "Bangó-Fi Domonkos",
     "goals": 6
    },
    "seasonsCount": 4,
@@ -2776,7 +2834,7 @@
    "teamId": "50",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Kálóczi István",
+    "name": "Bakó Dávid",
     "goals": 7
    },
    "seasonsCount": 7,
@@ -2787,7 +2845,7 @@
    "bestLeague": "L3A",
    "topScorer": {
     "name": "Kiss Balázs",
-    "goals": 4
+    "goals": 5
    },
    "seasonsCount": 26,
    "matchesPlayed": 9
@@ -2826,7 +2884,7 @@
    "teamId": "1537",
    "bestLeague": "L4D",
    "topScorer": {
-    "name": "Szilágyi Bálint Zsolt",
+    "name": "Lukács Gergő",
     "goals": 5
    },
    "seasonsCount": 2,

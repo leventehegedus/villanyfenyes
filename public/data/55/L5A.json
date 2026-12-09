@@ -2461,44 +2461,44 @@
    "scorers": [
     {
      "name": "Kozma Márton",
-     "teamId": "151",
-     "goals": 1
+     "goals": 1,
+     "teamId": "151"
     },
     {
      "name": "Dobos-Kovács Mihály",
-     "teamId": "151",
-     "goals": 1
+     "goals": 1,
+     "teamId": "151"
     },
     {
      "name": "Kozma-Bognár Levente",
-     "teamId": "151",
-     "goals": 1
+     "goals": 1,
+     "teamId": "151"
     },
     {
      "name": "Horváth János András",
-     "teamId": "151",
-     "goals": 1
+     "goals": 1,
+     "teamId": "151"
     },
     {
      "name": "Bodroghy Kristóf",
-     "teamId": "151",
-     "goals": 1
+     "goals": 1,
+     "teamId": "151"
     }
    ],
-   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
+   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
   },
   {
-   "id": "x-55-L5A-202612091800-zartosztaly-massive-attack",
-   "siteId": null,
+   "id": "57508",
+   "siteId": 57508,
    "homeTeamId": "56",
    "awayTeamId": "120",
    "kickoff": "2026-12-09T18:00:00.000Z",
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
   },
   {
    "id": "x-55-L5A-202612101700-gepgolyak-csokihiany",

@@ -2140,7 +2140,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-09T05:45:12.821Z"
+   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
   },
   {
    "id": "57473",
@@ -2181,8 +2181,14 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-09T05:45:12.821Z"
+   "scorers": [
+    {
+     "name": "Beleon Barna",
+     "goals": 6,
+     "teamId": "1563"
+    }
+   ],
+   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
   },
   {
    "id": "57561",
@@ -2194,21 +2200,37 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-09T05:45:12.821Z"
+   "scorers": [
+    {
+     "name": "Barcsák Bálint Ágoston",
+     "goals": 2,
+     "teamId": "227"
+    },
+    {
+     "name": "Karvázy Ábel",
+     "goals": 2,
+     "teamId": "227"
+    },
+    {
+     "name": "Vadas Gellért",
+     "goals": 1,
+     "teamId": "227"
+    }
+   ],
+   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
   },
   {
-   "id": "x-55-L5H-202612091800-vakok-es-gyengenjatszok-fc-felvideki-brazilok",
-   "siteId": null,
+   "id": "57518",
+   "siteId": 57518,
    "homeTeamId": "225",
    "awayTeamId": "232",
    "kickoff": "2026-12-09T18:00:00.000Z",
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
   },
   {
    "id": "x-55-L5H-202612101900-nagypenz-nagyfoci-rosario-juniors",
@@ -2347,8 +2369,8 @@
    "teamId": "1563",
    "bestLeague": "L5H",
    "topScorer": {
-    "name": "Rémai Krisztián",
-    "goals": 5
+    "name": "Beleon Barna",
+    "goals": 6
    },
    "seasonsCount": 1,
    "matchesPlayed": 9
@@ -2367,7 +2389,7 @@
    "teamId": "232",
    "bestLeague": "L5E",
    "topScorer": {
-    "name": "Krahling Illés",
+    "name": "Oláh Boldizsár",
     "goals": 4
    },
    "seasonsCount": 4,
@@ -2397,7 +2419,7 @@
    "teamId": "227",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Karvázy Ábel",
+    "name": "Telek András",
     "goals": 5
    },
    "seasonsCount": 16,

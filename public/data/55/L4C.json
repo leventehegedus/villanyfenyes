@@ -15,11 +15,6 @@
    "name": "GABSZK"
   },
   {
-   "id": "86",
-   "siteId": 86,
-   "name": "Sörfoci"
-  },
-  {
    "id": "153",
    "siteId": 153,
    "name": "Selecao"
@@ -28,6 +23,16 @@
    "id": "47",
    "siteId": 47,
    "name": "team miller"
+  },
+  {
+   "id": "86",
+   "siteId": 86,
+   "name": "Sörfoci"
+  },
+  {
+   "id": "210",
+   "siteId": 210,
+   "name": "PITE FC"
   },
   {
    "id": "1513",
@@ -48,11 +53,6 @@
    "id": "131",
    "siteId": 131,
    "name": "Roby Bácsi Bűnbandája"
-  },
-  {
-   "id": "210",
-   "siteId": 210,
-   "name": "PITE FC"
   },
   {
    "id": "173",
@@ -102,21 +102,6 @@
   },
   {
    "position": 3,
-   "teamId": "86",
-   "played": 9,
-   "won": 6,
-   "drawn": 0,
-   "lost": 3,
-   "goalsFor": 44,
-   "goalsAgainst": 37,
-   "goalDiff": 7,
-   "points": 18,
-   "markers": [
-    "winStreak"
-   ]
-  },
-  {
-   "position": 4,
    "teamId": "153",
    "played": 9,
    "won": 6,
@@ -132,7 +117,7 @@
    ]
   },
   {
-   "position": 5,
+   "position": 4,
    "teamId": "47",
    "played": 10,
    "won": 5,
@@ -147,7 +132,36 @@
    ]
   },
   {
+   "position": 5,
+   "teamId": "86",
+   "played": 9,
+   "won": 5,
+   "drawn": 0,
+   "lost": 4,
+   "goalsFor": 44,
+   "goalsAgainst": 45,
+   "goalDiff": -1,
+   "points": 15,
+   "markers": []
+  },
+  {
    "position": 6,
+   "teamId": "210",
+   "played": 10,
+   "won": 4,
+   "drawn": 1,
+   "lost": 5,
+   "goalsFor": 41,
+   "goalsAgainst": 36,
+   "goalDiff": 5,
+   "points": 13,
+   "markers": [
+    "winStreak",
+    "fewConceded"
+   ]
+  },
+  {
+   "position": 7,
    "teamId": "1513",
    "played": 10,
    "won": 4,
@@ -162,7 +176,7 @@
    ]
   },
   {
-   "position": 7,
+   "position": 8,
    "teamId": "1504",
    "played": 10,
    "won": 4,
@@ -177,7 +191,7 @@
    ]
   },
   {
-   "position": 8,
+   "position": 9,
    "teamId": "1512",
    "played": 11,
    "won": 4,
@@ -188,11 +202,12 @@
    "goalDiff": -6,
    "points": 13,
    "markers": [
-    "lossStreak"
+    "lossStreak",
+    "relegation"
    ]
   },
   {
-   "position": 9,
+   "position": 10,
    "teamId": "131",
    "played": 10,
    "won": 4,
@@ -203,22 +218,6 @@
    "goalDiff": -8,
    "points": 13,
    "markers": [
-    "relegation"
-   ]
-  },
-  {
-   "position": 10,
-   "teamId": "210",
-   "played": 10,
-   "won": 3,
-   "drawn": 1,
-   "lost": 6,
-   "goalsFor": 33,
-   "goalsAgainst": 36,
-   "goalDiff": -3,
-   "points": 10,
-   "markers": [
-    "fewConceded",
     "relegation"
    ]
   },
@@ -571,40 +570,6 @@
    "detailFetchedAt": "2026-11-20T12:38:28.503Z"
   },
   {
-   "id": "56669",
-   "siteId": 56669,
-   "homeTeamId": "86",
-   "awayTeamId": "137",
-   "kickoff": "2026-09-15T18:00:00.000Z",
-   "venue": "Bogdánfy_4",
-   "homeGoals": 7,
-   "awayGoals": 4,
-   "status": "played",
-   "scorers": [
-    {
-     "name": "Szőke Péter",
-     "teamId": "86",
-     "goals": 2
-    },
-    {
-     "name": "Váradi Vince",
-     "teamId": "86",
-     "goals": 2
-    },
-    {
-     "name": "Pellet Dávid",
-     "teamId": "86",
-     "goals": 2
-    },
-    {
-     "name": "Kókai Bálint",
-     "teamId": "86",
-     "goals": 1
-    }
-   ],
-   "detailFetchedAt": "2026-11-20T12:38:28.503Z"
-  },
-  {
    "id": "57351",
    "siteId": 57351,
    "homeTeamId": "153",
@@ -653,6 +618,40 @@
     {
      "name": "Katona Márton",
      "teamId": "173",
+     "goals": 1
+    }
+   ],
+   "detailFetchedAt": "2026-11-20T12:38:28.503Z"
+  },
+  {
+   "id": "56669",
+   "siteId": 56669,
+   "homeTeamId": "86",
+   "awayTeamId": "137",
+   "kickoff": "2026-09-15T18:00:00.000Z",
+   "venue": "Bogdánfy_4",
+   "homeGoals": 7,
+   "awayGoals": 4,
+   "status": "played",
+   "scorers": [
+    {
+     "name": "Szőke Péter",
+     "teamId": "86",
+     "goals": 2
+    },
+    {
+     "name": "Váradi Vince",
+     "teamId": "86",
+     "goals": 2
+    },
+    {
+     "name": "Pellet Dávid",
+     "teamId": "86",
+     "goals": 2
+    },
+    {
+     "name": "Kókai Bálint",
+     "teamId": "86",
      "goals": 1
     }
    ],
@@ -2481,7 +2480,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-09T05:45:12.821Z"
+   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
   },
   {
    "id": "x-55-L4C-202612091900-sorfoci-tipszmiksz",
@@ -2492,7 +2491,7 @@
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
+   "status": "unknown",
    "scorers": null,
    "detailFetchedAt": null
   },
@@ -2584,16 +2583,6 @@
    "matchesPlayed": 10
   },
   {
-   "teamId": "86",
-   "bestLeague": "L3A",
-   "topScorer": {
-    "name": "Váradi Vince",
-    "goals": 6
-   },
-   "seasonsCount": 11,
-   "matchesPlayed": 9
-  },
-  {
    "teamId": "153",
    "bestLeague": null,
    "topScorer": {
@@ -2611,6 +2600,26 @@
     "goals": 5
    },
    "seasonsCount": 26,
+   "matchesPlayed": 10
+  },
+  {
+   "teamId": "86",
+   "bestLeague": "L3A",
+   "topScorer": {
+    "name": "Váradi Vince",
+    "goals": 6
+   },
+   "seasonsCount": 11,
+   "matchesPlayed": 9
+  },
+  {
+   "teamId": "210",
+   "bestLeague": "L4C",
+   "topScorer": {
+    "name": "Sztankó László Maximilián",
+    "goals": 5
+   },
+   "seasonsCount": 7,
    "matchesPlayed": 10
   },
   {
@@ -2651,16 +2660,6 @@
     "goals": 8
    },
    "seasonsCount": 14,
-   "matchesPlayed": 10
-  },
-  {
-   "teamId": "210",
-   "bestLeague": "L4C",
-   "topScorer": {
-    "name": "Sztankó László Maximilián",
-    "goals": 5
-   },
-   "seasonsCount": 7,
    "matchesPlayed": 10
   },
   {

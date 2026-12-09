@@ -10,16 +10,16 @@
    "label": "2026 - Ősz",
    "league": "L3B",
    "finished": false,
-   "position": 6,
+   "position": 5,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 4,
     "drawn": 0,
-    "lost": 5,
-    "goalsFor": 52,
-    "goalsAgainst": 51,
+    "lost": 6,
+    "goalsFor": 56,
+    "goalsAgainst": 56,
     "points": 12
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 1,
     "points": 3
    }
+  },
+  {
+   "teamId": "98",
+   "name": "Calcio Budarossa",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 4,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -240,13 +253,13 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Alács Mihály",
-    "goals": 14,
-    "matches": 6,
+    "goals": 15,
+    "matches": 7,
     "hatTricks": 2
    },
    {
@@ -274,7 +287,19 @@
     "hatTricks": 0
    },
    {
+    "name": "Kerkovits Ágoston",
+    "goals": 2,
+    "matches": 1,
+    "hatTricks": 0
+   },
+   {
     "name": "Németh Emil",
+    "goals": 1,
+    "matches": 1,
+    "hatTricks": 0
+   },
+   {
+    "name": "Tucsek Dávid",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0

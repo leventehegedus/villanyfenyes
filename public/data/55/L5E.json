@@ -2287,7 +2287,7 @@
      "teamId": "171"
     }
    ],
-   "detailFetchedAt": "2026-12-09T05:45:12.821Z"
+   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
   },
   {
    "id": "57574",
@@ -2300,7 +2300,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-09T05:45:12.821Z"
+   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
   },
   {
    "id": "57564",
@@ -2315,31 +2315,31 @@
    "scorers": [
     {
      "name": "Hompot Bálint",
-     "teamId": "63",
-     "goals": 1
+     "goals": 1,
+     "teamId": "63"
     },
     {
      "name": "Farkas Zsombor",
-     "teamId": "1486",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1486"
     },
     {
      "name": "Józsa István Roland",
-     "teamId": "1486",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1486"
     },
     {
      "name": "Guti Gergely",
-     "teamId": "1486",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1486"
     },
     {
      "name": "Patonai Zalán",
-     "teamId": "1486",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1486"
     }
    ],
-   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
+   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
   },
   {
    "id": "57552",
@@ -2352,7 +2352,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-09T05:45:12.821Z"
+   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
   },
   {
    "id": "57536",
@@ -2364,8 +2364,39 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-09T05:45:12.821Z"
+   "scorers": [
+    {
+     "name": "Kemény András",
+     "goals": 4,
+     "teamId": "1569"
+    },
+    {
+     "name": "Gál Róbert",
+     "goals": 2,
+     "teamId": "1569"
+    },
+    {
+     "name": "Tóth Norbert",
+     "goals": 1,
+     "teamId": "1569"
+    },
+    {
+     "name": "Tóth Marcell",
+     "goals": 1,
+     "teamId": "1569"
+    },
+    {
+     "name": "Oláh Dániel",
+     "goals": 1,
+     "teamId": "1569"
+    },
+    {
+     "name": "Di Maggio Andrea",
+     "goals": 1,
+     "teamId": "1569"
+    }
+   ],
+   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
   },
   {
    "id": "x-55-L5E-202612101900-megnemveszithetek-oso-fc",
@@ -2451,7 +2482,7 @@
    "teamId": "1486",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Farkas Zsombor",
+    "name": "Juth Benedek",
     "goals": 6
    },
    "seasonsCount": 3,
@@ -2531,7 +2562,7 @@
    "teamId": "1532",
    "bestLeague": "L5A",
    "topScorer": {
-    "name": "Kalapos Titusz",
+    "name": "Czibula Márk Milán",
     "goals": 3
    },
    "seasonsCount": 2,
@@ -2551,7 +2582,7 @@
    "teamId": "1561",
    "bestLeague": "L5E",
    "topScorer": {
-    "name": "Gergely Szilárd",
+    "name": "Kozák Márton",
     "goals": 3
    },
    "seasonsCount": 1,

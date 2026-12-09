@@ -2489,7 +2489,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-09T05:45:12.821Z"
+   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
   },
   {
    "id": "57550",
@@ -2502,7 +2502,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-09T05:45:12.821Z"
+   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
   },
   {
    "id": "57512",
@@ -2515,7 +2515,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-09T05:45:12.821Z"
+   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
   },
   {
    "id": "57511",
@@ -2528,20 +2528,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-09T05:45:12.821Z"
-  },
-  {
-   "id": "x-55-L5C-202612091900-ment-melle-is-fc-barkalona",
-   "siteId": null,
-   "homeTeamId": "132",
-   "awayTeamId": "1531",
-   "kickoff": "2026-12-09T19:00:00.000Z",
-   "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
   },
   {
    "id": "x-55-L5C-202612111700-brazilok-stoczek-wanderers-fc",
@@ -2589,6 +2576,19 @@
    "awayTeamId": "1565",
    "kickoff": "2026-12-17T19:00:00.000Z",
    "venue": "Bogdánfy_1",
+   "homeGoals": null,
+   "awayGoals": null,
+   "status": "scheduled",
+   "scorers": null,
+   "detailFetchedAt": null
+  },
+  {
+   "id": "x-55-L5C-202612172000-ment-melle-is-fc-barkalona",
+   "siteId": null,
+   "homeTeamId": "132",
+   "awayTeamId": "1531",
+   "kickoff": "2026-12-17T20:00:00.000Z",
+   "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
    "status": "scheduled",
@@ -2681,7 +2681,7 @@
    "teamId": "1565",
    "bestLeague": "L5C",
    "topScorer": {
-    "name": "Berhes Istvan Botond",
+    "name": "Maradi Bene",
     "goals": 4
    },
    "seasonsCount": 1,

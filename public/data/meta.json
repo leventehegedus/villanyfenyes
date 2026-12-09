@@ -1,13 +1,46 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-09T05:45:12.821Z",
+ "generatedAt": "2026-12-09T20:58:13.206Z",
  "sourceBase": "https://villanyfenyesbajnoksag.hu",
- "requests": 66,
+ "requests": 73,
  "skippedRows": {
   "count": 0,
   "reasons": []
  },
  "warnings": [],
- "mismatches": [],
+ "mismatches": [
+  {
+   "seasonId": 55,
+   "league": "L3B",
+   "teamId": "233",
+   "field": "won",
+   "site": 3,
+   "computed": 4
+  },
+  {
+   "seasonId": 55,
+   "league": "L3B",
+   "teamId": "233",
+   "field": "lost",
+   "site": 5,
+   "computed": 4
+  },
+  {
+   "seasonId": 55,
+   "league": "L3B",
+   "teamId": "233",
+   "field": "goalsAgainst",
+   "site": 62,
+   "computed": 55
+  },
+  {
+   "seasonId": 55,
+   "league": "L3B",
+   "teamId": "233",
+   "field": "points",
+   "site": 12,
+   "computed": 15
+  }
+ ],
  "pendingMatchDetails": 0
 }

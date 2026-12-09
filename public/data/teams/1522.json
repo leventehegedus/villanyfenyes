@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L5D",
    "finished": false,
-   "position": 7,
+   "position": 6,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 4,
-    "drawn": 0,
+    "drawn": 1,
     "lost": 5,
-    "goalsFor": 59,
-    "goalsAgainst": 70,
-    "points": 12
+    "goalsFor": 66,
+    "goalsAgainst": 77,
+    "points": 13
    }
   }
  ],
@@ -141,6 +141,19 @@
     "goalsAgainst": 8,
     "points": 0
    }
+  },
+  {
+   "teamId": "144",
+   "name": "InfLazio",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 1,
+    "lost": 0,
+    "goalsFor": 7,
+    "goalsAgainst": 7,
+    "points": 1
+   }
   }
  ],
  "records": {
@@ -240,14 +253,14 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Kardos Kristóf",
-    "goals": 39,
-    "matches": 9,
-    "hatTricks": 9
+    "goals": 46,
+    "matches": 10,
+    "hatTricks": 10
    },
    {
     "name": "Ungvári Gergely",

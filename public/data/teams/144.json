@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 2,
-    "drawn": 0,
+    "drawn": 1,
     "lost": 7,
-    "goalsFor": 35,
-    "goalsAgainst": 51,
-    "points": 6
+    "goalsFor": 42,
+    "goalsAgainst": 58,
+    "points": 7
    }
   }
  ],
@@ -141,6 +141,19 @@
     "goalsAgainst": 2,
     "points": 3
    }
+  },
+  {
+   "teamId": "1522",
+   "name": "Kókány És Mókány Bt.",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 1,
+    "lost": 0,
+    "goalsFor": 7,
+    "goalsAgainst": 7,
+    "points": 1
+   }
   }
  ],
  "records": {
@@ -165,11 +178,11 @@
   "highestScoring": {
    "seasonId": 55,
    "league": "L5D",
-   "matchId": "57483",
-   "kickoff": "2026-11-30T20:00:00.000Z",
-   "opponentId": "1495",
-   "goalsFor": 10,
-   "goalsAgainst": 2
+   "matchId": "57295",
+   "kickoff": "2026-12-08T19:00:00.000Z",
+   "opponentId": "1522",
+   "goalsFor": 7,
+   "goalsAgainst": 7
   }
  },
  "streaks": {
@@ -195,7 +208,7 @@
    }
   },
   "unbeaten": {
-   "length": 1,
+   "length": 2,
    "from": {
     "seasonId": 55,
     "league": "L5D",
@@ -208,11 +221,11 @@
    "to": {
     "seasonId": 55,
     "league": "L5D",
-    "matchId": "57483",
-    "kickoff": "2026-11-30T20:00:00.000Z",
-    "opponentId": "1495",
-    "goalsFor": 10,
-    "goalsAgainst": 2
+    "matchId": "57295",
+    "kickoff": "2026-12-08T19:00:00.000Z",
+    "opponentId": "1522",
+    "goalsFor": 7,
+    "goalsAgainst": 7
    }
   },
   "loss": {
@@ -240,20 +253,20 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Deák Gergő",
-    "goals": 5,
-    "matches": 2,
-    "hatTricks": 1
+    "goals": 8,
+    "matches": 3,
+    "hatTricks": 2
    },
    {
     "name": "Lovász Benjámin",
-    "goals": 4,
-    "matches": 1,
-    "hatTricks": 1
+    "goals": 7,
+    "matches": 2,
+    "hatTricks": 2
    },
    {
     "name": "Füleki Tamás",
@@ -263,8 +276,8 @@
    },
    {
     "name": "Balázs Encs",
-    "goals": 1,
-    "matches": 1,
+    "goals": 2,
+    "matches": 2,
     "hatTricks": 0
    },
    {

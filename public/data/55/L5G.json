@@ -2627,7 +2627,7 @@
      "teamId": "1570"
     }
    ],
-   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
+   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
   },
   {
    "id": "57500",
@@ -2661,7 +2661,7 @@
      "teamId": "1567"
     }
    ],
-   "detailFetchedAt": "2026-12-08T18:25:08.592Z"
+   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
   },
   {
    "id": "x-55-L5G-202612091900-she-said-she-was-5-1-gugugaga-gang",
@@ -2672,7 +2672,7 @@
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
+   "status": "unknown",
    "scorers": null,
    "detailFetchedAt": null
   },
@@ -2685,7 +2685,7 @@
    "venue": "Bogdánfy_3",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
+   "status": "unknown",
    "scorers": null,
    "detailFetchedAt": null
   },
@@ -2787,7 +2787,7 @@
    "teamId": "1488",
    "bestLeague": "L5D",
    "topScorer": {
-    "name": "Dékány Péter",
+    "name": "Lukács Ákos",
     "goals": 5
    },
    "seasonsCount": 3,
@@ -2797,7 +2797,7 @@
    "teamId": "212",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Hámori Miklós",
+    "name": "Németh Norbert",
     "goals": 4
    },
    "seasonsCount": 8,
@@ -2807,8 +2807,8 @@
    "teamId": "1529",
    "bestLeague": "L5F",
    "topScorer": {
-    "name": "Fábián Barnabás",
-    "goals": 5
+    "name": "Dömötör Péter",
+    "goals": 11
    },
    "seasonsCount": 2,
    "matchesPlayed": 8

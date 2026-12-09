@@ -2339,7 +2339,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-09T05:45:12.821Z"
+   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
   },
   {
    "id": "57541",
@@ -2351,8 +2351,19 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-09T05:45:12.821Z"
+   "scorers": [
+    {
+     "name": "Szücs Márkó",
+     "goals": 1,
+     "teamId": "36"
+    },
+    {
+     "name": "Nős Botond",
+     "goals": 1,
+     "teamId": "36"
+    }
+   ],
+   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
   },
   {
    "id": "x-55-L4A-202612101700-nocc-kanti-entspannter-team",
@@ -2498,7 +2509,7 @@
    "teamId": "1471",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Szabó Tamás",
+    "name": "Vámosi Marcell",
     "goals": 3
    },
    "seasonsCount": 4,
