@@ -2200,7 +2200,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
+   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
   },
   {
    "id": "57447",
@@ -2247,7 +2247,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
+   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
   },
   {
    "id": "57553",
@@ -2260,7 +2260,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
+   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
   },
   {
    "id": "57560",
@@ -2284,11 +2284,11 @@
      "teamId": "77"
     }
    ],
-   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
+   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
   },
   {
-   "id": "x-55-L3C-202612092000-eselyetek-se-devcs",
-   "siteId": null,
+   "id": "57558",
+   "siteId": 57558,
    "homeTeamId": "124",
    "awayTeamId": "159",
    "kickoff": "2026-12-09T20:00:00.000Z",
@@ -2296,8 +2296,8 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": null,
-   "detailFetchedAt": null
+   "scorers": [],
+   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
   },
   {
    "id": "x-55-L3C-202612111800-sonkastojas-snasa-2-0",

@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 7,
+    "played": 8,
     "won": 0,
     "drawn": 1,
-    "lost": 6,
-    "goalsFor": 21,
-    "goalsAgainst": 33,
+    "lost": 7,
+    "goalsFor": 23,
+    "goalsAgainst": 38,
     "points": 1
    }
   }
@@ -115,6 +115,19 @@
     "goalsAgainst": 6,
     "points": 0
    }
+  },
+  {
+   "teamId": "1508",
+   "name": "Haver FC",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 2,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -186,8 +199,8 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
+  "playedMatches": 8,
+  "coveredMatches": 8,
   "rows": [
    {
     "name": "Morvai Gábor",
@@ -203,8 +216,8 @@
    },
    {
     "name": "Boa Benjámin Péter",
-    "goals": 3,
-    "matches": 3,
+    "goals": 4,
+    "matches": 4,
     "hatTricks": 0
    },
    {
@@ -223,6 +236,12 @@
     "name": "Szemes Péter",
     "goals": 2,
     "matches": 2,
+    "hatTricks": 0
+   },
+   {
+    "name": "Izsak Jeno Adam",
+    "goals": 1,
+    "matches": 1,
     "hatTricks": 0
    }
   ]

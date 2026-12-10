@@ -10,16 +10,16 @@
    "label": "2026 - Ősz",
    "league": "L5G",
    "finished": false,
-   "position": 6,
+   "position": 8,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 3,
     "drawn": 2,
-    "lost": 5,
-    "goalsFor": 45,
-    "goalsAgainst": 69,
+    "lost": 6,
+    "goalsFor": 46,
+    "goalsAgainst": 77,
     "points": 11
    }
   }
@@ -154,6 +154,19 @@
     "goalsAgainst": 8,
     "points": 0
    }
+  },
+  {
+   "teamId": "1570",
+   "name": "Gugugaga gang",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 1,
+    "goalsAgainst": 8,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -229,7 +242,7 @@
    }
   },
   "loss": {
-   "length": 2,
+   "length": 3,
    "from": {
     "seasonId": 55,
     "league": "L5G",
@@ -242,10 +255,10 @@
    "to": {
     "seasonId": 55,
     "league": "L5G",
-    "matchId": "57363",
-    "kickoff": "2026-11-23T20:00:00.000Z",
-    "opponentId": "135",
-    "goalsFor": 6,
+    "matchId": "57486",
+    "kickoff": "2026-12-04T18:00:00.000Z",
+    "opponentId": "1570",
+    "goalsFor": 1,
     "goalsAgainst": 8
    }
   }
@@ -253,8 +266,8 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Gecsei Bendegúz István",

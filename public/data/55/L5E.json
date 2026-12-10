@@ -144,7 +144,8 @@
    "goalDiff": 5,
    "points": 14,
    "markers": [
-    "lossStreak"
+    "lossStreak",
+    "fewConceded"
    ]
   },
   {
@@ -2287,7 +2288,7 @@
      "teamId": "171"
     }
    ],
-   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
+   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
   },
   {
    "id": "57574",
@@ -2300,7 +2301,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
+   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
   },
   {
    "id": "57564",
@@ -2315,28 +2316,28 @@
    "scorers": [
     {
      "name": "Hompot Bálint",
-     "goals": 1,
-     "teamId": "63"
+     "teamId": "63",
+     "goals": 1
     },
     {
      "name": "Farkas Zsombor",
-     "goals": 3,
-     "teamId": "1486"
+     "teamId": "1486",
+     "goals": 3
     },
     {
      "name": "Józsa István Roland",
-     "goals": 2,
-     "teamId": "1486"
+     "teamId": "1486",
+     "goals": 2
     },
     {
      "name": "Guti Gergely",
-     "goals": 1,
-     "teamId": "1486"
+     "teamId": "1486",
+     "goals": 1
     },
     {
      "name": "Patonai Zalán",
-     "goals": 1,
-     "teamId": "1486"
+     "teamId": "1486",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-09T20:58:13.206Z"
@@ -2352,7 +2353,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
+   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
   },
   {
    "id": "57536",
@@ -2396,7 +2397,7 @@
      "teamId": "1569"
     }
    ],
-   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
+   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
   },
   {
    "id": "x-55-L5E-202612101900-megnemveszithetek-oso-fc",
@@ -2562,7 +2563,7 @@
    "teamId": "1532",
    "bestLeague": "L5A",
    "topScorer": {
-    "name": "Czibula Márk Milán",
+    "name": "Kalapos Titusz",
     "goals": 3
    },
    "seasonsCount": 2,
@@ -2582,7 +2583,7 @@
    "teamId": "1561",
    "bestLeague": "L5E",
    "topScorer": {
-    "name": "Kozák Márton",
+    "name": "Gergely Szilárd",
     "goals": 3
    },
    "seasonsCount": 1,

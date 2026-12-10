@@ -103,14 +103,14 @@
   {
    "position": 3,
    "teamId": "141",
-   "played": 9,
-   "won": 7,
+   "played": 10,
+   "won": 8,
    "drawn": 0,
    "lost": 2,
-   "goalsFor": 39,
-   "goalsAgainst": 23,
-   "goalDiff": 16,
-   "points": 21,
+   "goalsFor": 44,
+   "goalsAgainst": 25,
+   "goalDiff": 19,
+   "points": 24,
    "markers": [
     "winStreak",
     "fewConceded"
@@ -119,15 +119,18 @@
   {
    "position": 4,
    "teamId": "1508",
-   "played": 9,
-   "won": 6,
+   "played": 10,
+   "won": 7,
    "drawn": 1,
    "lost": 2,
-   "goalsFor": 53,
-   "goalsAgainst": 39,
-   "goalDiff": 14,
-   "points": 19,
-   "markers": []
+   "goalsFor": 58,
+   "goalsAgainst": 41,
+   "goalDiff": 17,
+   "points": 22,
+   "markers": [
+    "winStreak",
+    "manyGoals"
+   ]
   },
   {
    "position": 5,
@@ -161,16 +164,15 @@
   {
    "position": 7,
    "teamId": "32",
-   "played": 8,
+   "played": 9,
    "won": 4,
    "drawn": 0,
-   "lost": 4,
-   "goalsFor": 34,
-   "goalsAgainst": 32,
-   "goalDiff": 2,
+   "lost": 5,
+   "goalsFor": 36,
+   "goalsAgainst": 37,
+   "goalDiff": -1,
    "points": 12,
    "markers": [
-    "winStreak",
     "fewConceded"
    ]
   },
@@ -223,15 +225,16 @@
   {
    "position": 11,
    "teamId": "54",
-   "played": 9,
+   "played": 10,
    "won": 1,
    "drawn": 1,
-   "lost": 7,
-   "goalsFor": 41,
-   "goalsAgainst": 44,
-   "goalDiff": -3,
+   "lost": 8,
+   "goalsFor": 43,
+   "goalsAgainst": 49,
+   "goalDiff": -6,
    "points": 4,
    "markers": [
+    "lossStreak",
     "relegation"
    ]
   },
@@ -2306,9 +2309,9 @@
    "awayTeamId": "141",
    "kickoff": "2026-12-04T18:00:00.000Z",
    "venue": "Bogdánfy_2",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 2,
+   "awayGoals": 5,
+   "status": "played",
    "scorers": [
     {
      "name": "Takács Gábor",
@@ -2321,7 +2324,7 @@
      "teamId": "141"
     }
    ],
-   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
+   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
   },
   {
    "id": "57472",
@@ -2334,7 +2337,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
+   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
   },
   {
    "id": "57516",
@@ -2343,10 +2346,20 @@
    "awayTeamId": "1508",
    "kickoff": "2026-12-07T19:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 2,
+   "awayGoals": 5,
+   "status": "played",
    "scorers": [
+    {
+     "name": "Izsak Jeno Adam",
+     "goals": 1,
+     "teamId": "54"
+    },
+    {
+     "name": "Boa Benjámin Péter",
+     "goals": 1,
+     "teamId": "54"
+    },
     {
      "name": "Olgyay Benjámin",
      "goals": 2,
@@ -2368,7 +2381,7 @@
      "teamId": "1508"
     }
    ],
-   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
+   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
   },
   {
    "id": "57559",
@@ -2402,7 +2415,7 @@
      "teamId": "1482"
     }
    ],
-   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
+   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
   },
   {
    "id": "x-55-L4B-202612111900-grund-se-whiskey-tango-foxtrot",
@@ -2512,7 +2525,7 @@
     "goals": 7
    },
    "seasonsCount": 22,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "1508",
@@ -2522,13 +2535,13 @@
     "goals": 7
    },
    "seasonsCount": 3,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "62",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Rafael Moreira de Souza",
+    "name": "Pusztai Bertalan",
     "goals": 5
    },
    "seasonsCount": 5,
@@ -2552,7 +2565,7 @@
     "goals": 6
    },
    "seasonsCount": 8,
-   "matchesPlayed": 8
+   "matchesPlayed": 9
   },
   {
    "teamId": "106",
@@ -2588,11 +2601,11 @@
    "teamId": "54",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Morvai Gábor",
+    "name": "Turóczi Viktor",
     "goals": 3
    },
    "seasonsCount": 27,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "217",

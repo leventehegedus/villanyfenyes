@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 3,
     "drawn": 1,
-    "lost": 6,
-    "goalsFor": 41,
-    "goalsAgainst": 56,
+    "lost": 7,
+    "goalsFor": 42,
+    "goalsAgainst": 61,
     "points": 10
    }
   },
@@ -1154,6 +1154,19 @@
     "goalsAgainst": 5,
     "points": 0
    }
+  },
+  {
+   "teamId": "1511",
+   "name": "Élő Ige",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 1,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -1253,8 +1266,8 @@
  "cleanSheets": 11,
  "failedToScore": 8,
  "scorers": {
-  "playedMatches": 199,
-  "coveredMatches": 199,
+  "playedMatches": 200,
+  "coveredMatches": 200,
   "rows": [
    {
     "name": "Schneider Dávid",
@@ -1276,8 +1289,8 @@
    },
    {
     "name": "Csanaki Péter",
-    "goals": 3,
-    "matches": 2,
+    "goals": 4,
+    "matches": 3,
     "hatTricks": 0
    },
    {

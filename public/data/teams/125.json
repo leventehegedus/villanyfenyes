@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L5B",
    "finished": false,
-   "position": 5,
+   "position": 4,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
-    "won": 5,
+    "played": 10,
+    "won": 6,
     "drawn": 1,
     "lost": 3,
-    "goalsFor": 57,
-    "goalsAgainst": 53,
-    "points": 16
+    "goalsFor": 65,
+    "goalsAgainst": 56,
+    "points": 19
    }
   }
  ],
@@ -141,6 +141,19 @@
     "goalsAgainst": 10,
     "points": 0
    }
+  },
+  {
+   "teamId": "57",
+   "name": "Zomboss",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 8,
+    "goalsAgainst": 3,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -240,8 +253,8 @@
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Száraz Dániel",
@@ -256,13 +269,13 @@
     "hatTricks": 1
    },
    {
-    "name": "Babai Márk Máté",
-    "goals": 7,
-    "matches": 5,
-    "hatTricks": 0
+    "name": "Tar Marcell",
+    "goals": 11,
+    "matches": 6,
+    "hatTricks": 1
    },
    {
-    "name": "Tar Marcell",
+    "name": "Babai Márk Máté",
     "goals": 7,
     "matches": 5,
     "hatTricks": 0
@@ -281,12 +294,24 @@
    },
    {
     "name": "Tóth Kristóf",
-    "goals": 3,
-    "matches": 3,
+    "goals": 4,
+    "matches": 4,
     "hatTricks": 0
    },
    {
     "name": "Bator Simon",
+    "goals": 2,
+    "matches": 2,
+    "hatTricks": 0
+   },
+   {
+    "name": "Szalai Bence",
+    "goals": 1,
+    "matches": 1,
+    "hatTricks": 0
+   },
+   {
+    "name": "Tóth Bence",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0

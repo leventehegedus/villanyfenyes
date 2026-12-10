@@ -20,14 +20,14 @@
    "name": "A jó, a rossz és a dagadt"
   },
   {
-   "id": "105",
-   "siteId": 105,
-   "name": "Joga Bonito"
-  },
-  {
    "id": "125",
    "siteId": 125,
    "name": "Alibi FC"
+  },
+  {
+   "id": "105",
+   "siteId": 105,
+   "name": "Joga Bonito"
   },
   {
    "id": "1483",
@@ -113,6 +113,21 @@
   },
   {
    "position": 4,
+   "teamId": "125",
+   "played": 10,
+   "won": 6,
+   "drawn": 1,
+   "lost": 3,
+   "goalsFor": 65,
+   "goalsAgainst": 56,
+   "goalDiff": 9,
+   "points": 19,
+   "markers": [
+    "manyGoals"
+   ]
+  },
+  {
+   "position": 5,
    "teamId": "105",
    "played": 9,
    "won": 6,
@@ -122,21 +137,6 @@
    "goalsAgainst": 43,
    "goalDiff": 19,
    "points": 18,
-   "markers": [
-    "manyGoals"
-   ]
-  },
-  {
-   "position": 5,
-   "teamId": "125",
-   "played": 9,
-   "won": 5,
-   "drawn": 1,
-   "lost": 3,
-   "goalsFor": 57,
-   "goalsAgainst": 53,
-   "goalDiff": 4,
-   "points": 16,
    "markers": [
     "manyGoals"
    ]
@@ -228,13 +228,13 @@
   {
    "position": 12,
    "teamId": "57",
-   "played": 8,
+   "played": 9,
    "won": 2,
    "drawn": 0,
-   "lost": 6,
-   "goalsFor": 24,
-   "goalsAgainst": 50,
-   "goalDiff": -26,
+   "lost": 7,
+   "goalsFor": 27,
+   "goalsAgainst": 58,
+   "goalDiff": -31,
    "points": 6,
    "markers": [
     "lossStreak"
@@ -2207,9 +2207,9 @@
    "awayTeamId": "125",
    "kickoff": "2026-12-04T17:00:00.000Z",
    "venue": "Bogdánfy_2",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 3,
+   "awayGoals": 8,
+   "status": "played",
    "scorers": [
     {
      "name": "Tar Marcell",
@@ -2237,7 +2237,7 @@
      "teamId": "125"
     }
    ],
-   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
+   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
   },
   {
    "id": "57469",
@@ -2320,7 +2320,7 @@
      "teamId": "105"
     }
    ],
-   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
+   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
   },
   {
    "id": "57531",
@@ -2333,7 +2333,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
+   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
   },
   {
    "id": "57556",
@@ -2345,8 +2345,19 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
+   "scorers": [
+    {
+     "name": "Zsoldi Ádám",
+     "goals": 1,
+     "teamId": "215"
+    },
+    {
+     "name": "Matyi Bálint",
+     "goals": 1,
+     "teamId": "215"
+    }
+   ],
+   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
   },
   {
    "id": "x-55-L5B-202612101800-zomboss-energeng",
@@ -2472,16 +2483,6 @@
    "matchesPlayed": 9
   },
   {
-   "teamId": "105",
-   "bestLeague": "L2A",
-   "topScorer": {
-    "name": "Luter Alfonz Balázs",
-    "goals": 8
-   },
-   "seasonsCount": 20,
-   "matchesPlayed": 9
-  },
-  {
    "teamId": "125",
    "bestLeague": "L3C",
    "topScorer": {
@@ -2489,6 +2490,16 @@
     "goals": 5
    },
    "seasonsCount": 9,
+   "matchesPlayed": 10
+  },
+  {
+   "teamId": "105",
+   "bestLeague": "L2A",
+   "topScorer": {
+    "name": "Luter Alfonz Balázs",
+    "goals": 8
+   },
+   "seasonsCount": 20,
    "matchesPlayed": 9
   },
   {
@@ -2535,7 +2546,7 @@
    "teamId": "215",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Adrien Morin",
+    "name": "Kovács Soma",
     "goals": 3
    },
    "seasonsCount": 30,
@@ -2559,7 +2570,7 @@
     "goals": 4
    },
    "seasonsCount": 23,
-   "matchesPlayed": 8
+   "matchesPlayed": 9
   }
  ]
 }

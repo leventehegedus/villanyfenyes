@@ -47,7 +47,7 @@
    "titles": 1,
    "l1Seasons": 18,
    "won": 80,
-   "goalsFor": 680
+   "goalsFor": 681
   },
   {
    "teamId": "77",
@@ -718,8 +718,8 @@
    "name": "Ridomil SC",
    "titles": 0,
    "l1Seasons": 3,
-   "won": 13,
-   "goalsFor": 174
+   "won": 14,
+   "goalsFor": 179
   },
   {
    "teamId": "100",
@@ -1138,20 +1138,20 @@
    "goalsFor": 56
   },
   {
+   "teamId": "43",
+   "name": "FE-C FC",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 4,
+   "goalsFor": 40
+  },
+  {
    "teamId": "233",
    "name": "ReLazio",
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
    "goalsFor": 55
-  },
-  {
-   "teamId": "43",
-   "name": "FE-C FC",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 3,
-   "goalsFor": 34
   },
   {
    "teamId": "162",
@@ -1266,20 +1266,20 @@
    "goalsFor": 66
   },
   {
+   "teamId": "1511",
+   "name": "Élő Ige",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 6,
+   "goalsFor": 75
+  },
+  {
    "teamId": "52",
    "name": "Húslovagok",
    "titles": 0,
    "l1Seasons": 0,
    "won": 5,
    "goalsFor": 78
-  },
-  {
-   "teamId": "1511",
-   "name": "Élő Ige",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 5,
-   "goalsFor": 70
   },
   {
    "teamId": "104",
@@ -1446,16 +1446,16 @@
    "name": "Asztalon Villa",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 7,
-   "goalsFor": 39
+   "won": 8,
+   "goalsFor": 44
   },
   {
    "teamId": "1508",
    "name": "Haver FC",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 6,
-   "goalsFor": 53
+   "won": 7,
+   "goalsFor": 58
   },
   {
    "teamId": "62",
@@ -1479,7 +1479,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
-   "goalsFor": 34
+   "goalsFor": 36
   },
   {
    "teamId": "106",
@@ -1503,7 +1503,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 0,
-   "goalsFor": 21
+   "goalsFor": 23
   },
   {
    "teamId": "217",
@@ -1818,20 +1818,20 @@
    "goalsFor": 54
   },
   {
+   "teamId": "125",
+   "name": "Alibi FC",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 6,
+   "goalsFor": 65
+  },
+  {
    "teamId": "105",
    "name": "Joga Bonito",
    "titles": 0,
    "l1Seasons": 0,
    "won": 6,
    "goalsFor": 62
-  },
-  {
-   "teamId": "125",
-   "name": "Alibi FC",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 5,
-   "goalsFor": 57
   },
   {
    "teamId": "1483",
@@ -1887,7 +1887,15 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 2,
-   "goalsFor": 24
+   "goalsFor": 27
+  },
+  {
+   "teamId": "241",
+   "name": "Bomboclaat FC",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 7,
+   "goalsFor": 57
   },
   {
    "teamId": "1544",
@@ -1896,14 +1904,6 @@
    "l1Seasons": 0,
    "won": 8,
    "goalsFor": 80
-  },
-  {
-   "teamId": "241",
-   "name": "Bomboclaat FC",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 6,
-   "goalsFor": 54
   },
   {
    "teamId": "132",
@@ -2210,14 +2210,6 @@
    "goalsFor": 41
   },
   {
-   "teamId": "55",
-   "name": "Droidhadsereg",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 4,
-   "goalsFor": 35
-  },
-  {
    "teamId": "89",
    "name": "Big bulls fc",
    "titles": 0,
@@ -2226,20 +2218,28 @@
    "goalsFor": 28
   },
   {
+   "teamId": "1568",
+   "name": "el KM Hyundai Football Club",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 3,
+   "goalsFor": 25
+  },
+  {
+   "teamId": "55",
+   "name": "Droidhadsereg",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 4,
+   "goalsFor": 35
+  },
+  {
    "teamId": "99",
    "name": "ASFC",
    "titles": 0,
    "l1Seasons": 0,
    "won": 3,
    "goalsFor": 23
-  },
-  {
-   "teamId": "1568",
-   "name": "el KM Hyundai Football Club",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 2,
-   "goalsFor": 20
   },
   {
    "teamId": "201",
@@ -2286,8 +2286,8 @@
    "name": "Taktaharkányi Ifjúsági Fúvószenekar U-40",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 7,
-   "goalsFor": 73
+   "won": 8,
+   "goalsFor": 82
   },
   {
    "teamId": "1469",
@@ -2303,7 +2303,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 6,
-   "goalsFor": 44
+   "goalsFor": 47
   },
   {
    "teamId": "1488",
@@ -2314,20 +2314,28 @@
    "goalsFor": 59
   },
   {
-   "teamId": "212",
-   "name": "Lándzsás útifű",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 3,
-   "goalsFor": 45
-  },
-  {
    "teamId": "1529",
    "name": "ASC Legends",
    "titles": 0,
    "l1Seasons": 0,
    "won": 3,
    "goalsFor": 35
+  },
+  {
+   "teamId": "1570",
+   "name": "Gugugaga gang",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 3,
+   "goalsFor": 43
+  },
+  {
+   "teamId": "212",
+   "name": "Lándzsás útifű",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 3,
+   "goalsFor": 46
   },
   {
    "teamId": "1518",
@@ -2352,14 +2360,6 @@
    "l1Seasons": 0,
    "won": 2,
    "goalsFor": 39
-  },
-  {
-   "teamId": "1570",
-   "name": "Gugugaga gang",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 2,
-   "goalsFor": 35
   },
   {
    "teamId": "1572",

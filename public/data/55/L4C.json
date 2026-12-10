@@ -2448,26 +2448,26 @@
    "scorers": [
     {
      "name": "Jani Botond",
-     "teamId": "210",
-     "goals": 2
+     "goals": 2,
+     "teamId": "210"
     },
     {
      "name": "Wochna Bence",
-     "teamId": "210",
-     "goals": 2
+     "goals": 2,
+     "teamId": "210"
     },
     {
      "name": "Kristóf Horváth",
-     "teamId": "210",
-     "goals": 1
+     "goals": 1,
+     "teamId": "210"
     },
     {
      "name": "Purosz Leonidasz",
-     "teamId": "1504",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1504"
     }
    ],
-   "detailFetchedAt": "2026-12-09T02:28:18.560Z"
+   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
   },
   {
    "id": "57547",
@@ -2480,11 +2480,11 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
+   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
   },
   {
-   "id": "x-55-L4C-202612091900-sorfoci-tipszmiksz",
-   "siteId": null,
+   "id": "57504",
+   "siteId": 57504,
    "homeTeamId": "86",
    "awayTeamId": "173",
    "kickoff": "2026-12-09T19:00:00.000Z",
@@ -2492,8 +2492,8 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": null,
-   "detailFetchedAt": null
+   "scorers": [],
+   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
   },
   {
    "id": "x-55-L4C-202612101800-selecao-meccs-lemondva-fc",
@@ -2636,7 +2636,7 @@
    "teamId": "1504",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Purosz Leonidasz",
+    "name": "Pothóczki Ábel",
     "goals": 5
    },
    "seasonsCount": 3,

@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L5F",
    "finished": false,
-   "position": 8,
+   "position": 6,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
-    "won": 2,
+    "played": 10,
+    "won": 3,
     "drawn": 1,
     "lost": 6,
-    "goalsFor": 20,
+    "goalsFor": 25,
     "goalsAgainst": 38,
-    "points": 7
+    "points": 10
    }
   }
  ],
@@ -141,15 +141,28 @@
     "goalsAgainst": 6,
     "points": 0
    }
+  },
+  {
+   "teamId": "122",
+   "name": "Törtető Maszkos Búzák",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 0,
+    "points": 3
+   }
   }
  ],
  "records": {
   "biggestWin": {
    "seasonId": 55,
    "league": "L5F",
-   "matchId": "56987",
-   "kickoff": "2026-10-16T19:00:00.000Z",
-   "opponentId": "1549",
+   "matchId": "57484",
+   "kickoff": "2026-12-04T20:00:00.000Z",
+   "opponentId": "122",
    "goalsFor": 5,
    "goalsAgainst": 0
   },
@@ -178,18 +191,18 @@
    "from": {
     "seasonId": 55,
     "league": "L5F",
-    "matchId": "56987",
-    "kickoff": "2026-10-16T19:00:00.000Z",
-    "opponentId": "1549",
+    "matchId": "57484",
+    "kickoff": "2026-12-04T20:00:00.000Z",
+    "opponentId": "122",
     "goalsFor": 5,
     "goalsAgainst": 0
    },
    "to": {
     "seasonId": 55,
     "league": "L5F",
-    "matchId": "56987",
-    "kickoff": "2026-10-16T19:00:00.000Z",
-    "opponentId": "1549",
+    "matchId": "57484",
+    "kickoff": "2026-12-04T20:00:00.000Z",
+    "opponentId": "122",
     "goalsFor": 5,
     "goalsAgainst": 0
    }
@@ -199,18 +212,18 @@
    "from": {
     "seasonId": 55,
     "league": "L5F",
-    "matchId": "56987",
-    "kickoff": "2026-10-16T19:00:00.000Z",
-    "opponentId": "1549",
+    "matchId": "57484",
+    "kickoff": "2026-12-04T20:00:00.000Z",
+    "opponentId": "122",
     "goalsFor": 5,
     "goalsAgainst": 0
    },
    "to": {
     "seasonId": 55,
     "league": "L5F",
-    "matchId": "56987",
-    "kickoff": "2026-10-16T19:00:00.000Z",
-    "opponentId": "1549",
+    "matchId": "57484",
+    "kickoff": "2026-12-04T20:00:00.000Z",
+    "opponentId": "122",
     "goalsFor": 5,
     "goalsAgainst": 0
    }
@@ -237,11 +250,11 @@
    }
   }
  },
- "cleanSheets": 1,
+ "cleanSheets": 2,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Vichnalek Dávid",

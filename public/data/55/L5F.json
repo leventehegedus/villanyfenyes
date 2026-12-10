@@ -25,24 +25,24 @@
    "name": "Tottenham Hatsör"
   },
   {
-   "id": "55",
-   "siteId": 55,
-   "name": "Droidhadsereg"
-  },
-  {
    "id": "89",
    "siteId": 89,
    "name": "Big bulls fc"
   },
   {
-   "id": "99",
-   "siteId": 99,
-   "name": "ASFC"
-  },
-  {
    "id": "1568",
    "siteId": 1568,
    "name": "el KM Hyundai Football Club"
+  },
+  {
+   "id": "55",
+   "siteId": 55,
+   "name": "Droidhadsereg"
+  },
+  {
+   "id": "99",
+   "siteId": 99,
+   "name": "ASFC"
   },
   {
    "id": "201",
@@ -134,21 +134,6 @@
   },
   {
    "position": 5,
-   "teamId": "55",
-   "played": 9,
-   "won": 4,
-   "drawn": 1,
-   "lost": 4,
-   "goalsFor": 35,
-   "goalsAgainst": 32,
-   "goalDiff": 3,
-   "points": 13,
-   "markers": [
-    "fewConceded"
-   ]
-  },
-  {
-   "position": 6,
    "teamId": "89",
    "played": 7,
    "won": 4,
@@ -163,7 +148,35 @@
    ]
   },
   {
+   "position": 6,
+   "teamId": "1568",
+   "played": 11,
+   "won": 4,
+   "drawn": 1,
+   "lost": 6,
+   "goalsFor": 30,
+   "goalsAgainst": 42,
+   "goalDiff": -12,
+   "points": 13,
+   "markers": []
+  },
+  {
    "position": 7,
+   "teamId": "55",
+   "played": 9,
+   "won": 4,
+   "drawn": 1,
+   "lost": 4,
+   "goalsFor": 35,
+   "goalsAgainst": 32,
+   "goalDiff": 3,
+   "points": 13,
+   "markers": [
+    "fewConceded"
+   ]
+  },
+  {
+   "position": 8,
    "teamId": "99",
    "played": 9,
    "won": 3,
@@ -172,19 +185,6 @@
    "goalsFor": 23,
    "goalsAgainst": 42,
    "goalDiff": -19,
-   "points": 10,
-   "markers": []
-  },
-  {
-   "position": 8,
-   "teamId": "1568",
-   "played": 10,
-   "won": 3,
-   "drawn": 1,
-   "lost": 6,
-   "goalsFor": 25,
-   "goalsAgainst": 42,
-   "goalDiff": -17,
    "points": 10,
    "markers": []
   },
@@ -206,15 +206,16 @@
   {
    "position": 10,
    "teamId": "122",
-   "played": 8,
+   "played": 9,
    "won": 2,
    "drawn": 1,
-   "lost": 5,
+   "lost": 6,
    "goalsFor": 19,
-   "goalsAgainst": 27,
-   "goalDiff": -8,
+   "goalsAgainst": 32,
+   "goalDiff": -13,
    "points": 7,
    "markers": [
+    "lossStreak",
     "fewConceded"
    ]
   },
@@ -1895,7 +1896,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
+   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
   },
   {
    "id": "57458",
@@ -1917,15 +1918,15 @@
    "awayTeamId": "1568",
    "kickoff": "2026-12-04T20:00:00.000Z",
    "venue": "Bogdánfy_2",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 0,
+   "awayGoals": 5,
+   "status": "played",
    "scorers": [],
-   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
+   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
   },
   {
-   "id": "x-55-L5F-202612092000-droidhadsereg-football-fanatix",
-   "siteId": null,
+   "id": "57503",
+   "siteId": 57503,
    "homeTeamId": "55",
    "awayTeamId": "1552",
    "kickoff": "2026-12-09T20:00:00.000Z",
@@ -1933,8 +1934,8 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": null,
-   "detailFetchedAt": null
+   "scorers": [],
+   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
   },
   {
    "id": "x-55-L5F-202612101800-big-bulls-fc-asfc",
@@ -2057,16 +2058,6 @@
    "matchesPlayed": 8
   },
   {
-   "teamId": "55",
-   "bestLeague": "L4C",
-   "topScorer": {
-    "name": "Leidal Gábor",
-    "goals": 5
-   },
-   "seasonsCount": 10,
-   "matchesPlayed": 9
-  },
-  {
    "teamId": "89",
    "bestLeague": "L4A",
    "topScorer": {
@@ -2077,6 +2068,26 @@
    "matchesPlayed": 7
   },
   {
+   "teamId": "1568",
+   "bestLeague": "L5F",
+   "topScorer": {
+    "name": "Vichnalek Dávid",
+    "goals": 3
+   },
+   "seasonsCount": 1,
+   "matchesPlayed": 11
+  },
+  {
+   "teamId": "55",
+   "bestLeague": "L4C",
+   "topScorer": {
+    "name": "Leidal Gábor",
+    "goals": 5
+   },
+   "seasonsCount": 10,
+   "matchesPlayed": 9
+  },
+  {
    "teamId": "99",
    "bestLeague": "L5A",
    "topScorer": {
@@ -2085,16 +2096,6 @@
    },
    "seasonsCount": 5,
    "matchesPlayed": 9
-  },
-  {
-   "teamId": "1568",
-   "bestLeague": "L5F",
-   "topScorer": {
-    "name": "Vichnalek Dávid",
-    "goals": 3
-   },
-   "seasonsCount": 1,
-   "matchesPlayed": 10
   },
   {
    "teamId": "201",
@@ -2111,7 +2112,7 @@
     "goals": 4
    },
    "seasonsCount": 29,
-   "matchesPlayed": 8
+   "matchesPlayed": 9
   },
   {
    "teamId": "203",

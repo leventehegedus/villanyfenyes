@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L2B",
    "finished": false,
-   "position": 9,
+   "position": 7,
    "teamsInLeague": 12,
-   "marker": "relegation",
+   "marker": null,
    "totals": {
-    "played": 9,
-    "won": 3,
+    "played": 10,
+    "won": 4,
     "drawn": 2,
     "lost": 4,
-    "goalsFor": 45,
+    "goalsFor": 50,
     "goalsAgainst": 42,
-    "points": 11
+    "points": 14
    }
   },
   {
@@ -455,6 +455,19 @@
     "goalsAgainst": 6,
     "points": 0
    }
+  },
+  {
+   "teamId": "182",
+   "name": "Vergewalti GANG",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 0,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -551,11 +564,11 @@
    }
   }
  },
- "cleanSheets": 0,
+ "cleanSheets": 1,
  "failedToScore": 2,
  "scorers": {
-  "playedMatches": 41,
-  "coveredMatches": 41,
+  "playedMatches": 42,
+  "coveredMatches": 42,
   "rows": [
    {
     "name": "Gyurián Gábor",
@@ -568,6 +581,12 @@
     "goals": 15,
     "matches": 7,
     "hatTricks": 3
+   },
+   {
+    "name": "Kéri Donát",
+    "goals": 5,
+    "matches": 1,
+    "hatTricks": 1
    },
    {
     "name": "Rimar David",

@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 6,
+    "played": 7,
     "won": 1,
     "drawn": 0,
-    "lost": 5,
+    "lost": 6,
     "goalsFor": 9,
-    "goalsAgainst": 20,
+    "goalsAgainst": 25,
     "points": 3
    }
   }
@@ -102,6 +102,19 @@
     "goalsAgainst": 3,
     "points": 0
    }
+  },
+  {
+   "teamId": "1568",
+   "name": "el KM Hyundai Football Club",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 0,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -117,9 +130,9 @@
   "biggestDefeat": {
    "seasonId": 55,
    "league": "L5F",
-   "matchId": "56735",
-   "kickoff": "2026-09-24T19:00:00.000Z",
-   "opponentId": "55",
+   "matchId": "57484",
+   "kickoff": "2026-12-04T20:00:00.000Z",
+   "opponentId": "1568",
    "goalsFor": 0,
    "goalsAgainst": 5
   },
@@ -199,10 +212,10 @@
   }
  },
  "cleanSheets": 0,
- "failedToScore": 4,
+ "failedToScore": 5,
  "scorers": {
-  "playedMatches": 6,
-  "coveredMatches": 6,
+  "playedMatches": 7,
+  "coveredMatches": 7,
   "rows": []
  }
 }

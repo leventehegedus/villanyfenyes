@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L5G",
    "finished": false,
-   "position": 11,
+   "position": 7,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
-    "won": 2,
+    "played": 9,
+    "won": 3,
     "drawn": 2,
     "lost": 4,
-    "goalsFor": 35,
-    "goalsAgainst": 36,
-    "points": 8
+    "goalsFor": 43,
+    "goalsAgainst": 37,
+    "points": 11
    }
   }
  ],
@@ -128,17 +128,30 @@
     "goalsAgainst": 4,
     "points": 0
    }
+  },
+  {
+   "teamId": "212",
+   "name": "Lándzsás útifű",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 8,
+    "goalsAgainst": 1,
+    "points": 3
+   }
   }
  ],
  "records": {
   "biggestWin": {
    "seasonId": 55,
    "league": "L5G",
-   "matchId": "56485",
-   "kickoff": "2026-10-12T20:00:00.000Z",
-   "opponentId": "1518",
+   "matchId": "57486",
+   "kickoff": "2026-12-04T18:00:00.000Z",
+   "opponentId": "212",
    "goalsFor": 8,
-   "goalsAgainst": 5
+   "goalsAgainst": 1
   },
   "biggestDefeat": {
    "seasonId": 55,
@@ -165,20 +178,20 @@
    "from": {
     "seasonId": 55,
     "league": "L5G",
-    "matchId": "56838",
-    "kickoff": "2026-10-30T19:00:00.000Z",
-    "opponentId": "1567",
-    "goalsFor": 5,
-    "goalsAgainst": 3
+    "matchId": "57486",
+    "kickoff": "2026-12-04T18:00:00.000Z",
+    "opponentId": "212",
+    "goalsFor": 8,
+    "goalsAgainst": 1
    },
    "to": {
     "seasonId": 55,
     "league": "L5G",
-    "matchId": "56838",
-    "kickoff": "2026-10-30T19:00:00.000Z",
-    "opponentId": "1567",
-    "goalsFor": 5,
-    "goalsAgainst": 3
+    "matchId": "57486",
+    "kickoff": "2026-12-04T18:00:00.000Z",
+    "opponentId": "212",
+    "goalsFor": 8,
+    "goalsAgainst": 1
    }
   },
   "unbeaten": {
@@ -227,14 +240,32 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Pleschinger Norbert Gyula",
-    "goals": 5,
-    "matches": 3,
+    "goals": 6,
+    "matches": 4,
     "hatTricks": 1
+   },
+   {
+    "name": "Szekeres Kornél",
+    "goals": 4,
+    "matches": 4,
+    "hatTricks": 0
+   },
+   {
+    "name": "Blénessy Áron",
+    "goals": 3,
+    "matches": 3,
+    "hatTricks": 0
+   },
+   {
+    "name": "Frey Máté",
+    "goals": 3,
+    "matches": 3,
+    "hatTricks": 0
    },
    {
     "name": "Sándor Vince",
@@ -249,19 +280,13 @@
     "hatTricks": 0
    },
    {
-    "name": "Szekeres Kornél",
+    "name": "Tomaj Hajdu",
     "goals": 3,
-    "matches": 3,
-    "hatTricks": 0
-   },
-   {
-    "name": "Blénessy Áron",
-    "goals": 2,
     "matches": 2,
     "hatTricks": 0
    },
    {
-    "name": "Frey Máté",
+    "name": "Milán Pollák",
     "goals": 2,
     "matches": 2,
     "hatTricks": 0
@@ -273,13 +298,7 @@
     "hatTricks": 0
    },
    {
-    "name": "Milán Pollák",
-    "goals": 1,
-    "matches": 1,
-    "hatTricks": 0
-   },
-   {
-    "name": "Tomaj Hajdu",
+    "name": "Szépvölgyi Márton",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0

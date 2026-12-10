@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 1,
     "drawn": 1,
-    "lost": 7,
+    "lost": 8,
     "goalsFor": 24,
-    "goalsAgainst": 47,
+    "goalsAgainst": 52,
     "points": 4
    }
   },
@@ -289,6 +289,19 @@
     "goalsAgainst": 2,
     "points": 0
    }
+  },
+  {
+   "teamId": "197",
+   "name": "Ridomil SC",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 0,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -386,10 +399,10 @@
   }
  },
  "cleanSheets": 1,
- "failedToScore": 1,
+ "failedToScore": 2,
  "scorers": {
-  "playedMatches": 20,
-  "coveredMatches": 20,
+  "playedMatches": 21,
+  "coveredMatches": 21,
   "rows": [
    {
     "name": "Dányi Péter",

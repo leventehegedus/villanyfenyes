@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
-    "won": 6,
+    "played": 10,
+    "won": 7,
     "drawn": 1,
     "lost": 2,
-    "goalsFor": 53,
-    "goalsAgainst": 39,
-    "points": 19
+    "goalsFor": 58,
+    "goalsAgainst": 41,
+    "points": 22
    }
   }
  ],
@@ -141,6 +141,19 @@
     "goalsAgainst": 1,
     "points": 3
    }
+  },
+  {
+   "teamId": "54",
+   "name": "Szürkemackók",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 2,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -195,7 +208,7 @@
    }
   },
   "unbeaten": {
-   "length": 3,
+   "length": 4,
    "from": {
     "seasonId": 55,
     "league": "L4B",
@@ -208,11 +221,11 @@
    "to": {
     "seasonId": 55,
     "league": "L4B",
-    "matchId": "57396",
-    "kickoff": "2026-11-25T20:00:00.000Z",
-    "opponentId": "80",
-    "goalsFor": 3,
-    "goalsAgainst": 1
+    "matchId": "57516",
+    "kickoff": "2026-12-07T19:00:00.000Z",
+    "opponentId": "54",
+    "goalsFor": 5,
+    "goalsAgainst": 2
    }
   },
   "loss": {
@@ -240,13 +253,13 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Olgyay Benjámin",
-    "goals": 22,
-    "matches": 8,
+    "goals": 24,
+    "matches": 9,
     "hatTricks": 4
    },
    {
@@ -256,21 +269,21 @@
     "hatTricks": 1
    },
    {
+    "name": "Tóth Marcell",
+    "goals": 7,
+    "matches": 5,
+    "hatTricks": 0
+   },
+   {
     "name": "Révész Levente",
     "goals": 6,
     "matches": 4,
     "hatTricks": 1
    },
    {
-    "name": "Tóth Marcell",
-    "goals": 6,
-    "matches": 4,
-    "hatTricks": 0
-   },
-   {
     "name": "Mocsári Zétény",
-    "goals": 3,
-    "matches": 3,
+    "goals": 4,
+    "matches": 4,
     "hatTricks": 0
    },
    {
@@ -280,15 +293,15 @@
     "hatTricks": 0
    },
    {
-    "name": "Pálfalvi Miklós",
+    "name": "Borsos Bence",
     "goals": 2,
     "matches": 2,
     "hatTricks": 0
    },
    {
-    "name": "Borsos Bence",
-    "goals": 1,
-    "matches": 1,
+    "name": "Pálfalvi Miklós",
+    "goals": 2,
+    "matches": 2,
     "hatTricks": 0
    },
    {

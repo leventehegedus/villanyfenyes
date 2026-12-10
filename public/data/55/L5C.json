@@ -5,14 +5,14 @@
  "sourceUrl": "https://villanyfenyesbajnoksag.hu/tabella?selected_season=55&league=L5C",
  "teams": [
   {
-   "id": "1544",
-   "siteId": 1544,
-   "name": "Stoczek Wanderers FC"
-  },
-  {
    "id": "241",
    "siteId": 241,
    "name": "Bomboclaat FC"
+  },
+  {
+   "id": "1544",
+   "siteId": 1544,
+   "name": "Stoczek Wanderers FC"
   },
   {
    "id": "132",
@@ -68,6 +68,24 @@
  "standings": [
   {
    "position": 1,
+   "teamId": "241",
+   "played": 10,
+   "won": 8,
+   "drawn": 0,
+   "lost": 2,
+   "goalsFor": 75,
+   "goalsAgainst": 26,
+   "goalDiff": 49,
+   "points": 24,
+   "markers": [
+    "winStreak",
+    "manyGoals",
+    "fewConceded",
+    "promotion"
+   ]
+  },
+  {
+   "position": 2,
    "teamId": "1544",
    "played": 10,
    "won": 8,
@@ -80,24 +98,6 @@
    "markers": [
     "winStreak",
     "manyGoals",
-    "promotion"
-   ]
-  },
-  {
-   "position": 2,
-   "teamId": "241",
-   "played": 9,
-   "won": 7,
-   "drawn": 0,
-   "lost": 2,
-   "goalsFor": 72,
-   "goalsAgainst": 26,
-   "goalDiff": 46,
-   "points": 21,
-   "markers": [
-    "winStreak",
-    "manyGoals",
-    "fewConceded",
     "promotion"
    ]
   },
@@ -216,13 +216,13 @@
   {
    "position": 11,
    "teamId": "75",
-   "played": 10,
+   "played": 11,
    "won": 2,
    "drawn": 0,
-   "lost": 8,
+   "lost": 9,
    "goalsFor": 44,
-   "goalsAgainst": 86,
-   "goalDiff": -42,
+   "goalsAgainst": 89,
+   "goalDiff": -45,
    "points": 6,
    "markers": []
   },
@@ -2485,11 +2485,11 @@
    "awayTeamId": "241",
    "kickoff": "2026-12-04T17:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 0,
+   "awayGoals": 3,
+   "status": "played",
    "scorers": [],
-   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
+   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
   },
   {
    "id": "57550",
@@ -2502,7 +2502,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
+   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
   },
   {
    "id": "57512",
@@ -2515,7 +2515,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
+   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
   },
   {
    "id": "57511",
@@ -2528,7 +2528,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
+   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
   },
   {
    "id": "x-55-L5C-202612111700-brazilok-stoczek-wanderers-fc",
@@ -2598,6 +2598,16 @@
  ],
  "summaries": [
   {
+   "teamId": "241",
+   "bestLeague": "L5A",
+   "topScorer": {
+    "name": "Elekes Dániel",
+    "goals": 6
+   },
+   "seasonsCount": 3,
+   "matchesPlayed": 10
+  },
+  {
    "teamId": "1544",
    "bestLeague": "L3D",
    "topScorer": {
@@ -2606,16 +2616,6 @@
    },
    "seasonsCount": 2,
    "matchesPlayed": 10
-  },
-  {
-   "teamId": "241",
-   "bestLeague": "L5A",
-   "topScorer": {
-    "name": "Elekes Dániel",
-    "goals": 6
-   },
-   "seasonsCount": 3,
-   "matchesPlayed": 9
   },
   {
    "teamId": "132",
@@ -2691,7 +2691,7 @@
    "teamId": "1473",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Tóth Martin",
+    "name": "Szekeres Kornél",
     "goals": 3
    },
    "seasonsCount": 4,
@@ -2705,7 +2705,7 @@
     "goals": 4
    },
    "seasonsCount": 3,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "113",

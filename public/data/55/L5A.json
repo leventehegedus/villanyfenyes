@@ -97,6 +97,7 @@
    "markers": [
     "winStreak",
     "manyGoals",
+    "fewConceded",
     "promotion"
    ]
   },
@@ -2461,28 +2462,28 @@
    "scorers": [
     {
      "name": "Kozma Márton",
-     "goals": 1,
-     "teamId": "151"
+     "teamId": "151",
+     "goals": 1
     },
     {
      "name": "Dobos-Kovács Mihály",
-     "goals": 1,
-     "teamId": "151"
+     "teamId": "151",
+     "goals": 1
     },
     {
      "name": "Kozma-Bognár Levente",
-     "goals": 1,
-     "teamId": "151"
+     "teamId": "151",
+     "goals": 1
     },
     {
      "name": "Horváth János András",
-     "goals": 1,
-     "teamId": "151"
+     "teamId": "151",
+     "goals": 1
     },
     {
      "name": "Bodroghy Kristóf",
-     "goals": 1,
-     "teamId": "151"
+     "teamId": "151",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-09T20:58:13.206Z"
@@ -2498,7 +2499,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
+   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
   },
   {
    "id": "x-55-L5A-202612101700-gepgolyak-csokihiany",

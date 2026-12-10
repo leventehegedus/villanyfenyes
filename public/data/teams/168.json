@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 2,
     "drawn": 0,
-    "lost": 7,
+    "lost": 8,
     "goalsFor": 39,
-    "goalsAgainst": 52,
+    "goalsAgainst": 58,
     "points": 6
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 5,
     "points": 0
    }
+  },
+  {
+   "teamId": "43",
+   "name": "FE-C FC",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 0,
+    "goalsAgainst": 6,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -156,10 +169,10 @@
   "biggestDefeat": {
    "seasonId": 55,
    "league": "L3B",
-   "matchId": "57110",
-   "kickoff": "2026-10-26T19:00:00.000Z",
-   "opponentId": "162",
-   "goalsFor": 2,
+   "matchId": "57482",
+   "kickoff": "2026-12-04T18:00:00.000Z",
+   "opponentId": "43",
+   "goalsFor": 0,
    "goalsAgainst": 6
   },
   "highestScoring": {
@@ -216,7 +229,7 @@
    }
   },
   "loss": {
-   "length": 4,
+   "length": 5,
    "from": {
     "seasonId": 55,
     "league": "L3B",
@@ -229,19 +242,19 @@
    "to": {
     "seasonId": 55,
     "league": "L3B",
-    "matchId": "57249",
-    "kickoff": "2026-11-09T18:00:00.000Z",
-    "opponentId": "190",
-    "goalsFor": 2,
-    "goalsAgainst": 5
+    "matchId": "57482",
+    "kickoff": "2026-12-04T18:00:00.000Z",
+    "opponentId": "43",
+    "goalsFor": 0,
+    "goalsAgainst": 6
    }
   }
  },
  "cleanSheets": 0,
- "failedToScore": 0,
+ "failedToScore": 1,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Kriston Milán",

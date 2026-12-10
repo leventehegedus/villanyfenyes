@@ -30,6 +30,11 @@
    "name": "Lokomotív Akadémia"
   },
   {
+   "id": "43",
+   "siteId": 43,
+   "name": "FE-C FC"
+  },
+  {
    "id": "64",
    "siteId": 64,
    "name": "Vizes Zsömle"
@@ -38,11 +43,6 @@
    "id": "233",
    "siteId": 233,
    "name": "ReLazio"
-  },
-  {
-   "id": "43",
-   "siteId": 43,
-   "name": "FE-C FC"
   },
   {
    "id": "162",
@@ -95,6 +95,7 @@
    "goalDiff": 14,
    "points": 22,
    "markers": [
+    "fewConceded",
     "promotion"
    ]
   },
@@ -146,6 +147,19 @@
   },
   {
    "position": 6,
+   "teamId": "43",
+   "played": 10,
+   "won": 5,
+   "drawn": 0,
+   "lost": 5,
+   "goalsFor": 52,
+   "goalsAgainst": 57,
+   "goalDiff": -5,
+   "points": 15,
+   "markers": []
+  },
+  {
+   "position": 7,
    "teamId": "64",
    "played": 10,
    "won": 5,
@@ -160,7 +174,7 @@
    ]
   },
   {
-   "position": 7,
+   "position": 8,
    "teamId": "233",
    "played": 11,
    "won": 3,
@@ -169,21 +183,6 @@
    "goalsFor": 55,
    "goalsAgainst": 62,
    "goalDiff": -7,
-   "points": 12,
-   "markers": [
-    "lossStreak"
-   ]
-  },
-  {
-   "position": 8,
-   "teamId": "43",
-   "played": 9,
-   "won": 4,
-   "drawn": 0,
-   "lost": 5,
-   "goalsFor": 46,
-   "goalsAgainst": 57,
-   "goalDiff": -11,
    "points": 12,
    "markers": [
     "lossStreak"
@@ -220,13 +219,13 @@
   {
    "position": 11,
    "teamId": "168",
-   "played": 10,
+   "played": 11,
    "won": 2,
    "drawn": 0,
-   "lost": 8,
+   "lost": 9,
    "goalsFor": 39,
-   "goalsAgainst": 57,
-   "goalDiff": -18,
+   "goalsAgainst": 63,
+   "goalDiff": -24,
    "points": 6,
    "markers": [
     "lossStreak",
@@ -2407,9 +2406,9 @@
    "awayTeamId": "168",
    "kickoff": "2026-12-04T18:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 6,
+   "awayGoals": 0,
+   "status": "played",
    "scorers": [
     {
      "name": "Bakucz Dániel Attila",
@@ -2437,7 +2436,7 @@
      "teamId": "43"
     }
    ],
-   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
+   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
   },
   {
    "id": "57528",
@@ -2471,7 +2470,7 @@
      "teamId": "30"
     }
    ],
-   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
+   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
   },
   {
    "id": "57530",
@@ -2486,23 +2485,23 @@
    "scorers": [
     {
      "name": "Kálnai Máté",
-     "goals": 5,
-     "teamId": "98"
+     "teamId": "98",
+     "goals": 5
     },
     {
      "name": "Kerkovits Ágoston",
-     "goals": 2,
-     "teamId": "146"
+     "teamId": "146",
+     "goals": 2
     },
     {
      "name": "Alács Mihály",
-     "goals": 1,
-     "teamId": "146"
+     "teamId": "146",
+     "goals": 1
     },
     {
      "name": "Tucsek Dávid",
-     "goals": 1,
-     "teamId": "146"
+     "teamId": "146",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-09T20:58:13.206Z"
@@ -2539,7 +2538,7 @@
      "teamId": "190"
     }
    ],
-   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
+   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
   },
   {
    "id": "x-55-L3B-202612141700-budai-bombazok-egri-kulonitmeny",
@@ -2639,11 +2638,21 @@
    "teamId": "146",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Mándi Ferenc",
+    "name": "Alács Mihály",
     "goals": 5
    },
    "seasonsCount": 12,
    "matchesPlayed": 11
+  },
+  {
+   "teamId": "43",
+   "bestLeague": "L3B",
+   "topScorer": {
+    "name": "Theobald Bence",
+    "goals": 5
+   },
+   "seasonsCount": 13,
+   "matchesPlayed": 10
   },
   {
    "teamId": "64",
@@ -2664,16 +2673,6 @@
    },
    "seasonsCount": 9,
    "matchesPlayed": 11
-  },
-  {
-   "teamId": "43",
-   "bestLeague": "L3B",
-   "topScorer": {
-    "name": "Theobald Bence",
-    "goals": 5
-   },
-   "seasonsCount": 13,
-   "matchesPlayed": 9
   },
   {
    "teamId": "162",
@@ -2703,13 +2702,13 @@
     "goals": 7
    },
    "seasonsCount": 10,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "72",
    "bestLeague": "L3B",
    "topScorer": {
-    "name": "Stirling Balázs",
+    "name": "Zsinka László István",
     "goals": 5
    },
    "seasonsCount": 4,

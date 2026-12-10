@@ -35,6 +35,11 @@
    "name": "Jó lövés bedobás"
   },
   {
+   "id": "197",
+   "siteId": 197,
+   "name": "Ridomil SC"
+  },
+  {
    "id": "29",
    "siteId": 29,
    "name": "Tunyacsáp"
@@ -43,11 +48,6 @@
    "id": "81",
    "siteId": 81,
    "name": "BallDogs"
-  },
-  {
-   "id": "197",
-   "siteId": 197,
-   "name": "Ridomil SC"
   },
   {
    "id": "73",
@@ -160,6 +160,19 @@
   },
   {
    "position": 7,
+   "teamId": "197",
+   "played": 10,
+   "won": 4,
+   "drawn": 2,
+   "lost": 4,
+   "goalsFor": 50,
+   "goalsAgainst": 42,
+   "goalDiff": 8,
+   "points": 14,
+   "markers": []
+  },
+  {
+   "position": 8,
    "teamId": "29",
    "played": 11,
    "won": 4,
@@ -172,7 +185,7 @@
    "markers": []
   },
   {
-   "position": 8,
+   "position": 9,
    "teamId": "81",
    "played": 10,
    "won": 4,
@@ -182,21 +195,7 @@
    "goalsAgainst": 42,
    "goalDiff": -1,
    "points": 13,
-   "markers": []
-  },
-  {
-   "position": 9,
-   "teamId": "197",
-   "played": 9,
-   "won": 3,
-   "drawn": 2,
-   "lost": 4,
-   "goalsFor": 45,
-   "goalsAgainst": 42,
-   "goalDiff": 3,
-   "points": 11,
    "markers": [
-    "lossStreak",
     "relegation"
    ]
   },
@@ -219,13 +218,13 @@
   {
    "position": 11,
    "teamId": "182",
-   "played": 9,
+   "played": 10,
    "won": 1,
    "drawn": 1,
-   "lost": 7,
+   "lost": 8,
    "goalsFor": 24,
-   "goalsAgainst": 47,
-   "goalDiff": -23,
+   "goalsAgainst": 52,
+   "goalDiff": -28,
    "points": 4,
    "markers": [
     "lossStreak",
@@ -2552,7 +2551,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
+   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
   },
   {
    "id": "57501",
@@ -2561,9 +2560,9 @@
    "awayTeamId": "197",
    "kickoff": "2026-12-04T19:00:00.000Z",
    "venue": "Bogdánfy_2",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 0,
+   "awayGoals": 5,
+   "status": "played",
    "scorers": [
     {
      "name": "Kéri Donát",
@@ -2571,7 +2570,7 @@
      "teamId": "197"
     }
    ],
-   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
+   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
   },
   {
    "id": "57534",
@@ -2586,33 +2585,33 @@
    "scorers": [
     {
      "name": "Pusztai Dániel",
-     "goals": 1,
-     "teamId": "116"
+     "teamId": "116",
+     "goals": 1
     },
     {
      "name": "Zelman Dávid",
-     "goals": 1,
-     "teamId": "116"
+     "teamId": "116",
+     "goals": 1
     },
     {
      "name": "Mendebaba Szásá",
-     "goals": 2,
-     "teamId": "123"
+     "teamId": "123",
+     "goals": 2
     },
     {
      "name": "Mucsi Mihály",
-     "goals": 1,
-     "teamId": "123"
+     "teamId": "123",
+     "goals": 1
     },
     {
      "name": "Barna Zsombor Bence",
-     "goals": 1,
-     "teamId": "123"
+     "teamId": "123",
+     "goals": 1
     },
     {
      "name": "Kecskeméti Róbert Zoltán",
-     "goals": 1,
-     "teamId": "123"
+     "teamId": "123",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-09T20:58:13.206Z"
@@ -2745,6 +2744,16 @@
    "matchesPlayed": 10
   },
   {
+   "teamId": "197",
+   "bestLeague": "L1",
+   "topScorer": {
+    "name": "Gyurián Gábor",
+    "goals": 6
+   },
+   "seasonsCount": 30,
+   "matchesPlayed": 10
+  },
+  {
    "teamId": "29",
    "bestLeague": "L1",
    "topScorer": {
@@ -2765,16 +2774,6 @@
    "matchesPlayed": 10
   },
   {
-   "teamId": "197",
-   "bestLeague": "L1",
-   "topScorer": {
-    "name": "Gyurián Gábor",
-    "goals": 6
-   },
-   "seasonsCount": 30,
-   "matchesPlayed": 9
-  },
-  {
    "teamId": "73",
    "bestLeague": "L1",
    "topScorer": {
@@ -2792,7 +2791,7 @@
     "goals": 5
    },
    "seasonsCount": 13,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "31",
