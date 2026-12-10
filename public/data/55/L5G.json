@@ -2586,38 +2586,38 @@
    "scorers": [
     {
      "name": "Tomaj Hajdu",
-     "goals": 2,
-     "teamId": "1570"
+     "teamId": "1570",
+     "goals": 2
     },
     {
      "name": "Frey Máté",
-     "goals": 1,
-     "teamId": "1570"
+     "teamId": "1570",
+     "goals": 1
     },
     {
      "name": "Szekeres Kornél",
-     "goals": 1,
-     "teamId": "1570"
+     "teamId": "1570",
+     "goals": 1
     },
     {
      "name": "Pleschinger Norbert Gyula",
-     "goals": 1,
-     "teamId": "1570"
+     "teamId": "1570",
+     "goals": 1
     },
     {
      "name": "Blénessy Áron",
-     "goals": 1,
-     "teamId": "1570"
+     "teamId": "1570",
+     "goals": 1
     },
     {
      "name": "Szépvölgyi Márton",
-     "goals": 1,
-     "teamId": "1570"
+     "teamId": "1570",
+     "goals": 1
     },
     {
      "name": "Milán Pollák",
-     "goals": 1,
-     "teamId": "1570"
+     "teamId": "1570",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-10T06:45:07.873Z"
@@ -2635,23 +2635,23 @@
    "scorers": [
     {
      "name": "Máté Bajomi",
-     "goals": 3,
-     "teamId": "1567"
+     "teamId": "1567",
+     "goals": 3
     },
     {
      "name": "Schuckert György",
-     "goals": 2,
-     "teamId": "1567"
+     "teamId": "1567",
+     "goals": 2
     },
     {
      "name": "Rivasz Balázs",
-     "goals": 2,
-     "teamId": "1567"
+     "teamId": "1567",
+     "goals": 2
     },
     {
      "name": "Varga Ádám",
-     "goals": 2,
-     "teamId": "1567"
+     "teamId": "1567",
+     "goals": 2
     }
    ],
    "detailFetchedAt": "2026-12-10T06:45:07.873Z"
@@ -2667,7 +2667,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
+   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
   },
   {
    "id": "57533",
@@ -2680,7 +2680,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
+   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
   },
   {
    "id": "57567",
@@ -2693,7 +2693,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
+   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
   },
   {
    "id": "x-55-L5G-202612101700-becsuszok-asc-legends",
@@ -2780,7 +2780,7 @@
    "teamId": "1488",
    "bestLeague": "L5D",
    "topScorer": {
-    "name": "Dékány Péter",
+    "name": "Márki Levente Zalán",
     "goals": 5
    },
    "seasonsCount": 3,
@@ -2850,7 +2850,7 @@
    "teamId": "1572",
    "bestLeague": "L5G",
    "topScorer": {
-    "name": "Petrik Solt András",
+    "name": "Nádudvari Patrik",
     "goals": 2
    },
    "seasonsCount": 1,

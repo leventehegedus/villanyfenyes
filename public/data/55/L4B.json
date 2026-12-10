@@ -2315,13 +2315,13 @@
    "scorers": [
     {
      "name": "Takács Gábor",
-     "goals": 3,
-     "teamId": "141"
+     "teamId": "141",
+     "goals": 3
     },
     {
      "name": "András Halasi",
-     "goals": 2,
-     "teamId": "141"
+     "teamId": "141",
+     "goals": 2
     }
    ],
    "detailFetchedAt": "2026-12-10T06:45:07.873Z"
@@ -2337,7 +2337,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
+   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
   },
   {
    "id": "57516",
@@ -2352,33 +2352,33 @@
    "scorers": [
     {
      "name": "Izsak Jeno Adam",
-     "goals": 1,
-     "teamId": "54"
+     "teamId": "54",
+     "goals": 1
     },
     {
      "name": "Boa Benjámin Péter",
-     "goals": 1,
-     "teamId": "54"
+     "teamId": "54",
+     "goals": 1
     },
     {
      "name": "Olgyay Benjámin",
-     "goals": 2,
-     "teamId": "1508"
+     "teamId": "1508",
+     "goals": 2
     },
     {
      "name": "Borsos Bence",
-     "goals": 1,
-     "teamId": "1508"
+     "teamId": "1508",
+     "goals": 1
     },
     {
      "name": "Tóth Marcell",
-     "goals": 1,
-     "teamId": "1508"
+     "teamId": "1508",
+     "goals": 1
     },
     {
      "name": "Mocsári Zétény",
-     "goals": 1,
-     "teamId": "1508"
+     "teamId": "1508",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-10T06:45:07.873Z"
@@ -2415,7 +2415,7 @@
      "teamId": "1482"
     }
    ],
-   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
+   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
   },
   {
    "id": "x-55-L4B-202612111900-grund-se-whiskey-tango-foxtrot",
@@ -2541,7 +2541,7 @@
    "teamId": "62",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Pusztai Bertalan",
+    "name": "Rafael Moreira de Souza",
     "goals": 5
    },
    "seasonsCount": 5,

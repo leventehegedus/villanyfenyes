@@ -2200,7 +2200,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
+   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
   },
   {
    "id": "57447",
@@ -2247,7 +2247,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
+   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
   },
   {
    "id": "57553",
@@ -2260,7 +2260,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
+   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
   },
   {
    "id": "57560",
@@ -2284,7 +2284,7 @@
      "teamId": "77"
     }
    ],
-   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
+   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
   },
   {
    "id": "57558",
@@ -2296,8 +2296,29 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
+   "scorers": [
+    {
+     "name": "Langer Ákos",
+     "goals": 2,
+     "teamId": "124"
+    },
+    {
+     "name": "Németh Krisztofer",
+     "goals": 2,
+     "teamId": "124"
+    },
+    {
+     "name": "Kiss Nimród",
+     "goals": 1,
+     "teamId": "124"
+    },
+    {
+     "name": "Dallos Ádám",
+     "goals": 1,
+     "teamId": "124"
+    }
+   ],
+   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
   },
   {
    "id": "x-55-L3C-202612111800-sonkastojas-snasa-2-0",
@@ -2390,7 +2411,7 @@
    "teamId": "192",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Varga Örs",
+    "name": "Könyves László",
     "goals": 6
    },
    "seasonsCount": 5,

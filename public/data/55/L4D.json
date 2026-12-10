@@ -69,15 +69,16 @@
   {
    "position": 1,
    "teamId": "1530",
-   "played": 10,
-   "won": 7,
+   "played": 11,
+   "won": 8,
    "drawn": 2,
    "lost": 1,
-   "goalsFor": 85,
-   "goalsAgainst": 39,
-   "goalDiff": 46,
-   "points": 23,
+   "goalsFor": 96,
+   "goalsAgainst": 41,
+   "goalDiff": 55,
+   "points": 26,
    "markers": [
+    "winStreak",
     "manyGoals",
     "promotion"
    ]
@@ -133,13 +134,13 @@
   {
    "position": 5,
    "teamId": "221",
-   "played": 9,
+   "played": 10,
    "won": 4,
    "drawn": 1,
-   "lost": 4,
-   "goalsFor": 38,
-   "goalsAgainst": 43,
-   "goalDiff": -5,
+   "lost": 5,
+   "goalsFor": 40,
+   "goalsAgainst": 54,
+   "goalDiff": -14,
    "points": 13,
    "markers": [
     "lossStreak"
@@ -2600,10 +2601,20 @@
    "awayTeamId": "1530",
    "kickoff": "2026-12-07T20:00:00.000Z",
    "venue": "Bogdánfy_2",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 2,
+   "awayGoals": 11,
+   "status": "played",
    "scorers": [
+    {
+     "name": "Mátyus Attila",
+     "goals": 1,
+     "teamId": "221"
+    },
+    {
+     "name": "Nickl Ákos Dániel",
+     "goals": 1,
+     "teamId": "221"
+    },
     {
      "name": "Haag Domonkos",
      "goals": 4,
@@ -2625,7 +2636,7 @@
      "teamId": "1530"
     }
    ],
-   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
+   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
   },
   {
    "id": "57526",
@@ -2659,7 +2670,7 @@
      "teamId": "189"
     }
    ],
-   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
+   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
   },
   {
    "id": "57517",
@@ -2688,7 +2699,7 @@
      "teamId": "1494"
     }
    ],
-   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
+   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
   },
   {
    "id": "x-55-L4D-202612101700-hoferovonat-egyenlok",
@@ -2778,7 +2789,7 @@
     "goals": 5
    },
    "seasonsCount": 2,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "1515",
@@ -2814,11 +2825,11 @@
    "teamId": "221",
    "bestLeague": "L4D",
    "topScorer": {
-    "name": "Marton Lázár",
+    "name": "Bangó-Fi Domonkos",
     "goals": 6
    },
    "seasonsCount": 4,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "1528",

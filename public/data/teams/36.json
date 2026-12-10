@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 5,
     "drawn": 0,
-    "lost": 5,
-    "goalsFor": 30,
-    "goalsAgainst": 32,
+    "lost": 6,
+    "goalsFor": 32,
+    "goalsAgainst": 41,
     "points": 15
    }
   }
@@ -154,6 +154,19 @@
     "goalsAgainst": 2,
     "points": 3
    }
+  },
+  {
+   "teamId": "34",
+   "name": "Semmi DADDA",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 2,
+    "goalsAgainst": 9,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -169,20 +182,20 @@
   "biggestDefeat": {
    "seasonId": 55,
    "league": "L4A",
-   "matchId": "57360",
-   "kickoff": "2026-11-25T20:00:00.000Z",
-   "opponentId": "1521",
-   "goalsFor": 1,
-   "goalsAgainst": 6
+   "matchId": "57541",
+   "kickoff": "2026-12-08T20:00:00.000Z",
+   "opponentId": "34",
+   "goalsFor": 2,
+   "goalsAgainst": 9
   },
   "highestScoring": {
    "seasonId": 55,
    "league": "L4A",
-   "matchId": "57173",
-   "kickoff": "2026-11-04T19:00:00.000Z",
-   "opponentId": "126",
-   "goalsFor": 3,
-   "goalsAgainst": 5
+   "matchId": "57541",
+   "kickoff": "2026-12-08T20:00:00.000Z",
+   "opponentId": "34",
+   "goalsFor": 2,
+   "goalsAgainst": 9
   }
  },
  "streaks": {
@@ -253,8 +266,8 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Fazakas Csaba",
@@ -281,6 +294,12 @@
     "hatTricks": 0
    },
    {
+    "name": "Szücs Márkó",
+    "goals": 3,
+    "matches": 3,
+    "hatTricks": 0
+   },
+   {
     "name": "Bogdán Zalán Attila",
     "goals": 2,
     "matches": 2,
@@ -293,13 +312,13 @@
     "hatTricks": 0
    },
    {
-    "name": "Pusztai Benedek",
+    "name": "Nős Botond",
     "goals": 2,
     "matches": 2,
     "hatTricks": 0
    },
    {
-    "name": "Szücs Márkó",
+    "name": "Pusztai Benedek",
     "goals": 2,
     "matches": 2,
     "hatTricks": 0
@@ -312,12 +331,6 @@
    },
    {
     "name": "Bognár Csongor",
-    "goals": 1,
-    "matches": 1,
-    "hatTricks": 0
-   },
-   {
-    "name": "Nős Botond",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0

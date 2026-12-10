@@ -1375,7 +1375,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 5,
-   "goalsFor": 30
+   "goalsFor": 32
   },
   {
    "teamId": "1471",
@@ -1383,6 +1383,14 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
+   "goalsFor": 41
+  },
+  {
+   "teamId": "34",
+   "name": "Semmi DADDA",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 3,
    "goalsFor": 41
   },
   {
@@ -1400,14 +1408,6 @@
    "l1Seasons": 0,
    "won": 3,
    "goalsFor": 28
-  },
-  {
-   "teamId": "34",
-   "name": "Semmi DADDA",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 2,
-   "goalsFor": 32
   },
   {
    "teamId": "205",
@@ -1606,8 +1606,8 @@
    "name": "FLEO RC",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 5,
-   "goalsFor": 59
+   "won": 6,
+   "goalsFor": 70
   },
   {
    "teamId": "1515",
@@ -1639,7 +1639,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
-   "goalsFor": 38
+   "goalsFor": 40
   },
   {
    "teamId": "1528",
@@ -1850,6 +1850,14 @@
    "goalsFor": 30
   },
   {
+   "teamId": "215",
+   "name": "Csendes FIFA",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 3,
+   "goalsFor": 26
+  },
+  {
    "teamId": "58",
    "name": "Jó az X",
    "titles": 0,
@@ -1866,20 +1874,12 @@
    "goalsFor": 40
   },
   {
-   "teamId": "215",
-   "name": "Csendes FIFA",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 2,
-   "goalsFor": 24
-  },
-  {
    "teamId": "1564",
    "name": "Husvilla tona klubb",
    "titles": 0,
    "l1Seasons": 0,
    "won": 2,
-   "goalsFor": 43
+   "goalsFor": 44
   },
   {
    "teamId": "57",

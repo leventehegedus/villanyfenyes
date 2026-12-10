@@ -157,8 +157,7 @@
    "goalDiff": 4,
    "points": 12,
    "markers": [
-    "lossStreak",
-    "manyGoals"
+    "lossStreak"
    ]
   },
   {
@@ -2245,8 +2244,24 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-09T05:45:12.821Z"
+   "scorers": [
+    {
+     "name": "Vigh Balázs",
+     "goals": 4,
+     "teamId": "115"
+    },
+    {
+     "name": "Balogh Bálint",
+     "goals": 2,
+     "teamId": "115"
+    },
+    {
+     "name": "Koch Bernát",
+     "goals": 2,
+     "teamId": "115"
+    }
+   ],
+   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
   },
   {
    "id": "57562",
@@ -2259,7 +2274,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-09T05:45:12.821Z"
+   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
   },
   {
    "id": "x-55-L2A-202612101900-apacza-fc-inteam-cf",
@@ -2477,7 +2492,7 @@
    "teamId": "115",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Tüttő Olivér",
+    "name": "Vigh Balázs",
     "goals": 4
    },
    "seasonsCount": 8,
@@ -2507,7 +2522,7 @@
    "teamId": "70",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Markóczy Márk",
+    "name": "Schütz Ádám",
     "goals": 6
    },
    "seasonsCount": 5,

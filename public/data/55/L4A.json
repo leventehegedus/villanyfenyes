@@ -40,6 +40,11 @@
    "name": "Buda Ballers"
   },
   {
+   "id": "34",
+   "siteId": 34,
+   "name": "Semmi DADDA"
+  },
+  {
    "id": "152",
    "siteId": 152,
    "name": "Nocc Kánti"
@@ -48,11 +53,6 @@
    "id": "20",
    "siteId": 20,
    "name": "Kispályások"
-  },
-  {
-   "id": "34",
-   "siteId": 34,
-   "name": "Semmi DADDA"
   },
   {
    "id": "205",
@@ -148,17 +148,15 @@
   {
    "position": 6,
    "teamId": "36",
-   "played": 10,
+   "played": 11,
    "won": 5,
    "drawn": 0,
-   "lost": 5,
-   "goalsFor": 30,
-   "goalsAgainst": 32,
-   "goalDiff": -2,
+   "lost": 6,
+   "goalsFor": 32,
+   "goalsAgainst": 41,
+   "goalDiff": -9,
    "points": 15,
-   "markers": [
-    "fewConceded"
-   ]
+   "markers": []
   },
   {
    "position": 7,
@@ -175,6 +173,21 @@
   },
   {
    "position": 8,
+   "teamId": "34",
+   "played": 10,
+   "won": 4,
+   "drawn": 0,
+   "lost": 6,
+   "goalsFor": 45,
+   "goalsAgainst": 59,
+   "goalDiff": -14,
+   "points": 12,
+   "markers": [
+    "winStreak"
+   ]
+  },
+  {
+   "position": 9,
    "teamId": "152",
    "played": 10,
    "won": 3,
@@ -185,11 +198,12 @@
    "goalDiff": -9,
    "points": 11,
    "markers": [
-    "lossStreak"
+    "lossStreak",
+    "relegation"
    ]
   },
   {
-   "position": 9,
+   "position": 10,
    "teamId": "20",
    "played": 10,
    "won": 3,
@@ -200,22 +214,6 @@
    "goalDiff": -18,
    "points": 10,
    "markers": [
-    "relegation"
-   ]
-  },
-  {
-   "position": 10,
-   "teamId": "34",
-   "played": 9,
-   "won": 3,
-   "drawn": 0,
-   "lost": 6,
-   "goalsFor": 36,
-   "goalsAgainst": 57,
-   "goalDiff": -21,
-   "points": 9,
-   "markers": [
-    "winStreak",
     "relegation"
    ]
   },
@@ -2339,7 +2337,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
+   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
   },
   {
    "id": "57541",
@@ -2348,10 +2346,35 @@
    "awayTeamId": "36",
    "kickoff": "2026-12-08T20:00:00.000Z",
    "venue": "Bogdánfy_2",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 9,
+   "awayGoals": 2,
+   "status": "played",
    "scorers": [
+    {
+     "name": "Mayer Gábor",
+     "goals": 3,
+     "teamId": "34"
+    },
+    {
+     "name": "Rajnai Gábor",
+     "goals": 2,
+     "teamId": "34"
+    },
+    {
+     "name": "Farkas Márton",
+     "goals": 2,
+     "teamId": "34"
+    },
+    {
+     "name": "Matzon Csaba",
+     "goals": 1,
+     "teamId": "34"
+    },
+    {
+     "name": "Bognár Dávid",
+     "goals": 1,
+     "teamId": "34"
+    },
     {
      "name": "Szücs Márkó",
      "goals": 1,
@@ -2363,7 +2386,7 @@
      "teamId": "36"
     }
    ],
-   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
+   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
   },
   {
    "id": "x-55-L4A-202612101700-nocc-kanti-entspannter-team",
@@ -2469,7 +2492,7 @@
    "teamId": "126",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Himics Dávid",
+    "name": "Nagy Ádám",
     "goals": 6
    },
    "seasonsCount": 10,
@@ -2503,7 +2526,7 @@
     "goals": 5
    },
    "seasonsCount": 5,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "1471",
@@ -2513,6 +2536,16 @@
     "goals": 3
    },
    "seasonsCount": 4,
+   "matchesPlayed": 10
+  },
+  {
+   "teamId": "34",
+   "bestLeague": "L2B",
+   "topScorer": {
+    "name": "Rajnai Gábor",
+    "goals": 5
+   },
+   "seasonsCount": 13,
    "matchesPlayed": 10
   },
   {
@@ -2534,16 +2567,6 @@
    },
    "seasonsCount": 25,
    "matchesPlayed": 10
-  },
-  {
-   "teamId": "34",
-   "bestLeague": "L2B",
-   "topScorer": {
-    "name": "Rajnai Gábor",
-    "goals": 5
-   },
-   "seasonsCount": 13,
-   "matchesPlayed": 9
   },
   {
    "teamId": "205",

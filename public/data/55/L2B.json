@@ -2551,7 +2551,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
+   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
   },
   {
    "id": "57501",
@@ -2566,8 +2566,8 @@
    "scorers": [
     {
      "name": "Kéri Donát",
-     "goals": 5,
-     "teamId": "197"
+     "teamId": "197",
+     "goals": 5
     }
    ],
    "detailFetchedAt": "2026-12-10T06:45:07.873Z"
@@ -2797,7 +2797,7 @@
    "teamId": "31",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Kovács Bence",
+    "name": "Husznai Albert József",
     "goals": 3
    },
    "seasonsCount": 16,

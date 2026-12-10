@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L5B",
    "finished": false,
-   "position": 10,
+   "position": 8,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
-    "won": 2,
+    "played": 9,
+    "won": 3,
     "drawn": 1,
     "lost": 5,
-    "goalsFor": 24,
-    "goalsAgainst": 27,
-    "points": 7
+    "goalsFor": 26,
+    "goalsAgainst": 28,
+    "points": 10
    }
   }
  ],
@@ -128,6 +128,19 @@
     "goalsAgainst": 4,
     "points": 0
    }
+  },
+  {
+   "teamId": "1564",
+   "name": "Husvilla tona klubb",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 2,
+    "goalsAgainst": 1,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -165,20 +178,20 @@
    "from": {
     "seasonId": 55,
     "league": "L5B",
-    "matchId": "57297",
-    "kickoff": "2026-11-19T19:00:00.000Z",
-    "opponentId": "1533",
-    "goalsFor": 6,
-    "goalsAgainst": 2
+    "matchId": "57556",
+    "kickoff": "2026-12-09T18:00:00.000Z",
+    "opponentId": "1564",
+    "goalsFor": 2,
+    "goalsAgainst": 1
    },
    "to": {
     "seasonId": 55,
     "league": "L5B",
-    "matchId": "57297",
-    "kickoff": "2026-11-19T19:00:00.000Z",
-    "opponentId": "1533",
-    "goalsFor": 6,
-    "goalsAgainst": 2
+    "matchId": "57556",
+    "kickoff": "2026-12-09T18:00:00.000Z",
+    "opponentId": "1564",
+    "goalsFor": 2,
+    "goalsAgainst": 1
    }
   },
   "unbeaten": {
@@ -227,13 +240,13 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Matyi Bálint",
-    "goals": 8,
-    "matches": 6,
+    "goals": 9,
+    "matches": 7,
     "hatTricks": 0
    },
    {
@@ -250,8 +263,8 @@
    },
    {
     "name": "Zsoldi Ádám",
-    "goals": 2,
-    "matches": 2,
+    "goals": 3,
+    "matches": 3,
     "hatTricks": 0
    },
    {

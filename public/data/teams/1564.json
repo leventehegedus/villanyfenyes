@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 2,
     "drawn": 1,
-    "lost": 6,
-    "goalsFor": 43,
-    "goalsAgainst": 51,
+    "lost": 7,
+    "goalsFor": 44,
+    "goalsAgainst": 53,
     "points": 7
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 4,
     "points": 3
    }
+  },
+  {
+   "teamId": "215",
+   "name": "Csendes FIFA",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 1,
+    "goalsAgainst": 2,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -240,8 +253,8 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Biró Tamás",
@@ -281,6 +294,12 @@
    },
    {
     "name": "ádám szakács",
+    "goals": 1,
+    "matches": 1,
+    "hatTricks": 0
+   },
+   {
+    "name": "Baross Boldizsár",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0

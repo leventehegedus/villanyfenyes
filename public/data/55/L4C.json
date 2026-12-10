@@ -2448,23 +2448,23 @@
    "scorers": [
     {
      "name": "Jani Botond",
-     "goals": 2,
-     "teamId": "210"
+     "teamId": "210",
+     "goals": 2
     },
     {
      "name": "Wochna Bence",
-     "goals": 2,
-     "teamId": "210"
+     "teamId": "210",
+     "goals": 2
     },
     {
      "name": "Kristóf Horváth",
-     "goals": 1,
-     "teamId": "210"
+     "teamId": "210",
+     "goals": 1
     },
     {
      "name": "Purosz Leonidasz",
-     "goals": 1,
-     "teamId": "1504"
+     "teamId": "1504",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-10T06:45:07.873Z"
@@ -2480,7 +2480,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
+   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
   },
   {
    "id": "57504",
@@ -2493,7 +2493,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
+   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
   },
   {
    "id": "x-55-L4C-202612101800-selecao-meccs-lemondva-fc",
@@ -2636,7 +2636,7 @@
    "teamId": "1504",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Pothóczki Ábel",
+    "name": "Purosz Leonidasz",
     "goals": 5
    },
    "seasonsCount": 3,
@@ -2646,7 +2646,7 @@
    "teamId": "1512",
    "bestLeague": "L4C",
    "topScorer": {
-    "name": "Kis Ádám",
+    "name": "Tóth Domonkos",
     "goals": 4
    },
    "seasonsCount": 2,
