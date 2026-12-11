@@ -30,6 +30,11 @@
    "name": "Absinthe FC"
   },
   {
+   "id": "115",
+   "siteId": 115,
+   "name": "Botladozó Fiúk"
+  },
+  {
    "id": "48",
    "siteId": 48,
    "name": "Együtt szárszóért"
@@ -43,11 +48,6 @@
    "id": "23",
    "siteId": 23,
    "name": "CS Tanszék"
-  },
-  {
-   "id": "115",
-   "siteId": 115,
-   "name": "Botladozó Fiúk"
   },
   {
    "id": "179",
@@ -147,6 +147,19 @@
   },
   {
    "position": 6,
+   "teamId": "115",
+   "played": 9,
+   "won": 4,
+   "drawn": 0,
+   "lost": 5,
+   "goalsFor": 35,
+   "goalsAgainst": 51,
+   "goalDiff": -16,
+   "points": 12,
+   "markers": []
+  },
+  {
+   "position": 7,
    "teamId": "48",
    "played": 10,
    "won": 4,
@@ -161,7 +174,7 @@
    ]
   },
   {
-   "position": 7,
+   "position": 8,
    "teamId": "188",
    "played": 9,
    "won": 3,
@@ -176,7 +189,7 @@
    ]
   },
   {
-   "position": 8,
+   "position": 9,
    "teamId": "23",
    "played": 9,
    "won": 3,
@@ -186,21 +199,7 @@
    "goalsAgainst": 42,
    "goalDiff": 2,
    "points": 10,
-   "markers": []
-  },
-  {
-   "position": 9,
-   "teamId": "115",
-   "played": 8,
-   "won": 3,
-   "drawn": 0,
-   "lost": 5,
-   "goalsFor": 27,
-   "goalsAgainst": 44,
-   "goalDiff": -17,
-   "points": 9,
    "markers": [
-    "lossStreak",
     "relegation"
    ]
   },
@@ -238,13 +237,13 @@
   {
    "position": 12,
    "teamId": "70",
-   "played": 8,
+   "played": 9,
    "won": 1,
    "drawn": 1,
-   "lost": 6,
-   "goalsFor": 28,
-   "goalsAgainst": 48,
-   "goalDiff": -20,
+   "lost": 7,
+   "goalsFor": 35,
+   "goalsAgainst": 56,
+   "goalDiff": -21,
    "points": 4,
    "markers": [
     "relegation"
@@ -2241,9 +2240,9 @@
    "awayTeamId": "115",
    "kickoff": "2026-12-03T20:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 7,
+   "awayGoals": 8,
+   "status": "played",
    "scorers": [
     {
      "name": "Vigh Balázs",
@@ -2261,7 +2260,7 @@
      "teamId": "115"
     }
    ],
-   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
    "id": "57562",
@@ -2274,46 +2273,57 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
-   "id": "x-55-L2A-202612101900-apacza-fc-inteam-cf",
-   "siteId": null,
+   "id": "57538",
+   "siteId": 57538,
    "homeTeamId": "70",
    "awayTeamId": "139",
    "kickoff": "2026-12-10T19:00:00.000Z",
    "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
-   "id": "x-55-L2A-202612101900-national-sechs-botladozo-fiuk",
-   "siteId": null,
+   "id": "57522",
+   "siteId": 57522,
    "homeTeamId": "45",
    "awayTeamId": "115",
    "kickoff": "2026-12-10T19:00:00.000Z",
    "venue": "Bogdánfy_3",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
-   "id": "x-55-L2A-202612102000-fc-gyulai-kolbaszok-powered-by-vacszentlaszlo-sc-drink-team",
-   "siteId": null,
+   "id": "57521",
+   "siteId": 57521,
    "homeTeamId": "170",
    "awayTeamId": "179",
    "kickoff": "2026-12-10T20:00:00.000Z",
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [
+    {
+     "name": "Stift Máté Kálmán",
+     "goals": 2,
+     "teamId": "170"
+    },
+    {
+     "name": "Fertig Dávid",
+     "goals": 2,
+     "teamId": "170"
+    }
+   ],
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
    "id": "x-55-L2A-202612112000-cs-tanszek-szeszpanyol",
@@ -2459,6 +2469,16 @@
    "matchesPlayed": 10
   },
   {
+   "teamId": "115",
+   "bestLeague": "L1",
+   "topScorer": {
+    "name": "Vigh Balázs",
+    "goals": 4
+   },
+   "seasonsCount": 8,
+   "matchesPlayed": 9
+  },
+  {
    "teamId": "48",
    "bestLeague": "L1",
    "topScorer": {
@@ -2489,16 +2509,6 @@
    "matchesPlayed": 9
   },
   {
-   "teamId": "115",
-   "bestLeague": "L1",
-   "topScorer": {
-    "name": "Vigh Balázs",
-    "goals": 4
-   },
-   "seasonsCount": 8,
-   "matchesPlayed": 8
-  },
-  {
    "teamId": "179",
    "bestLeague": "L1",
    "topScorer": {
@@ -2526,7 +2536,7 @@
     "goals": 6
    },
    "seasonsCount": 5,
-   "matchesPlayed": 8
+   "matchesPlayed": 9
   }
  ]
 }

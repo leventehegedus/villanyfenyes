@@ -2667,7 +2667,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
    "id": "57533",
@@ -2680,7 +2680,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
    "id": "57567",
@@ -2693,20 +2693,20 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
-   "id": "x-55-L5G-202612101700-becsuszok-asc-legends",
-   "siteId": null,
+   "id": "57566",
+   "siteId": 57566,
    "homeTeamId": "59",
    "awayTeamId": "1529",
    "kickoff": "2026-12-10T17:00:00.000Z",
    "venue": "Bogdánfy_3",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
    "id": "x-55-L5G-202612151800-szakik-asc-legends",
@@ -2770,7 +2770,7 @@
    "teamId": "1557",
    "bestLeague": "L5G",
    "topScorer": {
-    "name": "Barnabás Baczynski",
+    "name": "Meixner Sándor Ferenc",
     "goals": 3
    },
    "seasonsCount": 1,
@@ -2810,7 +2810,7 @@
    "teamId": "212",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Balogh Marcell János",
+    "name": "Gecsei Bendegúz István",
     "goals": 4
    },
    "seasonsCount": 8,
@@ -2820,7 +2820,7 @@
    "teamId": "1518",
    "bestLeague": "L5G",
    "topScorer": {
-    "name": "Hegedűs András",
+    "name": "Székács Kristóf",
     "goals": 4
    },
    "seasonsCount": 2,

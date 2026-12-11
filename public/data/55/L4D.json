@@ -2607,33 +2607,33 @@
    "scorers": [
     {
      "name": "Mátyus Attila",
-     "goals": 1,
-     "teamId": "221"
+     "teamId": "221",
+     "goals": 1
     },
     {
      "name": "Nickl Ákos Dániel",
-     "goals": 1,
-     "teamId": "221"
+     "teamId": "221",
+     "goals": 1
     },
     {
      "name": "Haag Domonkos",
-     "goals": 4,
-     "teamId": "1530"
+     "teamId": "1530",
+     "goals": 4
     },
     {
      "name": "Szabó Bence Péter",
-     "goals": 3,
-     "teamId": "1530"
+     "teamId": "1530",
+     "goals": 3
     },
     {
      "name": "Vigh Balázs",
-     "goals": 2,
-     "teamId": "1530"
+     "teamId": "1530",
+     "goals": 2
     },
     {
      "name": "Dudás Viktor",
-     "goals": 2,
-     "teamId": "1530"
+     "teamId": "1530",
+     "goals": 2
     }
    ],
    "detailFetchedAt": "2026-12-10T09:37:15.245Z"
@@ -2670,7 +2670,7 @@
      "teamId": "189"
     }
    ],
-   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
    "id": "57517",
@@ -2683,6 +2683,21 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [
+    {
+     "name": "Varga Dávid",
+     "goals": 2,
+     "teamId": "71"
+    },
+    {
+     "name": "Madas Balázs Gergely",
+     "goals": 1,
+     "teamId": "71"
+    },
+    {
+     "name": "Madas Bálint Máté",
+     "goals": 1,
+     "teamId": "71"
+    },
     {
      "name": "Szauer Miklós",
      "goals": 3,
@@ -2699,20 +2714,20 @@
      "teamId": "1494"
     }
    ],
-   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
-   "id": "x-55-L4D-202612101700-hoferovonat-egyenlok",
-   "siteId": null,
+   "id": "57510",
+   "siteId": 57510,
    "homeTeamId": "33",
    "awayTeamId": "96",
    "kickoff": "2026-12-10T17:00:00.000Z",
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
    "id": "x-55-L4D-202612111900-polak-kiddos-seskoffender",
@@ -2825,7 +2840,7 @@
    "teamId": "221",
    "bestLeague": "L4D",
    "topScorer": {
-    "name": "Bangó-Fi Domonkos",
+    "name": "Marton Lázár",
     "goals": 6
    },
    "seasonsCount": 4,
@@ -2845,7 +2860,7 @@
    "teamId": "50",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Bakó Dávid",
+    "name": "Kálóczi István",
     "goals": 7
    },
    "seasonsCount": 7,
@@ -2895,7 +2910,7 @@
    "teamId": "1537",
    "bestLeague": "L4D",
    "topScorer": {
-    "name": "Lukács Gergő",
+    "name": "Szilágyi Bálint Zsolt",
     "goals": 5
    },
    "seasonsCount": 2,

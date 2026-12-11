@@ -69,15 +69,16 @@
   {
    "position": 1,
    "teamId": "1533",
-   "played": 9,
-   "won": 7,
+   "played": 10,
+   "won": 8,
    "drawn": 0,
    "lost": 2,
-   "goalsFor": 59,
-   "goalsAgainst": 39,
-   "goalDiff": 20,
-   "points": 21,
+   "goalsFor": 65,
+   "goalsAgainst": 42,
+   "goalDiff": 23,
+   "points": 24,
    "markers": [
+    "winStreak",
     "manyGoals",
     "promotion"
    ]
@@ -114,13 +115,13 @@
   {
    "position": 4,
    "teamId": "125",
-   "played": 10,
+   "played": 11,
    "won": 6,
    "drawn": 1,
-   "lost": 3,
-   "goalsFor": 65,
-   "goalsAgainst": 56,
-   "goalDiff": 9,
+   "lost": 4,
+   "goalsFor": 68,
+   "goalsAgainst": 62,
+   "goalDiff": 6,
    "points": 19,
    "markers": [
     "manyGoals"
@@ -2320,7 +2321,7 @@
      "teamId": "105"
     }
    ],
-   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
    "id": "57531",
@@ -2329,9 +2330,9 @@
    "awayTeamId": "1533",
    "kickoff": "2026-12-09T18:00:00.000Z",
    "venue": "Bogdánfy_2",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 3,
+   "awayGoals": 6,
+   "status": "played",
    "scorers": [
     {
      "name": "Németh Ákos",
@@ -2342,9 +2343,24 @@
      "name": "Czotter Istvan",
      "goals": 1,
      "teamId": "125"
+    },
+    {
+     "name": "Czibula Márk Milán",
+     "goals": 4,
+     "teamId": "1533"
+    },
+    {
+     "name": "Susán Henrik",
+     "goals": 1,
+     "teamId": "1533"
+    },
+    {
+     "name": "Rittlinger Boldizsár",
+     "goals": 1,
+     "teamId": "1533"
     }
    ],
-   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
    "id": "57556",
@@ -2359,34 +2375,34 @@
    "scorers": [
     {
      "name": "Zsoldi Ádám",
-     "goals": 1,
-     "teamId": "215"
+     "teamId": "215",
+     "goals": 1
     },
     {
      "name": "Matyi Bálint",
-     "goals": 1,
-     "teamId": "215"
+     "teamId": "215",
+     "goals": 1
     },
     {
      "name": "Baross Boldizsár",
-     "goals": 1,
-     "teamId": "1564"
+     "teamId": "1564",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-10T09:37:15.245Z"
   },
   {
-   "id": "x-55-L5B-202612101800-zomboss-energeng",
-   "siteId": null,
+   "id": "57557",
+   "siteId": 57557,
    "homeTeamId": "57",
    "awayTeamId": "228",
    "kickoff": "2026-12-10T18:00:00.000Z",
    "venue": "Bogdánfy_3",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
    "id": "x-55-L5B-202612111900-jo-az-x-al-kohol",
@@ -2476,7 +2492,7 @@
     "goals": 6
    },
    "seasonsCount": 2,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "228",
@@ -2506,7 +2522,7 @@
     "goals": 5
    },
    "seasonsCount": 9,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "105",

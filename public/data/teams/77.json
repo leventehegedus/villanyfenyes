@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L3C",
    "finished": false,
-   "position": 10,
+   "position": 9,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 3,
-    "drawn": 1,
+    "drawn": 2,
     "lost": 6,
-    "goalsFor": 31,
-    "goalsAgainst": 62,
-    "points": 10
+    "goalsFor": 35,
+    "goalsAgainst": 66,
+    "points": 11
    }
   },
   {
@@ -944,6 +944,19 @@
     "goalsAgainst": 18,
     "points": 0
    }
+  },
+  {
+   "teamId": "118",
+   "name": "Atletico Vasutas SE",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 1,
+    "lost": 0,
+    "goalsFor": 4,
+    "goalsAgainst": 4,
+    "points": 1
+   }
   }
  ],
  "records": {
@@ -1043,8 +1056,8 @@
  "cleanSheets": 7,
  "failedToScore": 7,
  "scorers": {
-  "playedMatches": 167,
-  "coveredMatches": 167,
+  "playedMatches": 168,
+  "coveredMatches": 168,
   "rows": [
    {
     "name": "Bakó Milán",
@@ -1054,14 +1067,20 @@
    },
    {
     "name": "Kovács Dorián",
-    "goals": 6,
-    "matches": 4,
+    "goals": 8,
+    "matches": 5,
     "hatTricks": 0
    },
    {
     "name": "Kovács Bálint",
     "goals": 4,
     "matches": 4,
+    "hatTricks": 0
+   },
+   {
+    "name": "Henz Ákos",
+    "goals": 3,
+    "matches": 2,
     "hatTricks": 0
    },
    {
@@ -1086,12 +1105,6 @@
     "name": "Törjék-Szabó Ádám",
     "goals": 2,
     "matches": 2,
-    "hatTricks": 0
-   },
-   {
-    "name": "Henz Ákos",
-    "goals": 1,
-    "matches": 1,
     "hatTricks": 0
    },
    {

@@ -2636,7 +2636,7 @@
      "teamId": "39"
     }
    ],
-   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
    "id": "57515",
@@ -2678,7 +2678,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
    "id": "57551",
@@ -2690,8 +2690,39 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
+   "scorers": [
+    {
+     "name": "Sziffer Bence",
+     "goals": 1,
+     "teamId": "40"
+    },
+    {
+     "name": "Horvath Karoly Zamanbek",
+     "goals": 2,
+     "teamId": "67"
+    },
+    {
+     "name": "Fodor Kristóf",
+     "goals": 1,
+     "teamId": "67"
+    },
+    {
+     "name": "Horváth Soma",
+     "goals": 1,
+     "teamId": "67"
+    },
+    {
+     "name": "Laposa Sándor",
+     "goals": 1,
+     "teamId": "67"
+    },
+    {
+     "name": "Kovács Olivér",
+     "goals": 1,
+     "teamId": "67"
+    }
+   ],
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
    "id": "x-55-L3D-202612111700-toretlen-fc-energ-team",
@@ -2788,7 +2819,7 @@
    "teamId": "84",
    "bestLeague": "L3C",
    "topScorer": {
-    "name": "Tóth Artúr Benedek",
+    "name": "Pálfay András",
     "goals": 5
    },
    "seasonsCount": 7,

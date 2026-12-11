@@ -2551,7 +2551,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
    "id": "57501",
@@ -2585,36 +2585,36 @@
    "scorers": [
     {
      "name": "Pusztai Dániel",
-     "teamId": "116",
-     "goals": 1
+     "goals": 1,
+     "teamId": "116"
     },
     {
      "name": "Zelman Dávid",
-     "teamId": "116",
-     "goals": 1
+     "goals": 1,
+     "teamId": "116"
     },
     {
      "name": "Mendebaba Szásá",
-     "teamId": "123",
-     "goals": 2
+     "goals": 2,
+     "teamId": "123"
     },
     {
      "name": "Mucsi Mihály",
-     "teamId": "123",
-     "goals": 1
+     "goals": 1,
+     "teamId": "123"
     },
     {
      "name": "Barna Zsombor Bence",
-     "teamId": "123",
-     "goals": 1
+     "goals": 1,
+     "teamId": "123"
     },
     {
      "name": "Kecskeméti Róbert Zoltán",
-     "teamId": "123",
-     "goals": 1
+     "goals": 1,
+     "teamId": "123"
     }
    ],
-   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
    "id": "x-55-L2B-202612111800-szikertelem-ridomil-sc",
@@ -2737,7 +2737,7 @@
    "teamId": "220",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Bertold Pék",
+    "name": "Lontai Bendegúz",
     "goals": 5
    },
    "seasonsCount": 16,
@@ -2797,7 +2797,7 @@
    "teamId": "31",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Husznai Albert József",
+    "name": "Hencsei Zsombor",
     "goals": 3
    },
    "seasonsCount": 16,

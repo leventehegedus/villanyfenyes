@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 7,
+    "played": 8,
     "won": 0,
     "drawn": 1,
-    "lost": 6,
-    "goalsFor": 23,
-    "goalsAgainst": 45,
+    "lost": 7,
+    "goalsFor": 30,
+    "goalsAgainst": 53,
     "points": 1
    }
   }
@@ -115,6 +115,19 @@
     "goalsAgainst": 7,
     "points": 0
    }
+  },
+  {
+   "teamId": "115",
+   "name": "Botladozó Fiúk",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 7,
+    "goalsAgainst": 8,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -131,11 +144,11 @@
   "highestScoring": {
    "seasonId": 55,
    "league": "L2A",
-   "matchId": "56731",
-   "kickoff": "2026-09-18T19:00:00.000Z",
-   "opponentId": "23",
-   "goalsFor": 5,
-   "goalsAgainst": 9
+   "matchId": "57452",
+   "kickoff": "2026-12-03T20:00:00.000Z",
+   "opponentId": "115",
+   "goalsFor": 7,
+   "goalsAgainst": 8
   }
  },
  "streaks": {
@@ -162,7 +175,7 @@
    }
   },
   "loss": {
-   "length": 3,
+   "length": 4,
    "from": {
     "seasonId": 55,
     "league": "L2A",
@@ -175,19 +188,19 @@
    "to": {
     "seasonId": 55,
     "league": "L2A",
-    "matchId": "56543",
-    "kickoff": "2026-10-21T17:00:00.000Z",
-    "opponentId": "38",
-    "goalsFor": 5,
-    "goalsAgainst": 7
+    "matchId": "57452",
+    "kickoff": "2026-12-03T20:00:00.000Z",
+    "opponentId": "115",
+    "goalsFor": 7,
+    "goalsAgainst": 8
    }
   }
  },
  "cleanSheets": 0,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
+  "playedMatches": 8,
+  "coveredMatches": 8,
   "rows": []
  }
 }

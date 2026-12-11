@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 6,
     "drawn": 1,
-    "lost": 3,
-    "goalsFor": 65,
-    "goalsAgainst": 56,
+    "lost": 4,
+    "goalsFor": 68,
+    "goalsAgainst": 62,
     "points": 19
    }
   }
@@ -154,6 +154,19 @@
     "goalsAgainst": 3,
     "points": 3
    }
+  },
+  {
+   "teamId": "1533",
+   "name": "Sördögök",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 3,
+    "goalsAgainst": 6,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -233,28 +246,28 @@
    "from": {
     "seasonId": 55,
     "league": "L5B",
-    "matchId": "57381",
-    "kickoff": "2026-11-23T20:00:00.000Z",
-    "opponentId": "24",
-    "goalsFor": 4,
-    "goalsAgainst": 10
+    "matchId": "57531",
+    "kickoff": "2026-12-09T18:00:00.000Z",
+    "opponentId": "1533",
+    "goalsFor": 3,
+    "goalsAgainst": 6
    },
    "to": {
     "seasonId": 55,
     "league": "L5B",
-    "matchId": "57381",
-    "kickoff": "2026-11-23T20:00:00.000Z",
-    "opponentId": "24",
-    "goalsFor": 4,
-    "goalsAgainst": 10
+    "matchId": "57531",
+    "kickoff": "2026-12-09T18:00:00.000Z",
+    "opponentId": "1533",
+    "goalsFor": 3,
+    "goalsAgainst": 6
    }
   }
  },
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Száraz Dániel",
@@ -264,8 +277,8 @@
    },
    {
     "name": "Németh Ákos",
-    "goals": 11,
-    "matches": 7,
+    "goals": 13,
+    "matches": 8,
     "hatTricks": 1
    },
    {
@@ -281,16 +294,16 @@
     "hatTricks": 0
    },
    {
+    "name": "Czotter Istvan",
+    "goals": 5,
+    "matches": 3,
+    "hatTricks": 0
+   },
+   {
     "name": "Simon Máté Péter",
     "goals": 5,
     "matches": 2,
     "hatTricks": 1
-   },
-   {
-    "name": "Czotter Istvan",
-    "goals": 4,
-    "matches": 2,
-    "hatTricks": 0
    },
    {
     "name": "Tóth Kristóf",

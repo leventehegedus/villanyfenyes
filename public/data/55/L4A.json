@@ -2337,7 +2337,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
    "id": "57541",
@@ -2352,67 +2352,67 @@
    "scorers": [
     {
      "name": "Mayer Gábor",
-     "goals": 3,
-     "teamId": "34"
+     "teamId": "34",
+     "goals": 3
     },
     {
      "name": "Rajnai Gábor",
-     "goals": 2,
-     "teamId": "34"
+     "teamId": "34",
+     "goals": 2
     },
     {
      "name": "Farkas Márton",
-     "goals": 2,
-     "teamId": "34"
+     "teamId": "34",
+     "goals": 2
     },
     {
      "name": "Matzon Csaba",
-     "goals": 1,
-     "teamId": "34"
+     "teamId": "34",
+     "goals": 1
     },
     {
      "name": "Bognár Dávid",
-     "goals": 1,
-     "teamId": "34"
+     "teamId": "34",
+     "goals": 1
     },
     {
      "name": "Szücs Márkó",
-     "goals": 1,
-     "teamId": "36"
+     "teamId": "36",
+     "goals": 1
     },
     {
      "name": "Nős Botond",
-     "goals": 1,
-     "teamId": "36"
+     "teamId": "36",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-10T09:37:15.245Z"
   },
   {
-   "id": "x-55-L4A-202612101700-nocc-kanti-entspannter-team",
-   "siteId": null,
+   "id": "57542",
+   "siteId": 57542,
    "homeTeamId": "152",
    "awayTeamId": "1523",
    "kickoff": "2026-12-10T17:00:00.000Z",
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
-   "id": "x-55-L4A-202612102000-kfc-light-jse",
-   "siteId": null,
+   "id": "57539",
+   "siteId": 57539,
    "homeTeamId": "205",
    "awayTeamId": "1521",
    "kickoff": "2026-12-10T20:00:00.000Z",
    "venue": "Bogdánfy_3",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
    "id": "x-55-L4A-202612141800-havankapus6-5-ibiza",
@@ -2492,7 +2492,7 @@
    "teamId": "126",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Nagy Ádám",
+    "name": "Himics Dávid",
     "goals": 6
    },
    "seasonsCount": 10,

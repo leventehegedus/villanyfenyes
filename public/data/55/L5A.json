@@ -2498,21 +2498,37 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
+   "scorers": [
+    {
+     "name": "Vatai Dávid",
+     "goals": 4,
+     "teamId": "56"
+    },
+    {
+     "name": "Molnár Botond János",
+     "goals": 2,
+     "teamId": "56"
+    },
+    {
+     "name": "Kovács Bence",
+     "goals": 1,
+     "teamId": "56"
+    }
+   ],
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
-   "id": "x-55-L5A-202612101700-gepgolyak-csokihiany",
-   "siteId": null,
+   "id": "57565",
+   "siteId": 57565,
    "homeTeamId": "42",
    "awayTeamId": "151",
    "kickoff": "2026-12-10T17:00:00.000Z",
    "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
    "id": "x-55-L5A-202612111700-se-villa-se-kanal-cf-calma",

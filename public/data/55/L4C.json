@@ -2480,7 +2480,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
    "id": "57504",
@@ -2493,20 +2493,36 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
-   "id": "x-55-L4C-202612101800-selecao-meccs-lemondva-fc",
-   "siteId": null,
+   "id": "57506",
+   "siteId": 57506,
    "homeTeamId": "153",
    "awayTeamId": "1513",
    "kickoff": "2026-12-10T18:00:00.000Z",
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [
+    {
+     "name": "Péter Németh",
+     "goals": 2,
+     "teamId": "1513"
+    },
+    {
+     "name": "Solymosi András",
+     "goals": 1,
+     "teamId": "1513"
+    },
+    {
+     "name": "Dezső Benedek",
+     "goals": 1,
+     "teamId": "1513"
+    }
+   ],
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
    "id": "x-55-L4C-202612141700-team-miller-bce-phd-goalbreakers",

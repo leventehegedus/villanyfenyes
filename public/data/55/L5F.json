@@ -1896,7 +1896,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
    "id": "57458",
@@ -1935,46 +1935,46 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
-   "id": "x-55-L5F-202612101800-big-bulls-fc-asfc",
-   "siteId": null,
+   "id": "57523",
+   "siteId": 57523,
    "homeTeamId": "89",
    "awayTeamId": "99",
    "kickoff": "2026-12-10T18:00:00.000Z",
    "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
-   "id": "x-55-L5F-202612102000-tottenham-hatsor-john-pork-s-eleven",
-   "siteId": null,
+   "id": "57555",
+   "siteId": 57555,
    "homeTeamId": "178",
    "awayTeamId": "1527",
    "kickoff": "2026-12-10T20:00:00.000Z",
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
-   "id": "x-55-L5F-202612102000-torteto-maszkos-buzak-kecsap",
-   "siteId": null,
+   "id": "57535",
+   "siteId": 57535,
    "homeTeamId": "122",
    "awayTeamId": "1549",
    "kickoff": "2026-12-10T20:00:00.000Z",
    "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
    "id": "x-55-L5F-202612111900-ekho-fontolva-harapok",
@@ -2031,7 +2031,7 @@
    "teamId": "1552",
    "bestLeague": "L5F",
    "topScorer": {
-    "name": "Kocsis Mátyás",
+    "name": "Varga Bálint",
     "goals": 4
    },
    "seasonsCount": 1,

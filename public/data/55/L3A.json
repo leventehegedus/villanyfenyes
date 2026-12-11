@@ -2507,7 +2507,7 @@
      "teamId": "1480"
     }
    ],
-   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
    "id": "57529",
@@ -2520,20 +2520,20 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
-   "id": "x-55-L3A-202612101800-100-as-odds-krumplivanelado",
-   "siteId": null,
+   "id": "57520",
+   "siteId": 57520,
    "homeTeamId": "165",
    "awayTeamId": "176",
    "kickoff": "2026-12-10T18:00:00.000Z",
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
    "id": "x-55-L3A-202612112000-kopeszelet-kungfuci",
@@ -2616,7 +2616,7 @@
    "teamId": "26",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Németh Richárd",
+    "name": "Orosz Dávid",
     "goals": 5
    },
    "seasonsCount": 9,

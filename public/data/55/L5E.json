@@ -2288,7 +2288,7 @@
      "teamId": "171"
     }
    ],
-   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
    "id": "57574",
@@ -2300,8 +2300,29 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
+   "scorers": [
+    {
+     "name": "Simon Brúnó",
+     "goals": 3,
+     "teamId": "1476"
+    },
+    {
+     "name": "Czövek Marcell",
+     "goals": 2,
+     "teamId": "1476"
+    },
+    {
+     "name": "Faludi Mátyás",
+     "goals": 1,
+     "teamId": "1476"
+    },
+    {
+     "name": "Vitényi Dávid",
+     "goals": 1,
+     "teamId": "1476"
+    }
+   ],
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
    "id": "57564",
@@ -2316,31 +2337,31 @@
    "scorers": [
     {
      "name": "Hompot Bálint",
-     "teamId": "63",
-     "goals": 1
+     "goals": 1,
+     "teamId": "63"
     },
     {
      "name": "Farkas Zsombor",
-     "teamId": "1486",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1486"
     },
     {
      "name": "Józsa István Roland",
-     "teamId": "1486",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1486"
     },
     {
      "name": "Guti Gergely",
-     "teamId": "1486",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1486"
     },
     {
      "name": "Patonai Zalán",
-     "teamId": "1486",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1486"
     }
    ],
-   "detailFetchedAt": "2026-12-09T20:58:13.206Z"
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
    "id": "57552",
@@ -2353,7 +2374,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
    "id": "57536",
@@ -2397,20 +2418,36 @@
      "teamId": "1569"
     }
    ],
-   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
-   "id": "x-55-L5E-202612101900-megnemveszithetek-oso-fc",
-   "siteId": null,
+   "id": "57240",
+   "siteId": 57240,
    "homeTeamId": "21",
    "awayTeamId": "1486",
    "kickoff": "2026-12-10T19:00:00.000Z",
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [
+    {
+     "name": "Farkas Zsombor",
+     "goals": 3,
+     "teamId": "1486"
+    },
+    {
+     "name": "Olgyay Benjámin",
+     "goals": 2,
+     "teamId": "1486"
+    },
+    {
+     "name": "Guti Gergely",
+     "goals": 1,
+     "teamId": "1486"
+    }
+   ],
+   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
    "id": "x-55-L5E-202612141900-oso-fc-fek-fc",
@@ -2513,7 +2550,7 @@
    "teamId": "1571",
    "bestLeague": "L5E",
    "topScorer": {
-    "name": "Németh Keve Marcell",
+    "name": "Benczik-Hrncsár Áron",
     "goals": 2
    },
    "seasonsCount": 1,
