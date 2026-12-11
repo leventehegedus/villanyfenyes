@@ -2636,7 +2636,7 @@
      "teamId": "39"
     }
    ],
-   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
    "id": "57515",
@@ -2651,18 +2651,18 @@
    "scorers": [
     {
      "name": "Csanaki Péter",
-     "goals": 1,
-     "teamId": "196"
+     "teamId": "196",
+     "goals": 1
     },
     {
      "name": "Hegyi József Gergely",
-     "goals": 3,
-     "teamId": "1511"
+     "teamId": "1511",
+     "goals": 3
     },
     {
      "name": "Tóth Bálint Tamás",
-     "goals": 2,
-     "teamId": "1511"
+     "teamId": "1511",
+     "goals": 2
     }
    ],
    "detailFetchedAt": "2026-12-11T08:26:54.376Z"
@@ -2678,7 +2678,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
    "id": "57551",
@@ -2722,20 +2722,20 @@
      "teamId": "67"
     }
    ],
-   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
-   "id": "x-55-L3D-202612111700-toretlen-fc-energ-team",
-   "siteId": null,
+   "id": "57570",
+   "siteId": 57570,
    "homeTeamId": "84",
    "awayTeamId": "1489",
    "kickoff": "2026-12-11T17:00:00.000Z",
    "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
    "id": "x-55-L3D-202612171800-veresiktas-fc-kraken",
@@ -2779,7 +2779,7 @@
    "teamId": "85",
    "bestLeague": "L3B",
    "topScorer": {
-    "name": "Novozánszki Zsombor",
+    "name": "Horváth Péter",
     "goals": 6
    },
    "seasonsCount": 14,
@@ -2819,7 +2819,7 @@
    "teamId": "84",
    "bestLeague": "L3C",
    "topScorer": {
-    "name": "Pálfay András",
+    "name": "Tóth Artúr Benedek",
     "goals": 5
    },
    "seasonsCount": 7,

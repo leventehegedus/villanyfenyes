@@ -117,15 +117,16 @@
   {
    "position": 4,
    "teamId": "1509",
-   "played": 9,
-   "won": 6,
+   "played": 10,
+   "won": 7,
    "drawn": 0,
    "lost": 3,
-   "goalsFor": 66,
+   "goalsFor": 71,
    "goalsAgainst": 34,
-   "goalDiff": 32,
-   "points": 18,
+   "goalDiff": 37,
+   "points": 21,
    "markers": [
+    "winStreak",
     "manyGoals",
     "fewConceded"
    ]
@@ -187,15 +188,17 @@
   {
    "position": 9,
    "teamId": "1565",
-   "played": 9,
+   "played": 10,
    "won": 3,
    "drawn": 1,
-   "lost": 5,
+   "lost": 6,
    "goalsFor": 44,
-   "goalsAgainst": 54,
-   "goalDiff": -10,
+   "goalsAgainst": 59,
+   "goalDiff": -15,
    "points": 10,
-   "markers": []
+   "markers": [
+    "lossStreak"
+   ]
   },
   {
    "position": 10,
@@ -2497,11 +2500,11 @@
    "awayTeamId": "1565",
    "kickoff": "2026-12-07T17:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 5,
+   "awayGoals": 0,
+   "status": "played",
    "scorers": [],
-   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
    "id": "57512",
@@ -2514,7 +2517,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
    "id": "57511",
@@ -2527,20 +2530,41 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
-   "id": "x-55-L5C-202612111700-brazilok-stoczek-wanderers-fc",
-   "siteId": null,
+   "id": "57573",
+   "siteId": 57573,
    "homeTeamId": "181",
    "awayTeamId": "1544",
    "kickoff": "2026-12-11T17:00:00.000Z",
    "venue": "Bogdánfy_3",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [
+    {
+     "name": "Pálffy Tamás",
+     "goals": 4,
+     "teamId": "1544"
+    },
+    {
+     "name": "Tóth-Milei Ábel Félix",
+     "goals": 3,
+     "teamId": "1544"
+    },
+    {
+     "name": "Nagy Vince",
+     "goals": 2,
+     "teamId": "1544"
+    },
+    {
+     "name": "Pados Szilárd Marcell",
+     "goals": 1,
+     "teamId": "1544"
+    }
+   ],
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
    "id": "x-55-L5C-202612151800-deg-eneraltak-pinatinaikos",
@@ -2634,7 +2658,7 @@
     "goals": 6
    },
    "seasonsCount": 2,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "1531",
@@ -2684,13 +2708,13 @@
     "goals": 4
    },
    "seasonsCount": 1,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "1473",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Szekeres Kornél",
+    "name": "Tóth Martin",
     "goals": 3
    },
    "seasonsCount": 4,

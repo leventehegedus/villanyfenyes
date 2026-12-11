@@ -2287,7 +2287,7 @@
      "teamId": "171"
     }
    ],
-   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
    "id": "57574",
@@ -2321,7 +2321,7 @@
      "teamId": "1476"
     }
    ],
-   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
    "id": "57564",
@@ -2373,7 +2373,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
    "id": "57536",
@@ -2415,9 +2415,19 @@
      "name": "Di Maggio Andrea",
      "goals": 1,
      "teamId": "1569"
+    },
+    {
+     "name": "Németh Keve Marcell",
+     "goals": 2,
+     "teamId": "1571"
+    },
+    {
+     "name": "Paulik Barnabás",
+     "goals": 1,
+     "teamId": "1571"
     }
    ],
-   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
    "id": "57240",
@@ -2432,33 +2442,33 @@
    "scorers": [
     {
      "name": "Veréb Balázs",
-     "goals": 3,
-     "teamId": "21"
+     "teamId": "21",
+     "goals": 3
     },
     {
      "name": "Pákozdi Máté Márk",
-     "goals": 2,
-     "teamId": "21"
+     "teamId": "21",
+     "goals": 2
     },
     {
      "name": "Szomolai Bálint Tibor",
-     "goals": 2,
-     "teamId": "21"
+     "teamId": "21",
+     "goals": 2
     },
     {
      "name": "Farkas Zsombor",
-     "goals": 3,
-     "teamId": "1486"
+     "teamId": "1486",
+     "goals": 3
     },
     {
      "name": "Olgyay Benjámin",
-     "goals": 2,
-     "teamId": "1486"
+     "teamId": "1486",
+     "goals": 2
     },
     {
      "name": "Guti Gergely",
-     "goals": 1,
-     "teamId": "1486"
+     "teamId": "1486",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-11T08:26:54.376Z"

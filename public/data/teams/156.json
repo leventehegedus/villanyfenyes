@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 4,
     "drawn": 1,
-    "lost": 4,
-    "goalsFor": 31,
-    "goalsAgainst": 45,
+    "lost": 5,
+    "goalsFor": 33,
+    "goalsAgainst": 53,
     "points": 13
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 4,
     "points": 1
    }
+  },
+  {
+   "teamId": "138",
+   "name": "Bozók CF",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 2,
+    "goalsAgainst": 8,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -240,9 +253,15 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
+   {
+    "name": "Szemesi Gábor",
+    "goals": 6,
+    "matches": 4,
+    "hatTricks": 0
+   },
    {
     "name": "Horváth Attila",
     "goals": 5,
@@ -251,12 +270,6 @@
    },
    {
     "name": "Becsei Erik",
-    "goals": 4,
-    "matches": 3,
-    "hatTricks": 0
-   },
-   {
-    "name": "Szemesi Gábor",
     "goals": 4,
     "matches": 3,
     "hatTricks": 0

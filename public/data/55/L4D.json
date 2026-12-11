@@ -2608,36 +2608,36 @@
    "scorers": [
     {
      "name": "Mátyus Attila",
-     "teamId": "221",
-     "goals": 1
+     "goals": 1,
+     "teamId": "221"
     },
     {
      "name": "Nickl Ákos Dániel",
-     "teamId": "221",
-     "goals": 1
+     "goals": 1,
+     "teamId": "221"
     },
     {
      "name": "Haag Domonkos",
-     "teamId": "1530",
-     "goals": 4
+     "goals": 4,
+     "teamId": "1530"
     },
     {
      "name": "Szabó Bence Péter",
-     "teamId": "1530",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1530"
     },
     {
      "name": "Vigh Balázs",
-     "teamId": "1530",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1530"
     },
     {
      "name": "Dudás Viktor",
-     "teamId": "1530",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1530"
     }
    ],
-   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
    "id": "57526",
@@ -2671,7 +2671,7 @@
      "teamId": "189"
     }
    ],
-   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
    "id": "57517",
@@ -2715,7 +2715,7 @@
      "teamId": "1494"
     }
    ],
-   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
    "id": "57510",
@@ -2730,39 +2730,39 @@
    "scorers": [
     {
      "name": "Bacsó Krisztián",
-     "goals": 2,
-     "teamId": "33"
+     "teamId": "33",
+     "goals": 2
     },
     {
      "name": "Marosi Marcell",
-     "goals": 1,
-     "teamId": "33"
+     "teamId": "33",
+     "goals": 1
     },
     {
      "name": "Lukács Zénó",
-     "goals": 4,
-     "teamId": "96"
+     "teamId": "96",
+     "goals": 4
     },
     {
      "name": "Jakab Máté",
-     "goals": 1,
-     "teamId": "96"
+     "teamId": "96",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-11T08:26:54.376Z"
   },
   {
-   "id": "x-55-L4D-202612111900-polak-kiddos-seskoffender",
-   "siteId": null,
+   "id": "57577",
+   "siteId": 57577,
    "homeTeamId": "65",
    "awayTeamId": "1515",
    "kickoff": "2026-12-11T19:00:00.000Z",
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
    "id": "x-55-L4D-202612142000-pasaref-kozpenz-fc",

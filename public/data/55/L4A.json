@@ -2336,8 +2336,24 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
+   "scorers": [
+    {
+     "name": "Ficzere Dániel",
+     "goals": 1,
+     "teamId": "126"
+    },
+    {
+     "name": "Kántor Tibor",
+     "goals": 1,
+     "teamId": "126"
+    },
+    {
+     "name": "Ádám Zsuga",
+     "goals": 1,
+     "teamId": "126"
+    }
+   ],
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
    "id": "57541",
@@ -2352,41 +2368,41 @@
    "scorers": [
     {
      "name": "Mayer Gábor",
-     "teamId": "34",
-     "goals": 3
+     "goals": 3,
+     "teamId": "34"
     },
     {
      "name": "Rajnai Gábor",
-     "teamId": "34",
-     "goals": 2
+     "goals": 2,
+     "teamId": "34"
     },
     {
      "name": "Farkas Márton",
-     "teamId": "34",
-     "goals": 2
+     "goals": 2,
+     "teamId": "34"
     },
     {
      "name": "Matzon Csaba",
-     "teamId": "34",
-     "goals": 1
+     "goals": 1,
+     "teamId": "34"
     },
     {
      "name": "Bognár Dávid",
-     "teamId": "34",
-     "goals": 1
+     "goals": 1,
+     "teamId": "34"
     },
     {
      "name": "Szücs Márkó",
-     "teamId": "36",
-     "goals": 1
+     "goals": 1,
+     "teamId": "36"
     },
     {
      "name": "Nős Botond",
-     "teamId": "36",
-     "goals": 1
+     "goals": 1,
+     "teamId": "36"
     }
    ],
-   "detailFetchedAt": "2026-12-10T09:37:15.245Z"
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
    "id": "57542",
@@ -2398,8 +2414,34 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
+   "scorers": [
+    {
+     "name": "Révész Levente",
+     "goals": 3,
+     "teamId": "152"
+    },
+    {
+     "name": "Batizi Bence",
+     "goals": 3,
+     "teamId": "152"
+    },
+    {
+     "name": "Szita Dániel",
+     "goals": 1,
+     "teamId": "152"
+    },
+    {
+     "name": "Kalenda Mihály",
+     "goals": 1,
+     "teamId": "152"
+    },
+    {
+     "name": "Ilyés József",
+     "goals": 1,
+     "teamId": "152"
+    }
+   ],
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
    "id": "57539",
@@ -2411,8 +2453,24 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
+   "scorers": [
+    {
+     "name": "Mátyás Szívós",
+     "goals": 5,
+     "teamId": "1521"
+    },
+    {
+     "name": "Némedi Balázs",
+     "goals": 4,
+     "teamId": "1521"
+    },
+    {
+     "name": "Hasznos Krisztián",
+     "goals": 1,
+     "teamId": "1521"
+    }
+   ],
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
    "id": "x-55-L4A-202612141800-havankapus6-5-ibiza",
@@ -2492,7 +2550,7 @@
    "teamId": "126",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Himics Dávid",
+    "name": "Ádám Zsuga",
     "goals": 6
    },
    "seasonsCount": 10,
@@ -2522,7 +2580,7 @@
    "teamId": "36",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Fazakas Csaba",
+    "name": "Sziráki Tamás",
     "goals": 5
    },
    "seasonsCount": 5,
@@ -2532,7 +2590,7 @@
    "teamId": "1471",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Daróczi Péter",
+    "name": "Vámosi Marcell",
     "goals": 3
    },
    "seasonsCount": 4,
@@ -2542,7 +2600,7 @@
    "teamId": "34",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Rajnai Gábor",
+    "name": "Farkas Márton",
     "goals": 5
    },
    "seasonsCount": 13,
@@ -2552,7 +2610,7 @@
    "teamId": "152",
    "bestLeague": "L3B",
    "topScorer": {
-    "name": "Kalenda Mihály",
+    "name": "Ilyés József",
     "goals": 5
    },
    "seasonsCount": 22,

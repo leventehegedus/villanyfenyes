@@ -2515,7 +2515,7 @@
      "teamId": "56"
     }
    ],
-   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
    "id": "57565",
@@ -2528,20 +2528,20 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
-   "id": "x-55-L5A-202612111700-se-villa-se-kanal-cf-calma",
-   "siteId": null,
+   "id": "57532",
+   "siteId": 57532,
    "homeTeamId": "169",
    "awayTeamId": "1562",
    "kickoff": "2026-12-11T17:00:00.000Z",
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
    "id": "x-55-L5A-202612141800-zartosztaly-keverton-klub",

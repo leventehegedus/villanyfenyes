@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L4C",
    "finished": false,
-   "position": 7,
+   "position": 5,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
-    "won": 4,
+    "played": 11,
+    "won": 5,
     "drawn": 1,
     "lost": 5,
-    "goalsFor": 60,
-    "goalsAgainst": 62,
-    "points": 13
+    "goalsFor": 64,
+    "goalsAgainst": 64,
+    "points": 16
    }
   }
  ],
@@ -154,6 +154,19 @@
     "goalsAgainst": 2,
     "points": 3
    }
+  },
+  {
+   "teamId": "153",
+   "name": "Selecao",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 4,
+    "goalsAgainst": 2,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -191,20 +204,20 @@
    "from": {
     "seasonId": 55,
     "league": "L4C",
-    "matchId": "56833",
-    "kickoff": "2026-10-01T18:00:00.000Z",
-    "opponentId": "1504",
-    "goalsFor": 8,
-    "goalsAgainst": 5
+    "matchId": "57461",
+    "kickoff": "2026-12-01T19:00:00.000Z",
+    "opponentId": "137",
+    "goalsFor": 4,
+    "goalsAgainst": 2
    },
    "to": {
     "seasonId": 55,
     "league": "L4C",
-    "matchId": "56913",
-    "kickoff": "2026-10-06T18:00:00.000Z",
-    "opponentId": "1512",
-    "goalsFor": 9,
-    "goalsAgainst": 5
+    "matchId": "57506",
+    "kickoff": "2026-12-10T18:00:00.000Z",
+    "opponentId": "153",
+    "goalsFor": 4,
+    "goalsAgainst": 2
    }
   },
   "unbeaten": {
@@ -253,13 +266,13 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Péter Németh",
-    "goals": 18,
-    "matches": 7,
+    "goals": 20,
+    "matches": 8,
     "hatTricks": 3
    },
    {
@@ -287,6 +300,18 @@
     "hatTricks": 0
    },
    {
+    "name": "Dezső Benedek",
+    "goals": 2,
+    "matches": 2,
+    "hatTricks": 0
+   },
+   {
+    "name": "Solymosi András",
+    "goals": 2,
+    "matches": 2,
+    "hatTricks": 0
+   },
+   {
     "name": "Tóth Botond Mihály",
     "goals": 2,
     "matches": 1,
@@ -294,18 +319,6 @@
    },
    {
     "name": "Balázs Bence András",
-    "goals": 1,
-    "matches": 1,
-    "hatTricks": 0
-   },
-   {
-    "name": "Dezső Benedek",
-    "goals": 1,
-    "matches": 1,
-    "hatTricks": 0
-   },
-   {
-    "name": "Solymosi András",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0

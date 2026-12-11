@@ -447,7 +447,7 @@
    "titles": 0,
    "l1Seasons": 1,
    "won": 6,
-   "goalsFor": 65
+   "goalsFor": 67
   },
   {
    "teamId": "526",
@@ -1538,6 +1538,14 @@
    "goalsFor": 51
   },
   {
+   "teamId": "1513",
+   "name": "Meccs Lemondva FC",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 5,
+   "goalsFor": 64
+  },
+  {
    "teamId": "86",
    "name": "Sörfoci",
    "titles": 0,
@@ -1546,28 +1554,20 @@
    "goalsFor": 41
   },
   {
-   "teamId": "210",
-   "name": "PITE FC",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 3,
-   "goalsFor": 29
-  },
-  {
-   "teamId": "1513",
-   "name": "Meccs Lemondva FC",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 4,
-   "goalsFor": 60
-  },
-  {
    "teamId": "1504",
    "name": "Fényév FC",
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
    "goalsFor": 43
+  },
+  {
+   "teamId": "210",
+   "name": "PITE FC",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 3,
+   "goalsFor": 29
   },
   {
    "teamId": "1512",
@@ -1918,8 +1918,8 @@
    "name": "PINATINAIKOS",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 6,
-   "goalsFor": 66
+   "won": 7,
+   "goalsFor": 71
   },
   {
    "teamId": "1531",
@@ -2014,8 +2014,8 @@
    "name": "Bozók CF",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 5,
-   "goalsFor": 39
+   "won": 6,
+   "goalsFor": 47
   },
   {
    "teamId": "156",
@@ -2023,7 +2023,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
-   "goalsFor": 31
+   "goalsFor": 33
   },
   {
    "teamId": "1522",

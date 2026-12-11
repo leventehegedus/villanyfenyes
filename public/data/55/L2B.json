@@ -2551,7 +2551,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
    "id": "57501",
@@ -2617,17 +2617,17 @@
    "detailFetchedAt": "2026-12-11T05:52:27.354Z"
   },
   {
-   "id": "x-55-L2B-202612111800-szikertelem-ridomil-sc",
-   "siteId": null,
+   "id": "57575",
+   "siteId": 57575,
    "homeTeamId": "31",
    "awayTeamId": "197",
    "kickoff": "2026-12-11T18:00:00.000Z",
    "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
    "id": "x-55-L2B-202612151700-balldogs-dzsum-dzsum",
@@ -2797,7 +2797,7 @@
    "teamId": "31",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Szabó Gergely",
+    "name": "Kovács Bence",
     "goals": 3
    },
    "seasonsCount": 16,

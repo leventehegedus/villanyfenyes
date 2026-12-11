@@ -2337,7 +2337,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
    "id": "57516",
@@ -2352,33 +2352,33 @@
    "scorers": [
     {
      "name": "Izsak Jeno Adam",
-     "goals": 1,
-     "teamId": "54"
+     "teamId": "54",
+     "goals": 1
     },
     {
      "name": "Boa Benjámin Péter",
-     "goals": 1,
-     "teamId": "54"
+     "teamId": "54",
+     "goals": 1
     },
     {
      "name": "Olgyay Benjámin",
-     "goals": 2,
-     "teamId": "1508"
+     "teamId": "1508",
+     "goals": 2
     },
     {
      "name": "Borsos Bence",
-     "goals": 1,
-     "teamId": "1508"
+     "teamId": "1508",
+     "goals": 1
     },
     {
      "name": "Tóth Marcell",
-     "goals": 1,
-     "teamId": "1508"
+     "teamId": "1508",
+     "goals": 1
     },
     {
      "name": "Mocsári Zétény",
-     "goals": 1,
-     "teamId": "1508"
+     "teamId": "1508",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-11T08:26:54.376Z"
@@ -2415,20 +2415,20 @@
      "teamId": "1482"
     }
    ],
-   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
-   "id": "x-55-L4B-202612111900-grund-se-whiskey-tango-foxtrot",
-   "siteId": null,
+   "id": "57580",
+   "siteId": 57580,
    "homeTeamId": "32",
    "awayTeamId": "62",
    "kickoff": "2026-12-11T19:00:00.000Z",
    "venue": "Bogdánfy_3",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
    "id": "x-55-L4B-202612161900-froccskosok-gyros-fc",

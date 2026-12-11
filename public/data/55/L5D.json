@@ -121,26 +121,26 @@
   {
    "position": 4,
    "teamId": "138",
-   "played": 10,
-   "won": 6,
+   "played": 11,
+   "won": 7,
    "drawn": 2,
    "lost": 2,
-   "goalsFor": 43,
-   "goalsAgainst": 39,
-   "goalDiff": 4,
-   "points": 20,
+   "goalsFor": 51,
+   "goalsAgainst": 41,
+   "goalDiff": 10,
+   "points": 23,
    "markers": []
   },
   {
    "position": 5,
    "teamId": "156",
-   "played": 10,
+   "played": 11,
    "won": 5,
    "drawn": 1,
-   "lost": 4,
-   "goalsFor": 41,
-   "goalsAgainst": 48,
-   "goalDiff": -7,
+   "lost": 5,
+   "goalsFor": 43,
+   "goalsAgainst": 56,
+   "goalDiff": -13,
    "points": 16,
    "markers": []
   },
@@ -2349,7 +2349,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
    "id": "57548",
@@ -2362,7 +2362,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
    "id": "57295",
@@ -2405,30 +2405,45 @@
    "awayTeamId": "156",
    "kickoff": "2026-12-09T20:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 8,
+   "awayGoals": 2,
+   "status": "played",
    "scorers": [
+    {
+     "name": "Juhász Gábor",
+     "goals": 6,
+     "teamId": "138"
+    },
+    {
+     "name": "Zagyva Mátyás",
+     "goals": 1,
+     "teamId": "138"
+    },
+    {
+     "name": "Zagyva Márton",
+     "goals": 1,
+     "teamId": "138"
+    },
     {
      "name": "Szemesi Gábor",
      "goals": 2,
      "teamId": "156"
     }
    ],
-   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
-   "id": "x-55-L5D-202612111800-beton-fc-homarok-sc",
-   "siteId": null,
+   "id": "57563",
+   "siteId": 57563,
    "homeTeamId": "51",
    "awayTeamId": "1575",
    "kickoff": "2026-12-11T18:00:00.000Z",
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
    "id": "x-55-L5D-202612141800-k-fc-kokany-es-mokany-bt",
@@ -2509,7 +2524,7 @@
     "goals": 7
    },
    "seasonsCount": 4,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "156",
@@ -2519,7 +2534,7 @@
     "goals": 5
    },
    "seasonsCount": 6,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "1522",
@@ -2555,7 +2570,7 @@
    "teamId": "144",
    "bestLeague": "L3B",
    "topScorer": {
-    "name": "Drabik Péter Dániel",
+    "name": "Gégény Bálint",
     "goals": 4
    },
    "seasonsCount": 6,

@@ -2507,7 +2507,7 @@
      "teamId": "1480"
     }
    ],
-   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
    "id": "57529",
@@ -2520,7 +2520,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
    "id": "57520",
@@ -2532,21 +2532,27 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
+   "scorers": [
+    {
+     "name": "Dr. Altorjay Áron Gellért",
+     "goals": 5,
+     "teamId": "176"
+    }
+   ],
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
-   "id": "x-55-L3A-202612112000-kopeszelet-kungfuci",
-   "siteId": null,
+   "id": "57524",
+   "siteId": 57524,
    "homeTeamId": "26",
    "awayTeamId": "198",
    "kickoff": "2026-12-11T20:00:00.000Z",
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
    "id": "x-55-L3A-202612142000-penisz-land-a-polgar-jeno",
@@ -2616,7 +2622,7 @@
    "teamId": "26",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Orosz Dávid",
+    "name": "Zsoldos Áron",
     "goals": 5
    },
    "seasonsCount": 9,
@@ -2706,7 +2712,7 @@
    "teamId": "176",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Holka Szilárd",
+    "name": "Dr. Altorjay Áron Gellért",
     "goals": 5
    },
    "seasonsCount": 25,

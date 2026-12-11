@@ -2273,7 +2273,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
    "id": "57538",
@@ -2312,7 +2312,7 @@
      "teamId": "139"
     }
    ],
-   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
    "id": "57522",
@@ -2324,8 +2324,19 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
+   "scorers": [
+    {
+     "name": "Vigh Balázs",
+     "goals": 2,
+     "teamId": "115"
+    },
+    {
+     "name": "Balogh Bálint",
+     "goals": 1,
+     "teamId": "115"
+    }
+   ],
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
    "id": "57521",
@@ -2349,20 +2360,36 @@
      "teamId": "170"
     }
    ],
-   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
-   "id": "x-55-L2A-202612112000-cs-tanszek-szeszpanyol",
-   "siteId": null,
+   "id": "57497",
+   "siteId": 57497,
    "homeTeamId": "23",
    "awayTeamId": "38",
    "kickoff": "2026-12-11T20:00:00.000Z",
    "venue": "Bogdánfy_3",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [
+    {
+     "name": "Erdei Krisztián",
+     "goals": 2,
+     "teamId": "38"
+    },
+    {
+     "name": "Tálas Artúr",
+     "goals": 2,
+     "teamId": "38"
+    },
+    {
+     "name": "Lakatos István Levente",
+     "goals": 1,
+     "teamId": "38"
+    }
+   ],
+   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
   },
   {
    "id": "x-55-L2A-202612141800-szeszpanyol-national-sechs",
@@ -2498,7 +2525,7 @@
    "teamId": "115",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Tüttő Olivér",
+    "name": "Zoltán Prantner",
     "goals": 4
    },
    "seasonsCount": 8,
@@ -2538,7 +2565,7 @@
    "teamId": "179",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Németh Balázs",
+    "name": "Szabó Gábor Péter",
     "goals": 4
    },
    "seasonsCount": 26,
@@ -2558,7 +2585,7 @@
    "teamId": "70",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Markóczy Márk",
+    "name": "Schütz Ádám",
     "goals": 6
    },
    "seasonsCount": 5,

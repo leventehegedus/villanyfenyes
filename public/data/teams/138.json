@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
-    "won": 5,
+    "played": 10,
+    "won": 6,
     "drawn": 2,
     "lost": 2,
-    "goalsFor": 39,
-    "goalsAgainst": 36,
-    "points": 17
+    "goalsFor": 47,
+    "goalsAgainst": 38,
+    "points": 20
    }
   }
  ],
@@ -141,17 +141,30 @@
     "goalsAgainst": 8,
     "points": 0
    }
+  },
+  {
+   "teamId": "156",
+   "name": "AttacKing",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 8,
+    "goalsAgainst": 2,
+    "points": 3
+   }
   }
  ],
  "records": {
   "biggestWin": {
    "seasonId": 55,
    "league": "L5D",
-   "matchId": "56502",
-   "kickoff": "2026-08-31T17:00:00.000Z",
-   "opponentId": "155",
+   "matchId": "57537",
+   "kickoff": "2026-12-09T20:00:00.000Z",
+   "opponentId": "156",
    "goalsFor": 8,
-   "goalsAgainst": 4
+   "goalsAgainst": 2
   },
   "biggestDefeat": {
    "seasonId": 55,
@@ -240,14 +253,14 @@
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Juhász Gábor",
-    "goals": 11,
-    "matches": 6,
-    "hatTricks": 2
+    "goals": 17,
+    "matches": 7,
+    "hatTricks": 3
    },
    {
     "name": "Fodor Kornél",
@@ -269,14 +282,14 @@
    },
    {
     "name": "Zagyva Márton",
-    "goals": 3,
-    "matches": 3,
+    "goals": 4,
+    "matches": 4,
     "hatTricks": 0
    },
    {
     "name": "Zagyva Mátyás",
-    "goals": 3,
-    "matches": 3,
+    "goals": 4,
+    "matches": 4,
     "hatTricks": 0
    },
    {

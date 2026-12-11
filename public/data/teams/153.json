@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
+    "played": 9,
     "won": 5,
     "drawn": 0,
-    "lost": 3,
-    "goalsFor": 45,
-    "goalsAgainst": 34,
+    "lost": 4,
+    "goalsFor": 47,
+    "goalsAgainst": 38,
     "points": 15
    }
   },
@@ -289,6 +289,19 @@
     "goalsAgainst": 1,
     "points": 3
    }
+  },
+  {
+   "teamId": "1513",
+   "name": "Meccs Lemondva FC",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 2,
+    "goalsAgainst": 4,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -388,8 +401,8 @@
  "cleanSheets": 0,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 19,
-  "coveredMatches": 19,
+  "playedMatches": 20,
+  "coveredMatches": 20,
   "rows": [
    {
     "name": "Ürmös Zoltán",
@@ -441,12 +454,18 @@
    },
    {
     "name": "Heller Erik",
+    "goals": 2,
+    "matches": 2,
+    "hatTricks": 0
+   },
+   {
+    "name": "Kitzinger Tamás",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0
    },
    {
-    "name": "Kitzinger Tamás",
+    "name": "Tóth Ádám",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0
