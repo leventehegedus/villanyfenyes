@@ -103,16 +103,17 @@
   {
    "position": 3,
    "teamId": "96",
-   "played": 9,
-   "won": 4,
+   "played": 10,
+   "won": 5,
    "drawn": 3,
    "lost": 2,
-   "goalsFor": 55,
-   "goalsAgainst": 33,
-   "goalDiff": 22,
-   "points": 15,
+   "goalsFor": 60,
+   "goalsAgainst": 36,
+   "goalDiff": 24,
+   "points": 18,
    "markers": [
     "winStreak",
+    "manyGoals",
     "fewConceded"
    ]
   },
@@ -208,13 +209,13 @@
   {
    "position": 10,
    "teamId": "33",
-   "played": 9,
+   "played": 10,
    "won": 3,
    "drawn": 1,
-   "lost": 5,
-   "goalsFor": 35,
-   "goalsAgainst": 62,
-   "goalDiff": -27,
+   "lost": 6,
+   "goalsFor": 38,
+   "goalsAgainst": 67,
+   "goalDiff": -29,
    "points": 10,
    "markers": [
     "relegation"
@@ -2670,7 +2671,7 @@
      "teamId": "189"
     }
    ],
-   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
+   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
   },
   {
    "id": "57517",
@@ -2714,7 +2715,7 @@
      "teamId": "1494"
     }
    ],
-   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
+   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
   },
   {
    "id": "57510",
@@ -2723,11 +2724,32 @@
    "awayTeamId": "96",
    "kickoff": "2026-12-10T17:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
+   "homeGoals": 3,
+   "awayGoals": 5,
+   "status": "played",
+   "scorers": [
+    {
+     "name": "Bacsó Krisztián",
+     "goals": 2,
+     "teamId": "33"
+    },
+    {
+     "name": "Marosi Marcell",
+     "goals": 1,
+     "teamId": "33"
+    },
+    {
+     "name": "Lukács Zénó",
+     "goals": 4,
+     "teamId": "96"
+    },
+    {
+     "name": "Jakab Máté",
+     "goals": 1,
+     "teamId": "96"
+    }
+   ],
+   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
   },
   {
    "id": "x-55-L4D-202612111900-polak-kiddos-seskoffender",
@@ -2810,7 +2832,7 @@
    "teamId": "1515",
    "bestLeague": "L4D",
    "topScorer": {
-    "name": "Makkos Gergely",
+    "name": "Scheibert Márton",
     "goals": 5
    },
    "seasonsCount": 2,
@@ -2824,7 +2846,7 @@
     "goals": 7
    },
    "seasonsCount": 15,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "65",
@@ -2860,7 +2882,7 @@
    "teamId": "50",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Kálóczi István",
+    "name": "Bakó Dávid",
     "goals": 7
    },
    "seasonsCount": 7,
@@ -2894,7 +2916,7 @@
     "goals": 6
    },
    "seasonsCount": 10,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "71",
@@ -2910,7 +2932,7 @@
    "teamId": "1537",
    "bestLeague": "L4D",
    "topScorer": {
-    "name": "Szilágyi Bálint Zsolt",
+    "name": "Lukács Gergő",
     "goals": 5
    },
    "seasonsCount": 2,

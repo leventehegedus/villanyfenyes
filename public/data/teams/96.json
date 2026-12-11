@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
-    "won": 3,
+    "played": 9,
+    "won": 4,
     "drawn": 3,
     "lost": 2,
-    "goalsFor": 46,
-    "goalsAgainst": 33,
-    "points": 12
+    "goalsFor": 51,
+    "goalsAgainst": 36,
+    "points": 15
    }
   }
  ],
@@ -128,6 +128,19 @@
     "goalsAgainst": 3,
     "points": 3
    }
+  },
+  {
+   "teamId": "33",
+   "name": "hoferővonat",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 3,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -161,7 +174,7 @@
  },
  "streaks": {
   "win": {
-   "length": 1,
+   "length": 2,
    "from": {
     "seasonId": 55,
     "league": "L4D",
@@ -174,10 +187,10 @@
    "to": {
     "seasonId": 55,
     "league": "L4D",
-    "matchId": "57467",
-    "kickoff": "2026-12-03T18:00:00.000Z",
-    "opponentId": "65",
-    "goalsFor": 6,
+    "matchId": "57510",
+    "kickoff": "2026-12-10T17:00:00.000Z",
+    "opponentId": "33",
+    "goalsFor": 5,
     "goalsAgainst": 3
    }
   },
@@ -227,14 +240,14 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Lukács Zénó",
-    "goals": 11,
-    "matches": 5,
-    "hatTricks": 2
+    "goals": 15,
+    "matches": 6,
+    "hatTricks": 3
    },
    {
     "name": "Dr. Csokonay Gergő",
@@ -243,16 +256,16 @@
     "hatTricks": 1
    },
    {
+    "name": "Jakab Máté",
+    "goals": 6,
+    "matches": 5,
+    "hatTricks": 0
+   },
+   {
     "name": "Lukács Krisztián",
     "goals": 6,
     "matches": 4,
     "hatTricks": 1
-   },
-   {
-    "name": "Jakab Máté",
-    "goals": 5,
-    "matches": 4,
-    "hatTricks": 0
    },
    {
     "name": "Pap Ervin",

@@ -20,6 +20,11 @@
    "name": "Lángoló traktorok"
   },
   {
+   "id": "21",
+   "siteId": 21,
+   "name": "Mégnemveszíthetek"
+  },
+  {
    "id": "1571",
    "siteId": 1571,
    "name": "FÉK FC"
@@ -28,11 +33,6 @@
    "id": "171",
    "siteId": 171,
    "name": "EKSCHÖN TÍM"
-  },
-  {
-   "id": "21",
-   "siteId": 21,
-   "name": "Mégnemveszíthetek"
   },
   {
    "id": "193",
@@ -69,16 +69,15 @@
   {
    "position": 1,
    "teamId": "1486",
-   "played": 9,
+   "played": 10,
    "won": 9,
    "drawn": 0,
-   "lost": 0,
-   "goalsFor": 59,
-   "goalsAgainst": 17,
-   "goalDiff": 42,
+   "lost": 1,
+   "goalsFor": 65,
+   "goalsAgainst": 24,
+   "goalDiff": 41,
    "points": 27,
    "markers": [
-    "winStreak",
     "manyGoals",
     "fewConceded",
     "promotion"
@@ -118,6 +117,21 @@
   },
   {
    "position": 4,
+   "teamId": "21",
+   "played": 10,
+   "won": 5,
+   "drawn": 2,
+   "lost": 3,
+   "goalsFor": 56,
+   "goalsAgainst": 55,
+   "goalDiff": 1,
+   "points": 17,
+   "markers": [
+    "winStreak"
+   ]
+  },
+  {
+   "position": 5,
    "teamId": "1571",
    "played": 9,
    "won": 5,
@@ -133,7 +147,7 @@
    ]
   },
   {
-   "position": 5,
+   "position": 6,
    "teamId": "171",
    "played": 9,
    "won": 4,
@@ -146,21 +160,6 @@
    "markers": [
     "lossStreak",
     "fewConceded"
-   ]
-  },
-  {
-   "position": 6,
-   "teamId": "21",
-   "played": 9,
-   "won": 4,
-   "drawn": 2,
-   "lost": 3,
-   "goalsFor": 49,
-   "goalsAgainst": 49,
-   "goalDiff": 0,
-   "points": 14,
-   "markers": [
-    "winStreak"
    ]
   },
   {
@@ -2288,7 +2287,7 @@
      "teamId": "171"
     }
    ],
-   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
+   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
   },
   {
    "id": "57574",
@@ -2322,7 +2321,7 @@
      "teamId": "1476"
     }
    ],
-   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
+   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
   },
   {
    "id": "57564",
@@ -2337,28 +2336,28 @@
    "scorers": [
     {
      "name": "Hompot Bálint",
-     "goals": 1,
-     "teamId": "63"
+     "teamId": "63",
+     "goals": 1
     },
     {
      "name": "Farkas Zsombor",
-     "goals": 3,
-     "teamId": "1486"
+     "teamId": "1486",
+     "goals": 3
     },
     {
      "name": "Józsa István Roland",
-     "goals": 2,
-     "teamId": "1486"
+     "teamId": "1486",
+     "goals": 2
     },
     {
      "name": "Guti Gergely",
-     "goals": 1,
-     "teamId": "1486"
+     "teamId": "1486",
+     "goals": 1
     },
     {
      "name": "Patonai Zalán",
-     "goals": 1,
-     "teamId": "1486"
+     "teamId": "1486",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-11T05:52:27.354Z"
@@ -2374,7 +2373,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
+   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
   },
   {
    "id": "57536",
@@ -2418,7 +2417,7 @@
      "teamId": "1569"
     }
    ],
-   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
+   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
   },
   {
    "id": "57240",
@@ -2427,10 +2426,25 @@
    "awayTeamId": "1486",
    "kickoff": "2026-12-10T19:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 7,
+   "awayGoals": 6,
+   "status": "played",
    "scorers": [
+    {
+     "name": "Veréb Balázs",
+     "goals": 3,
+     "teamId": "21"
+    },
+    {
+     "name": "Pákozdi Máté Márk",
+     "goals": 2,
+     "teamId": "21"
+    },
+    {
+     "name": "Szomolai Bálint Tibor",
+     "goals": 2,
+     "teamId": "21"
+    },
     {
      "name": "Farkas Zsombor",
      "goals": 3,
@@ -2447,7 +2461,7 @@
      "teamId": "1486"
     }
    ],
-   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
+   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
   },
   {
    "id": "x-55-L5E-202612141900-oso-fc-fek-fc",
@@ -2524,7 +2538,7 @@
     "goals": 6
    },
    "seasonsCount": 3,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "1569",
@@ -2547,10 +2561,20 @@
    "matchesPlayed": 9
   },
   {
+   "teamId": "21",
+   "bestLeague": "L5C",
+   "topScorer": {
+    "name": "Veréb Balázs",
+    "goals": 7
+   },
+   "seasonsCount": 7,
+   "matchesPlayed": 10
+  },
+  {
    "teamId": "1571",
    "bestLeague": "L5E",
    "topScorer": {
-    "name": "Benczik-Hrncsár Áron",
+    "name": "Németh Keve Marcell",
     "goals": 2
    },
    "seasonsCount": 1,
@@ -2564,16 +2588,6 @@
     "goals": 5
    },
    "seasonsCount": 10,
-   "matchesPlayed": 9
-  },
-  {
-   "teamId": "21",
-   "bestLeague": "L5C",
-   "topScorer": {
-    "name": "Veréb Balázs",
-    "goals": 7
-   },
-   "seasonsCount": 7,
    "matchesPlayed": 9
   },
   {

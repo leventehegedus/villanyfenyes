@@ -2636,7 +2636,7 @@
      "teamId": "39"
     }
    ],
-   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
+   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
   },
   {
    "id": "57515",
@@ -2651,21 +2651,21 @@
    "scorers": [
     {
      "name": "Csanaki Péter",
-     "teamId": "196",
-     "goals": 1
+     "goals": 1,
+     "teamId": "196"
     },
     {
      "name": "Hegyi József Gergely",
-     "teamId": "1511",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1511"
     },
     {
      "name": "Tóth Bálint Tamás",
-     "teamId": "1511",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1511"
     }
    ],
-   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
+   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
   },
   {
    "id": "57546",
@@ -2678,7 +2678,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
+   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
   },
   {
    "id": "57551",
@@ -2722,7 +2722,7 @@
      "teamId": "67"
     }
    ],
-   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
+   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
   },
   {
    "id": "x-55-L3D-202612111700-toretlen-fc-energ-team",

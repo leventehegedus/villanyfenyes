@@ -2246,18 +2246,18 @@
    "scorers": [
     {
      "name": "Vigh Balázs",
-     "goals": 4,
-     "teamId": "115"
+     "teamId": "115",
+     "goals": 4
     },
     {
      "name": "Balogh Bálint",
-     "goals": 2,
-     "teamId": "115"
+     "teamId": "115",
+     "goals": 2
     },
     {
      "name": "Koch Bernát",
-     "goals": 2,
-     "teamId": "115"
+     "teamId": "115",
+     "goals": 2
     }
    ],
    "detailFetchedAt": "2026-12-11T05:52:27.354Z"
@@ -2273,7 +2273,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
+   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
   },
   {
    "id": "57538",
@@ -2285,8 +2285,34 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
+   "scorers": [
+    {
+     "name": "Békefi Bálint",
+     "goals": 6,
+     "teamId": "139"
+    },
+    {
+     "name": "Haynes Aaron",
+     "goals": 2,
+     "teamId": "139"
+    },
+    {
+     "name": "Kelemen Mátyás",
+     "goals": 1,
+     "teamId": "139"
+    },
+    {
+     "name": "Rimóczi Gergő",
+     "goals": 1,
+     "teamId": "139"
+    },
+    {
+     "name": "Sipos Andor",
+     "goals": 1,
+     "teamId": "139"
+    }
+   ],
+   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
   },
   {
    "id": "57522",
@@ -2299,7 +2325,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
+   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
   },
   {
    "id": "57521",
@@ -2323,7 +2349,7 @@
      "teamId": "170"
     }
    ],
-   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
+   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
   },
   {
    "id": "x-55-L2A-202612112000-cs-tanszek-szeszpanyol",
@@ -2472,7 +2498,7 @@
    "teamId": "115",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Vigh Balázs",
+    "name": "Tüttő Olivér",
     "goals": 4
    },
    "seasonsCount": 8,
@@ -2532,7 +2558,7 @@
    "teamId": "70",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Schütz Ádám",
+    "name": "Markóczy Márk",
     "goals": 6
    },
    "seasonsCount": 5,

@@ -2198,7 +2198,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
+   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
   },
   {
    "id": "57447",
@@ -2245,7 +2245,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
+   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
   },
   {
    "id": "57553",
@@ -2258,7 +2258,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
+   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
   },
   {
    "id": "57560",
@@ -2273,28 +2273,28 @@
    "scorers": [
     {
      "name": "Kovács Dorián",
-     "goals": 2,
-     "teamId": "77"
+     "teamId": "77",
+     "goals": 2
     },
     {
      "name": "Henz Ákos",
-     "goals": 2,
-     "teamId": "77"
+     "teamId": "77",
+     "goals": 2
     },
     {
      "name": "Molnár Levente",
-     "goals": 2,
-     "teamId": "118"
+     "teamId": "118",
+     "goals": 2
     },
     {
      "name": "Tóth Gergő",
-     "goals": 1,
-     "teamId": "118"
+     "teamId": "118",
+     "goals": 1
     },
     {
      "name": "Szabó Árpád",
-     "goals": 1,
-     "teamId": "118"
+     "teamId": "118",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-11T05:52:27.354Z"
@@ -2331,7 +2331,7 @@
      "teamId": "124"
     }
    ],
-   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
+   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
   },
   {
    "id": "x-55-L3C-202612111800-sonkastojas-snasa-2-0",
@@ -2424,7 +2424,7 @@
    "teamId": "192",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Könyves László",
+    "name": "Varga Örs",
     "goals": 6
    },
    "seasonsCount": 5,

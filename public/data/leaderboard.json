@@ -1622,8 +1622,8 @@
    "name": "Egyenlők",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 3,
-   "goalsFor": 46
+   "won": 4,
+   "goalsFor": 51
   },
   {
    "teamId": "65",
@@ -1679,7 +1679,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 3,
-   "goalsFor": 28
+   "goalsFor": 31
   },
   {
    "teamId": "71",
@@ -2087,7 +2087,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 8,
-   "goalsFor": 54
+   "goalsFor": 60
   },
   {
    "teamId": "1569",
@@ -2106,6 +2106,14 @@
    "goalsFor": 65
   },
   {
+   "teamId": "21",
+   "name": "Mégnemveszíthetek",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 5,
+   "goalsFor": 56
+  },
+  {
    "teamId": "1571",
    "name": "FÉK FC",
    "titles": 0,
@@ -2120,14 +2128,6 @@
    "l1Seasons": 0,
    "won": 4,
    "goalsFor": 42
-  },
-  {
-   "teamId": "21",
-   "name": "Mégnemveszíthetek",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 4,
-   "goalsFor": 49
   },
   {
    "teamId": "193",

@@ -2448,26 +2448,26 @@
    "scorers": [
     {
      "name": "Jani Botond",
-     "teamId": "210",
-     "goals": 2
+     "goals": 2,
+     "teamId": "210"
     },
     {
      "name": "Wochna Bence",
-     "teamId": "210",
-     "goals": 2
+     "goals": 2,
+     "teamId": "210"
     },
     {
      "name": "Kristóf Horváth",
-     "teamId": "210",
-     "goals": 1
+     "goals": 1,
+     "teamId": "210"
     },
     {
      "name": "Purosz Leonidasz",
-     "teamId": "1504",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1504"
     }
    ],
-   "detailFetchedAt": "2026-12-10T06:45:07.873Z"
+   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
   },
   {
    "id": "57547",
@@ -2480,7 +2480,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
+   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
   },
   {
    "id": "57504",
@@ -2493,7 +2493,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
+   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
   },
   {
    "id": "57506",
@@ -2522,7 +2522,7 @@
      "teamId": "1513"
     }
    ],
-   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
+   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
   },
   {
    "id": "x-55-L4C-202612141700-team-miller-bce-phd-goalbreakers",
@@ -2662,7 +2662,7 @@
    "teamId": "1512",
    "bestLeague": "L4C",
    "topScorer": {
-    "name": "Tóth Domonkos",
+    "name": "Kis Ádám",
     "goals": 4
    },
    "seasonsCount": 2,
