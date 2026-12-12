@@ -2608,33 +2608,33 @@
    "scorers": [
     {
      "name": "Mátyus Attila",
-     "goals": 1,
-     "teamId": "221"
+     "teamId": "221",
+     "goals": 1
     },
     {
      "name": "Nickl Ákos Dániel",
-     "goals": 1,
-     "teamId": "221"
+     "teamId": "221",
+     "goals": 1
     },
     {
      "name": "Haag Domonkos",
-     "goals": 4,
-     "teamId": "1530"
+     "teamId": "1530",
+     "goals": 4
     },
     {
      "name": "Szabó Bence Péter",
-     "goals": 3,
-     "teamId": "1530"
+     "teamId": "1530",
+     "goals": 3
     },
     {
      "name": "Vigh Balázs",
-     "goals": 2,
-     "teamId": "1530"
+     "teamId": "1530",
+     "goals": 2
     },
     {
      "name": "Dudás Viktor",
-     "goals": 2,
-     "teamId": "1530"
+     "teamId": "1530",
+     "goals": 2
     }
    ],
    "detailFetchedAt": "2026-12-11T23:30:04.916Z"
@@ -2671,7 +2671,7 @@
      "teamId": "189"
     }
    ],
-   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
+   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
   },
   {
    "id": "57517",
@@ -2715,7 +2715,7 @@
      "teamId": "1494"
     }
    ],
-   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
+   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
   },
   {
    "id": "57510",
@@ -2730,26 +2730,26 @@
    "scorers": [
     {
      "name": "Bacsó Krisztián",
-     "teamId": "33",
-     "goals": 2
+     "goals": 2,
+     "teamId": "33"
     },
     {
      "name": "Marosi Marcell",
-     "teamId": "33",
-     "goals": 1
+     "goals": 1,
+     "teamId": "33"
     },
     {
      "name": "Lukács Zénó",
-     "teamId": "96",
-     "goals": 4
+     "goals": 4,
+     "teamId": "96"
     },
     {
      "name": "Jakab Máté",
-     "teamId": "96",
-     "goals": 1
+     "goals": 1,
+     "teamId": "96"
     }
    ],
-   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
+   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
   },
   {
    "id": "57577",
@@ -2762,7 +2762,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
+   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
   },
   {
    "id": "x-55-L4D-202612142000-pasaref-kozpenz-fc",

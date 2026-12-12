@@ -2321,7 +2321,7 @@
      "teamId": "105"
     }
    ],
-   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
+   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
   },
   {
    "id": "57531",
@@ -2336,31 +2336,31 @@
    "scorers": [
     {
      "name": "Németh Ákos",
-     "teamId": "125",
-     "goals": 2
+     "goals": 2,
+     "teamId": "125"
     },
     {
      "name": "Czotter Istvan",
-     "teamId": "125",
-     "goals": 1
+     "goals": 1,
+     "teamId": "125"
     },
     {
      "name": "Czibula Márk Milán",
-     "teamId": "1533",
-     "goals": 4
+     "goals": 4,
+     "teamId": "1533"
     },
     {
      "name": "Susán Henrik",
-     "teamId": "1533",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1533"
     },
     {
      "name": "Rittlinger Boldizsár",
-     "teamId": "1533",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1533"
     }
    ],
-   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
+   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
   },
   {
    "id": "57556",
@@ -2375,18 +2375,18 @@
    "scorers": [
     {
      "name": "Zsoldi Ádám",
-     "goals": 1,
-     "teamId": "215"
+     "teamId": "215",
+     "goals": 1
     },
     {
      "name": "Matyi Bálint",
-     "goals": 1,
-     "teamId": "215"
+     "teamId": "215",
+     "goals": 1
     },
     {
      "name": "Baross Boldizsár",
-     "goals": 1,
-     "teamId": "1564"
+     "teamId": "1564",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-11T23:30:04.916Z"
@@ -2408,7 +2408,7 @@
      "teamId": "228"
     }
    ],
-   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
+   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
   },
   {
    "id": "57581",
@@ -2421,7 +2421,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
+   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
   },
   {
    "id": "x-55-L5B-202612141700-magyi-husvilla-tona-klubb",

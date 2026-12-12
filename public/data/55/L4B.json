@@ -2337,7 +2337,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
+   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
   },
   {
    "id": "57516",
@@ -2352,36 +2352,36 @@
    "scorers": [
     {
      "name": "Izsak Jeno Adam",
-     "teamId": "54",
-     "goals": 1
+     "goals": 1,
+     "teamId": "54"
     },
     {
      "name": "Boa Benjámin Péter",
-     "teamId": "54",
-     "goals": 1
+     "goals": 1,
+     "teamId": "54"
     },
     {
      "name": "Olgyay Benjámin",
-     "teamId": "1508",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1508"
     },
     {
      "name": "Borsos Bence",
-     "teamId": "1508",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1508"
     },
     {
      "name": "Tóth Marcell",
-     "teamId": "1508",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1508"
     },
     {
      "name": "Mocsári Zétény",
-     "teamId": "1508",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1508"
     }
    ],
-   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
+   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
   },
   {
    "id": "57559",
@@ -2415,7 +2415,7 @@
      "teamId": "1482"
     }
    ],
-   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
+   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
   },
   {
    "id": "57580",
@@ -2428,7 +2428,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
+   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
   },
   {
    "id": "x-55-L4B-202612161900-froccskosok-gyros-fc",
@@ -2541,7 +2541,7 @@
    "teamId": "62",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Pusztai Bertalan",
+    "name": "Rafael Moreira de Souza",
     "goals": 5
    },
    "seasonsCount": 5,

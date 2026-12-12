@@ -2448,26 +2448,26 @@
    "scorers": [
     {
      "name": "Jani Botond",
-     "teamId": "210",
-     "goals": 2
+     "goals": 2,
+     "teamId": "210"
     },
     {
      "name": "Wochna Bence",
-     "teamId": "210",
-     "goals": 2
+     "goals": 2,
+     "teamId": "210"
     },
     {
      "name": "Kristóf Horváth",
-     "teamId": "210",
-     "goals": 1
+     "goals": 1,
+     "teamId": "210"
     },
     {
      "name": "Purosz Leonidasz",
-     "teamId": "1504",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1504"
     }
    ],
-   "detailFetchedAt": "2026-12-11T08:26:54.376Z"
+   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
   },
   {
    "id": "57547",
@@ -2480,7 +2480,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
+   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
   },
   {
    "id": "57504",
@@ -2493,7 +2493,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
+   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
   },
   {
    "id": "57506",
@@ -2508,28 +2508,28 @@
    "scorers": [
     {
      "name": "Tóth Ádám",
-     "goals": 1,
-     "teamId": "153"
+     "teamId": "153",
+     "goals": 1
     },
     {
      "name": "Heller Erik",
-     "goals": 1,
-     "teamId": "153"
+     "teamId": "153",
+     "goals": 1
     },
     {
      "name": "Péter Németh",
-     "goals": 2,
-     "teamId": "1513"
+     "teamId": "1513",
+     "goals": 2
     },
     {
      "name": "Solymosi András",
-     "goals": 1,
-     "teamId": "1513"
+     "teamId": "1513",
+     "goals": 1
     },
     {
      "name": "Dezső Benedek",
-     "goals": 1,
-     "teamId": "1513"
+     "teamId": "1513",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-11T23:30:04.916Z"
@@ -2652,7 +2652,7 @@
    "teamId": "1504",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Pothóczki Ábel",
+    "name": "Purosz Leonidasz",
     "goals": 5
    },
    "seasonsCount": 3,

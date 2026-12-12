@@ -2551,7 +2551,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
+   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
   },
   {
    "id": "57501",
@@ -2585,36 +2585,36 @@
    "scorers": [
     {
      "name": "Pusztai Dániel",
-     "teamId": "116",
-     "goals": 1
+     "goals": 1,
+     "teamId": "116"
     },
     {
      "name": "Zelman Dávid",
-     "teamId": "116",
-     "goals": 1
+     "goals": 1,
+     "teamId": "116"
     },
     {
      "name": "Mendebaba Szásá",
-     "teamId": "123",
-     "goals": 2
+     "goals": 2,
+     "teamId": "123"
     },
     {
      "name": "Mucsi Mihály",
-     "teamId": "123",
-     "goals": 1
+     "goals": 1,
+     "teamId": "123"
     },
     {
      "name": "Barna Zsombor Bence",
-     "teamId": "123",
-     "goals": 1
+     "goals": 1,
+     "teamId": "123"
     },
     {
      "name": "Kecskeméti Róbert Zoltán",
-     "teamId": "123",
-     "goals": 1
+     "goals": 1,
+     "teamId": "123"
     }
    ],
-   "detailFetchedAt": "2026-12-11T05:52:27.354Z"
+   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
   },
   {
    "id": "57575",
@@ -2627,7 +2627,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
+   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
   },
   {
    "id": "x-55-L2B-202612151700-balldogs-dzsum-dzsum",

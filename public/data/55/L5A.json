@@ -2515,7 +2515,7 @@
      "teamId": "56"
     }
    ],
-   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
+   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
   },
   {
    "id": "57565",
@@ -2527,8 +2527,14 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
+   "scorers": [
+    {
+     "name": "Lenner András",
+     "goals": 5,
+     "teamId": "42"
+    }
+   ],
+   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
   },
   {
    "id": "57532",
@@ -2540,8 +2546,14 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
+   "scorers": [
+    {
+     "name": "Bodri Bánk",
+     "goals": 2,
+     "teamId": "1562"
+    }
+   ],
+   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
   },
   {
    "id": "x-55-L5A-202612141800-zartosztaly-keverton-klub",

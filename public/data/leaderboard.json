@@ -1338,6 +1338,14 @@
    "goalsFor": 53
   },
   {
+   "teamId": "1521",
+   "name": "JSE",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 8,
+   "goalsFor": 75
+  },
+  {
    "teamId": "121",
    "name": "Kék Labdák",
    "titles": 0,
@@ -1352,14 +1360,6 @@
    "l1Seasons": 0,
    "won": 7,
    "goalsFor": 55
-  },
-  {
-   "teamId": "1521",
-   "name": "JSE",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 7,
-   "goalsFor": 65
   },
   {
    "teamId": "172",
@@ -1415,7 +1415,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 2,
-   "goalsFor": 22
+   "goalsFor": 23
   },
   {
    "teamId": "1523",

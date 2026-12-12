@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 2,
     "drawn": 0,
-    "lost": 7,
-    "goalsFor": 22,
-    "goalsAgainst": 41,
+    "lost": 8,
+    "goalsFor": 23,
+    "goalsAgainst": 51,
     "points": 6
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 3,
     "points": 0
    }
+  },
+  {
+   "teamId": "1521",
+   "name": "JSE",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 1,
+    "goalsAgainst": 10,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -156,20 +169,20 @@
   "biggestDefeat": {
    "seasonId": 55,
    "league": "L4A",
-   "matchId": "57414",
-   "kickoff": "2026-11-27T20:00:00.000Z",
-   "opponentId": "20",
-   "goalsFor": 0,
-   "goalsAgainst": 5
+   "matchId": "57539",
+   "kickoff": "2026-12-10T20:00:00.000Z",
+   "opponentId": "1521",
+   "goalsFor": 1,
+   "goalsAgainst": 10
   },
   "highestScoring": {
    "seasonId": 55,
    "league": "L4A",
-   "matchId": "56750",
-   "kickoff": "2026-09-21T18:00:00.000Z",
-   "opponentId": "1520",
-   "goalsFor": 3,
-   "goalsAgainst": 8
+   "matchId": "57539",
+   "kickoff": "2026-12-10T20:00:00.000Z",
+   "opponentId": "1521",
+   "goalsFor": 1,
+   "goalsAgainst": 10
   }
  },
  "streaks": {
@@ -216,7 +229,7 @@
    }
   },
   "loss": {
-   "length": 5,
+   "length": 6,
    "from": {
     "seasonId": 55,
     "league": "L4A",
@@ -229,19 +242,19 @@
    "to": {
     "seasonId": 55,
     "league": "L4A",
-    "matchId": "57449",
-    "kickoff": "2026-12-03T17:00:00.000Z",
-    "opponentId": "36",
-    "goalsFor": 2,
-    "goalsAgainst": 3
+    "matchId": "57539",
+    "kickoff": "2026-12-10T20:00:00.000Z",
+    "opponentId": "1521",
+    "goalsFor": 1,
+    "goalsAgainst": 10
    }
   }
  },
  "cleanSheets": 0,
  "failedToScore": 2,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Mike Dániel János",
@@ -250,14 +263,14 @@
     "hatTricks": 0
    },
    {
-    "name": "Szekeres Péter",
+    "name": "Dóczy Gábor",
     "goals": 5,
-    "matches": 4,
+    "matches": 5,
     "hatTricks": 0
    },
    {
-    "name": "Dóczy Gábor",
-    "goals": 4,
+    "name": "Szekeres Péter",
+    "goals": 5,
     "matches": 4,
     "hatTricks": 0
    },

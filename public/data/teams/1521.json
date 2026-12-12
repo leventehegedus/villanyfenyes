@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L4A",
    "finished": false,
-   "position": 4,
+   "position": 2,
    "teamsInLeague": 12,
-   "marker": null,
+   "marker": "promotion",
    "totals": {
-    "played": 9,
-    "won": 7,
+    "played": 10,
+    "won": 8,
     "drawn": 0,
     "lost": 2,
-    "goalsFor": 65,
-    "goalsAgainst": 39,
-    "points": 21
+    "goalsFor": 75,
+    "goalsAgainst": 40,
+    "points": 24
    }
   }
  ],
@@ -141,17 +141,30 @@
     "goalsAgainst": 1,
     "points": 3
    }
+  },
+  {
+   "teamId": "205",
+   "name": "KFC Light",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 10,
+    "goalsAgainst": 1,
+    "points": 3
+   }
   }
  ],
  "records": {
   "biggestWin": {
    "seasonId": 55,
    "league": "L4A",
-   "matchId": "57142",
-   "kickoff": "2026-10-30T19:00:00.000Z",
-   "opponentId": "126",
-   "goalsFor": 11,
-   "goalsAgainst": 5
+   "matchId": "57539",
+   "kickoff": "2026-12-10T20:00:00.000Z",
+   "opponentId": "205",
+   "goalsFor": 10,
+   "goalsAgainst": 1
   },
   "biggestDefeat": {
    "seasonId": 55,
@@ -240,20 +253,20 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Mátyás Szívós",
-    "goals": 21,
-    "matches": 6,
-    "hatTricks": 4
+    "goals": 26,
+    "matches": 7,
+    "hatTricks": 5
    },
    {
     "name": "Némedi Balázs",
-    "goals": 12,
-    "matches": 6,
-    "hatTricks": 2
+    "goals": 16,
+    "matches": 7,
+    "hatTricks": 3
    },
    {
     "name": "Prága Kristóf",
@@ -293,6 +306,12 @@
    },
    {
     "name": "Halgat Dávid",
+    "goals": 1,
+    "matches": 1,
+    "hatTricks": 0
+   },
+   {
+    "name": "Hasznos Krisztián",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0

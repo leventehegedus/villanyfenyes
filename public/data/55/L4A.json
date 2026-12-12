@@ -10,6 +10,11 @@
    "name": "Ibiza"
   },
   {
+   "id": "1521",
+   "siteId": 1521,
+   "name": "JSE"
+  },
+  {
    "id": "121",
    "siteId": 121,
    "name": "Kék Labdák"
@@ -18,11 +23,6 @@
    "id": "126",
    "siteId": 126,
    "name": "Havankapus6-5"
-  },
-  {
-   "id": "1521",
-   "siteId": 1521,
-   "name": "JSE"
   },
   {
    "id": "172",
@@ -86,6 +86,23 @@
   },
   {
    "position": 2,
+   "teamId": "1521",
+   "played": 10,
+   "won": 8,
+   "drawn": 0,
+   "lost": 2,
+   "goalsFor": 75,
+   "goalsAgainst": 40,
+   "goalDiff": 35,
+   "points": 24,
+   "markers": [
+    "winStreak",
+    "manyGoals",
+    "promotion"
+   ]
+  },
+  {
+   "position": 3,
    "teamId": "121",
    "played": 10,
    "won": 7,
@@ -96,12 +113,11 @@
    "goalDiff": 20,
    "points": 22,
    "markers": [
-    "fewConceded",
-    "promotion"
+    "fewConceded"
    ]
   },
   {
-   "position": 3,
+   "position": 4,
    "teamId": "126",
    "played": 9,
    "won": 7,
@@ -114,22 +130,6 @@
    "markers": [
     "winStreak",
     "fewConceded"
-   ]
-  },
-  {
-   "position": 4,
-   "teamId": "1521",
-   "played": 9,
-   "won": 7,
-   "drawn": 0,
-   "lost": 2,
-   "goalsFor": 65,
-   "goalsAgainst": 39,
-   "goalDiff": 26,
-   "points": 21,
-   "markers": [
-    "winStreak",
-    "manyGoals"
    ]
   },
   {
@@ -220,13 +220,13 @@
   {
    "position": 11,
    "teamId": "205",
-   "played": 9,
+   "played": 10,
    "won": 2,
    "drawn": 0,
-   "lost": 7,
-   "goalsFor": 22,
-   "goalsAgainst": 41,
-   "goalDiff": -19,
+   "lost": 8,
+   "goalsFor": 23,
+   "goalsAgainst": 51,
+   "goalDiff": -28,
    "points": 6,
    "markers": [
     "lossStreak",
@@ -2353,7 +2353,7 @@
      "teamId": "126"
     }
    ],
-   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
+   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
   },
   {
    "id": "57541",
@@ -2368,38 +2368,38 @@
    "scorers": [
     {
      "name": "Mayer Gábor",
-     "goals": 3,
-     "teamId": "34"
+     "teamId": "34",
+     "goals": 3
     },
     {
      "name": "Rajnai Gábor",
-     "goals": 2,
-     "teamId": "34"
+     "teamId": "34",
+     "goals": 2
     },
     {
      "name": "Farkas Márton",
-     "goals": 2,
-     "teamId": "34"
+     "teamId": "34",
+     "goals": 2
     },
     {
      "name": "Matzon Csaba",
-     "goals": 1,
-     "teamId": "34"
+     "teamId": "34",
+     "goals": 1
     },
     {
      "name": "Bognár Dávid",
-     "goals": 1,
-     "teamId": "34"
+     "teamId": "34",
+     "goals": 1
     },
     {
      "name": "Szücs Márkó",
-     "goals": 1,
-     "teamId": "36"
+     "teamId": "36",
+     "goals": 1
     },
     {
      "name": "Nős Botond",
-     "goals": 1,
-     "teamId": "36"
+     "teamId": "36",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-11T23:30:04.916Z"
@@ -2441,7 +2441,7 @@
      "teamId": "152"
     }
    ],
-   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
+   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
   },
   {
    "id": "57539",
@@ -2450,10 +2450,15 @@
    "awayTeamId": "1521",
    "kickoff": "2026-12-10T20:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 1,
+   "awayGoals": 10,
+   "status": "played",
    "scorers": [
+    {
+     "name": "Dóczy Gábor",
+     "goals": 1,
+     "teamId": "205"
+    },
     {
      "name": "Mátyás Szívós",
      "goals": 5,
@@ -2470,7 +2475,7 @@
      "teamId": "1521"
     }
    ],
-   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
+   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
   },
   {
    "id": "x-55-L4A-202612141800-havankapus6-5-ibiza",
@@ -2537,6 +2542,16 @@
    "matchesPlayed": 10
   },
   {
+   "teamId": "1521",
+   "bestLeague": "L3A",
+   "topScorer": {
+    "name": "Mátyás Szívós",
+    "goals": 10
+   },
+   "seasonsCount": 3,
+   "matchesPlayed": 10
+  },
+  {
    "teamId": "121",
    "bestLeague": "L4A",
    "topScorer": {
@@ -2550,20 +2565,10 @@
    "teamId": "126",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Ádám Zsuga",
+    "name": "Himics Dávid",
     "goals": 6
    },
    "seasonsCount": 10,
-   "matchesPlayed": 9
-  },
-  {
-   "teamId": "1521",
-   "bestLeague": "L3A",
-   "topScorer": {
-    "name": "Mátyás Szívós",
-    "goals": 10
-   },
-   "seasonsCount": 3,
    "matchesPlayed": 9
   },
   {
@@ -2580,7 +2585,7 @@
    "teamId": "36",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Sziráki Tamás",
+    "name": "Fazakas Csaba",
     "goals": 5
    },
    "seasonsCount": 5,
@@ -2590,7 +2595,7 @@
    "teamId": "1471",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Vámosi Marcell",
+    "name": "Daróczi Péter",
     "goals": 3
    },
    "seasonsCount": 4,
@@ -2600,7 +2605,7 @@
    "teamId": "34",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Farkas Márton",
+    "name": "Rajnai Gábor",
     "goals": 5
    },
    "seasonsCount": 13,
@@ -2634,7 +2639,7 @@
     "goals": 5
    },
    "seasonsCount": 6,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "1523",
