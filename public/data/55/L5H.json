@@ -87,35 +87,32 @@
   {
    "position": 2,
    "teamId": "1556",
-   "played": 10,
-   "won": 7,
+   "played": 11,
+   "won": 8,
    "drawn": 1,
    "lost": 2,
-   "goalsFor": 68,
-   "goalsAgainst": 35,
-   "goalDiff": 33,
-   "points": 22,
+   "goalsFor": 75,
+   "goalsAgainst": 39,
+   "goalDiff": 36,
+   "points": 25,
    "markers": [
     "winStreak",
     "manyGoals",
-    "fewConceded",
     "promotion"
    ]
   },
   {
    "position": 3,
    "teamId": "1577",
-   "played": 9,
+   "played": 10,
    "won": 7,
    "drawn": 0,
-   "lost": 2,
-   "goalsFor": 49,
-   "goalsAgainst": 34,
-   "goalDiff": 15,
+   "lost": 3,
+   "goalsFor": 53,
+   "goalsAgainst": 41,
+   "goalDiff": 12,
    "points": 21,
-   "markers": [
-    "fewConceded"
-   ]
+   "markers": []
   },
   {
    "position": 4,
@@ -2140,7 +2137,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
   },
   {
    "id": "57473",
@@ -2188,7 +2185,7 @@
      "teamId": "1563"
     }
    ],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
   },
   {
    "id": "57561",
@@ -2217,7 +2214,7 @@
      "teamId": "227"
     }
    ],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
   },
   {
    "id": "57518",
@@ -2241,7 +2238,7 @@
      "teamId": "232"
     }
    ],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
   },
   {
    "id": "57540",
@@ -2250,9 +2247,9 @@
    "awayTeamId": "1577",
    "kickoff": "2026-12-10T19:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 7,
+   "awayGoals": 4,
+   "status": "played",
    "scorers": [
     {
      "name": "Ország Levente",
@@ -2268,9 +2265,19 @@
      "name": "Fehér András",
      "goals": 2,
      "teamId": "1556"
+    },
+    {
+     "name": "Koller Aron",
+     "goals": 3,
+     "teamId": "1577"
+    },
+    {
+     "name": "Berzsák Bulcsú",
+     "goals": 1,
+     "teamId": "1577"
     }
    ],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
   },
   {
    "id": "57579",
@@ -2283,7 +2290,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
   },
   {
    "id": "x-55-L5H-202612141900-villanyfenyes-szepseg-das-originals-fc-felvideki-brazilok",
@@ -2370,7 +2377,7 @@
     "goals": 5
    },
    "seasonsCount": 1,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "1577",
@@ -2380,7 +2387,7 @@
     "goals": 6
    },
    "seasonsCount": 1,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "91",
@@ -2426,7 +2433,7 @@
    "teamId": "35",
    "bestLeague": "L3C",
    "topScorer": {
-    "name": "Mórocz Bence",
+    "name": "Kész Roland",
     "goals": 6
    },
    "seasonsCount": 6,
@@ -2456,7 +2463,7 @@
    "teamId": "225",
    "bestLeague": "L5C",
    "topScorer": {
-    "name": "Lenkei Botond",
+    "name": "Komáromy Áron",
     "goals": 2
    },
    "seasonsCount": 4,

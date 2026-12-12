@@ -2287,7 +2287,7 @@
      "teamId": "171"
     }
    ],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
   },
   {
    "id": "57574",
@@ -2321,7 +2321,7 @@
      "teamId": "1476"
     }
    ],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
   },
   {
    "id": "57564",
@@ -2336,28 +2336,28 @@
    "scorers": [
     {
      "name": "Hompot Bálint",
-     "goals": 1,
-     "teamId": "63"
+     "teamId": "63",
+     "goals": 1
     },
     {
      "name": "Farkas Zsombor",
-     "goals": 3,
-     "teamId": "1486"
+     "teamId": "1486",
+     "goals": 3
     },
     {
      "name": "Józsa István Roland",
-     "goals": 2,
-     "teamId": "1486"
+     "teamId": "1486",
+     "goals": 2
     },
     {
      "name": "Guti Gergely",
-     "goals": 1,
-     "teamId": "1486"
+     "teamId": "1486",
+     "goals": 1
     },
     {
      "name": "Patonai Zalán",
-     "goals": 1,
-     "teamId": "1486"
+     "teamId": "1486",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-12T08:41:26.514Z"
@@ -2373,7 +2373,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
   },
   {
    "id": "57536",
@@ -2427,7 +2427,7 @@
      "teamId": "1571"
     }
    ],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
   },
   {
    "id": "57240",
@@ -2442,33 +2442,33 @@
    "scorers": [
     {
      "name": "Veréb Balázs",
-     "goals": 3,
-     "teamId": "21"
+     "teamId": "21",
+     "goals": 3
     },
     {
      "name": "Pákozdi Máté Márk",
-     "goals": 2,
-     "teamId": "21"
+     "teamId": "21",
+     "goals": 2
     },
     {
      "name": "Szomolai Bálint Tibor",
-     "goals": 2,
-     "teamId": "21"
+     "teamId": "21",
+     "goals": 2
     },
     {
      "name": "Farkas Zsombor",
-     "goals": 3,
-     "teamId": "1486"
+     "teamId": "1486",
+     "goals": 3
     },
     {
      "name": "Olgyay Benjámin",
-     "goals": 2,
-     "teamId": "1486"
+     "teamId": "1486",
+     "goals": 2
     },
     {
      "name": "Guti Gergely",
-     "goals": 1,
-     "teamId": "1486"
+     "teamId": "1486",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-12T08:41:26.514Z"
@@ -2584,7 +2584,7 @@
    "teamId": "1571",
    "bestLeague": "L5E",
    "topScorer": {
-    "name": "Benczik-Hrncsár Áron",
+    "name": "Németh Keve Marcell",
     "goals": 2
    },
    "seasonsCount": 1,

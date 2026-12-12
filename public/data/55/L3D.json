@@ -2636,7 +2636,7 @@
      "teamId": "39"
     }
    ],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
   },
   {
    "id": "57515",
@@ -2651,18 +2651,18 @@
    "scorers": [
     {
      "name": "Csanaki Péter",
-     "goals": 1,
-     "teamId": "196"
+     "teamId": "196",
+     "goals": 1
     },
     {
      "name": "Hegyi József Gergely",
-     "goals": 3,
-     "teamId": "1511"
+     "teamId": "1511",
+     "goals": 3
     },
     {
      "name": "Tóth Bálint Tamás",
-     "goals": 2,
-     "teamId": "1511"
+     "teamId": "1511",
+     "goals": 2
     }
    ],
    "detailFetchedAt": "2026-12-12T08:41:26.514Z"
@@ -2678,7 +2678,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
   },
   {
    "id": "57551",
@@ -2722,7 +2722,7 @@
      "teamId": "67"
     }
    ],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
   },
   {
    "id": "57570",
@@ -2735,7 +2735,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
   },
   {
    "id": "x-55-L3D-202612171800-veresiktas-fc-kraken",
@@ -2819,7 +2819,7 @@
    "teamId": "84",
    "bestLeague": "L3C",
    "topScorer": {
-    "name": "Tóth Artúr Benedek",
+    "name": "Pálfay András",
     "goals": 5
    },
    "seasonsCount": 7,

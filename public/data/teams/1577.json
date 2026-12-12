@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 7,
     "drawn": 0,
-    "lost": 2,
-    "goalsFor": 49,
-    "goalsAgainst": 34,
+    "lost": 3,
+    "goalsFor": 53,
+    "goalsAgainst": 41,
     "points": 21
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 0,
     "points": 3
    }
+  },
+  {
+   "teamId": "1556",
+   "name": "Nagypénz Nagyfoci",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 4,
+    "goalsAgainst": 7,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -220,19 +233,19 @@
    "from": {
     "seasonId": 55,
     "league": "L5H",
-    "matchId": "57358",
-    "kickoff": "2026-11-24T20:00:00.000Z",
-    "opponentId": "1566",
-    "goalsFor": 3,
+    "matchId": "57540",
+    "kickoff": "2026-12-10T19:00:00.000Z",
+    "opponentId": "1556",
+    "goalsFor": 4,
     "goalsAgainst": 7
    },
    "to": {
     "seasonId": 55,
     "league": "L5H",
-    "matchId": "57358",
-    "kickoff": "2026-11-24T20:00:00.000Z",
-    "opponentId": "1566",
-    "goalsFor": 3,
+    "matchId": "57540",
+    "kickoff": "2026-12-10T19:00:00.000Z",
+    "opponentId": "1556",
+    "goalsFor": 4,
     "goalsAgainst": 7
    }
   }
@@ -240,14 +253,14 @@
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Koller Aron",
-    "goals": 20,
-    "matches": 7,
-    "hatTricks": 3
+    "goals": 23,
+    "matches": 8,
+    "hatTricks": 4
    },
    {
     "name": "Antalffy-Zsiros Attila",
@@ -257,8 +270,8 @@
    },
    {
     "name": "Berzsák Bulcsú",
-    "goals": 5,
-    "matches": 4,
+    "goals": 6,
+    "matches": 5,
     "hatTricks": 0
    },
    {

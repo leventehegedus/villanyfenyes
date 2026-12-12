@@ -2353,7 +2353,7 @@
      "teamId": "126"
     }
    ],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
   },
   {
    "id": "57541",
@@ -2441,7 +2441,7 @@
      "teamId": "152"
     }
    ],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
   },
   {
    "id": "57539",
@@ -2456,23 +2456,23 @@
    "scorers": [
     {
      "name": "Dóczy Gábor",
-     "goals": 1,
-     "teamId": "205"
+     "teamId": "205",
+     "goals": 1
     },
     {
      "name": "Mátyás Szívós",
-     "goals": 5,
-     "teamId": "1521"
+     "teamId": "1521",
+     "goals": 5
     },
     {
      "name": "Némedi Balázs",
-     "goals": 4,
-     "teamId": "1521"
+     "teamId": "1521",
+     "goals": 4
     },
     {
      "name": "Hasznos Krisztián",
-     "goals": 1,
-     "teamId": "1521"
+     "teamId": "1521",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-12T08:41:26.514Z"

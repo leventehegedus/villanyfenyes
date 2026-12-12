@@ -25,14 +25,14 @@
    "name": "TéSz"
   },
   {
-   "id": "154",
-   "siteId": 154,
-   "name": "Cefre Town"
-  },
-  {
    "id": "220",
    "siteId": 220,
    "name": "Jó lövés bedobás"
+  },
+  {
+   "id": "154",
+   "siteId": 154,
+   "name": "Cefre Town"
   },
   {
    "id": "197",
@@ -86,14 +86,14 @@
   {
    "position": 2,
    "teamId": "123",
-   "played": 9,
-   "won": 7,
+   "played": 10,
+   "won": 8,
    "drawn": 1,
    "lost": 1,
-   "goalsFor": 58,
-   "goalsAgainst": 31,
-   "goalDiff": 27,
-   "points": 22,
+   "goalsFor": 62,
+   "goalsAgainst": 33,
+   "goalDiff": 29,
+   "points": 25,
    "markers": [
     "winStreak",
     "manyGoals",
@@ -132,19 +132,6 @@
   },
   {
    "position": 5,
-   "teamId": "154",
-   "played": 9,
-   "won": 5,
-   "drawn": 0,
-   "lost": 4,
-   "goalsFor": 46,
-   "goalsAgainst": 54,
-   "goalDiff": -8,
-   "points": 15,
-   "markers": []
-  },
-  {
-   "position": 6,
    "teamId": "220",
    "played": 10,
    "won": 4,
@@ -157,6 +144,19 @@
    "markers": [
     "winStreak"
    ]
+  },
+  {
+   "position": 6,
+   "teamId": "154",
+   "played": 10,
+   "won": 5,
+   "drawn": 0,
+   "lost": 5,
+   "goalsFor": 48,
+   "goalsAgainst": 58,
+   "goalDiff": -10,
+   "points": 15,
+   "markers": []
   },
   {
    "position": 7,
@@ -2399,6 +2399,50 @@
    "detailFetchedAt": "2026-11-30T00:15:06.931Z"
   },
   {
+   "id": "57496",
+   "siteId": 57496,
+   "homeTeamId": "31",
+   "awayTeamId": "220",
+   "kickoff": "2026-11-30T17:00:00.000Z",
+   "venue": "Bogdánfy_2",
+   "homeGoals": 2,
+   "awayGoals": 4,
+   "status": "played",
+   "scorers": [
+    {
+     "name": "Horváth Kristóf",
+     "teamId": "31",
+     "goals": 1
+    },
+    {
+     "name": "Szabó Gergely",
+     "teamId": "31",
+     "goals": 1
+    },
+    {
+     "name": "Stier Gábor",
+     "teamId": "220",
+     "goals": 1
+    },
+    {
+     "name": "Lontai Bendegúz",
+     "teamId": "220",
+     "goals": 1
+    },
+    {
+     "name": "Tuska József",
+     "teamId": "220",
+     "goals": 1
+    },
+    {
+     "name": "Sári Márk",
+     "teamId": "220",
+     "goals": 1
+    }
+   ],
+   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
+  },
+  {
    "id": "57513",
    "siteId": 57513,
    "homeTeamId": "29",
@@ -2442,50 +2486,6 @@
     {
      "name": "Juhász Csongor",
      "teamId": "154",
-     "goals": 1
-    }
-   ],
-   "detailFetchedAt": "2026-12-04T20:50:37.139Z"
-  },
-  {
-   "id": "57496",
-   "siteId": 57496,
-   "homeTeamId": "31",
-   "awayTeamId": "220",
-   "kickoff": "2026-11-30T17:00:00.000Z",
-   "venue": "Bogdánfy_2",
-   "homeGoals": 2,
-   "awayGoals": 4,
-   "status": "played",
-   "scorers": [
-    {
-     "name": "Horváth Kristóf",
-     "teamId": "31",
-     "goals": 1
-    },
-    {
-     "name": "Szabó Gergely",
-     "teamId": "31",
-     "goals": 1
-    },
-    {
-     "name": "Stier Gábor",
-     "teamId": "220",
-     "goals": 1
-    },
-    {
-     "name": "Lontai Bendegúz",
-     "teamId": "220",
-     "goals": 1
-    },
-    {
-     "name": "Tuska József",
-     "teamId": "220",
-     "goals": 1
-    },
-    {
-     "name": "Sári Márk",
-     "teamId": "220",
      "goals": 1
     }
    ],
@@ -2551,7 +2551,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
   },
   {
    "id": "57501",
@@ -2585,33 +2585,33 @@
    "scorers": [
     {
      "name": "Pusztai Dániel",
-     "goals": 1,
-     "teamId": "116"
+     "teamId": "116",
+     "goals": 1
     },
     {
      "name": "Zelman Dávid",
-     "goals": 1,
-     "teamId": "116"
+     "teamId": "116",
+     "goals": 1
     },
     {
      "name": "Mendebaba Szásá",
-     "goals": 2,
-     "teamId": "123"
+     "teamId": "123",
+     "goals": 2
     },
     {
      "name": "Mucsi Mihály",
-     "goals": 1,
-     "teamId": "123"
+     "teamId": "123",
+     "goals": 1
     },
     {
      "name": "Barna Zsombor Bence",
-     "goals": 1,
-     "teamId": "123"
+     "teamId": "123",
+     "goals": 1
     },
     {
      "name": "Kecskeméti Róbert Zoltán",
-     "goals": 1,
-     "teamId": "123"
+     "teamId": "123",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-12T08:41:26.514Z"
@@ -2627,7 +2627,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
   },
   {
    "id": "x-55-L2B-202612151700-balldogs-dzsum-dzsum",
@@ -2701,7 +2701,7 @@
     "goals": 16
    },
    "seasonsCount": 10,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "116",
@@ -2724,6 +2724,16 @@
    "matchesPlayed": 10
   },
   {
+   "teamId": "220",
+   "bestLeague": "L1",
+   "topScorer": {
+    "name": "Lontai Bendegúz",
+    "goals": 5
+   },
+   "seasonsCount": 16,
+   "matchesPlayed": 10
+  },
+  {
    "teamId": "154",
    "bestLeague": "L1",
    "topScorer": {
@@ -2731,16 +2741,6 @@
     "goals": 6
    },
    "seasonsCount": 8,
-   "matchesPlayed": 9
-  },
-  {
-   "teamId": "220",
-   "bestLeague": "L1",
-   "topScorer": {
-    "name": "Bertold Pék",
-    "goals": 5
-   },
-   "seasonsCount": 16,
    "matchesPlayed": 10
   },
   {
@@ -2797,7 +2797,7 @@
    "teamId": "31",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Kovács Bence",
+    "name": "Hencsei Zsombor",
     "goals": 3
    },
    "seasonsCount": 16,

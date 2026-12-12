@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 8,
     "drawn": 0,
-    "lost": 2,
-    "goalsFor": 57,
-    "goalsAgainst": 33,
+    "lost": 3,
+    "goalsFor": 60,
+    "goalsAgainst": 39,
     "points": 24
    }
   }
@@ -154,6 +154,19 @@
     "goalsAgainst": 4,
     "points": 0
    }
+  },
+  {
+   "teamId": "1575",
+   "name": "Homárok SC",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 3,
+    "goalsAgainst": 6,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -169,11 +182,11 @@
   "biggestDefeat": {
    "seasonId": 55,
    "league": "L5D",
-   "matchId": "57616",
-   "kickoff": "2026-12-01T19:00:00.000Z",
-   "opponentId": "1560",
-   "goalsFor": 1,
-   "goalsAgainst": 4
+   "matchId": "57563",
+   "kickoff": "2026-12-11T18:00:00.000Z",
+   "opponentId": "1575",
+   "goalsFor": 3,
+   "goalsAgainst": 6
   },
   "highestScoring": {
    "seasonId": 55,
@@ -229,7 +242,7 @@
    }
   },
   "loss": {
-   "length": 1,
+   "length": 2,
    "from": {
     "seasonId": 55,
     "league": "L5D",
@@ -242,25 +255,25 @@
    "to": {
     "seasonId": 55,
     "league": "L5D",
-    "matchId": "57616",
-    "kickoff": "2026-12-01T19:00:00.000Z",
-    "opponentId": "1560",
-    "goalsFor": 1,
-    "goalsAgainst": 4
+    "matchId": "57563",
+    "kickoff": "2026-12-11T18:00:00.000Z",
+    "opponentId": "1575",
+    "goalsFor": 3,
+    "goalsAgainst": 6
    }
   }
  },
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Szilágyi Imre",
-    "goals": 19,
-    "matches": 9,
-    "hatTricks": 3
+    "goals": 22,
+    "matches": 10,
+    "hatTricks": 4
    },
    {
     "name": "Kiss Dávid",

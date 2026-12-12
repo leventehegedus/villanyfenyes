@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": "promotion",
    "totals": {
-    "played": 10,
-    "won": 8,
+    "played": 11,
+    "won": 9,
     "drawn": 1,
     "lost": 1,
-    "goalsFor": 81,
-    "goalsAgainst": 29,
-    "points": 25
+    "goalsFor": 87,
+    "goalsAgainst": 32,
+    "points": 28
    }
   }
  ],
@@ -154,6 +154,19 @@
     "goalsAgainst": 6,
     "points": 3
    }
+  },
+  {
+   "teamId": "51",
+   "name": "Beton FC",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 6,
+    "goalsAgainst": 3,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -187,7 +200,7 @@
  },
  "streaks": {
   "win": {
-   "length": 3,
+   "length": 4,
    "from": {
     "seasonId": 55,
     "league": "L5D",
@@ -200,15 +213,15 @@
    "to": {
     "seasonId": 55,
     "league": "L5D",
-    "matchId": "57448",
-    "kickoff": "2026-12-04T19:00:00.000Z",
-    "opponentId": "1522",
-    "goalsFor": 8,
-    "goalsAgainst": 6
+    "matchId": "57563",
+    "kickoff": "2026-12-11T18:00:00.000Z",
+    "opponentId": "51",
+    "goalsFor": 6,
+    "goalsAgainst": 3
    }
   },
   "unbeaten": {
-   "length": 6,
+   "length": 7,
    "from": {
     "seasonId": 55,
     "league": "L5D",
@@ -221,11 +234,11 @@
    "to": {
     "seasonId": 55,
     "league": "L5D",
-    "matchId": "57448",
-    "kickoff": "2026-12-04T19:00:00.000Z",
-    "opponentId": "1522",
-    "goalsFor": 8,
-    "goalsAgainst": 6
+    "matchId": "57563",
+    "kickoff": "2026-12-11T18:00:00.000Z",
+    "opponentId": "51",
+    "goalsFor": 6,
+    "goalsAgainst": 3
    }
   },
   "loss": {
@@ -253,25 +266,25 @@
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Virág András Bence",
-    "goals": 17,
-    "matches": 8,
-    "hatTricks": 3
+    "goals": 20,
+    "matches": 9,
+    "hatTricks": 4
    },
    {
     "name": "Speer Bálint Bence",
-    "goals": 16,
-    "matches": 9,
+    "goals": 17,
+    "matches": 10,
     "hatTricks": 2
    },
    {
     "name": "Varga Domonkos",
-    "goals": 16,
-    "matches": 7,
+    "goals": 17,
+    "matches": 8,
     "hatTricks": 2
    },
    {
@@ -282,8 +295,8 @@
    },
    {
     "name": "Nahum Dominik",
-    "goals": 10,
-    "matches": 5,
+    "goals": 11,
+    "matches": 6,
     "hatTricks": 2
    },
    {

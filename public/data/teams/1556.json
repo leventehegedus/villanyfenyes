@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": "promotion",
    "totals": {
-    "played": 8,
-    "won": 5,
+    "played": 9,
+    "won": 6,
     "drawn": 1,
     "lost": 2,
-    "goalsFor": 53,
-    "goalsAgainst": 32,
-    "points": 16
+    "goalsFor": 60,
+    "goalsAgainst": 36,
+    "points": 19
    }
   }
  ],
@@ -128,6 +128,19 @@
     "goalsAgainst": 6,
     "points": 1
    }
+  },
+  {
+   "teamId": "1577",
+   "name": "Rosario Juniors",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 7,
+    "goalsAgainst": 4,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -182,7 +195,7 @@
    }
   },
   "unbeaten": {
-   "length": 3,
+   "length": 4,
    "from": {
     "seasonId": 55,
     "league": "L5H",
@@ -195,11 +208,11 @@
    "to": {
     "seasonId": 55,
     "league": "L5H",
-    "matchId": "57075",
-    "kickoff": "2026-10-29T18:00:00.000Z",
-    "opponentId": "91",
-    "goalsFor": 6,
-    "goalsAgainst": 6
+    "matchId": "57540",
+    "kickoff": "2026-12-10T19:00:00.000Z",
+    "opponentId": "1577",
+    "goalsFor": 7,
+    "goalsAgainst": 4
    }
   },
   "loss": {
@@ -227,20 +240,20 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Görgényi András",
-    "goals": 12,
-    "matches": 5,
+    "goals": 14,
+    "matches": 6,
     "hatTricks": 3
    },
    {
     "name": "Ország Levente",
-    "goals": 11,
-    "matches": 4,
-    "hatTricks": 1
+    "goals": 14,
+    "matches": 5,
+    "hatTricks": 2
    },
    {
     "name": "Erdey Balázs",
@@ -264,6 +277,12 @@
     "name": "Kollár Ádám",
     "goals": 4,
     "matches": 2,
+    "hatTricks": 0
+   },
+   {
+    "name": "Fehér András",
+    "goals": 2,
+    "matches": 1,
     "hatTricks": 0
    },
    {

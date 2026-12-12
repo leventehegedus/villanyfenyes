@@ -87,14 +87,14 @@
   {
    "position": 2,
    "teamId": "1575",
-   "played": 10,
-   "won": 8,
+   "played": 11,
+   "won": 9,
    "drawn": 1,
    "lost": 1,
-   "goalsFor": 81,
-   "goalsAgainst": 29,
-   "goalDiff": 52,
-   "points": 25,
+   "goalsFor": 87,
+   "goalsAgainst": 32,
+   "goalDiff": 55,
+   "points": 28,
    "markers": [
     "winStreak",
     "manyGoals",
@@ -105,17 +105,17 @@
   {
    "position": 3,
    "teamId": "51",
-   "played": 10,
+   "played": 11,
    "won": 8,
    "drawn": 0,
-   "lost": 2,
-   "goalsFor": 57,
-   "goalsAgainst": 33,
-   "goalDiff": 24,
+   "lost": 3,
+   "goalsFor": 60,
+   "goalsAgainst": 39,
+   "goalDiff": 21,
    "points": 24,
    "markers": [
-    "manyGoals",
-    "fewConceded"
+    "lossStreak",
+    "manyGoals"
    ]
   },
   {
@@ -2349,7 +2349,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
   },
   {
    "id": "57548",
@@ -2362,7 +2362,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
   },
   {
    "id": "57295",
@@ -2377,23 +2377,23 @@
    "scorers": [
     {
      "name": "Deák Gergő",
-     "goals": 3,
-     "teamId": "144"
+     "teamId": "144",
+     "goals": 3
     },
     {
      "name": "Lovász Benjámin",
-     "goals": 3,
-     "teamId": "144"
+     "teamId": "144",
+     "goals": 3
     },
     {
      "name": "Balázs Encs",
-     "goals": 1,
-     "teamId": "144"
+     "teamId": "144",
+     "goals": 1
     },
     {
      "name": "Kardos Kristóf",
-     "goals": 7,
-     "teamId": "1522"
+     "teamId": "1522",
+     "goals": 7
     }
    ],
    "detailFetchedAt": "2026-12-12T08:41:26.514Z"
@@ -2439,10 +2439,15 @@
    "awayTeamId": "1575",
    "kickoff": "2026-12-11T18:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 3,
+   "awayGoals": 6,
+   "status": "played",
    "scorers": [
+    {
+     "name": "Szilágyi Imre",
+     "goals": 3,
+     "teamId": "51"
+    },
     {
      "name": "Virág András Bence",
      "goals": 3,
@@ -2464,7 +2469,7 @@
      "teamId": "1575"
     }
    ],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
   },
   {
    "id": "x-55-L5D-202612141800-k-fc-kokany-es-mokany-bt",
@@ -2525,7 +2530,7 @@
     "goals": 5
    },
    "seasonsCount": 1,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "51",
@@ -2535,7 +2540,7 @@
     "goals": 5
    },
    "seasonsCount": 35,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "138",
@@ -2591,7 +2596,7 @@
    "teamId": "144",
    "bestLeague": "L3B",
    "topScorer": {
-    "name": "Gégény Bálint",
+    "name": "Deák Gergő",
     "goals": 4
    },
    "seasonsCount": 6,
@@ -2621,7 +2626,7 @@
    "teamId": "1495",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Erdős Péter Zsombot",
+    "name": "Szücs Máté",
     "goals": 2
    },
    "seasonsCount": 3,

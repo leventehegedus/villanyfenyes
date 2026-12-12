@@ -2272,8 +2272,29 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "scorers": [
+    {
+     "name": "Skrodzki Andrzej",
+     "goals": 3,
+     "teamId": "23"
+    },
+    {
+     "name": "Békefi Bálint",
+     "goals": 3,
+     "teamId": "23"
+    },
+    {
+     "name": "Vékássy Bendegúz",
+     "goals": 2,
+     "teamId": "23"
+    },
+    {
+     "name": "Korompay Örs",
+     "goals": 1,
+     "teamId": "23"
+    }
+   ],
+   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
   },
   {
    "id": "57538",
@@ -2312,7 +2333,7 @@
      "teamId": "139"
     }
    ],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
   },
   {
    "id": "57522",
@@ -2336,7 +2357,7 @@
      "teamId": "115"
     }
    ],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
   },
   {
    "id": "57521",
@@ -2360,7 +2381,7 @@
      "teamId": "170"
     }
    ],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
   },
   {
    "id": "57497",
@@ -2389,7 +2410,7 @@
      "teamId": "38"
     }
    ],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
   },
   {
    "id": "x-55-L2A-202612141800-szeszpanyol-national-sechs",

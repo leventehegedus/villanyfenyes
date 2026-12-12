@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 8,
+    "played": 9,
     "won": 1,
     "drawn": 1,
-    "lost": 6,
-    "goalsFor": 34,
-    "goalsAgainst": 48,
+    "lost": 7,
+    "goalsFor": 36,
+    "goalsAgainst": 55,
     "points": 4
    }
   }
@@ -128,6 +128,19 @@
     "goalsAgainst": 5,
     "points": 0
    }
+  },
+  {
+   "teamId": "30",
+   "name": "no czuczor no party",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 2,
+    "goalsAgainst": 7,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -227,18 +240,18 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
-    "name": "Zsinka László István",
+    "name": "Balázs Ádám Makk",
     "goals": 7,
-    "matches": 5,
+    "matches": 6,
     "hatTricks": 0
    },
    {
-    "name": "Balázs Ádám Makk",
-    "goals": 5,
+    "name": "Zsinka László István",
+    "goals": 7,
     "matches": 5,
     "hatTricks": 0
    },

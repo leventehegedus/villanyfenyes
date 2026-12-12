@@ -2448,23 +2448,23 @@
    "scorers": [
     {
      "name": "Jani Botond",
-     "goals": 2,
-     "teamId": "210"
+     "teamId": "210",
+     "goals": 2
     },
     {
      "name": "Wochna Bence",
-     "goals": 2,
-     "teamId": "210"
+     "teamId": "210",
+     "goals": 2
     },
     {
      "name": "Kristóf Horváth",
-     "goals": 1,
-     "teamId": "210"
+     "teamId": "210",
+     "goals": 1
     },
     {
      "name": "Purosz Leonidasz",
-     "goals": 1,
-     "teamId": "1504"
+     "teamId": "1504",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-12T08:41:26.514Z"
@@ -2480,7 +2480,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
   },
   {
    "id": "57504",
@@ -2493,7 +2493,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
   },
   {
    "id": "57506",
@@ -2672,7 +2672,7 @@
    "teamId": "1512",
    "bestLeague": "L4C",
    "topScorer": {
-    "name": "Kis Ádám",
+    "name": "Tóth Domonkos",
     "goals": 4
    },
    "seasonsCount": 2,

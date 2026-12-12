@@ -86,16 +86,17 @@
   {
    "position": 2,
    "teamId": "30",
-   "played": 9,
-   "won": 7,
+   "played": 10,
+   "won": 8,
    "drawn": 1,
    "lost": 1,
-   "goalsFor": 51,
-   "goalsAgainst": 37,
-   "goalDiff": 14,
-   "points": 22,
+   "goalsFor": 58,
+   "goalsAgainst": 39,
+   "goalDiff": 19,
+   "points": 25,
    "markers": [
-    "fewConceded",
+    "winStreak",
+    "manyGoals",
     "promotion"
    ]
   },
@@ -234,13 +235,13 @@
   {
    "position": 12,
    "teamId": "72",
-   "played": 9,
+   "played": 10,
    "won": 1,
    "drawn": 1,
-   "lost": 7,
-   "goalsFor": 37,
-   "goalsAgainst": 52,
-   "goalDiff": -15,
+   "lost": 8,
+   "goalsFor": 39,
+   "goalsAgainst": 59,
+   "goalDiff": -20,
    "points": 4,
    "markers": [
     "lossStreak",
@@ -2444,9 +2445,9 @@
    "awayTeamId": "72",
    "kickoff": "2026-12-07T20:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 7,
+   "awayGoals": 2,
+   "status": "played",
    "scorers": [
     {
      "name": "Dányi Gellért",
@@ -2467,9 +2468,14 @@
      "name": "Xeravits Domonkos",
      "goals": 1,
      "teamId": "30"
+    },
+    {
+     "name": "Balázs Ádám Makk",
+     "goals": 2,
+     "teamId": "72"
     }
    ],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
   },
   {
    "id": "57530",
@@ -2484,23 +2490,23 @@
    "scorers": [
     {
      "name": "Kálnai Máté",
-     "goals": 5,
-     "teamId": "98"
+     "teamId": "98",
+     "goals": 5
     },
     {
      "name": "Kerkovits Ágoston",
-     "goals": 2,
-     "teamId": "146"
+     "teamId": "146",
+     "goals": 2
     },
     {
      "name": "Alács Mihály",
-     "goals": 1,
-     "teamId": "146"
+     "teamId": "146",
+     "goals": 1
     },
     {
      "name": "Tucsek Dávid",
-     "goals": 1,
-     "teamId": "146"
+     "teamId": "146",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-12T08:41:26.514Z"
@@ -2537,7 +2543,7 @@
      "teamId": "190"
     }
    ],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
   },
   {
    "id": "x-55-L3B-202612141700-budai-bombazok-egri-kulonitmeny",
@@ -2611,7 +2617,7 @@
     "goals": 4
    },
    "seasonsCount": 20,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "119",
@@ -2707,11 +2713,11 @@
    "teamId": "72",
    "bestLeague": "L3B",
    "topScorer": {
-    "name": "Stirling Balázs",
+    "name": "Zsinka László István",
     "goals": 5
    },
    "seasonsCount": 4,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   }
  ]
 }

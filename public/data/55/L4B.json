@@ -2337,7 +2337,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
   },
   {
    "id": "57516",
@@ -2352,33 +2352,33 @@
    "scorers": [
     {
      "name": "Izsak Jeno Adam",
-     "goals": 1,
-     "teamId": "54"
+     "teamId": "54",
+     "goals": 1
     },
     {
      "name": "Boa Benjámin Péter",
-     "goals": 1,
-     "teamId": "54"
+     "teamId": "54",
+     "goals": 1
     },
     {
      "name": "Olgyay Benjámin",
-     "goals": 2,
-     "teamId": "1508"
+     "teamId": "1508",
+     "goals": 2
     },
     {
      "name": "Borsos Bence",
-     "goals": 1,
-     "teamId": "1508"
+     "teamId": "1508",
+     "goals": 1
     },
     {
      "name": "Tóth Marcell",
-     "goals": 1,
-     "teamId": "1508"
+     "teamId": "1508",
+     "goals": 1
     },
     {
      "name": "Mocsári Zétény",
-     "goals": 1,
-     "teamId": "1508"
+     "teamId": "1508",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-12T08:41:26.514Z"
@@ -2415,7 +2415,7 @@
      "teamId": "1482"
     }
    ],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
   },
   {
    "id": "57580",
@@ -2427,8 +2427,34 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "scorers": [
+    {
+     "name": "Matteo Signoretto",
+     "goals": 3,
+     "teamId": "62"
+    },
+    {
+     "name": "Kaszab Dávid",
+     "goals": 2,
+     "teamId": "62"
+    },
+    {
+     "name": "Daniel collada nolent",
+     "goals": 2,
+     "teamId": "62"
+    },
+    {
+     "name": "Németh Adrián",
+     "goals": 1,
+     "teamId": "62"
+    },
+    {
+     "name": "Andrea Ragni",
+     "goals": 1,
+     "teamId": "62"
+    }
+   ],
+   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
   },
   {
    "id": "x-55-L4B-202612161900-froccskosok-gyros-fc",

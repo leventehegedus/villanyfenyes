@@ -2671,7 +2671,7 @@
      "teamId": "189"
     }
    ],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
   },
   {
    "id": "57517",
@@ -2715,7 +2715,7 @@
      "teamId": "1494"
     }
    ],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
   },
   {
    "id": "57510",
@@ -2730,23 +2730,23 @@
    "scorers": [
     {
      "name": "Bacsó Krisztián",
-     "goals": 2,
-     "teamId": "33"
+     "teamId": "33",
+     "goals": 2
     },
     {
      "name": "Marosi Marcell",
-     "goals": 1,
-     "teamId": "33"
+     "teamId": "33",
+     "goals": 1
     },
     {
      "name": "Lukács Zénó",
-     "goals": 4,
-     "teamId": "96"
+     "teamId": "96",
+     "goals": 4
     },
     {
      "name": "Jakab Máté",
-     "goals": 1,
-     "teamId": "96"
+     "teamId": "96",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-12T08:41:26.514Z"
@@ -2762,7 +2762,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
   },
   {
    "id": "x-55-L4D-202612142000-pasaref-kozpenz-fc",
@@ -2862,7 +2862,7 @@
    "teamId": "221",
    "bestLeague": "L4D",
    "topScorer": {
-    "name": "Marton Lázár",
+    "name": "Bangó-Fi Domonkos",
     "goals": 6
    },
    "seasonsCount": 4,
@@ -2932,7 +2932,7 @@
    "teamId": "1537",
    "bestLeague": "L4D",
    "topScorer": {
-    "name": "Lukács Gergő",
+    "name": "Bátori Péter Máté",
     "goals": 5
    },
    "seasonsCount": 2,
