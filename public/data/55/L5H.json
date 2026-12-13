@@ -2182,8 +2182,8 @@
    "scorers": [
     {
      "name": "Beleon Barna",
-     "goals": 6,
-     "teamId": "1563"
+     "teamId": "1563",
+     "goals": 6
     }
    ],
    "detailFetchedAt": "2026-12-13T05:58:02.933Z"
@@ -2201,18 +2201,18 @@
    "scorers": [
     {
      "name": "Barcsák Bálint Ágoston",
-     "goals": 2,
-     "teamId": "227"
+     "teamId": "227",
+     "goals": 2
     },
     {
      "name": "Karvázy Ábel",
-     "goals": 2,
-     "teamId": "227"
+     "teamId": "227",
+     "goals": 2
     },
     {
      "name": "Vadas Gellért",
-     "goals": 1,
-     "teamId": "227"
+     "teamId": "227",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-13T05:58:02.933Z"
@@ -2230,13 +2230,13 @@
    "scorers": [
     {
      "name": "Farkas Bence",
-     "goals": 3,
-     "teamId": "232"
+     "teamId": "232",
+     "goals": 3
     },
     {
      "name": "Németh Zalán Barnabás",
-     "goals": 1,
-     "teamId": "232"
+     "teamId": "232",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-13T05:58:02.933Z"
@@ -2424,7 +2424,7 @@
    "teamId": "232",
    "bestLeague": "L5E",
    "topScorer": {
-    "name": "Krahling Illés",
+    "name": "Oláh Boldizsár",
     "goals": 4
    },
    "seasonsCount": 4,
@@ -2434,7 +2434,7 @@
    "teamId": "35",
    "bestLeague": "L3C",
    "topScorer": {
-    "name": "Mórocz Bence",
+    "name": "Kész Roland",
     "goals": 6
    },
    "seasonsCount": 6,
@@ -2464,7 +2464,7 @@
    "teamId": "225",
    "bestLeague": "L5C",
    "topScorer": {
-    "name": "Lenkei Botond",
+    "name": "Komáromy Áron",
     "goals": 2
    },
    "seasonsCount": 4,

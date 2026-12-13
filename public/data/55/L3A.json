@@ -2488,23 +2488,23 @@
    "scorers": [
     {
      "name": "Fauszt József",
-     "goals": 2,
-     "teamId": "82"
+     "teamId": "82",
+     "goals": 2
     },
     {
      "name": "Nagy Patrik",
-     "goals": 2,
-     "teamId": "1480"
+     "teamId": "1480",
+     "goals": 2
     },
     {
      "name": "Molnár Martin",
-     "goals": 2,
-     "teamId": "1480"
+     "teamId": "1480",
+     "goals": 2
     },
     {
      "name": "Vizkeleti Alex",
-     "goals": 1,
-     "teamId": "1480"
+     "teamId": "1480",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-13T05:58:02.933Z"
@@ -2535,8 +2535,8 @@
    "scorers": [
     {
      "name": "Dr. Altorjay Áron Gellért",
-     "goals": 5,
-     "teamId": "176"
+     "teamId": "176",
+     "goals": 5
     }
    ],
    "detailFetchedAt": "2026-12-13T05:58:02.933Z"
@@ -2622,7 +2622,7 @@
    "teamId": "26",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Zsoldos Áron",
+    "name": "Orosz Dávid",
     "goals": 5
    },
    "seasonsCount": 9,

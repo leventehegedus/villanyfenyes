@@ -2265,23 +2265,23 @@
    "scorers": [
     {
      "name": "Le Ngoc Thai",
-     "goals": 3,
-     "teamId": "171"
+     "teamId": "171",
+     "goals": 3
     },
     {
      "name": "Székely Bendegúz",
-     "goals": 1,
-     "teamId": "171"
+     "teamId": "171",
+     "goals": 1
     },
     {
      "name": "Pataki Dávid",
-     "goals": 1,
-     "teamId": "171"
+     "teamId": "171",
+     "goals": 1
     },
     {
      "name": "Aradi Péter István",
-     "goals": 1,
-     "teamId": "171"
+     "teamId": "171",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-13T05:58:02.933Z"
@@ -2299,23 +2299,23 @@
    "scorers": [
     {
      "name": "Simon Brúnó",
-     "goals": 3,
-     "teamId": "1476"
+     "teamId": "1476",
+     "goals": 3
     },
     {
      "name": "Czövek Marcell",
-     "goals": 2,
-     "teamId": "1476"
+     "teamId": "1476",
+     "goals": 2
     },
     {
      "name": "Faludi Mátyás",
-     "goals": 1,
-     "teamId": "1476"
+     "teamId": "1476",
+     "goals": 1
     },
     {
      "name": "Vitényi Dávid",
-     "goals": 1,
-     "teamId": "1476"
+     "teamId": "1476",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-13T05:58:02.933Z"
@@ -2385,43 +2385,43 @@
    "scorers": [
     {
      "name": "Kemény András",
-     "goals": 4,
-     "teamId": "1569"
+     "teamId": "1569",
+     "goals": 4
     },
     {
      "name": "Gál Róbert",
-     "goals": 2,
-     "teamId": "1569"
+     "teamId": "1569",
+     "goals": 2
     },
     {
      "name": "Tóth Norbert",
-     "goals": 1,
-     "teamId": "1569"
+     "teamId": "1569",
+     "goals": 1
     },
     {
      "name": "Tóth Marcell",
-     "goals": 1,
-     "teamId": "1569"
+     "teamId": "1569",
+     "goals": 1
     },
     {
      "name": "Oláh Dániel",
-     "goals": 1,
-     "teamId": "1569"
+     "teamId": "1569",
+     "goals": 1
     },
     {
      "name": "Di Maggio Andrea",
-     "goals": 1,
-     "teamId": "1569"
+     "teamId": "1569",
+     "goals": 1
     },
     {
      "name": "Németh Keve Marcell",
-     "goals": 2,
-     "teamId": "1571"
+     "teamId": "1571",
+     "goals": 2
     },
     {
      "name": "Paulik Barnabás",
-     "goals": 1,
-     "teamId": "1571"
+     "teamId": "1571",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-13T05:58:02.933Z"
@@ -2541,7 +2541,7 @@
    "teamId": "1486",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Farkas Zsombor",
+    "name": "Juth Benedek",
     "goals": 6
    },
    "seasonsCount": 3,
@@ -2591,7 +2591,7 @@
    "teamId": "1476",
    "bestLeague": "L5C",
    "topScorer": {
-    "name": "Vitényi Dávid",
+    "name": "Simon Brúnó",
     "goals": 4
    },
    "seasonsCount": 2,
@@ -2621,7 +2621,7 @@
    "teamId": "1532",
    "bestLeague": "L5A",
    "topScorer": {
-    "name": "Kalapos Titusz",
+    "name": "Czibula Márk Milán",
     "goals": 3
    },
    "seasonsCount": 2,
@@ -2641,7 +2641,7 @@
    "teamId": "1561",
    "bestLeague": "L5E",
    "topScorer": {
-    "name": "Gergely Szilárd",
+    "name": "Kozák Márton",
     "goals": 3
    },
    "seasonsCount": 1,

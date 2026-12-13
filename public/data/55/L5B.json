@@ -2301,28 +2301,28 @@
    "scorers": [
     {
      "name": "Morvai Gábor",
-     "goals": 4,
-     "teamId": "24"
+     "teamId": "24",
+     "goals": 4
     },
     {
      "name": "Szemes Péter",
-     "goals": 3,
-     "teamId": "24"
+     "teamId": "24",
+     "goals": 3
     },
     {
      "name": "Beleznai Kornél",
-     "goals": 2,
-     "teamId": "24"
+     "teamId": "24",
+     "goals": 2
     },
     {
      "name": "Luter Alfonz Balázs",
-     "goals": 2,
-     "teamId": "105"
+     "teamId": "105",
+     "goals": 2
     },
     {
      "name": "Sárvári Tamás",
-     "goals": 2,
-     "teamId": "105"
+     "teamId": "105",
+     "goals": 2
     }
    ],
    "detailFetchedAt": "2026-12-13T05:58:02.933Z"
@@ -2379,18 +2379,18 @@
    "scorers": [
     {
      "name": "Zsoldi Ádám",
-     "goals": 1,
-     "teamId": "215"
+     "teamId": "215",
+     "goals": 1
     },
     {
      "name": "Matyi Bálint",
-     "goals": 1,
-     "teamId": "215"
+     "teamId": "215",
+     "goals": 1
     },
     {
      "name": "Baross Boldizsár",
-     "goals": 1,
-     "teamId": "1564"
+     "teamId": "1564",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-13T05:58:02.933Z"
@@ -2408,8 +2408,8 @@
    "scorers": [
     {
      "name": "Váry Ottó",
-     "goals": 4,
-     "teamId": "228"
+     "teamId": "228",
+     "goals": 4
     }
    ],
    "detailFetchedAt": "2026-12-13T05:58:02.933Z"
@@ -2427,8 +2427,8 @@
    "scorers": [
     {
      "name": "Kemecsei Kristóf Ákos",
-     "goals": 2,
-     "teamId": "1483"
+     "teamId": "1483",
+     "goals": 2
     }
    ],
    "detailFetchedAt": "2026-12-13T05:58:02.933Z"
@@ -2594,7 +2594,7 @@
    "teamId": "1559",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Loósz Benedek",
+    "name": "Hudi Martin",
     "goals": 3
    },
    "seasonsCount": 1,
@@ -2604,7 +2604,7 @@
    "teamId": "1564",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Mogyorósi Áron",
+    "name": "Biró Tamás",
     "goals": 3
    },
    "seasonsCount": 1,
