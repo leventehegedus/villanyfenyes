@@ -2519,8 +2519,29 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
+   "scorers": [
+    {
+     "name": "Hézinger István",
+     "goals": 5,
+     "teamId": "208"
+    },
+    {
+     "name": "Szabó György Luis",
+     "goals": 1,
+     "teamId": "208"
+    },
+    {
+     "name": "Kocsis Gergő",
+     "goals": 1,
+     "teamId": "208"
+    },
+    {
+     "name": "Kasnyik Bence",
+     "goals": 1,
+     "teamId": "208"
+    }
+   ],
+   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
   },
   {
    "id": "57520",
@@ -2535,11 +2556,11 @@
    "scorers": [
     {
      "name": "Dr. Altorjay Áron Gellért",
-     "teamId": "176",
-     "goals": 5
+     "goals": 5,
+     "teamId": "176"
     }
    ],
-   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
+   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
   },
   {
    "id": "57524",
@@ -2551,8 +2572,39 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
+   "scorers": [
+    {
+     "name": "Csipor Előd",
+     "goals": 5,
+     "teamId": "26"
+    },
+    {
+     "name": "Orosz Dávid",
+     "goals": 3,
+     "teamId": "26"
+    },
+    {
+     "name": "Németh Richárd",
+     "goals": 2,
+     "teamId": "26"
+    },
+    {
+     "name": "Dávid Bence",
+     "goals": 2,
+     "teamId": "26"
+    },
+    {
+     "name": "Mikesy Tamás",
+     "goals": 1,
+     "teamId": "26"
+    },
+    {
+     "name": "Selmeczi Péter",
+     "goals": 1,
+     "teamId": "26"
+    }
+   ],
+   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
   },
   {
    "id": "x-55-L3A-202612142000-penisz-land-a-polgar-jeno",
@@ -2622,7 +2674,7 @@
    "teamId": "26",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Orosz Dávid",
+    "name": "Zsoldos Áron",
     "goals": 5
    },
    "seasonsCount": 9,

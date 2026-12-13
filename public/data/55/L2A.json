@@ -2308,31 +2308,31 @@
    "scorers": [
     {
      "name": "Békefi Bálint",
-     "teamId": "139",
-     "goals": 6
+     "goals": 6,
+     "teamId": "139"
     },
     {
      "name": "Haynes Aaron",
-     "teamId": "139",
-     "goals": 2
+     "goals": 2,
+     "teamId": "139"
     },
     {
      "name": "Kelemen Mátyás",
-     "teamId": "139",
-     "goals": 1
+     "goals": 1,
+     "teamId": "139"
     },
     {
      "name": "Rimóczi Gergő",
-     "teamId": "139",
-     "goals": 1
+     "goals": 1,
+     "teamId": "139"
     },
     {
      "name": "Sipos Andor",
-     "teamId": "139",
-     "goals": 1
+     "goals": 1,
+     "teamId": "139"
     }
    ],
-   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
+   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
   },
   {
    "id": "57522",
@@ -2347,16 +2347,16 @@
    "scorers": [
     {
      "name": "Vigh Balázs",
-     "teamId": "115",
-     "goals": 2
+     "goals": 2,
+     "teamId": "115"
     },
     {
      "name": "Balogh Bálint",
-     "teamId": "115",
-     "goals": 1
+     "goals": 1,
+     "teamId": "115"
     }
    ],
-   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
+   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
   },
   {
    "id": "57521",
@@ -2371,16 +2371,16 @@
    "scorers": [
     {
      "name": "Stift Máté Kálmán",
-     "teamId": "170",
-     "goals": 2
+     "goals": 2,
+     "teamId": "170"
     },
     {
      "name": "Fertig Dávid",
-     "teamId": "170",
-     "goals": 2
+     "goals": 2,
+     "teamId": "170"
     }
    ],
-   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
+   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
   },
   {
    "id": "57497",
@@ -2395,21 +2395,21 @@
    "scorers": [
     {
      "name": "Erdei Krisztián",
-     "teamId": "38",
-     "goals": 2
+     "goals": 2,
+     "teamId": "38"
     },
     {
      "name": "Tálas Artúr",
-     "teamId": "38",
-     "goals": 2
+     "goals": 2,
+     "teamId": "38"
     },
     {
      "name": "Lakatos István Levente",
-     "teamId": "38",
-     "goals": 1
+     "goals": 1,
+     "teamId": "38"
     }
    ],
-   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
+   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
   },
   {
    "id": "x-55-L2A-202612141800-szeszpanyol-national-sechs",
@@ -2605,7 +2605,7 @@
    "teamId": "70",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Markóczy Márk",
+    "name": "Schütz Ádám",
     "goals": 6
    },
    "seasonsCount": 5,

@@ -2198,7 +2198,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
+   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
   },
   {
    "id": "57447",
@@ -2245,7 +2245,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
+   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
   },
   {
    "id": "57553",
@@ -2257,8 +2257,14 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
+   "scorers": [
+    {
+     "name": "Szó Bálint",
+     "goals": 2,
+     "teamId": "202"
+    }
+   ],
+   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
   },
   {
    "id": "57560",
@@ -2273,31 +2279,31 @@
    "scorers": [
     {
      "name": "Kovács Dorián",
-     "teamId": "77",
-     "goals": 2
+     "goals": 2,
+     "teamId": "77"
     },
     {
      "name": "Henz Ákos",
-     "teamId": "77",
-     "goals": 2
+     "goals": 2,
+     "teamId": "77"
     },
     {
      "name": "Molnár Levente",
-     "teamId": "118",
-     "goals": 2
+     "goals": 2,
+     "teamId": "118"
     },
     {
      "name": "Tóth Gergő",
-     "teamId": "118",
-     "goals": 1
+     "goals": 1,
+     "teamId": "118"
     },
     {
      "name": "Szabó Árpád",
-     "teamId": "118",
-     "goals": 1
+     "goals": 1,
+     "teamId": "118"
     }
    ],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
   },
   {
    "id": "57558",
@@ -2331,7 +2337,7 @@
      "teamId": "124"
     }
    ],
-   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
+   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
   },
   {
    "id": "57527",
@@ -2355,7 +2361,7 @@
      "teamId": "192"
     }
    ],
-   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
+   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
   },
   {
    "id": "x-55-L3C-202612151700-szupermegaistencsaszaruber-ejakulazio",

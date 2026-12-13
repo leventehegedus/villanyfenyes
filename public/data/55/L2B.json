@@ -2551,7 +2551,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
+   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
   },
   {
    "id": "57501",
@@ -2626,8 +2626,29 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
+   "scorers": [
+    {
+     "name": "Ferhan Gábor",
+     "goals": 2,
+     "teamId": "197"
+    },
+    {
+     "name": "Rideg Tamás",
+     "goals": 2,
+     "teamId": "197"
+    },
+    {
+     "name": "Demeter Dávid",
+     "goals": 1,
+     "teamId": "197"
+    },
+    {
+     "name": "Reczer Norbert",
+     "goals": 1,
+     "teamId": "197"
+    }
+   ],
+   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
   },
   {
    "id": "x-55-L2B-202612151700-balldogs-dzsum-dzsum",
@@ -2727,7 +2748,7 @@
    "teamId": "220",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Vörös László",
+    "name": "Lontai Bendegúz",
     "goals": 5
    },
    "seasonsCount": 16,

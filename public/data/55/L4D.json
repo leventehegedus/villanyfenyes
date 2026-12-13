@@ -2652,26 +2652,26 @@
    "scorers": [
     {
      "name": "Kiss Balázs",
-     "teamId": "189",
-     "goals": 5
+     "goals": 5,
+     "teamId": "189"
     },
     {
      "name": "Fodor András",
-     "teamId": "189",
-     "goals": 3
+     "goals": 3,
+     "teamId": "189"
     },
     {
      "name": "Márton Tamássy",
-     "teamId": "189",
-     "goals": 1
+     "goals": 1,
+     "teamId": "189"
     },
     {
      "name": "Roland Reményi",
-     "teamId": "189",
-     "goals": 1
+     "goals": 1,
+     "teamId": "189"
     }
    ],
-   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
+   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
   },
   {
    "id": "57517",
@@ -2686,36 +2686,36 @@
    "scorers": [
     {
      "name": "Varga Dávid",
-     "teamId": "71",
-     "goals": 2
+     "goals": 2,
+     "teamId": "71"
     },
     {
      "name": "Madas Balázs Gergely",
-     "teamId": "71",
-     "goals": 1
+     "goals": 1,
+     "teamId": "71"
     },
     {
      "name": "Madas Bálint Máté",
-     "teamId": "71",
-     "goals": 1
+     "goals": 1,
+     "teamId": "71"
     },
     {
      "name": "Szauer Miklós",
-     "teamId": "1494",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1494"
     },
     {
      "name": "Schön Boldizsár",
-     "teamId": "1494",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1494"
     },
     {
      "name": "Bayer Ákos",
-     "teamId": "1494",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1494"
     }
    ],
-   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
+   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
   },
   {
    "id": "57510",
@@ -2730,26 +2730,26 @@
    "scorers": [
     {
      "name": "Bacsó Krisztián",
-     "teamId": "33",
-     "goals": 2
+     "goals": 2,
+     "teamId": "33"
     },
     {
      "name": "Marosi Marcell",
-     "teamId": "33",
-     "goals": 1
+     "goals": 1,
+     "teamId": "33"
     },
     {
      "name": "Lukács Zénó",
-     "teamId": "96",
-     "goals": 4
+     "goals": 4,
+     "teamId": "96"
     },
     {
      "name": "Jakab Máté",
-     "teamId": "96",
-     "goals": 1
+     "goals": 1,
+     "teamId": "96"
     }
    ],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
   },
   {
    "id": "57577",
@@ -2761,8 +2761,34 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
+   "scorers": [
+    {
+     "name": "Könye Nátán",
+     "goals": 1,
+     "teamId": "1515"
+    },
+    {
+     "name": "Kelemen Ábel",
+     "goals": 1,
+     "teamId": "1515"
+    },
+    {
+     "name": "Surányi László",
+     "goals": 1,
+     "teamId": "1515"
+    },
+    {
+     "name": "Bitz Attila",
+     "goals": 1,
+     "teamId": "1515"
+    },
+    {
+     "name": "Makkos Gergely",
+     "goals": 1,
+     "teamId": "1515"
+    }
+   ],
+   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
   },
   {
    "id": "x-55-L4D-202612142000-pasaref-kozpenz-fc",

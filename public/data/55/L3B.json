@@ -2490,26 +2490,26 @@
    "scorers": [
     {
      "name": "Kálnai Máté",
-     "teamId": "98",
-     "goals": 5
+     "goals": 5,
+     "teamId": "98"
     },
     {
      "name": "Kerkovits Ágoston",
-     "teamId": "146",
-     "goals": 2
+     "goals": 2,
+     "teamId": "146"
     },
     {
      "name": "Alács Mihály",
-     "teamId": "146",
-     "goals": 1
+     "goals": 1,
+     "teamId": "146"
     },
     {
      "name": "Tucsek Dávid",
-     "teamId": "146",
-     "goals": 1
+     "goals": 1,
+     "teamId": "146"
     }
    ],
-   "detailFetchedAt": "2026-12-12T08:41:26.514Z"
+   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
   },
   {
    "id": "57505",
@@ -2524,26 +2524,26 @@
    "scorers": [
     {
      "name": "Szalai Ádám",
-     "teamId": "190",
-     "goals": 3
+     "goals": 3,
+     "teamId": "190"
     },
     {
      "name": "Zsidai László",
-     "teamId": "190",
-     "goals": 3
+     "goals": 3,
+     "teamId": "190"
     },
     {
      "name": "Nagy Krisztián",
-     "teamId": "190",
-     "goals": 2
+     "goals": 2,
+     "teamId": "190"
     },
     {
      "name": "Dr. Kádár István",
-     "teamId": "190",
-     "goals": 1
+     "goals": 1,
+     "teamId": "190"
     }
    ],
-   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
+   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
   },
   {
    "id": "x-55-L3B-202612141700-budai-bombazok-egri-kulonitmeny",
@@ -2713,7 +2713,7 @@
    "teamId": "72",
    "bestLeague": "L3B",
    "topScorer": {
-    "name": "Zsinka László István",
+    "name": "Stirling Balázs",
     "goals": 5
    },
    "seasonsCount": 4,

@@ -2517,7 +2517,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
+   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
   },
   {
    "id": "57511",
@@ -2530,7 +2530,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
+   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
   },
   {
    "id": "57573",
@@ -2545,26 +2545,26 @@
    "scorers": [
     {
      "name": "Pálffy Tamás",
-     "teamId": "1544",
-     "goals": 4
+     "goals": 4,
+     "teamId": "1544"
     },
     {
      "name": "Tóth-Milei Ábel Félix",
-     "teamId": "1544",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1544"
     },
     {
      "name": "Nagy Vince",
-     "teamId": "1544",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1544"
     },
     {
      "name": "Pados Szilárd Marcell",
-     "teamId": "1544",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1544"
     }
    ],
-   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
+   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
   },
   {
    "id": "x-55-L5C-202612151800-deg-eneraltak-pinatinaikos",
@@ -2624,7 +2624,7 @@
    "teamId": "241",
    "bestLeague": "L5A",
    "topScorer": {
-    "name": "Péntek Péter",
+    "name": "Krizsan Balazs",
     "goals": 6
    },
    "seasonsCount": 3,

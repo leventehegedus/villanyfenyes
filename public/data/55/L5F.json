@@ -1896,7 +1896,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-13T06:49:33.986Z"
+   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
   },
   {
    "id": "57458",
@@ -1935,7 +1935,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-13T06:49:33.986Z"
+   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
   },
   {
    "id": "57523",
@@ -1948,7 +1948,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-13T06:49:33.986Z"
+   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
   },
   {
    "id": "57555",
@@ -1960,8 +1960,39 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-13T06:49:33.986Z"
+   "scorers": [
+    {
+     "name": "Erdősi Márk",
+     "goals": 3,
+     "teamId": "1527"
+    },
+    {
+     "name": "Szabó Dávid",
+     "goals": 2,
+     "teamId": "1527"
+    },
+    {
+     "name": "Fábián Bence",
+     "goals": 1,
+     "teamId": "1527"
+    },
+    {
+     "name": "Németh Botond Mór",
+     "goals": 1,
+     "teamId": "1527"
+    },
+    {
+     "name": "Fejes Olivér",
+     "goals": 1,
+     "teamId": "1527"
+    },
+    {
+     "name": "Blaskó Bálint",
+     "goals": 1,
+     "teamId": "1527"
+    }
+   ],
+   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
   },
   {
    "id": "57535",
@@ -1974,7 +2005,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-13T06:49:33.986Z"
+   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
   },
   {
    "id": "57576",
@@ -1987,7 +2018,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-13T06:49:33.986Z"
+   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
   },
   {
    "id": "x-55-L5F-202612152000-big-bulls-fc-kecsap",
@@ -2031,7 +2062,7 @@
    "teamId": "1552",
    "bestLeague": "L5F",
    "topScorer": {
-    "name": "Kocsis Mátyás",
+    "name": "Varga Bálint",
     "goals": 4
    },
    "seasonsCount": 1,
