@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 7,
-    "drawn": 1,
+    "drawn": 2,
     "lost": 1,
-    "goalsFor": 55,
-    "goalsAgainst": 36,
-    "points": 22
+    "goalsFor": 58,
+    "goalsAgainst": 39,
+    "points": 23
    }
   }
  ],
@@ -141,6 +141,19 @@
     "goalsAgainst": 5,
     "points": 3
    }
+  },
+  {
+   "teamId": "121",
+   "name": "Kék Labdák",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 1,
+    "lost": 0,
+    "goalsFor": 3,
+    "goalsAgainst": 3,
+    "points": 1
+   }
   }
  ],
  "records": {
@@ -240,19 +253,19 @@
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Ádám Zsuga",
-    "goals": 10,
-    "matches": 5,
+    "goals": 11,
+    "matches": 6,
     "hatTricks": 2
    },
    {
     "name": "Ficzere Dániel",
-    "goals": 8,
-    "matches": 5,
+    "goals": 9,
+    "matches": 6,
     "hatTricks": 1
    },
    {
@@ -262,15 +275,15 @@
     "hatTricks": 1
    },
    {
-    "name": "Hollósi Gergely",
-    "goals": 6,
-    "matches": 4,
+    "name": "Kántor Tibor",
+    "goals": 7,
+    "matches": 7,
     "hatTricks": 0
    },
    {
-    "name": "Kántor Tibor",
+    "name": "Hollósi Gergely",
     "goals": 6,
-    "matches": 6,
+    "matches": 4,
     "hatTricks": 0
    },
    {

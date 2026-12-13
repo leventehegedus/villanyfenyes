@@ -111,9 +111,7 @@
    "goalsAgainst": 40,
    "goalDiff": 17,
    "points": 18,
-   "markers": [
-    "manyGoals"
-   ]
+   "markers": []
   },
   {
    "position": 4,
@@ -126,9 +124,7 @@
    "goalsAgainst": 55,
    "goalDiff": 2,
    "points": 16,
-   "markers": [
-    "manyGoals"
-   ]
+   "markers": []
   },
   {
    "position": 5,
@@ -2480,7 +2476,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
+   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
   },
   {
    "id": "57504",
@@ -2493,7 +2489,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
+   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
   },
   {
    "id": "57506",
@@ -2508,31 +2504,31 @@
    "scorers": [
     {
      "name": "Tóth Ádám",
-     "teamId": "153",
-     "goals": 1
+     "goals": 1,
+     "teamId": "153"
     },
     {
      "name": "Heller Erik",
-     "teamId": "153",
-     "goals": 1
+     "goals": 1,
+     "teamId": "153"
     },
     {
      "name": "Péter Németh",
-     "teamId": "1513",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1513"
     },
     {
      "name": "Solymosi András",
-     "teamId": "1513",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1513"
     },
     {
      "name": "Dezső Benedek",
-     "teamId": "1513",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1513"
     }
    ],
-   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
+   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
   },
   {
    "id": "x-55-L4C-202612141700-team-miller-bce-phd-goalbreakers",
@@ -2652,7 +2648,7 @@
    "teamId": "1504",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Purosz Leonidasz",
+    "name": "Pothóczki Ábel",
     "goals": 5
    },
    "seasonsCount": 3,
@@ -2672,7 +2668,7 @@
    "teamId": "1512",
    "bestLeague": "L4C",
    "topScorer": {
-    "name": "Tóth Domonkos",
+    "name": "Kis Ádám",
     "goals": 4
    },
    "seasonsCount": 2,

@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 3,
-    "drawn": 3,
+    "drawn": 4,
     "lost": 3,
-    "goalsFor": 38,
-    "goalsAgainst": 49,
-    "points": 12
+    "goalsFor": 42,
+    "goalsAgainst": 53,
+    "points": 13
    }
   }
  ],
@@ -141,6 +141,19 @@
     "goalsAgainst": 10,
     "points": 0
    }
+  },
+  {
+   "teamId": "104",
+   "name": "Basket Case",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 1,
+    "lost": 0,
+    "goalsFor": 4,
+    "goalsAgainst": 4,
+    "points": 1
+   }
   }
  ],
  "records": {
@@ -240,19 +253,19 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Tóth Ádám",
-    "goals": 10,
-    "matches": 6,
+    "goals": 11,
+    "matches": 7,
     "hatTricks": 1
    },
    {
     "name": "Bányay Csongor",
-    "goals": 4,
-    "matches": 3,
+    "goals": 6,
+    "matches": 4,
     "hatTricks": 0
    },
    {
@@ -275,8 +288,8 @@
    },
    {
     "name": "Fodor Barnabás Gyula",
-    "goals": 2,
-    "matches": 2,
+    "goals": 3,
+    "matches": 3,
     "hatTricks": 0
    },
    {

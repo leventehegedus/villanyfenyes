@@ -30,6 +30,11 @@
    "name": "Absinthe FC"
   },
   {
+   "id": "23",
+   "siteId": 23,
+   "name": "CS Tanszék"
+  },
+  {
    "id": "115",
    "siteId": 115,
    "name": "Botladozó Fiúk"
@@ -43,11 +48,6 @@
    "id": "188",
    "siteId": 188,
    "name": "Al Dubai"
-  },
-  {
-   "id": "23",
-   "siteId": 23,
-   "name": "CS Tanszék"
   },
   {
    "id": "179",
@@ -147,6 +147,19 @@
   },
   {
    "position": 6,
+   "teamId": "23",
+   "played": 10,
+   "won": 4,
+   "drawn": 1,
+   "lost": 5,
+   "goalsFor": 53,
+   "goalsAgainst": 48,
+   "goalDiff": 5,
+   "points": 13,
+   "markers": []
+  },
+  {
+   "position": 7,
    "teamId": "115",
    "played": 9,
    "won": 4,
@@ -159,7 +172,7 @@
    "markers": []
   },
   {
-   "position": 7,
+   "position": 8,
    "teamId": "48",
    "played": 10,
    "won": 4,
@@ -174,7 +187,7 @@
    ]
   },
   {
-   "position": 8,
+   "position": 9,
    "teamId": "188",
    "played": 9,
    "won": 3,
@@ -185,21 +198,7 @@
    "goalDiff": -16,
    "points": 10,
    "markers": [
-    "winStreak"
-   ]
-  },
-  {
-   "position": 9,
-   "teamId": "23",
-   "played": 9,
-   "won": 3,
-   "drawn": 1,
-   "lost": 5,
-   "goalsFor": 44,
-   "goalsAgainst": 42,
-   "goalDiff": 2,
-   "points": 10,
-   "markers": [
+    "winStreak",
     "relegation"
    ]
   },
@@ -221,13 +220,13 @@
   {
    "position": 11,
    "teamId": "136",
-   "played": 8,
+   "played": 9,
    "won": 2,
    "drawn": 0,
-   "lost": 6,
-   "goalsFor": 31,
-   "goalsAgainst": 56,
-   "goalDiff": -25,
+   "lost": 7,
+   "goalsFor": 37,
+   "goalsAgainst": 65,
+   "goalDiff": -28,
    "points": 6,
    "markers": [
     "lossStreak",
@@ -2269,9 +2268,9 @@
    "awayTeamId": "136",
    "kickoff": "2026-12-07T20:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 9,
+   "awayGoals": 6,
+   "status": "played",
    "scorers": [
     {
      "name": "Skrodzki Andrzej",
@@ -2294,7 +2293,7 @@
      "teamId": "23"
     }
    ],
-   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
+   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
   },
   {
    "id": "57538",
@@ -2333,7 +2332,7 @@
      "teamId": "139"
     }
    ],
-   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
+   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
   },
   {
    "id": "57522",
@@ -2357,7 +2356,7 @@
      "teamId": "115"
     }
    ],
-   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
+   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
   },
   {
    "id": "57521",
@@ -2381,7 +2380,7 @@
      "teamId": "170"
     }
    ],
-   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
+   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
   },
   {
    "id": "57497",
@@ -2410,7 +2409,7 @@
      "teamId": "38"
     }
    ],
-   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
+   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
   },
   {
    "id": "x-55-L2A-202612141800-szeszpanyol-national-sechs",
@@ -2543,10 +2542,20 @@
    "matchesPlayed": 10
   },
   {
+   "teamId": "23",
+   "bestLeague": "L1",
+   "topScorer": {
+    "name": "Korompay Örs",
+    "goals": 9
+   },
+   "seasonsCount": 8,
+   "matchesPlayed": 10
+  },
+  {
    "teamId": "115",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Tüttő Olivér",
+    "name": "Vigh Balázs",
     "goals": 4
    },
    "seasonsCount": 8,
@@ -2573,16 +2582,6 @@
    "matchesPlayed": 9
   },
   {
-   "teamId": "23",
-   "bestLeague": "L1",
-   "topScorer": {
-    "name": "Korompay Örs",
-    "goals": 9
-   },
-   "seasonsCount": 8,
-   "matchesPlayed": 9
-  },
-  {
    "teamId": "179",
    "bestLeague": "L1",
    "topScorer": {
@@ -2600,7 +2599,7 @@
     "goals": 8
    },
    "seasonsCount": 4,
-   "matchesPlayed": 8
+   "matchesPlayed": 9
   },
   {
    "teamId": "70",

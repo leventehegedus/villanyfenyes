@@ -487,7 +487,7 @@
    "titles": 0,
    "l1Seasons": 4,
    "won": 18,
-   "goalsFor": 208
+   "goalsFor": 210
   },
   {
    "teamId": "67",
@@ -854,8 +854,8 @@
    "name": "CS Tanszék",
    "titles": 0,
    "l1Seasons": 3,
-   "won": 22,
-   "goalsFor": 226
+   "won": 23,
+   "goalsFor": 235
   },
   {
    "teamId": "149",
@@ -999,7 +999,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 2,
-   "goalsFor": 27
+   "goalsFor": 33
   },
   {
    "teamId": "70",
@@ -1038,8 +1038,8 @@
    "name": "A Polgár Jenő",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 9,
-   "goalsFor": 65
+   "won": 10,
+   "goalsFor": 70
   },
   {
    "teamId": "26",
@@ -1287,7 +1287,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 5,
-   "goalsFor": 65
+   "goalsFor": 69
   },
   {
    "teamId": "84",
@@ -1303,7 +1303,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 3,
-   "goalsFor": 38
+   "goalsFor": 42
   },
   {
    "teamId": "40",
@@ -1351,7 +1351,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 7,
-   "goalsFor": 50
+   "goalsFor": 53
   },
   {
    "teamId": "126",
@@ -1359,7 +1359,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 7,
-   "goalsFor": 55
+   "goalsFor": 58
   },
   {
    "teamId": "172",
@@ -1378,6 +1378,14 @@
    "goalsFor": 32
   },
   {
+   "teamId": "152",
+   "name": "Nocc Kánti",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 4,
+   "goalsFor": 41
+  },
+  {
    "teamId": "1471",
    "name": "Buda Ballers",
    "titles": 0,
@@ -1392,14 +1400,6 @@
    "l1Seasons": 0,
    "won": 3,
    "goalsFor": 41
-  },
-  {
-   "teamId": "152",
-   "name": "Nocc Kánti",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 3,
-   "goalsFor": 32
   },
   {
    "teamId": "20",
@@ -1423,7 +1423,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 1,
-   "goalsFor": 27
+   "goalsFor": 33
   },
   {
    "teamId": "1507",
@@ -1802,20 +1802,20 @@
    "goalsFor": 65
   },
   {
+   "teamId": "24",
+   "name": "A jó, a rossz és a dagadt",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 7,
+   "goalsFor": 61
+  },
+  {
    "teamId": "228",
    "name": "Energeng",
    "titles": 0,
    "l1Seasons": 0,
    "won": 7,
    "goalsFor": 42
-  },
-  {
-   "teamId": "24",
-   "name": "A jó, a rossz és a dagadt",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 6,
-   "goalsFor": 54
   },
   {
    "teamId": "125",
@@ -1831,7 +1831,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 6,
-   "goalsFor": 62
+   "goalsFor": 66
   },
   {
    "teamId": "1483",
@@ -2106,12 +2106,28 @@
    "goalsFor": 65
   },
   {
+   "teamId": "171",
+   "name": "EKSCHÖN TÍM",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 5,
+   "goalsFor": 48
+  },
+  {
    "teamId": "21",
    "name": "Mégnemveszíthetek",
    "titles": 0,
    "l1Seasons": 0,
    "won": 5,
    "goalsFor": 56
+  },
+  {
+   "teamId": "1476",
+   "name": "Los Galacticos",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 4,
+   "goalsFor": 64
   },
   {
    "teamId": "1571",
@@ -2122,28 +2138,12 @@
    "goalsFor": 27
   },
   {
-   "teamId": "171",
-   "name": "EKSCHÖN TÍM",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 4,
-   "goalsFor": 42
-  },
-  {
    "teamId": "193",
    "name": "Boccs-boccs",
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
-   "goalsFor": 43
-  },
-  {
-   "teamId": "1476",
-   "name": "Los Galacticos",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 3,
-   "goalsFor": 57
+   "goalsFor": 46
   },
   {
    "teamId": "1532",
@@ -2175,7 +2175,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 0,
-   "goalsFor": 25
+   "goalsFor": 27
   },
   {
    "teamId": "1527",

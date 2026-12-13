@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L4A",
    "finished": false,
-   "position": 9,
+   "position": 7,
    "teamsInLeague": 12,
-   "marker": "relegation",
+   "marker": null,
    "totals": {
-    "played": 10,
-    "won": 3,
+    "played": 11,
+    "won": 4,
     "drawn": 2,
     "lost": 5,
-    "goalsFor": 32,
-    "goalsAgainst": 41,
-    "points": 11
+    "goalsFor": 41,
+    "goalsAgainst": 47,
+    "points": 14
    }
   }
  ],
@@ -154,17 +154,30 @@
     "goalsAgainst": 5,
     "points": 0
    }
+  },
+  {
+   "teamId": "1523",
+   "name": "Entspannter Team",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 9,
+    "goalsAgainst": 6,
+    "points": 3
+   }
   }
  ],
  "records": {
   "biggestWin": {
    "seasonId": 55,
    "league": "L4A",
-   "matchId": "56903",
-   "kickoff": "2026-10-05T19:00:00.000Z",
-   "opponentId": "36",
-   "goalsFor": 5,
-   "goalsAgainst": 2
+   "matchId": "57542",
+   "kickoff": "2026-12-10T17:00:00.000Z",
+   "opponentId": "1523",
+   "goalsFor": 9,
+   "goalsAgainst": 6
   },
   "biggestDefeat": {
    "seasonId": 55,
@@ -178,11 +191,11 @@
   "highestScoring": {
    "seasonId": 55,
    "league": "L4A",
-   "matchId": "57305",
-   "kickoff": "2026-11-16T17:00:00.000Z",
-   "opponentId": "1521",
-   "goalsFor": 6,
-   "goalsAgainst": 7
+   "matchId": "57542",
+   "kickoff": "2026-12-10T17:00:00.000Z",
+   "opponentId": "1523",
+   "goalsFor": 9,
+   "goalsAgainst": 6
   }
  },
  "streaks": {
@@ -253,24 +266,42 @@
  "cleanSheets": 0,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Kalenda Mihály",
+    "goals": 12,
+    "matches": 5,
+    "hatTricks": 2
+   },
+   {
+    "name": "Ilyés József",
     "goals": 11,
     "matches": 4,
     "hatTricks": 2
    },
    {
-    "name": "Ilyés József",
-    "goals": 10,
-    "matches": 3,
-    "hatTricks": 2
+    "name": "Batizi Bence",
+    "goals": 3,
+    "matches": 1,
+    "hatTricks": 1
+   },
+   {
+    "name": "Révész Levente",
+    "goals": 3,
+    "matches": 1,
+    "hatTricks": 1
    },
    {
     "name": "Szabó Bence",
     "goals": 2,
+    "matches": 1,
+    "hatTricks": 0
+   },
+   {
+    "name": "Szita Dániel",
+    "goals": 1,
     "matches": 1,
     "hatTricks": 0
    }

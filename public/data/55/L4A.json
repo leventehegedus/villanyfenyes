@@ -35,6 +35,11 @@
    "name": "Gabriel Jesus"
   },
   {
+   "id": "152",
+   "siteId": 152,
+   "name": "Nocc Kánti"
+  },
+  {
    "id": "1471",
    "siteId": 1471,
    "name": "Buda Ballers"
@@ -43,11 +48,6 @@
    "id": "34",
    "siteId": 34,
    "name": "Semmi DADDA"
-  },
-  {
-   "id": "152",
-   "siteId": 152,
-   "name": "Nocc Kánti"
   },
   {
    "id": "20",
@@ -104,14 +104,14 @@
   {
    "position": 3,
    "teamId": "121",
-   "played": 10,
+   "played": 11,
    "won": 7,
-   "drawn": 1,
+   "drawn": 2,
    "lost": 2,
-   "goalsFor": 53,
-   "goalsAgainst": 33,
+   "goalsFor": 56,
+   "goalsAgainst": 36,
    "goalDiff": 20,
-   "points": 22,
+   "points": 23,
    "markers": [
     "fewConceded"
    ]
@@ -119,17 +119,16 @@
   {
    "position": 4,
    "teamId": "126",
-   "played": 9,
+   "played": 10,
    "won": 7,
-   "drawn": 1,
+   "drawn": 2,
    "lost": 1,
-   "goalsFor": 55,
-   "goalsAgainst": 36,
+   "goalsFor": 58,
+   "goalsAgainst": 39,
    "goalDiff": 19,
-   "points": 22,
+   "points": 23,
    "markers": [
-    "winStreak",
-    "fewConceded"
+    "manyGoals"
    ]
   },
   {
@@ -160,6 +159,19 @@
   },
   {
    "position": 7,
+   "teamId": "152",
+   "played": 11,
+   "won": 4,
+   "drawn": 2,
+   "lost": 5,
+   "goalsFor": 41,
+   "goalsAgainst": 47,
+   "goalDiff": -6,
+   "points": 14,
+   "markers": []
+  },
+  {
+   "position": 8,
    "teamId": "1471",
    "played": 10,
    "won": 4,
@@ -172,7 +184,7 @@
    "markers": []
   },
   {
-   "position": 8,
+   "position": 9,
    "teamId": "34",
    "played": 10,
    "won": 4,
@@ -183,22 +195,7 @@
    "goalDiff": -14,
    "points": 12,
    "markers": [
-    "winStreak"
-   ]
-  },
-  {
-   "position": 9,
-   "teamId": "152",
-   "played": 10,
-   "won": 3,
-   "drawn": 2,
-   "lost": 5,
-   "goalsFor": 32,
-   "goalsAgainst": 41,
-   "goalDiff": -9,
-   "points": 11,
-   "markers": [
-    "lossStreak",
+    "winStreak",
     "relegation"
    ]
   },
@@ -236,13 +233,13 @@
   {
    "position": 12,
    "teamId": "1523",
-   "played": 9,
+   "played": 10,
    "won": 1,
    "drawn": 0,
-   "lost": 8,
-   "goalsFor": 27,
-   "goalsAgainst": 53,
-   "goalDiff": -26,
+   "lost": 9,
+   "goalsFor": 33,
+   "goalsAgainst": 62,
+   "goalDiff": -29,
    "points": 3,
    "markers": [
     "lossStreak",
@@ -2333,9 +2330,9 @@
    "awayTeamId": "126",
    "kickoff": "2026-12-07T17:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 3,
+   "awayGoals": 3,
+   "status": "played",
    "scorers": [
     {
      "name": "Ficzere Dániel",
@@ -2353,7 +2350,7 @@
      "teamId": "126"
     }
    ],
-   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
+   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
   },
   {
    "id": "57541",
@@ -2368,41 +2365,41 @@
    "scorers": [
     {
      "name": "Mayer Gábor",
-     "teamId": "34",
-     "goals": 3
+     "goals": 3,
+     "teamId": "34"
     },
     {
      "name": "Rajnai Gábor",
-     "teamId": "34",
-     "goals": 2
+     "goals": 2,
+     "teamId": "34"
     },
     {
      "name": "Farkas Márton",
-     "teamId": "34",
-     "goals": 2
+     "goals": 2,
+     "teamId": "34"
     },
     {
      "name": "Matzon Csaba",
-     "teamId": "34",
-     "goals": 1
+     "goals": 1,
+     "teamId": "34"
     },
     {
      "name": "Bognár Dávid",
-     "teamId": "34",
-     "goals": 1
+     "goals": 1,
+     "teamId": "34"
     },
     {
      "name": "Szücs Márkó",
-     "teamId": "36",
-     "goals": 1
+     "goals": 1,
+     "teamId": "36"
     },
     {
      "name": "Nős Botond",
-     "teamId": "36",
-     "goals": 1
+     "goals": 1,
+     "teamId": "36"
     }
    ],
-   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
+   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
   },
   {
    "id": "57542",
@@ -2411,9 +2408,9 @@
    "awayTeamId": "1523",
    "kickoff": "2026-12-10T17:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 9,
+   "awayGoals": 6,
+   "status": "played",
    "scorers": [
     {
      "name": "Révész Levente",
@@ -2439,9 +2436,14 @@
      "name": "Ilyés József",
      "goals": 1,
      "teamId": "152"
+    },
+    {
+     "name": "Kocsis Gellért",
+     "goals": 6,
+     "teamId": "1523"
     }
    ],
-   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
+   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
   },
   {
    "id": "57539",
@@ -2559,7 +2561,7 @@
     "goals": 7
    },
    "seasonsCount": 7,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "126",
@@ -2569,7 +2571,7 @@
     "goals": 6
    },
    "seasonsCount": 10,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "172",
@@ -2592,6 +2594,16 @@
    "matchesPlayed": 11
   },
   {
+   "teamId": "152",
+   "bestLeague": "L3B",
+   "topScorer": {
+    "name": "Ilyés József",
+    "goals": 5
+   },
+   "seasonsCount": 22,
+   "matchesPlayed": 11
+  },
+  {
    "teamId": "1471",
    "bestLeague": "L4A",
    "topScorer": {
@@ -2609,16 +2621,6 @@
     "goals": 5
    },
    "seasonsCount": 13,
-   "matchesPlayed": 10
-  },
-  {
-   "teamId": "152",
-   "bestLeague": "L3B",
-   "topScorer": {
-    "name": "Ilyés József",
-    "goals": 5
-   },
-   "seasonsCount": 22,
    "matchesPlayed": 10
   },
   {
@@ -2645,11 +2647,11 @@
    "teamId": "1523",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Pócsi Zsombor",
-    "goals": 5
+    "name": "Kocsis Gellért",
+    "goals": 6
    },
    "seasonsCount": 2,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   }
  ]
 }

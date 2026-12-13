@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 6,
     "drawn": 0,
-    "lost": 3,
-    "goalsFor": 58,
-    "goalsAgainst": 41,
+    "lost": 4,
+    "goalsFor": 60,
+    "goalsAgainst": 46,
     "points": 18
    }
   },
@@ -499,6 +499,19 @@
     "goalsAgainst": 4,
     "points": 3
    }
+  },
+  {
+   "teamId": "1480",
+   "name": "A Polgár Jenő",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 2,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -598,8 +611,8 @@
  "cleanSheets": 1,
  "failedToScore": 3,
  "scorers": {
-  "playedMatches": 50,
-  "coveredMatches": 50,
+  "playedMatches": 51,
+  "coveredMatches": 51,
   "rows": [
    {
     "name": "Forró Jonatán",
@@ -614,6 +627,12 @@
     "hatTricks": 2
    },
    {
+    "name": "Fauszt József",
+    "goals": 7,
+    "matches": 4,
+    "hatTricks": 0
+   },
+   {
     "name": "Tomasovszky Péter",
     "goals": 6,
     "matches": 4,
@@ -624,12 +643,6 @@
     "goals": 5,
     "matches": 1,
     "hatTricks": 1
-   },
-   {
-    "name": "Fauszt József",
-    "goals": 5,
-    "matches": 3,
-    "hatTricks": 0
    },
    {
     "name": "Komán Attila",

@@ -10,14 +10,14 @@
    "name": "Sördögök"
   },
   {
-   "id": "228",
-   "siteId": 228,
-   "name": "Energeng"
-  },
-  {
    "id": "24",
    "siteId": 24,
    "name": "A jó, a rossz és a dagadt"
+  },
+  {
+   "id": "228",
+   "siteId": 228,
+   "name": "Energeng"
   },
   {
    "id": "125",
@@ -85,6 +85,23 @@
   },
   {
    "position": 2,
+   "teamId": "24",
+   "played": 10,
+   "won": 7,
+   "drawn": 1,
+   "lost": 2,
+   "goalsFor": 61,
+   "goalsAgainst": 49,
+   "goalDiff": 12,
+   "points": 22,
+   "markers": [
+    "winStreak",
+    "manyGoals",
+    "promotion"
+   ]
+  },
+  {
+   "position": 3,
    "teamId": "228",
    "played": 9,
    "won": 7,
@@ -95,22 +112,8 @@
    "goalDiff": 15,
    "points": 21,
    "markers": [
-    "fewConceded",
-    "promotion"
+    "fewConceded"
    ]
-  },
-  {
-   "position": 3,
-   "teamId": "24",
-   "played": 9,
-   "won": 6,
-   "drawn": 1,
-   "lost": 2,
-   "goalsFor": 54,
-   "goalsAgainst": 45,
-   "goalDiff": 9,
-   "points": 19,
-   "markers": []
   },
   {
    "position": 4,
@@ -130,15 +133,16 @@
   {
    "position": 5,
    "teamId": "105",
-   "played": 9,
+   "played": 10,
    "won": 6,
    "drawn": 0,
-   "lost": 3,
-   "goalsFor": 62,
-   "goalsAgainst": 43,
-   "goalDiff": 19,
+   "lost": 4,
+   "goalsFor": 66,
+   "goalsAgainst": 50,
+   "goalDiff": 16,
    "points": 18,
    "markers": [
+    "lossStreak",
     "manyGoals"
    ]
   },
@@ -2291,9 +2295,9 @@
    "awayTeamId": "105",
    "kickoff": "2026-12-07T18:00:00.000Z",
    "venue": "Bogdánfy_2",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 7,
+   "awayGoals": 4,
+   "status": "played",
    "scorers": [
     {
      "name": "Morvai Gábor",
@@ -2321,7 +2325,7 @@
      "teamId": "105"
     }
    ],
-   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
+   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
   },
   {
    "id": "57531",
@@ -2375,21 +2379,21 @@
    "scorers": [
     {
      "name": "Zsoldi Ádám",
-     "teamId": "215",
-     "goals": 1
+     "goals": 1,
+     "teamId": "215"
     },
     {
      "name": "Matyi Bálint",
-     "teamId": "215",
-     "goals": 1
+     "goals": 1,
+     "teamId": "215"
     },
     {
      "name": "Baross Boldizsár",
-     "teamId": "1564",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1564"
     }
    ],
-   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
+   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
   },
   {
    "id": "57557",
@@ -2408,7 +2412,7 @@
      "teamId": "228"
     }
    ],
-   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
+   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
   },
   {
    "id": "57581",
@@ -2420,8 +2424,14 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
+   "scorers": [
+    {
+     "name": "Kemecsei Kristóf Ákos",
+     "goals": 2,
+     "teamId": "1483"
+    }
+   ],
+   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
   },
   {
    "id": "x-55-L5B-202612141700-magyi-husvilla-tona-klubb",
@@ -2501,16 +2511,6 @@
    "matchesPlayed": 10
   },
   {
-   "teamId": "228",
-   "bestLeague": "L3B",
-   "topScorer": {
-    "name": "Balogh Ádám Imre",
-    "goals": 11
-   },
-   "seasonsCount": 33,
-   "matchesPlayed": 9
-  },
-  {
    "teamId": "24",
    "bestLeague": "L3B",
    "topScorer": {
@@ -2518,6 +2518,16 @@
     "goals": 5
    },
    "seasonsCount": 23,
+   "matchesPlayed": 10
+  },
+  {
+   "teamId": "228",
+   "bestLeague": "L3B",
+   "topScorer": {
+    "name": "Balogh Ádám Imre",
+    "goals": 11
+   },
+   "seasonsCount": 33,
    "matchesPlayed": 9
   },
   {
@@ -2538,7 +2548,7 @@
     "goals": 8
    },
    "seasonsCount": 20,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "1483",
@@ -2584,7 +2594,7 @@
    "teamId": "1559",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Budai Bálint",
+    "name": "Loósz Benedek",
     "goals": 3
    },
    "seasonsCount": 1,

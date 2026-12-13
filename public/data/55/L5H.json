@@ -169,7 +169,8 @@
    "goalDiff": -9,
    "points": 12,
    "markers": [
-    "winStreak"
+    "winStreak",
+    "fewConceded"
    ]
   },
   {
@@ -2137,7 +2138,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
+   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
   },
   {
    "id": "57473",
@@ -2185,7 +2186,7 @@
      "teamId": "1563"
     }
    ],
-   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
+   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
   },
   {
    "id": "57561",
@@ -2214,7 +2215,7 @@
      "teamId": "227"
     }
    ],
-   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
+   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
   },
   {
    "id": "57518",
@@ -2238,7 +2239,7 @@
      "teamId": "232"
     }
    ],
-   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
+   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
   },
   {
    "id": "57540",
@@ -2253,28 +2254,28 @@
    "scorers": [
     {
      "name": "Ország Levente",
-     "goals": 3,
-     "teamId": "1556"
+     "teamId": "1556",
+     "goals": 3
     },
     {
      "name": "Görgényi András",
-     "goals": 2,
-     "teamId": "1556"
+     "teamId": "1556",
+     "goals": 2
     },
     {
      "name": "Fehér András",
-     "goals": 2,
-     "teamId": "1556"
+     "teamId": "1556",
+     "goals": 2
     },
     {
      "name": "Koller Aron",
-     "goals": 3,
-     "teamId": "1577"
+     "teamId": "1577",
+     "goals": 3
     },
     {
      "name": "Berzsák Bulcsú",
-     "goals": 1,
-     "teamId": "1577"
+     "teamId": "1577",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-12T14:47:55.016Z"
@@ -2290,7 +2291,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
+   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
   },
   {
    "id": "x-55-L5H-202612141900-villanyfenyes-szepseg-das-originals-fc-felvideki-brazilok",
@@ -2433,7 +2434,7 @@
    "teamId": "35",
    "bestLeague": "L3C",
    "topScorer": {
-    "name": "Kész Roland",
+    "name": "Mórocz Bence",
     "goals": 6
    },
    "seasonsCount": 6,
@@ -2453,7 +2454,7 @@
    "teamId": "227",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Telek András",
+    "name": "Karvázy Ábel",
     "goals": 5
    },
    "seasonsCount": 16,
@@ -2463,7 +2464,7 @@
    "teamId": "225",
    "bestLeague": "L5C",
    "topScorer": {
-    "name": "Komáromy Áron",
+    "name": "Lenkei Botond",
     "goals": 2
    },
    "seasonsCount": 4,

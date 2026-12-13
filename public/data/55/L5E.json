@@ -20,9 +20,19 @@
    "name": "Lángoló traktorok"
   },
   {
+   "id": "171",
+   "siteId": 171,
+   "name": "EKSCHÖN TÍM"
+  },
+  {
    "id": "21",
    "siteId": 21,
    "name": "Mégnemveszíthetek"
+  },
+  {
+   "id": "1476",
+   "siteId": 1476,
+   "name": "Los Galacticos"
   },
   {
    "id": "1571",
@@ -30,19 +40,9 @@
    "name": "FÉK FC"
   },
   {
-   "id": "171",
-   "siteId": 171,
-   "name": "EKSCHÖN TÍM"
-  },
-  {
    "id": "193",
    "siteId": 193,
    "name": "Boccs-boccs"
-  },
-  {
-   "id": "1476",
-   "siteId": 1476,
-   "name": "Los Galacticos"
   },
   {
    "id": "1532",
@@ -117,6 +117,19 @@
   },
   {
    "position": 4,
+   "teamId": "171",
+   "played": 10,
+   "won": 5,
+   "drawn": 2,
+   "lost": 3,
+   "goalsFor": 48,
+   "goalsAgainst": 40,
+   "goalDiff": 8,
+   "points": 17,
+   "markers": []
+  },
+  {
+   "position": 5,
    "teamId": "21",
    "played": 10,
    "won": 5,
@@ -131,7 +144,22 @@
    ]
   },
   {
-   "position": 5,
+   "position": 6,
+   "teamId": "1476",
+   "played": 11,
+   "won": 5,
+   "drawn": 1,
+   "lost": 5,
+   "goalsFor": 69,
+   "goalsAgainst": 68,
+   "goalDiff": 1,
+   "points": 16,
+   "markers": [
+    "manyGoals"
+   ]
+  },
+  {
+   "position": 7,
    "teamId": "1571",
    "played": 9,
    "won": 5,
@@ -147,48 +175,17 @@
    ]
   },
   {
-   "position": 6,
-   "teamId": "171",
-   "played": 9,
-   "won": 4,
-   "drawn": 2,
-   "lost": 3,
-   "goalsFor": 42,
-   "goalsAgainst": 37,
-   "goalDiff": 5,
-   "points": 14,
-   "markers": [
-    "lossStreak",
-    "fewConceded"
-   ]
-  },
-  {
-   "position": 7,
-   "teamId": "193",
-   "played": 9,
-   "won": 4,
-   "drawn": 1,
-   "lost": 4,
-   "goalsFor": 43,
-   "goalsAgainst": 54,
-   "goalDiff": -11,
-   "points": 13,
-   "markers": []
-  },
-  {
    "position": 8,
-   "teamId": "1476",
+   "teamId": "193",
    "played": 10,
    "won": 4,
    "drawn": 1,
    "lost": 5,
-   "goalsFor": 62,
-   "goalsAgainst": 66,
-   "goalDiff": -4,
+   "goalsFor": 46,
+   "goalsAgainst": 60,
+   "goalDiff": -14,
    "points": 13,
-   "markers": [
-    "manyGoals"
-   ]
+   "markers": []
   },
   {
    "position": 9,
@@ -232,13 +229,13 @@
   {
    "position": 12,
    "teamId": "1536",
-   "played": 10,
+   "played": 11,
    "won": 0,
    "drawn": 0,
-   "lost": 10,
-   "goalsFor": 28,
-   "goalsAgainst": 69,
-   "goalDiff": -41,
+   "lost": 11,
+   "goalsFor": 30,
+   "goalsAgainst": 76,
+   "goalDiff": -46,
    "points": 0,
    "markers": [
     "lossStreak"
@@ -2262,9 +2259,9 @@
    "awayTeamId": "193",
    "kickoff": "2026-12-07T18:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 6,
+   "awayGoals": 3,
+   "status": "played",
    "scorers": [
     {
      "name": "Le Ngoc Thai",
@@ -2287,7 +2284,7 @@
      "teamId": "171"
     }
    ],
-   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
+   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
   },
   {
    "id": "57574",
@@ -2296,9 +2293,9 @@
    "awayTeamId": "1536",
    "kickoff": "2026-12-07T18:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 7,
+   "awayGoals": 2,
+   "status": "played",
    "scorers": [
     {
      "name": "Simon Brúnó",
@@ -2321,7 +2318,7 @@
      "teamId": "1476"
     }
    ],
-   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
+   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
   },
   {
    "id": "57564",
@@ -2373,7 +2370,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
+   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
   },
   {
    "id": "57536",
@@ -2427,7 +2424,7 @@
      "teamId": "1571"
     }
    ],
-   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
+   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
   },
   {
    "id": "57240",
@@ -2544,7 +2541,7 @@
    "teamId": "1486",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Juth Benedek",
+    "name": "Farkas Zsombor",
     "goals": 6
    },
    "seasonsCount": 3,
@@ -2571,6 +2568,16 @@
    "matchesPlayed": 9
   },
   {
+   "teamId": "171",
+   "bestLeague": "L3A",
+   "topScorer": {
+    "name": "Scholtz Bálint András",
+    "goals": 5
+   },
+   "seasonsCount": 10,
+   "matchesPlayed": 10
+  },
+  {
    "teamId": "21",
    "bestLeague": "L5C",
    "topScorer": {
@@ -2581,23 +2588,23 @@
    "matchesPlayed": 10
   },
   {
+   "teamId": "1476",
+   "bestLeague": "L5C",
+   "topScorer": {
+    "name": "Vitényi Dávid",
+    "goals": 4
+   },
+   "seasonsCount": 2,
+   "matchesPlayed": 11
+  },
+  {
    "teamId": "1571",
    "bestLeague": "L5E",
    "topScorer": {
-    "name": "Németh Keve Marcell",
+    "name": "Benczik-Hrncsár Áron",
     "goals": 2
    },
    "seasonsCount": 1,
-   "matchesPlayed": 9
-  },
-  {
-   "teamId": "171",
-   "bestLeague": "L3A",
-   "topScorer": {
-    "name": "Scholtz Bálint András",
-    "goals": 5
-   },
-   "seasonsCount": 10,
    "matchesPlayed": 9
   },
   {
@@ -2608,23 +2615,13 @@
     "goals": 5
    },
    "seasonsCount": 38,
-   "matchesPlayed": 9
-  },
-  {
-   "teamId": "1476",
-   "bestLeague": "L5C",
-   "topScorer": {
-    "name": "Vitényi Dávid",
-    "goals": 4
-   },
-   "seasonsCount": 2,
    "matchesPlayed": 10
   },
   {
    "teamId": "1532",
    "bestLeague": "L5A",
    "topScorer": {
-    "name": "Czibula Márk Milán",
+    "name": "Kalapos Titusz",
     "goals": 3
    },
    "seasonsCount": 2,
@@ -2644,7 +2641,7 @@
    "teamId": "1561",
    "bestLeague": "L5E",
    "topScorer": {
-    "name": "Kozák Márton",
+    "name": "Gergely Szilárd",
     "goals": 3
    },
    "seasonsCount": 1,
@@ -2658,7 +2655,7 @@
     "goals": 5
    },
    "seasonsCount": 3,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   }
  ]
 }

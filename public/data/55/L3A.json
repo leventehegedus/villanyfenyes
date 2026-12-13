@@ -69,14 +69,14 @@
   {
    "position": 1,
    "teamId": "1480",
-   "played": 9,
-   "won": 9,
+   "played": 10,
+   "won": 10,
    "drawn": 0,
    "lost": 0,
-   "goalsFor": 65,
-   "goalsAgainst": 30,
-   "goalDiff": 35,
-   "points": 27,
+   "goalsFor": 70,
+   "goalsAgainst": 32,
+   "goalDiff": 38,
+   "points": 30,
    "markers": [
     "winStreak",
     "manyGoals",
@@ -120,13 +120,13 @@
   {
    "position": 4,
    "teamId": "82",
-   "played": 9,
+   "played": 10,
    "won": 6,
    "drawn": 0,
-   "lost": 3,
-   "goalsFor": 58,
-   "goalsAgainst": 41,
-   "goalDiff": 17,
+   "lost": 4,
+   "goalsFor": 60,
+   "goalsAgainst": 46,
+   "goalDiff": 14,
    "points": 18,
    "markers": [
     "manyGoals"
@@ -2482,9 +2482,9 @@
    "awayTeamId": "1480",
    "kickoff": "2026-12-07T18:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 2,
+   "awayGoals": 5,
+   "status": "played",
    "scorers": [
     {
      "name": "Fauszt József",
@@ -2507,7 +2507,7 @@
      "teamId": "1480"
     }
    ],
-   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
+   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
   },
   {
    "id": "57529",
@@ -2520,7 +2520,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
+   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
   },
   {
    "id": "57520",
@@ -2539,7 +2539,7 @@
      "teamId": "176"
     }
    ],
-   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
+   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
   },
   {
    "id": "57524",
@@ -2552,7 +2552,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
+   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
   },
   {
    "id": "x-55-L3A-202612142000-penisz-land-a-polgar-jeno",
@@ -2616,13 +2616,13 @@
     "goals": 15
    },
    "seasonsCount": 3,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "26",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Orosz Dávid",
+    "name": "Zsoldos Áron",
     "goals": 5
    },
    "seasonsCount": 9,
@@ -2646,7 +2646,7 @@
     "goals": 6
    },
    "seasonsCount": 31,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "165",

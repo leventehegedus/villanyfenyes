@@ -2349,7 +2349,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
+   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
   },
   {
    "id": "57548",
@@ -2362,7 +2362,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
+   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
   },
   {
    "id": "57295",
@@ -2411,26 +2411,26 @@
    "scorers": [
     {
      "name": "Juhász Gábor",
-     "teamId": "138",
-     "goals": 6
+     "goals": 6,
+     "teamId": "138"
     },
     {
      "name": "Zagyva Mátyás",
-     "teamId": "138",
-     "goals": 1
+     "goals": 1,
+     "teamId": "138"
     },
     {
      "name": "Zagyva Márton",
-     "teamId": "138",
-     "goals": 1
+     "goals": 1,
+     "teamId": "138"
     },
     {
      "name": "Szemesi Gábor",
-     "teamId": "156",
-     "goals": 2
+     "goals": 2,
+     "teamId": "156"
     }
    ],
-   "detailFetchedAt": "2026-12-11T23:30:04.916Z"
+   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
   },
   {
    "id": "57563",
@@ -2445,28 +2445,28 @@
    "scorers": [
     {
      "name": "Szilágyi Imre",
-     "goals": 3,
-     "teamId": "51"
+     "teamId": "51",
+     "goals": 3
     },
     {
      "name": "Virág András Bence",
-     "goals": 3,
-     "teamId": "1575"
+     "teamId": "1575",
+     "goals": 3
     },
     {
      "name": "Varga Domonkos",
-     "goals": 1,
-     "teamId": "1575"
+     "teamId": "1575",
+     "goals": 1
     },
     {
      "name": "Nahum Dominik",
-     "goals": 1,
-     "teamId": "1575"
+     "teamId": "1575",
+     "goals": 1
     },
     {
      "name": "Speer Bálint Bence",
-     "goals": 1,
-     "teamId": "1575"
+     "teamId": "1575",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-12T14:47:55.016Z"
@@ -2596,7 +2596,7 @@
    "teamId": "144",
    "bestLeague": "L3B",
    "topScorer": {
-    "name": "Deák Gergő",
+    "name": "Gégény Bálint",
     "goals": 4
    },
    "seasonsCount": 6,
@@ -2626,7 +2626,7 @@
    "teamId": "1495",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Szücs Máté",
+    "name": "Tóth Ábel Csongor",
     "goals": 2
    },
    "seasonsCount": 3,

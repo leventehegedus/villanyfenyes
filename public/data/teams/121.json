@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 7,
-    "drawn": 1,
+    "drawn": 2,
     "lost": 1,
-    "goalsFor": 50,
-    "goalsAgainst": 29,
-    "points": 22
+    "goalsFor": 53,
+    "goalsAgainst": 32,
+    "points": 23
    }
   }
  ],
@@ -141,6 +141,19 @@
     "goalsAgainst": 5,
     "points": 3
    }
+  },
+  {
+   "teamId": "126",
+   "name": "Havankapus6-5",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 1,
+    "lost": 0,
+    "goalsFor": 3,
+    "goalsAgainst": 3,
+    "points": 1
+   }
   }
  ],
  "records": {
@@ -195,7 +208,7 @@
    }
   },
   "unbeaten": {
-   "length": 4,
+   "length": 5,
    "from": {
     "seasonId": 55,
     "league": "L4A",
@@ -208,11 +221,11 @@
    "to": {
     "seasonId": 55,
     "league": "L4A",
-    "matchId": "57393",
-    "kickoff": "2026-11-24T17:00:00.000Z",
-    "opponentId": "1523",
-    "goalsFor": 8,
-    "goalsAgainst": 5
+    "matchId": "57509",
+    "kickoff": "2026-12-07T17:00:00.000Z",
+    "opponentId": "126",
+    "goalsFor": 3,
+    "goalsAgainst": 3
    }
   },
   "loss": {
@@ -240,8 +253,8 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Sánta István Álmos",

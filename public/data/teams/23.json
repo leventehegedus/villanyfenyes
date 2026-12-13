@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L2A",
    "finished": false,
-   "position": 9,
+   "position": 6,
    "teamsInLeague": 12,
-   "marker": "relegation",
+   "marker": null,
    "totals": {
-    "played": 9,
-    "won": 3,
+    "played": 10,
+    "won": 4,
     "drawn": 1,
     "lost": 5,
-    "goalsFor": 44,
-    "goalsAgainst": 42,
-    "points": 10
+    "goalsFor": 53,
+    "goalsAgainst": 48,
+    "points": 13
    }
   },
   {
@@ -403,6 +403,19 @@
     "goalsAgainst": 4,
     "points": 0
    }
+  },
+  {
+   "teamId": "136",
+   "name": "Leverpool",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 9,
+    "goalsAgainst": 6,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -502,8 +515,8 @@
  "cleanSheets": 2,
  "failedToScore": 3,
  "scorers": {
-  "playedMatches": 41,
-  "coveredMatches": 41,
+  "playedMatches": 42,
+  "coveredMatches": 42,
   "rows": [
    {
     "name": "Bokor Gergely",
@@ -513,26 +526,26 @@
    },
    {
     "name": "Békefi Bálint",
-    "goals": 34,
-    "matches": 19,
-    "hatTricks": 4
+    "goals": 37,
+    "matches": 20,
+    "hatTricks": 5
    },
    {
     "name": "Korompay Örs",
-    "goals": 34,
-    "matches": 16,
+    "goals": 35,
+    "matches": 17,
     "hatTricks": 3
    },
    {
     "name": "Skrodzki Andrzej",
-    "goals": 27,
-    "matches": 18,
-    "hatTricks": 2
+    "goals": 30,
+    "matches": 19,
+    "hatTricks": 3
    },
    {
     "name": "Vékássy Bendegúz",
-    "goals": 22,
-    "matches": 15,
+    "goals": 24,
+    "matches": 16,
     "hatTricks": 2
    },
    {

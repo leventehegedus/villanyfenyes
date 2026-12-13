@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L5E",
    "finished": false,
-   "position": 8,
+   "position": 6,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
-    "won": 3,
+    "played": 10,
+    "won": 4,
     "drawn": 1,
     "lost": 5,
-    "goalsFor": 57,
-    "goalsAgainst": 66,
-    "points": 10
+    "goalsFor": 64,
+    "goalsAgainst": 68,
+    "points": 13
    }
   }
  ],
@@ -141,6 +141,19 @@
     "goalsAgainst": 9,
     "points": 0
    }
+  },
+  {
+   "teamId": "1536",
+   "name": "SFAC",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 7,
+    "goalsAgainst": 2,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -240,31 +253,31 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Simon Brúnó",
-    "goals": 12,
+    "goals": 15,
+    "matches": 7,
+    "hatTricks": 3
+   },
+   {
+    "name": "Vitényi Dávid",
+    "goals": 11,
     "matches": 6,
     "hatTricks": 2
    },
    {
-    "name": "Vitényi Dávid",
-    "goals": 10,
-    "matches": 5,
-    "hatTricks": 2
-   },
-   {
     "name": "Czövek Marcell",
-    "goals": 6,
-    "matches": 4,
+    "goals": 8,
+    "matches": 5,
     "hatTricks": 0
    },
    {
     "name": "Faludi Mátyás",
-    "goals": 4,
-    "matches": 3,
+    "goals": 5,
+    "matches": 4,
     "hatTricks": 0
    },
    {

@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L5E",
    "finished": false,
-   "position": 6,
+   "position": 4,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
-    "won": 4,
+    "played": 10,
+    "won": 5,
     "drawn": 2,
     "lost": 3,
-    "goalsFor": 42,
-    "goalsAgainst": 37,
-    "points": 14
+    "goalsFor": 48,
+    "goalsAgainst": 40,
+    "points": 17
    }
   }
  ],
@@ -141,6 +141,19 @@
     "goalsAgainst": 7,
     "points": 0
    }
+  },
+  {
+   "teamId": "193",
+   "name": "Boccs-boccs",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 6,
+    "goalsAgainst": 3,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -240,18 +253,18 @@
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
+   {
+    "name": "Le Ngoc Thai",
+    "goals": 11,
+    "matches": 6,
+    "hatTricks": 2
+   },
    {
     "name": "Kányádi Richárd",
     "goals": 10,
-    "matches": 5,
-    "hatTricks": 1
-   },
-   {
-    "name": "Le Ngoc Thai",
-    "goals": 8,
     "matches": 5,
     "hatTricks": 1
    },
@@ -263,8 +276,8 @@
    },
    {
     "name": "Pataki Dávid",
-    "goals": 3,
-    "matches": 3,
+    "goals": 4,
+    "matches": 4,
     "hatTricks": 0
    },
    {
@@ -294,6 +307,18 @@
    {
     "name": "Scholtz Bálint András",
     "goals": 2,
+    "matches": 1,
+    "hatTricks": 0
+   },
+   {
+    "name": "Aradi Péter István",
+    "goals": 1,
+    "matches": 1,
+    "hatTricks": 0
+   },
+   {
+    "name": "Székely Bendegúz",
+    "goals": 1,
     "matches": 1,
     "hatTricks": 0
    }

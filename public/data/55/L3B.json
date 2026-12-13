@@ -2451,28 +2451,28 @@
    "scorers": [
     {
      "name": "Dányi Gellért",
-     "goals": 2,
-     "teamId": "30"
+     "teamId": "30",
+     "goals": 2
     },
     {
      "name": "Stift Máté Kálmán",
-     "goals": 2,
-     "teamId": "30"
+     "teamId": "30",
+     "goals": 2
     },
     {
      "name": "Méhes Levente",
-     "goals": 2,
-     "teamId": "30"
+     "teamId": "30",
+     "goals": 2
     },
     {
      "name": "Xeravits Domonkos",
-     "goals": 1,
-     "teamId": "30"
+     "teamId": "30",
+     "goals": 1
     },
     {
      "name": "Balázs Ádám Makk",
-     "goals": 2,
-     "teamId": "72"
+     "teamId": "72",
+     "goals": 2
     }
    ],
    "detailFetchedAt": "2026-12-12T14:47:55.016Z"
@@ -2543,7 +2543,7 @@
      "teamId": "190"
     }
    ],
-   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
+   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
   },
   {
    "id": "x-55-L3B-202612141700-budai-bombazok-egri-kulonitmeny",

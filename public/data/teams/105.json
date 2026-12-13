@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 6,
     "drawn": 0,
-    "lost": 3,
-    "goalsFor": 62,
-    "goalsAgainst": 43,
+    "lost": 4,
+    "goalsFor": 66,
+    "goalsAgainst": 50,
     "points": 18
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 8,
     "points": 0
    }
+  },
+  {
+   "teamId": "24",
+   "name": "A jó, a rossz és a dagadt",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 4,
+    "goalsAgainst": 7,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -156,11 +169,11 @@
   "biggestDefeat": {
    "seasonId": 55,
    "league": "L5B",
-   "matchId": "57478",
-   "kickoff": "2026-11-23T21:00:00.000Z",
-   "opponentId": "1483",
-   "goalsFor": 6,
-   "goalsAgainst": 8
+   "matchId": "57578",
+   "kickoff": "2026-12-07T18:00:00.000Z",
+   "opponentId": "24",
+   "goalsFor": 4,
+   "goalsAgainst": 7
   },
   "highestScoring": {
    "seasonId": 55,
@@ -216,7 +229,7 @@
    }
   },
   "loss": {
-   "length": 1,
+   "length": 2,
    "from": {
     "seasonId": 55,
     "league": "L5B",
@@ -229,34 +242,34 @@
    "to": {
     "seasonId": 55,
     "league": "L5B",
-    "matchId": "57478",
-    "kickoff": "2026-11-23T21:00:00.000Z",
-    "opponentId": "1483",
-    "goalsFor": 6,
-    "goalsAgainst": 8
+    "matchId": "57578",
+    "kickoff": "2026-12-07T18:00:00.000Z",
+    "opponentId": "24",
+    "goalsFor": 4,
+    "goalsAgainst": 7
    }
   }
  },
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Luter Alfonz Balázs",
-    "goals": 19,
-    "matches": 8,
+    "goals": 21,
+    "matches": 9,
     "hatTricks": 3
    },
    {
-    "name": "Isó Gábor",
-    "goals": 13,
-    "matches": 7,
+    "name": "Sárvári Tamás",
+    "goals": 15,
+    "matches": 8,
     "hatTricks": 2
    },
    {
-    "name": "Sárvári Tamás",
+    "name": "Isó Gábor",
     "goals": 13,
     "matches": 7,
     "hatTricks": 2
