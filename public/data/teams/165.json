@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 4,
     "drawn": 2,
-    "lost": 4,
+    "lost": 5,
     "goalsFor": 51,
-    "goalsAgainst": 57,
+    "goalsAgainst": 62,
     "points": 14
    }
   }
@@ -154,6 +154,19 @@
     "goalsAgainst": 6,
     "points": 1
    }
+  },
+  {
+   "teamId": "176",
+   "name": "KrumpliVanEladó",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 0,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -251,10 +264,10 @@
   }
  },
  "cleanSheets": 0,
- "failedToScore": 0,
+ "failedToScore": 1,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Bartha Gyula Gergely",

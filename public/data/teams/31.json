@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L2B",
    "finished": false,
-   "position": 12,
+   "position": 10,
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 10,
-    "won": 1,
+    "played": 11,
+    "won": 2,
     "drawn": 1,
     "lost": 8,
-    "goalsFor": 32,
-    "goalsAgainst": 52,
-    "points": 4
+    "goalsFor": 39,
+    "goalsAgainst": 58,
+    "points": 7
    }
   }
  ],
@@ -154,6 +154,19 @@
     "goalsAgainst": 4,
     "points": 0
    }
+  },
+  {
+   "teamId": "197",
+   "name": "Ridomil SC",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 7,
+    "goalsAgainst": 6,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -191,20 +204,20 @@
    "from": {
     "seasonId": 55,
     "league": "L2B",
-    "matchId": "56516",
-    "kickoff": "2026-09-02T17:00:00.000Z",
-    "opponentId": "73",
-    "goalsFor": 9,
-    "goalsAgainst": 3
+    "matchId": "57575",
+    "kickoff": "2026-12-11T18:00:00.000Z",
+    "opponentId": "197",
+    "goalsFor": 7,
+    "goalsAgainst": 6
    },
    "to": {
     "seasonId": 55,
     "league": "L2B",
-    "matchId": "56516",
-    "kickoff": "2026-09-02T17:00:00.000Z",
-    "opponentId": "73",
-    "goalsFor": 9,
-    "goalsAgainst": 3
+    "matchId": "57575",
+    "kickoff": "2026-12-11T18:00:00.000Z",
+    "opponentId": "197",
+    "goalsFor": 7,
+    "goalsAgainst": 6
    }
   },
   "unbeaten": {
@@ -212,20 +225,20 @@
    "from": {
     "seasonId": 55,
     "league": "L2B",
-    "matchId": "57093",
-    "kickoff": "2026-10-29T17:00:00.000Z",
-    "opponentId": "123",
+    "matchId": "57575",
+    "kickoff": "2026-12-11T18:00:00.000Z",
+    "opponentId": "197",
     "goalsFor": 7,
-    "goalsAgainst": 7
+    "goalsAgainst": 6
    },
    "to": {
     "seasonId": 55,
     "league": "L2B",
-    "matchId": "57093",
-    "kickoff": "2026-10-29T17:00:00.000Z",
-    "opponentId": "123",
+    "matchId": "57575",
+    "kickoff": "2026-12-11T18:00:00.000Z",
+    "opponentId": "197",
     "goalsFor": 7,
-    "goalsAgainst": 7
+    "goalsAgainst": 6
    }
   },
   "loss": {
@@ -253,19 +266,19 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Hencsei Zsombor",
-    "goals": 8,
-    "matches": 5,
+    "goals": 10,
+    "matches": 6,
     "hatTricks": 1
    },
    {
     "name": "Szabó Gergely",
-    "goals": 6,
-    "matches": 5,
+    "goals": 7,
+    "matches": 6,
     "hatTricks": 0
    },
    {
@@ -281,21 +294,21 @@
     "hatTricks": 1
    },
    {
-    "name": "Káplár Bazil Benedek",
-    "goals": 2,
+    "name": "Kovács Bence",
+    "goals": 4,
     "matches": 2,
     "hatTricks": 0
    },
    {
-    "name": "Kovács Bence",
-    "goals": 2,
-    "matches": 1,
+    "name": "Káplár Bazil Benedek",
+    "goals": 3,
+    "matches": 3,
     "hatTricks": 0
    },
    {
     "name": "Horváth Kristóf",
-    "goals": 1,
-    "matches": 1,
+    "goals": 2,
+    "matches": 2,
     "hatTricks": 0
    },
    {

@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 4,
     "drawn": 2,
-    "lost": 4,
-    "goalsFor": 50,
-    "goalsAgainst": 42,
+    "lost": 5,
+    "goalsFor": 56,
+    "goalsAgainst": 49,
     "points": 14
    }
   },
@@ -468,6 +468,19 @@
     "goalsAgainst": 0,
     "points": 3
    }
+  },
+  {
+   "teamId": "31",
+   "name": "SZIKértelem",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 6,
+    "goalsAgainst": 7,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -567,9 +580,15 @@
  "cleanSheets": 1,
  "failedToScore": 2,
  "scorers": {
-  "playedMatches": 42,
-  "coveredMatches": 42,
+  "playedMatches": 43,
+  "coveredMatches": 43,
   "rows": [
+   {
+    "name": "Ferhan Gábor",
+    "goals": 17,
+    "matches": 8,
+    "hatTricks": 3
+   },
    {
     "name": "Gyurián Gábor",
     "goals": 17,
@@ -577,15 +596,21 @@
     "hatTricks": 2
    },
    {
-    "name": "Ferhan Gábor",
-    "goals": 15,
-    "matches": 7,
-    "hatTricks": 3
+    "name": "Demeter Dávid",
+    "goals": 5,
+    "matches": 5,
+    "hatTricks": 0
    },
    {
     "name": "Kéri Donát",
     "goals": 5,
     "matches": 1,
+    "hatTricks": 1
+   },
+   {
+    "name": "Rideg Tamás",
+    "goals": 5,
+    "matches": 2,
     "hatTricks": 1
    },
    {
@@ -595,19 +620,13 @@
     "hatTricks": 1
    },
    {
-    "name": "Demeter Dávid",
-    "goals": 4,
-    "matches": 4,
+    "name": "Podmaniczki Dénes",
+    "goals": 1,
+    "matches": 1,
     "hatTricks": 0
    },
    {
-    "name": "Rideg Tamás",
-    "goals": 3,
-    "matches": 1,
-    "hatTricks": 1
-   },
-   {
-    "name": "Podmaniczki Dénes",
+    "name": "Reczer Norbert",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0

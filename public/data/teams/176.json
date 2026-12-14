@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 8,
-    "won": 2,
+    "played": 9,
+    "won": 3,
     "drawn": 1,
     "lost": 5,
-    "goalsFor": 26,
+    "goalsFor": 31,
     "goalsAgainst": 43,
-    "points": 7
+    "points": 10
    }
   }
  ],
@@ -128,17 +128,30 @@
     "goalsAgainst": 6,
     "points": 0
    }
+  },
+  {
+   "teamId": "165",
+   "name": "100-as odds",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 0,
+    "points": 3
+   }
   }
  ],
  "records": {
   "biggestWin": {
    "seasonId": 55,
    "league": "L3A",
-   "matchId": "56780",
-   "kickoff": "2026-09-21T18:00:00.000Z",
-   "opponentId": "198",
-   "goalsFor": 6,
-   "goalsAgainst": 1
+   "matchId": "57520",
+   "kickoff": "2026-12-10T18:00:00.000Z",
+   "opponentId": "165",
+   "goalsFor": 5,
+   "goalsAgainst": 0
   },
   "biggestDefeat": {
    "seasonId": 55,
@@ -224,17 +237,17 @@
    }
   }
  },
- "cleanSheets": 0,
+ "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Dr. Altorjay Áron Gellért",
-    "goals": 9,
-    "matches": 5,
-    "hatTricks": 1
+    "goals": 14,
+    "matches": 6,
+    "hatTricks": 2
    },
    {
     "name": "Szőke Bence",

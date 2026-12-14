@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 3,
     "drawn": 1,
-    "lost": 5,
+    "lost": 6,
     "goalsFor": 23,
-    "goalsAgainst": 42,
+    "goalsAgainst": 47,
     "points": 10
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 5,
     "points": 0
    }
+  },
+  {
+   "teamId": "89",
+   "name": "Big bulls fc",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 0,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -238,10 +251,10 @@
   }
  },
  "cleanSheets": 0,
- "failedToScore": 3,
+ "failedToScore": 4,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Kőszegi Gábor",

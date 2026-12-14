@@ -2653,23 +2653,23 @@
    "scorers": [
     {
      "name": "Kiss Balázs",
-     "goals": 5,
-     "teamId": "189"
+     "teamId": "189",
+     "goals": 5
     },
     {
      "name": "Fodor András",
-     "goals": 3,
-     "teamId": "189"
+     "teamId": "189",
+     "goals": 3
     },
     {
      "name": "Márton Tamássy",
-     "goals": 1,
-     "teamId": "189"
+     "teamId": "189",
+     "goals": 1
     },
     {
      "name": "Roland Reményi",
-     "goals": 1,
-     "teamId": "189"
+     "teamId": "189",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-14T07:00:54.408Z"
@@ -2716,7 +2716,7 @@
      "teamId": "1494"
     }
    ],
-   "detailFetchedAt": "2026-12-14T07:00:54.408Z"
+   "detailFetchedAt": "2026-12-14T14:04:24.307Z"
   },
   {
    "id": "57510",
@@ -2789,7 +2789,7 @@
      "teamId": "1515"
     }
    ],
-   "detailFetchedAt": "2026-12-14T07:00:54.408Z"
+   "detailFetchedAt": "2026-12-14T14:04:24.307Z"
   },
   {
    "id": "x-55-L4D-202612142000-pasaref-kozpenz-fc",

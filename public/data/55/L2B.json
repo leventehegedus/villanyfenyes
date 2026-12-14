@@ -50,6 +50,11 @@
    "name": "BallDogs"
   },
   {
+   "id": "31",
+   "siteId": 31,
+   "name": "SZIKértelem"
+  },
+  {
    "id": "73",
    "siteId": 73,
    "name": "Kulákok"
@@ -58,11 +63,6 @@
    "id": "182",
    "siteId": 182,
    "name": "Vergewalti GANG"
-  },
-  {
-   "id": "31",
-   "siteId": 31,
-   "name": "SZIKértelem"
   }
  ],
  "standings": [
@@ -161,13 +161,13 @@
   {
    "position": 7,
    "teamId": "197",
-   "played": 10,
+   "played": 11,
    "won": 4,
    "drawn": 2,
-   "lost": 4,
-   "goalsFor": 50,
-   "goalsAgainst": 42,
-   "goalDiff": 8,
+   "lost": 5,
+   "goalsFor": 56,
+   "goalsAgainst": 49,
+   "goalDiff": 7,
    "points": 14,
    "markers": []
   },
@@ -201,6 +201,21 @@
   },
   {
    "position": 10,
+   "teamId": "31",
+   "played": 11,
+   "won": 2,
+   "drawn": 1,
+   "lost": 8,
+   "goalsFor": 39,
+   "goalsAgainst": 58,
+   "goalDiff": -19,
+   "points": 7,
+   "markers": [
+    "relegation"
+   ]
+  },
+  {
+   "position": 11,
    "teamId": "73",
    "played": 9,
    "won": 2,
@@ -216,7 +231,7 @@
    ]
   },
   {
-   "position": 11,
+   "position": 12,
    "teamId": "182",
    "played": 10,
    "won": 1,
@@ -225,22 +240,6 @@
    "goalsFor": 24,
    "goalsAgainst": 52,
    "goalDiff": -28,
-   "points": 4,
-   "markers": [
-    "lossStreak",
-    "relegation"
-   ]
-  },
-  {
-   "position": 12,
-   "teamId": "31",
-   "played": 10,
-   "won": 1,
-   "drawn": 1,
-   "lost": 8,
-   "goalsFor": 32,
-   "goalsAgainst": 52,
-   "goalDiff": -20,
    "points": 4,
    "markers": [
     "lossStreak",
@@ -2550,8 +2549,14 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
+   "scorers": [
+    {
+     "name": "Korompay Zsombor",
+     "goals": 12,
+     "teamId": "73"
+    }
+   ],
+   "detailFetchedAt": "2026-12-14T14:04:24.307Z"
   },
   {
    "id": "57501",
@@ -2623,10 +2628,35 @@
    "awayTeamId": "197",
    "kickoff": "2026-12-11T18:00:00.000Z",
    "venue": "Bogdánfy_2",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 7,
+   "awayGoals": 6,
+   "status": "played",
    "scorers": [
+    {
+     "name": "Kovács Bence",
+     "goals": 2,
+     "teamId": "31"
+    },
+    {
+     "name": "Hencsei Zsombor",
+     "goals": 2,
+     "teamId": "31"
+    },
+    {
+     "name": "Horváth Kristóf",
+     "goals": 1,
+     "teamId": "31"
+    },
+    {
+     "name": "Káplár Bazil Benedek",
+     "goals": 1,
+     "teamId": "31"
+    },
+    {
+     "name": "Szabó Gergely",
+     "goals": 1,
+     "teamId": "31"
+    },
     {
      "name": "Ferhan Gábor",
      "goals": 2,
@@ -2648,7 +2678,7 @@
      "teamId": "197"
     }
    ],
-   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
+   "detailFetchedAt": "2026-12-14T14:04:24.307Z"
   },
   {
    "id": "x-55-L2B-202612151700-balldogs-dzsum-dzsum",
@@ -2748,7 +2778,7 @@
    "teamId": "220",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Lontai Bendegúz",
+    "name": "Bertold Pék",
     "goals": 5
    },
    "seasonsCount": 16,
@@ -2772,7 +2802,7 @@
     "goals": 6
    },
    "seasonsCount": 30,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "29",
@@ -2795,11 +2825,21 @@
    "matchesPlayed": 10
   },
   {
+   "teamId": "31",
+   "bestLeague": "L2B",
+   "topScorer": {
+    "name": "Szabó Gergely",
+    "goals": 3
+   },
+   "seasonsCount": 16,
+   "matchesPlayed": 11
+  },
+  {
    "teamId": "73",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Hanák Zoltán",
-    "goals": 11
+    "name": "Korompay Zsombor",
+    "goals": 12
    },
    "seasonsCount": 8,
    "matchesPlayed": 9
@@ -2812,16 +2852,6 @@
     "goals": 5
    },
    "seasonsCount": 13,
-   "matchesPlayed": 10
-  },
-  {
-   "teamId": "31",
-   "bestLeague": "L2B",
-   "topScorer": {
-    "name": "Hencsei Zsombor",
-    "goals": 3
-   },
-   "seasonsCount": 16,
    "matchesPlayed": 10
   }
  ]

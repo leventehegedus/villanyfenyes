@@ -135,13 +135,13 @@
   {
    "position": 5,
    "teamId": "165",
-   "played": 10,
+   "played": 11,
    "won": 4,
    "drawn": 2,
-   "lost": 4,
+   "lost": 5,
    "goalsFor": 51,
-   "goalsAgainst": 57,
-   "goalDiff": -6,
+   "goalsAgainst": 62,
+   "goalDiff": -11,
    "points": 14,
    "markers": []
   },
@@ -220,16 +220,15 @@
   {
    "position": 11,
    "teamId": "176",
-   "played": 9,
-   "won": 2,
+   "played": 10,
+   "won": 3,
    "drawn": 1,
    "lost": 6,
-   "goalsFor": 28,
+   "goalsFor": 33,
    "goalsAgainst": 47,
-   "goalDiff": -19,
-   "points": 7,
+   "goalDiff": -14,
+   "points": 10,
    "markers": [
-    "lossStreak",
     "relegation"
    ]
   },
@@ -2522,23 +2521,23 @@
    "scorers": [
     {
      "name": "Hézinger István",
-     "goals": 5,
-     "teamId": "208"
+     "teamId": "208",
+     "goals": 5
     },
     {
      "name": "Szabó György Luis",
-     "goals": 1,
-     "teamId": "208"
+     "teamId": "208",
+     "goals": 1
     },
     {
      "name": "Kocsis Gergő",
-     "goals": 1,
-     "teamId": "208"
+     "teamId": "208",
+     "goals": 1
     },
     {
      "name": "Kasnyik Bence",
-     "goals": 1,
-     "teamId": "208"
+     "teamId": "208",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-14T07:00:54.408Z"
@@ -2550,9 +2549,9 @@
    "awayTeamId": "176",
    "kickoff": "2026-12-10T18:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 0,
+   "awayGoals": 5,
+   "status": "played",
    "scorers": [
     {
      "name": "Dr. Altorjay Áron Gellért",
@@ -2560,7 +2559,7 @@
      "teamId": "176"
     }
    ],
-   "detailFetchedAt": "2026-12-14T07:00:54.408Z"
+   "detailFetchedAt": "2026-12-14T14:04:24.307Z"
   },
   {
    "id": "57524",
@@ -2604,7 +2603,7 @@
      "teamId": "26"
     }
    ],
-   "detailFetchedAt": "2026-12-14T07:00:54.408Z"
+   "detailFetchedAt": "2026-12-14T14:04:24.307Z"
   },
   {
    "id": "x-55-L3A-202612142000-penisz-land-a-polgar-jeno",
@@ -2708,7 +2707,7 @@
     "goals": 9
    },
    "seasonsCount": 16,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "161",
@@ -2768,7 +2767,7 @@
     "goals": 5
    },
    "seasonsCount": 25,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "208",

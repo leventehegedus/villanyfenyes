@@ -2414,33 +2414,33 @@
    "scorers": [
     {
      "name": "Révész Levente",
-     "goals": 3,
-     "teamId": "152"
+     "teamId": "152",
+     "goals": 3
     },
     {
      "name": "Batizi Bence",
-     "goals": 3,
-     "teamId": "152"
+     "teamId": "152",
+     "goals": 3
     },
     {
      "name": "Szita Dániel",
-     "goals": 1,
-     "teamId": "152"
+     "teamId": "152",
+     "goals": 1
     },
     {
      "name": "Kalenda Mihály",
-     "goals": 1,
-     "teamId": "152"
+     "teamId": "152",
+     "goals": 1
     },
     {
      "name": "Ilyés József",
-     "goals": 1,
-     "teamId": "152"
+     "teamId": "152",
+     "goals": 1
     },
     {
      "name": "Kocsis Gellért",
-     "goals": 6,
-     "teamId": "1523"
+     "teamId": "1523",
+     "goals": 6
     }
    ],
    "detailFetchedAt": "2026-12-14T07:00:54.408Z"
@@ -2567,7 +2567,7 @@
    "teamId": "126",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Himics Dávid",
+    "name": "Ádám Zsuga",
     "goals": 6
    },
    "seasonsCount": 10,
@@ -2587,7 +2587,7 @@
    "teamId": "36",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Fazakas Csaba",
+    "name": "Sziráki Tamás",
     "goals": 5
    },
    "seasonsCount": 5,
@@ -2607,7 +2607,7 @@
    "teamId": "1471",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Daróczi Péter",
+    "name": "Szabó Tamás",
     "goals": 3
    },
    "seasonsCount": 4,

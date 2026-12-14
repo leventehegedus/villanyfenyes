@@ -2348,7 +2348,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-14T07:00:54.408Z"
+   "detailFetchedAt": "2026-12-14T14:04:24.307Z"
   },
   {
    "id": "57548",
@@ -2363,28 +2363,28 @@
    "scorers": [
     {
      "name": "Czövek Soma Attila",
-     "goals": 1,
-     "teamId": "155"
+     "teamId": "155",
+     "goals": 1
     },
     {
      "name": "Bilicki Vilmos",
-     "goals": 1,
-     "teamId": "155"
+     "teamId": "155",
+     "goals": 1
     },
     {
      "name": "Fazekas István",
-     "goals": 1,
-     "teamId": "155"
+     "teamId": "155",
+     "goals": 1
     },
     {
      "name": "Szalaji Gábor",
-     "goals": 1,
-     "teamId": "155"
+     "teamId": "155",
+     "goals": 1
     },
     {
      "name": "Ander Leon",
-     "goals": 1,
-     "teamId": "155"
+     "teamId": "155",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-14T07:00:54.408Z"
@@ -2436,23 +2436,23 @@
    "scorers": [
     {
      "name": "Juhász Gábor",
-     "goals": 6,
-     "teamId": "138"
+     "teamId": "138",
+     "goals": 6
     },
     {
      "name": "Zagyva Mátyás",
-     "goals": 1,
-     "teamId": "138"
+     "teamId": "138",
+     "goals": 1
     },
     {
      "name": "Zagyva Márton",
-     "goals": 1,
-     "teamId": "138"
+     "teamId": "138",
+     "goals": 1
     },
     {
      "name": "Szemesi Gábor",
-     "goals": 2,
-     "teamId": "156"
+     "teamId": "156",
+     "goals": 2
     }
    ],
    "detailFetchedAt": "2026-12-14T07:00:54.408Z"
@@ -2651,7 +2651,7 @@
    "teamId": "1495",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Szücs Máté",
+    "name": "Erdős Péter Zsombot",
     "goals": 2
    },
    "seasonsCount": 3,
