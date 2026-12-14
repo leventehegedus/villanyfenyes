@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L4D",
    "finished": false,
-   "position": 8,
+   "position": 5,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
-    "won": 3,
+    "played": 9,
+    "won": 4,
     "drawn": 0,
     "lost": 5,
-    "goalsFor": 42,
-    "goalsAgainst": 61,
-    "points": 9
+    "goalsFor": 52,
+    "goalsAgainst": 66,
+    "points": 12
    }
   }
  ],
@@ -128,17 +128,30 @@
     "goalsAgainst": 6,
     "points": 3
    }
+  },
+  {
+   "teamId": "1528",
+   "name": "A Focicsapat",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 10,
+    "goalsAgainst": 5,
+    "points": 3
+   }
   }
  ],
  "records": {
   "biggestWin": {
    "seasonId": 55,
    "league": "L4D",
-   "matchId": "57251",
-   "kickoff": "2026-11-11T19:00:00.000Z",
-   "opponentId": "1537",
+   "matchId": "57526",
+   "kickoff": "2026-12-08T17:00:00.000Z",
+   "opponentId": "1528",
    "goalsFor": 10,
-   "goalsAgainst": 6
+   "goalsAgainst": 5
   },
   "biggestDefeat": {
    "seasonId": 55,
@@ -161,7 +174,7 @@
  },
  "streaks": {
   "win": {
-   "length": 2,
+   "length": 3,
    "from": {
     "seasonId": 55,
     "league": "L4D",
@@ -174,15 +187,15 @@
    "to": {
     "seasonId": 55,
     "league": "L4D",
-    "matchId": "57466",
-    "kickoff": "2026-12-02T17:00:00.000Z",
-    "opponentId": "221",
-    "goalsFor": 8,
-    "goalsAgainst": 6
+    "matchId": "57526",
+    "kickoff": "2026-12-08T17:00:00.000Z",
+    "opponentId": "1528",
+    "goalsFor": 10,
+    "goalsAgainst": 5
    }
   },
   "unbeaten": {
-   "length": 2,
+   "length": 3,
    "from": {
     "seasonId": 55,
     "league": "L4D",
@@ -195,11 +208,11 @@
    "to": {
     "seasonId": 55,
     "league": "L4D",
-    "matchId": "57466",
-    "kickoff": "2026-12-02T17:00:00.000Z",
-    "opponentId": "221",
-    "goalsFor": 8,
-    "goalsAgainst": 6
+    "matchId": "57526",
+    "kickoff": "2026-12-08T17:00:00.000Z",
+    "opponentId": "1528",
+    "goalsFor": 10,
+    "goalsAgainst": 5
    }
   },
   "loss": {
@@ -227,25 +240,31 @@
  "cleanSheets": 0,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Kiss Balázs",
-    "goals": 6,
-    "matches": 2,
+    "goals": 11,
+    "matches": 3,
+    "hatTricks": 2
+   },
+   {
+    "name": "Fodor András",
+    "goals": 5,
+    "matches": 3,
     "hatTricks": 1
    },
    {
     "name": "Roland Reményi",
-    "goals": 4,
-    "matches": 2,
+    "goals": 5,
+    "matches": 3,
     "hatTricks": 1
    },
    {
     "name": "Márton Tamássy",
-    "goals": 3,
-    "matches": 2,
+    "goals": 4,
+    "matches": 3,
     "hatTricks": 0
    },
    {
@@ -253,12 +272,6 @@
     "goals": 3,
     "matches": 1,
     "hatTricks": 1
-   },
-   {
-    "name": "Fodor András",
-    "goals": 2,
-    "matches": 2,
-    "hatTricks": 0
    },
    {
     "name": "Oroszlán Gábor",

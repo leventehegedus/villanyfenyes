@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 7,
+    "played": 8,
     "won": 0,
     "drawn": 0,
-    "lost": 7,
+    "lost": 8,
     "goalsFor": 19,
-    "goalsAgainst": 40,
+    "goalsAgainst": 45,
     "points": 0
    }
   }
@@ -115,6 +115,19 @@
     "goalsAgainst": 4,
     "points": 0
    }
+  },
+  {
+   "teamId": "147",
+   "name": "GABSZK",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 0,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -122,11 +135,11 @@
   "biggestDefeat": {
    "seasonId": 55,
    "league": "L4C",
-   "matchId": "56565",
-   "kickoff": "2026-09-08T19:00:00.000Z",
-   "opponentId": "173",
-   "goalsFor": 2,
-   "goalsAgainst": 7
+   "matchId": "57547",
+   "kickoff": "2026-12-08T20:00:00.000Z",
+   "opponentId": "147",
+   "goalsFor": 0,
+   "goalsAgainst": 5
   },
   "highestScoring": {
    "seasonId": 55,
@@ -142,7 +155,7 @@
   "win": null,
   "unbeaten": null,
   "loss": {
-   "length": 7,
+   "length": 8,
    "from": {
     "seasonId": 55,
     "league": "L4C",
@@ -155,19 +168,19 @@
    "to": {
     "seasonId": 55,
     "league": "L4C",
-    "matchId": "57461",
-    "kickoff": "2026-12-01T19:00:00.000Z",
-    "opponentId": "1513",
-    "goalsFor": 2,
-    "goalsAgainst": 4
+    "matchId": "57547",
+    "kickoff": "2026-12-08T20:00:00.000Z",
+    "opponentId": "147",
+    "goalsFor": 0,
+    "goalsAgainst": 5
    }
   }
  },
  "cleanSheets": 0,
- "failedToScore": 0,
+ "failedToScore": 1,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
+  "playedMatches": 8,
+  "coveredMatches": 8,
   "rows": [
    {
     "name": "Anderla Róbert",

@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
-    "won": 2,
+    "played": 10,
+    "won": 3,
     "drawn": 2,
     "lost": 5,
-    "goalsFor": 37,
+    "goalsFor": 42,
     "goalsAgainst": 65,
-    "points": 8
+    "points": 11
    }
   }
  ],
@@ -141,17 +141,30 @@
     "goalsAgainst": 4,
     "points": 1
    }
+  },
+  {
+   "teamId": "1484",
+   "name": "Lábazati hibák",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 0,
+    "points": 3
+   }
   }
  ],
  "records": {
   "biggestWin": {
    "seasonId": 55,
    "league": "L5D",
-   "matchId": "56781",
-   "kickoff": "2026-10-21T17:00:00.000Z",
-   "opponentId": "144",
-   "goalsFor": 7,
-   "goalsAgainst": 4
+   "matchId": "57548",
+   "kickoff": "2026-12-08T17:00:00.000Z",
+   "opponentId": "1484",
+   "goalsFor": 5,
+   "goalsAgainst": 0
   },
   "biggestDefeat": {
    "seasonId": 55,
@@ -178,20 +191,20 @@
    "from": {
     "seasonId": 55,
     "league": "L5D",
-    "matchId": "56781",
-    "kickoff": "2026-10-21T17:00:00.000Z",
-    "opponentId": "144",
-    "goalsFor": 7,
-    "goalsAgainst": 4
+    "matchId": "57548",
+    "kickoff": "2026-12-08T17:00:00.000Z",
+    "opponentId": "1484",
+    "goalsFor": 5,
+    "goalsAgainst": 0
    },
    "to": {
     "seasonId": 55,
     "league": "L5D",
-    "matchId": "56781",
-    "kickoff": "2026-10-21T17:00:00.000Z",
-    "opponentId": "144",
-    "goalsFor": 7,
-    "goalsAgainst": 4
+    "matchId": "57548",
+    "kickoff": "2026-12-08T17:00:00.000Z",
+    "opponentId": "1484",
+    "goalsFor": 5,
+    "goalsAgainst": 0
    }
   },
   "unbeaten": {
@@ -199,20 +212,20 @@
    "from": {
     "seasonId": 55,
     "league": "L5D",
-    "matchId": "56781",
-    "kickoff": "2026-10-21T17:00:00.000Z",
-    "opponentId": "144",
-    "goalsFor": 7,
+    "matchId": "57379",
+    "kickoff": "2026-11-26T18:00:00.000Z",
+    "opponentId": "156",
+    "goalsFor": 4,
     "goalsAgainst": 4
    },
    "to": {
     "seasonId": 55,
     "league": "L5D",
-    "matchId": "57192",
-    "kickoff": "2026-11-05T17:00:00.000Z",
-    "opponentId": "195",
-    "goalsFor": 4,
-    "goalsAgainst": 4
+    "matchId": "57548",
+    "kickoff": "2026-12-08T17:00:00.000Z",
+    "opponentId": "1484",
+    "goalsFor": 5,
+    "goalsAgainst": 0
    }
   },
   "loss": {
@@ -237,11 +250,11 @@
    }
   }
  },
- "cleanSheets": 0,
+ "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Fehér Bálint",
@@ -257,24 +270,36 @@
    },
    {
     "name": "Czövek Soma Attila",
-    "goals": 4,
-    "matches": 2,
+    "goals": 5,
+    "matches": 3,
     "hatTricks": 1
    },
    {
     "name": "Ander Leon",
-    "goals": 2,
-    "matches": 1,
-    "hatTricks": 0
-   },
-   {
-    "name": "Szalaji Gábor",
-    "goals": 2,
+    "goals": 3,
     "matches": 2,
     "hatTricks": 0
    },
    {
+    "name": "Szalaji Gábor",
+    "goals": 3,
+    "matches": 3,
+    "hatTricks": 0
+   },
+   {
+    "name": "Bilicki Vilmos",
+    "goals": 1,
+    "matches": 1,
+    "hatTricks": 0
+   },
+   {
     "name": "Bodnár Bálint",
+    "goals": 1,
+    "matches": 1,
+    "hatTricks": 0
+   },
+   {
+    "name": "Fazekas István",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0

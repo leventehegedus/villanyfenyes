@@ -25,6 +25,11 @@
    "name": "Polak Kiddos"
   },
   {
+   "id": "189",
+   "siteId": 189,
+   "name": "Al-Kaloida"
+  },
+  {
    "id": "221",
    "siteId": 221,
    "name": "Káptalan"
@@ -38,11 +43,6 @@
    "id": "50",
    "siteId": 50,
    "name": "Goats FC"
-  },
-  {
-   "id": "189",
-   "siteId": 189,
-   "name": "Al-Kaloida"
   },
   {
    "id": "1494",
@@ -134,6 +134,22 @@
   },
   {
    "position": 5,
+   "teamId": "189",
+   "played": 10,
+   "won": 5,
+   "drawn": 0,
+   "lost": 5,
+   "goalsFor": 65,
+   "goalsAgainst": 73,
+   "goalDiff": -8,
+   "points": 15,
+   "markers": [
+    "winStreak",
+    "manyGoals"
+   ]
+  },
+  {
+   "position": 6,
    "teamId": "221",
    "played": 10,
    "won": 4,
@@ -148,20 +164,20 @@
    ]
   },
   {
-   "position": 6,
+   "position": 7,
    "teamId": "1528",
-   "played": 9,
+   "played": 10,
    "won": 4,
    "drawn": 1,
-   "lost": 4,
-   "goalsFor": 36,
-   "goalsAgainst": 50,
-   "goalDiff": -14,
+   "lost": 5,
+   "goalsFor": 41,
+   "goalsAgainst": 60,
+   "goalDiff": -19,
    "points": 13,
    "markers": []
   },
   {
-   "position": 7,
+   "position": 8,
    "teamId": "50",
    "played": 10,
    "won": 3,
@@ -173,21 +189,6 @@
    "points": 12,
    "markers": [
     "manyGoals"
-   ]
-  },
-  {
-   "position": 8,
-   "teamId": "189",
-   "played": 9,
-   "won": 4,
-   "drawn": 0,
-   "lost": 5,
-   "goalsFor": 55,
-   "goalsAgainst": 68,
-   "goalDiff": -13,
-   "points": 12,
-   "markers": [
-    "winStreak"
    ]
   },
   {
@@ -2646,9 +2647,9 @@
    "awayTeamId": "1528",
    "kickoff": "2026-12-08T17:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 10,
+   "awayGoals": 5,
+   "status": "played",
    "scorers": [
     {
      "name": "Kiss Balázs",
@@ -2671,7 +2672,7 @@
      "teamId": "189"
     }
    ],
-   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
+   "detailFetchedAt": "2026-12-14T07:00:54.408Z"
   },
   {
    "id": "57517",
@@ -2715,7 +2716,7 @@
      "teamId": "1494"
     }
    ],
-   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
+   "detailFetchedAt": "2026-12-14T07:00:54.408Z"
   },
   {
    "id": "57510",
@@ -2730,23 +2731,23 @@
    "scorers": [
     {
      "name": "Bacsó Krisztián",
-     "goals": 2,
-     "teamId": "33"
+     "teamId": "33",
+     "goals": 2
     },
     {
      "name": "Marosi Marcell",
-     "goals": 1,
-     "teamId": "33"
+     "teamId": "33",
+     "goals": 1
     },
     {
      "name": "Lukács Zénó",
-     "goals": 4,
-     "teamId": "96"
+     "teamId": "96",
+     "goals": 4
     },
     {
      "name": "Jakab Máté",
-     "goals": 1,
-     "teamId": "96"
+     "teamId": "96",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-13T21:35:24.385Z"
@@ -2788,7 +2789,7 @@
      "teamId": "1515"
     }
    ],
-   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
+   "detailFetchedAt": "2026-12-14T07:00:54.408Z"
   },
   {
    "id": "x-55-L4D-202612142000-pasaref-kozpenz-fc",
@@ -2885,6 +2886,16 @@
    "matchesPlayed": 10
   },
   {
+   "teamId": "189",
+   "bestLeague": "L3A",
+   "topScorer": {
+    "name": "Kiss Balázs",
+    "goals": 5
+   },
+   "seasonsCount": 26,
+   "matchesPlayed": 10
+  },
+  {
    "teamId": "221",
    "bestLeague": "L4D",
    "topScorer": {
@@ -2902,7 +2913,7 @@
     "goals": 9
    },
    "seasonsCount": 2,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "50",
@@ -2913,16 +2924,6 @@
    },
    "seasonsCount": 7,
    "matchesPlayed": 10
-  },
-  {
-   "teamId": "189",
-   "bestLeague": "L3A",
-   "topScorer": {
-    "name": "Kiss Balázs",
-    "goals": 5
-   },
-   "seasonsCount": 26,
-   "matchesPlayed": 9
   },
   {
    "teamId": "1494",

@@ -15,14 +15,14 @@
    "name": "no czuczor no party"
   },
   {
-   "id": "119",
-   "siteId": 119,
-   "name": "Egri Különítmény"
-  },
-  {
    "id": "190",
    "siteId": 190,
    "name": "Csibészek"
+  },
+  {
+   "id": "119",
+   "siteId": 119,
+   "name": "Egri Különítmény"
   },
   {
    "id": "146",
@@ -102,6 +102,22 @@
   },
   {
    "position": 3,
+   "teamId": "190",
+   "played": 10,
+   "won": 6,
+   "drawn": 2,
+   "lost": 2,
+   "goalsFor": 46,
+   "goalsAgainst": 33,
+   "goalDiff": 13,
+   "points": 20,
+   "markers": [
+    "winStreak",
+    "fewConceded"
+   ]
+  },
+  {
+   "position": 4,
    "teamId": "119",
    "played": 10,
    "won": 6,
@@ -111,21 +127,6 @@
    "goalsAgainst": 35,
    "goalDiff": 21,
    "points": 18,
-   "markers": [
-    "fewConceded"
-   ]
-  },
-  {
-   "position": 4,
-   "teamId": "190",
-   "played": 9,
-   "won": 5,
-   "drawn": 2,
-   "lost": 2,
-   "goalsFor": 37,
-   "goalsAgainst": 28,
-   "goalDiff": 9,
-   "points": 17,
    "markers": [
     "fewConceded"
    ]
@@ -191,13 +192,13 @@
   {
    "position": 9,
    "teamId": "162",
-   "played": 9,
+   "played": 10,
    "won": 4,
    "drawn": 0,
-   "lost": 5,
-   "goalsFor": 39,
-   "goalsAgainst": 47,
-   "goalDiff": -8,
+   "lost": 6,
+   "goalsFor": 44,
+   "goalsAgainst": 56,
+   "goalDiff": -12,
    "points": 12,
    "markers": [
     "lossStreak"
@@ -2490,23 +2491,23 @@
    "scorers": [
     {
      "name": "Kálnai Máté",
-     "goals": 5,
-     "teamId": "98"
+     "teamId": "98",
+     "goals": 5
     },
     {
      "name": "Kerkovits Ágoston",
-     "goals": 2,
-     "teamId": "146"
+     "teamId": "146",
+     "goals": 2
     },
     {
      "name": "Alács Mihály",
-     "goals": 1,
-     "teamId": "146"
+     "teamId": "146",
+     "goals": 1
     },
     {
      "name": "Tucsek Dávid",
-     "goals": 1,
-     "teamId": "146"
+     "teamId": "146",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-13T21:35:24.385Z"
@@ -2518,9 +2519,9 @@
    "awayTeamId": "190",
    "kickoff": "2026-12-08T18:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 5,
+   "awayGoals": 9,
+   "status": "played",
    "scorers": [
     {
      "name": "Szalai Ádám",
@@ -2543,7 +2544,7 @@
      "teamId": "190"
     }
    ],
-   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
+   "detailFetchedAt": "2026-12-14T07:00:54.408Z"
   },
   {
    "id": "x-55-L3B-202612141700-budai-bombazok-egri-kulonitmeny",
@@ -2620,6 +2621,16 @@
    "matchesPlayed": 10
   },
   {
+   "teamId": "190",
+   "bestLeague": "L2A",
+   "topScorer": {
+    "name": "Sörös Balázs",
+    "goals": 6
+   },
+   "seasonsCount": 23,
+   "matchesPlayed": 10
+  },
+  {
    "teamId": "119",
    "bestLeague": "L2A",
    "topScorer": {
@@ -2628,16 +2639,6 @@
    },
    "seasonsCount": 4,
    "matchesPlayed": 10
-  },
-  {
-   "teamId": "190",
-   "bestLeague": "L2A",
-   "topScorer": {
-    "name": "Sörös Balázs",
-    "goals": 6
-   },
-   "seasonsCount": 23,
-   "matchesPlayed": 9
   },
   {
    "teamId": "146",
@@ -2687,7 +2688,7 @@
     "goals": 4
    },
    "seasonsCount": 23,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "27",

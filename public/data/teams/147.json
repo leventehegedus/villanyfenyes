@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L4C",
    "finished": false,
-   "position": 2,
+   "position": 1,
    "teamsInLeague": 12,
    "marker": "promotion",
    "totals": {
-    "played": 10,
-    "won": 8,
+    "played": 11,
+    "won": 9,
     "drawn": 1,
     "lost": 1,
-    "goalsFor": 44,
+    "goalsFor": 49,
     "goalsAgainst": 21,
-    "points": 25
+    "points": 28
    }
   }
  ],
@@ -154,6 +154,19 @@
     "goalsAgainst": 1,
     "points": 3
    }
+  },
+  {
+   "teamId": "137",
+   "name": "BCE-PhD GoalBreakers",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 0,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -250,11 +263,11 @@
    }
   }
  },
- "cleanSheets": 0,
+ "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Nagy Kristóf",

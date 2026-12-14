@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L4B",
    "finished": false,
-   "position": 2,
+   "position": 1,
    "teamsInLeague": 12,
    "marker": "promotion",
    "totals": {
-    "played": 10,
-    "won": 8,
+    "played": 11,
+    "won": 9,
     "drawn": 1,
     "lost": 1,
-    "goalsFor": 44,
-    "goalsAgainst": 25,
-    "points": 25
+    "goalsFor": 54,
+    "goalsAgainst": 27,
+    "points": 28
    }
   }
  ],
@@ -154,17 +154,30 @@
     "goalsAgainst": 4,
     "points": 0
    }
+  },
+  {
+   "teamId": "130",
+   "name": "VIKtory FC",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 10,
+    "goalsAgainst": 2,
+    "points": 3
+   }
   }
  ],
  "records": {
   "biggestWin": {
    "seasonId": 55,
    "league": "L4B",
-   "matchId": "57026",
-   "kickoff": "2026-10-19T17:00:00.000Z",
-   "opponentId": "32",
-   "goalsFor": 6,
-   "goalsAgainst": 1
+   "matchId": "57559",
+   "kickoff": "2026-12-08T19:00:00.000Z",
+   "opponentId": "130",
+   "goalsFor": 10,
+   "goalsAgainst": 2
   },
   "biggestDefeat": {
    "seasonId": 55,
@@ -178,11 +191,11 @@
   "highestScoring": {
    "seasonId": 55,
    "league": "L4B",
-   "matchId": "57350",
-   "kickoff": "2026-11-18T17:00:00.000Z",
-   "opponentId": "1508",
-   "goalsFor": 5,
-   "goalsAgainst": 5
+   "matchId": "57559",
+   "kickoff": "2026-12-08T19:00:00.000Z",
+   "opponentId": "130",
+   "goalsFor": 10,
+   "goalsAgainst": 2
   }
  },
  "streaks": {
@@ -253,13 +266,19 @@
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Pusztai Dániel",
-    "goals": 11,
-    "matches": 5,
+    "goals": 15,
+    "matches": 6,
+    "hatTricks": 3
+   },
+   {
+    "name": "Csupor Albert Dezső",
+    "goals": 9,
+    "matches": 4,
     "hatTricks": 2
    },
    {
@@ -269,15 +288,15 @@
     "hatTricks": 0
    },
    {
-    "name": "Csupor Albert Dezső",
-    "goals": 6,
-    "matches": 3,
-    "hatTricks": 1
-   },
-   {
     "name": "Pusztai Bertalan",
     "goals": 5,
     "matches": 4,
+    "hatTricks": 0
+   },
+   {
+    "name": "Kenéz Holczer",
+    "goals": 3,
+    "matches": 2,
     "hatTricks": 0
    },
    {
@@ -290,6 +309,12 @@
     "name": "Plugor Zsombor",
     "goals": 3,
     "matches": 2,
+    "hatTricks": 0
+   },
+   {
+    "name": "Szőllősy Tamás",
+    "goals": 3,
+    "matches": 3,
     "hatTricks": 0
    },
    {
@@ -311,19 +336,7 @@
     "hatTricks": 0
    },
    {
-    "name": "Szőllősy Tamás",
-    "goals": 2,
-    "matches": 2,
-    "hatTricks": 0
-   },
-   {
     "name": "András Jusztin",
-    "goals": 1,
-    "matches": 1,
-    "hatTricks": 0
-   },
-   {
-    "name": "Kenéz Holczer",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0

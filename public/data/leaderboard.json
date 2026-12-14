@@ -679,7 +679,7 @@
    "titles": 0,
    "l1Seasons": 2,
    "won": 7,
-   "goalsFor": 83
+   "goalsFor": 85
   },
   {
    "teamId": "468",
@@ -711,7 +711,7 @@
    "titles": 0,
    "l1Seasons": 3,
    "won": 16,
-   "goalsFor": 170
+   "goalsFor": 172
   },
   {
    "teamId": "197",
@@ -1094,8 +1094,8 @@
    "name": "PÉNISZ LAND",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 1,
-   "goalsFor": 39
+   "won": 2,
+   "goalsFor": 47
   },
   {
    "teamId": "98",
@@ -1114,20 +1114,20 @@
    "goalsFor": 58
   },
   {
+   "teamId": "190",
+   "name": "Csibészek",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 6,
+   "goalsFor": 46
+  },
+  {
    "teamId": "119",
    "name": "Egri Különítmény",
    "titles": 0,
    "l1Seasons": 0,
    "won": 6,
    "goalsFor": 56
-  },
-  {
-   "teamId": "190",
-   "name": "Csibészek",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 5,
-   "goalsFor": 37
   },
   {
    "teamId": "146",
@@ -1159,7 +1159,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
-   "goalsFor": 39
+   "goalsFor": 44
   },
   {
    "teamId": "27",
@@ -1426,20 +1426,20 @@
    "goalsFor": 33
   },
   {
+   "teamId": "1482",
+   "name": "Felizgatott Makarónik",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 9,
+   "goalsFor": 54
+  },
+  {
    "teamId": "1507",
    "name": "Twisters",
    "titles": 0,
    "l1Seasons": 0,
    "won": 7,
    "goalsFor": 59
-  },
-  {
-   "teamId": "1482",
-   "name": "Felizgatott Makarónik",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 8,
-   "goalsFor": 44
   },
   {
    "teamId": "141",
@@ -1514,20 +1514,20 @@
    "goalsFor": 32
   },
   {
+   "teamId": "147",
+   "name": "GABSZK",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 9,
+   "goalsFor": 49
+  },
+  {
    "teamId": "101",
    "name": "Squadra",
    "titles": 0,
    "l1Seasons": 0,
    "won": 9,
    "goalsFor": 64
-  },
-  {
-   "teamId": "147",
-   "name": "GABSZK",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 8,
-   "goalsFor": 44
   },
   {
    "teamId": "47",
@@ -1634,6 +1634,14 @@
    "goalsFor": 34
   },
   {
+   "teamId": "189",
+   "name": "Al-Kaloida",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 4,
+   "goalsFor": 52
+  },
+  {
    "teamId": "221",
    "name": "Káptalan",
    "titles": 0,
@@ -1647,7 +1655,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
-   "goalsFor": 31
+   "goalsFor": 36
   },
   {
    "teamId": "50",
@@ -1656,14 +1664,6 @@
    "l1Seasons": 0,
    "won": 3,
    "goalsFor": 65
-  },
-  {
-   "teamId": "189",
-   "name": "Al-Kaloida",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 3,
-   "goalsFor": 42
   },
   {
    "teamId": "1494",
@@ -2046,8 +2046,8 @@
    "name": "K FC",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 2,
-   "goalsFor": 37
+   "won": 3,
+   "goalsFor": 42
   },
   {
    "teamId": "144",
@@ -2094,16 +2094,16 @@
    "name": "Stoplis tilos",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 6,
-   "goalsFor": 49
+   "won": 7,
+   "goalsFor": 59
   },
   {
    "teamId": "163",
    "name": "Lángoló traktorok",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 6,
-   "goalsFor": 65
+   "won": 7,
+   "goalsFor": 70
   },
   {
    "teamId": "171",
@@ -2135,7 +2135,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
-   "goalsFor": 27
+   "goalsFor": 30
   },
   {
    "teamId": "193",
@@ -2250,20 +2250,20 @@
    "goalsFor": 30
   },
   {
-   "teamId": "122",
-   "name": "Törtető Maszkos Búzák",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 1,
-   "goalsFor": 9
-  },
-  {
    "teamId": "203",
    "name": "Gólvágóhíd",
    "titles": 0,
    "l1Seasons": 0,
    "won": 2,
    "goalsFor": 28
+  },
+  {
+   "teamId": "122",
+   "name": "Törtető Maszkos Búzák",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 1,
+   "goalsFor": 9
   },
   {
    "teamId": "1549",
@@ -2406,8 +2406,8 @@
    "name": "Móricz All Stars",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 5,
-   "goalsFor": 44
+   "won": 6,
+   "goalsFor": 50
   },
   {
    "teamId": "1553",
@@ -2431,7 +2431,15 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
-   "goalsFor": 35
+   "goalsFor": 40
+  },
+  {
+   "teamId": "227",
+   "name": "Villanyfényes Szépség Das Originals.",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 3,
+   "goalsFor": 33
   },
   {
    "teamId": "164",
@@ -2440,14 +2448,6 @@
    "l1Seasons": 0,
    "won": 2,
    "goalsFor": 42
-  },
-  {
-   "teamId": "227",
-   "name": "Villanyfényes Szépség Das Originals.",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 2,
-   "goalsFor": 28
   },
   {
    "teamId": "225",
@@ -2463,7 +2463,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 0,
-   "goalsFor": 20
+   "goalsFor": 22
   }
  ]
 }

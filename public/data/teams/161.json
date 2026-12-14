@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
+    "played": 9,
     "won": 3,
     "drawn": 1,
-    "lost": 4,
-    "goalsFor": 49,
-    "goalsAgainst": 45,
+    "lost": 5,
+    "goalsFor": 51,
+    "goalsAgainst": 53,
     "points": 10
    }
   },
@@ -416,6 +416,19 @@
     "goalsAgainst": 7,
     "points": 0
    }
+  },
+  {
+   "teamId": "208",
+   "name": "PÉNISZ LAND",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 2,
+    "goalsAgainst": 8,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -515,8 +528,8 @@
  "cleanSheets": 1,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 40,
-  "coveredMatches": 40,
+  "playedMatches": 41,
+  "coveredMatches": 41,
   "rows": [
    {
     "name": "Kovács Kristóf",

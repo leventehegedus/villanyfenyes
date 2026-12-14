@@ -2340,28 +2340,28 @@
    "scorers": [
     {
      "name": "Németh Ákos",
-     "goals": 2,
-     "teamId": "125"
+     "teamId": "125",
+     "goals": 2
     },
     {
      "name": "Czotter Istvan",
-     "goals": 1,
-     "teamId": "125"
+     "teamId": "125",
+     "goals": 1
     },
     {
      "name": "Czibula Márk Milán",
-     "goals": 4,
-     "teamId": "1533"
+     "teamId": "1533",
+     "goals": 4
     },
     {
      "name": "Susán Henrik",
-     "goals": 1,
-     "teamId": "1533"
+     "teamId": "1533",
+     "goals": 1
     },
     {
      "name": "Rittlinger Boldizsár",
-     "goals": 1,
-     "teamId": "1533"
+     "teamId": "1533",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-13T21:35:24.385Z"
@@ -2379,21 +2379,21 @@
    "scorers": [
     {
      "name": "Zsoldi Ádám",
-     "teamId": "215",
-     "goals": 1
+     "goals": 1,
+     "teamId": "215"
     },
     {
      "name": "Matyi Bálint",
-     "teamId": "215",
-     "goals": 1
+     "goals": 1,
+     "teamId": "215"
     },
     {
      "name": "Baross Boldizsár",
-     "teamId": "1564",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1564"
     }
    ],
-   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
+   "detailFetchedAt": "2026-12-14T07:00:54.408Z"
   },
   {
    "id": "57557",
@@ -2412,7 +2412,7 @@
      "teamId": "228"
     }
    ],
-   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
+   "detailFetchedAt": "2026-12-14T07:00:54.408Z"
   },
   {
    "id": "57581",
@@ -2436,7 +2436,7 @@
      "teamId": "1483"
     }
    ],
-   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
+   "detailFetchedAt": "2026-12-14T07:00:54.408Z"
   },
   {
    "id": "x-55-L5B-202612141700-magyi-husvilla-tona-klubb",
@@ -2599,7 +2599,7 @@
    "teamId": "1559",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Hudi Martin",
+    "name": "Loósz Benedek",
     "goals": 3
    },
    "seasonsCount": 1,
@@ -2609,7 +2609,7 @@
    "teamId": "1564",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Biró Tamás",
+    "name": "Mogyorósi Áron",
     "goals": 3
    },
    "seasonsCount": 1,

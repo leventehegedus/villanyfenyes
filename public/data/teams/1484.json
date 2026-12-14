@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
+    "played": 9,
     "won": 4,
     "drawn": 0,
-    "lost": 4,
+    "lost": 5,
     "goalsFor": 40,
-    "goalsAgainst": 30,
+    "goalsAgainst": 35,
     "points": 12
    }
   }
@@ -128,6 +128,19 @@
     "goalsAgainst": 6,
     "points": 0
    }
+  },
+  {
+   "teamId": "155",
+   "name": "K FC",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 0,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -143,10 +156,10 @@
   "biggestDefeat": {
    "seasonId": 55,
    "league": "L5D",
-   "matchId": "57068",
-   "kickoff": "2026-10-20T16:00:00.000Z",
-   "opponentId": "1575",
-   "goalsFor": 2,
+   "matchId": "57548",
+   "kickoff": "2026-12-08T17:00:00.000Z",
+   "opponentId": "155",
+   "goalsFor": 0,
    "goalsAgainst": 5
   },
   "highestScoring": {
@@ -203,7 +216,7 @@
    }
   },
   "loss": {
-   "length": 3,
+   "length": 4,
    "from": {
     "seasonId": 55,
     "league": "L5D",
@@ -216,19 +229,19 @@
    "to": {
     "seasonId": 55,
     "league": "L5D",
-    "matchId": "57465",
-    "kickoff": "2026-12-03T20:00:00.000Z",
-    "opponentId": "1560",
-    "goalsFor": 4,
-    "goalsAgainst": 6
+    "matchId": "57548",
+    "kickoff": "2026-12-08T17:00:00.000Z",
+    "opponentId": "155",
+    "goalsFor": 0,
+    "goalsAgainst": 5
    }
   }
  },
  "cleanSheets": 2,
- "failedToScore": 0,
+ "failedToScore": 1,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Mező István",

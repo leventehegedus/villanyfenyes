@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
-    "won": 5,
+    "played": 10,
+    "won": 6,
     "drawn": 0,
     "lost": 4,
-    "goalsFor": 44,
-    "goalsAgainst": 56,
-    "points": 15
+    "goalsFor": 50,
+    "goalsAgainst": 61,
+    "points": 18
    }
   }
  ],
@@ -141,6 +141,19 @@
     "goalsAgainst": 5,
     "points": 0
    }
+  },
+  {
+   "teamId": "35",
+   "name": "Csimpanzini Bananini",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 6,
+    "goalsAgainst": 5,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -240,8 +253,8 @@
  "cleanSheets": 1,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Tóbiás Marcell",
@@ -259,6 +272,12 @@
     "name": "Bálint Benedek",
     "goals": 7,
     "matches": 3,
+    "hatTricks": 1
+   },
+   {
+    "name": "Beleon Barna",
+    "goals": 7,
+    "matches": 2,
     "hatTricks": 1
    },
    {
@@ -289,12 +308,6 @@
     "name": "Rémai Zsolt Patrik",
     "goals": 2,
     "matches": 2,
-    "hatTricks": 0
-   },
-   {
-    "name": "Beleon Barna",
-    "goals": 1,
-    "matches": 1,
     "hatTricks": 0
    }
   ]

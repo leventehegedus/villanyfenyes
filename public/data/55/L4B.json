@@ -5,14 +5,14 @@
  "sourceUrl": "https://villanyfenyesbajnoksag.hu/tabella?selected_season=55&league=L4B",
  "teams": [
   {
-   "id": "1507",
-   "siteId": 1507,
-   "name": "Twisters"
-  },
-  {
    "id": "1482",
    "siteId": 1482,
    "name": "Felizgatott Makarónik"
+  },
+  {
+   "id": "1507",
+   "siteId": 1507,
+   "name": "Twisters"
   },
   {
    "id": "141",
@@ -68,6 +68,22 @@
  "standings": [
   {
    "position": 1,
+   "teamId": "1482",
+   "played": 11,
+   "won": 9,
+   "drawn": 1,
+   "lost": 1,
+   "goalsFor": 54,
+   "goalsAgainst": 27,
+   "goalDiff": 27,
+   "points": 28,
+   "markers": [
+    "fewConceded",
+    "promotion"
+   ]
+  },
+  {
+   "position": 2,
    "teamId": "1507",
    "played": 10,
    "won": 8,
@@ -80,22 +96,6 @@
    "markers": [
     "winStreak",
     "manyGoals",
-    "fewConceded",
-    "promotion"
-   ]
-  },
-  {
-   "position": 2,
-   "teamId": "1482",
-   "played": 10,
-   "won": 8,
-   "drawn": 1,
-   "lost": 1,
-   "goalsFor": 44,
-   "goalsAgainst": 25,
-   "goalDiff": 19,
-   "points": 25,
-   "markers": [
     "fewConceded",
     "promotion"
    ]
@@ -194,15 +194,16 @@
   {
    "position": 9,
    "teamId": "130",
-   "played": 9,
+   "played": 10,
    "won": 2,
    "drawn": 1,
-   "lost": 6,
-   "goalsFor": 38,
-   "goalsAgainst": 62,
-   "goalDiff": -24,
+   "lost": 7,
+   "goalsFor": 40,
+   "goalsAgainst": 72,
+   "goalDiff": -32,
    "points": 7,
    "markers": [
+    "lossStreak",
     "relegation"
    ]
   },
@@ -2337,7 +2338,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
+   "detailFetchedAt": "2026-12-14T07:00:54.408Z"
   },
   {
    "id": "57516",
@@ -2390,9 +2391,9 @@
    "awayTeamId": "1482",
    "kickoff": "2026-12-08T19:00:00.000Z",
    "venue": "Bogdánfy_2",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 2,
+   "awayGoals": 10,
+   "status": "played",
    "scorers": [
     {
      "name": "Pusztai Dániel",
@@ -2415,7 +2416,7 @@
      "teamId": "1482"
     }
    ],
-   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
+   "detailFetchedAt": "2026-12-14T07:00:54.408Z"
   },
   {
    "id": "57580",
@@ -2454,7 +2455,7 @@
      "teamId": "62"
     }
    ],
-   "detailFetchedAt": "2026-12-12T14:47:55.016Z"
+   "detailFetchedAt": "2026-12-14T07:00:54.408Z"
   },
   {
    "id": "x-55-L4B-202612161900-froccskosok-gyros-fc",
@@ -2524,16 +2525,6 @@
  ],
  "summaries": [
   {
-   "teamId": "1507",
-   "bestLeague": "L4B",
-   "topScorer": {
-    "name": "Nagy Dominik Zoltán",
-    "goals": 6
-   },
-   "seasonsCount": 2,
-   "matchesPlayed": 10
-  },
-  {
    "teamId": "1482",
    "bestLeague": "L4B",
    "topScorer": {
@@ -2541,6 +2532,16 @@
     "goals": 5
    },
    "seasonsCount": 3,
+   "matchesPlayed": 11
+  },
+  {
+   "teamId": "1507",
+   "bestLeague": "L4B",
+   "topScorer": {
+    "name": "Nagy Dominik Zoltán",
+    "goals": 6
+   },
+   "seasonsCount": 2,
    "matchesPlayed": 10
   },
   {
@@ -2567,7 +2568,7 @@
    "teamId": "62",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Rafael Moreira de Souza",
+    "name": "Pusztai Bertalan",
     "goals": 5
    },
    "seasonsCount": 5,
@@ -2611,7 +2612,7 @@
     "goals": 6
    },
    "seasonsCount": 24,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "102",

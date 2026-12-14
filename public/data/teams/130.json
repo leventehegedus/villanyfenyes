@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 8,
+    "played": 9,
     "won": 2,
     "drawn": 0,
-    "lost": 6,
-    "goalsFor": 32,
-    "goalsAgainst": 56,
+    "lost": 7,
+    "goalsFor": 34,
+    "goalsAgainst": 66,
     "points": 6
    }
   },
@@ -346,6 +346,19 @@
     "goalsAgainst": 6,
     "points": 0
    }
+  },
+  {
+   "teamId": "1482",
+   "name": "Felizgatott Makarónik",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 2,
+    "goalsAgainst": 10,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -445,8 +458,8 @@
  "cleanSheets": 9,
  "failedToScore": 9,
  "scorers": {
-  "playedMatches": 28,
-  "coveredMatches": 28,
+  "playedMatches": 29,
+  "coveredMatches": 29,
   "rows": [
    {
     "name": "Iván Efraim Balázs",

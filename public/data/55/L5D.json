@@ -162,30 +162,29 @@
   {
    "position": 7,
    "teamId": "1484",
-   "played": 9,
+   "played": 10,
    "won": 4,
    "drawn": 0,
-   "lost": 5,
+   "lost": 6,
    "goalsFor": 43,
-   "goalsAgainst": 34,
-   "goalDiff": 9,
+   "goalsAgainst": 39,
+   "goalDiff": 4,
    "points": 12,
    "markers": [
-    "lossStreak",
-    "fewConceded"
+    "lossStreak"
    ]
   },
   {
    "position": 8,
    "teamId": "155",
-   "played": 9,
-   "won": 2,
+   "played": 10,
+   "won": 3,
    "drawn": 2,
    "lost": 5,
-   "goalsFor": 37,
+   "goalsFor": 42,
    "goalsAgainst": 65,
-   "goalDiff": -28,
-   "points": 8,
+   "goalDiff": -23,
+   "points": 11,
    "markers": []
   },
   {
@@ -2349,7 +2348,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
+   "detailFetchedAt": "2026-12-14T07:00:54.408Z"
   },
   {
    "id": "57548",
@@ -2358,9 +2357,9 @@
    "awayTeamId": "1484",
    "kickoff": "2026-12-08T17:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 5,
+   "awayGoals": 0,
+   "status": "played",
    "scorers": [
     {
      "name": "Czövek Soma Attila",
@@ -2388,7 +2387,7 @@
      "teamId": "155"
     }
    ],
-   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
+   "detailFetchedAt": "2026-12-14T07:00:54.408Z"
   },
   {
    "id": "57295",
@@ -2403,23 +2402,23 @@
    "scorers": [
     {
      "name": "Deák Gergő",
-     "goals": 3,
-     "teamId": "144"
+     "teamId": "144",
+     "goals": 3
     },
     {
      "name": "Lovász Benjámin",
-     "goals": 3,
-     "teamId": "144"
+     "teamId": "144",
+     "goals": 3
     },
     {
      "name": "Balázs Encs",
-     "goals": 1,
-     "teamId": "144"
+     "teamId": "144",
+     "goals": 1
     },
     {
      "name": "Kardos Kristóf",
-     "goals": 7,
-     "teamId": "1522"
+     "teamId": "1522",
+     "goals": 7
     }
    ],
    "detailFetchedAt": "2026-12-13T21:35:24.385Z"
@@ -2437,26 +2436,26 @@
    "scorers": [
     {
      "name": "Juhász Gábor",
-     "teamId": "138",
-     "goals": 6
+     "goals": 6,
+     "teamId": "138"
     },
     {
      "name": "Zagyva Mátyás",
-     "teamId": "138",
-     "goals": 1
+     "goals": 1,
+     "teamId": "138"
     },
     {
      "name": "Zagyva Márton",
-     "teamId": "138",
-     "goals": 1
+     "goals": 1,
+     "teamId": "138"
     },
     {
      "name": "Szemesi Gábor",
-     "teamId": "156",
-     "goals": 2
+     "goals": 2,
+     "teamId": "156"
     }
    ],
-   "detailFetchedAt": "2026-12-13T05:58:02.933Z"
+   "detailFetchedAt": "2026-12-14T07:00:54.408Z"
   },
   {
    "id": "57563",
@@ -2471,28 +2470,28 @@
    "scorers": [
     {
      "name": "Szilágyi Imre",
-     "goals": 3,
-     "teamId": "51"
+     "teamId": "51",
+     "goals": 3
     },
     {
      "name": "Virág András Bence",
-     "goals": 3,
-     "teamId": "1575"
+     "teamId": "1575",
+     "goals": 3
     },
     {
      "name": "Varga Domonkos",
-     "goals": 1,
-     "teamId": "1575"
+     "teamId": "1575",
+     "goals": 1
     },
     {
      "name": "Nahum Dominik",
-     "goals": 1,
-     "teamId": "1575"
+     "teamId": "1575",
+     "goals": 1
     },
     {
      "name": "Speer Bálint Bence",
-     "goals": 1,
-     "teamId": "1575"
+     "teamId": "1575",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-13T21:35:24.385Z"
@@ -2606,7 +2605,7 @@
     "goals": 14
    },
    "seasonsCount": 3,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "155",
@@ -2616,13 +2615,13 @@
     "goals": 6
    },
    "seasonsCount": 4,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "144",
    "bestLeague": "L3B",
    "topScorer": {
-    "name": "Deák Gergő",
+    "name": "Gégény Bálint",
     "goals": 4
    },
    "seasonsCount": 6,
@@ -2652,7 +2651,7 @@
    "teamId": "1495",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Erdős Péter Zsombot",
+    "name": "Szücs Máté",
     "goals": 2
    },
    "seasonsCount": 3,

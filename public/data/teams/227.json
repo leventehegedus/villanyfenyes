@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L5H",
    "finished": false,
-   "position": 10,
+   "position": 9,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 7,
-    "won": 2,
+    "played": 8,
+    "won": 3,
     "drawn": 0,
     "lost": 5,
-    "goalsFor": 28,
-    "goalsAgainst": 44,
-    "points": 6
+    "goalsFor": 33,
+    "goalsAgainst": 46,
+    "points": 9
    }
   }
  ],
@@ -115,6 +115,19 @@
     "goalsAgainst": 0,
     "points": 3
    }
+  },
+  {
+   "teamId": "1524",
+   "name": "Futball Pisták",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 2,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -148,7 +161,7 @@
  },
  "streaks": {
   "win": {
-   "length": 2,
+   "length": 3,
    "from": {
     "seasonId": 55,
     "league": "L5H",
@@ -161,15 +174,15 @@
    "to": {
     "seasonId": 55,
     "league": "L5H",
-    "matchId": "57375",
-    "kickoff": "2026-11-25T20:00:00.000Z",
-    "opponentId": "1563",
+    "matchId": "57561",
+    "kickoff": "2026-12-08T20:00:00.000Z",
+    "opponentId": "1524",
     "goalsFor": 5,
-    "goalsAgainst": 0
+    "goalsAgainst": 2
    }
   },
   "unbeaten": {
-   "length": 2,
+   "length": 3,
    "from": {
     "seasonId": 55,
     "league": "L5H",
@@ -182,11 +195,11 @@
    "to": {
     "seasonId": 55,
     "league": "L5H",
-    "matchId": "57375",
-    "kickoff": "2026-11-25T20:00:00.000Z",
-    "opponentId": "1563",
+    "matchId": "57561",
+    "kickoff": "2026-12-08T20:00:00.000Z",
+    "opponentId": "1524",
     "goalsFor": 5,
-    "goalsAgainst": 0
+    "goalsAgainst": 2
    }
   },
   "loss": {
@@ -214,13 +227,13 @@
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
+  "playedMatches": 8,
+  "coveredMatches": 8,
   "rows": [
    {
     "name": "Karvázy Ábel",
-    "goals": 9,
-    "matches": 4,
+    "goals": 11,
+    "matches": 5,
     "hatTricks": 1
    },
    {
@@ -236,15 +249,21 @@
     "hatTricks": 1
    },
    {
+    "name": "Vadas Gellért",
+    "goals": 4,
+    "matches": 3,
+    "hatTricks": 0
+   },
+   {
     "name": "Kiss Benedek",
     "goals": 3,
     "matches": 3,
     "hatTricks": 0
    },
    {
-    "name": "Vadas Gellért",
-    "goals": 3,
-    "matches": 2,
+    "name": "Barcsák Bálint Ágoston",
+    "goals": 2,
+    "matches": 1,
     "hatTricks": 0
    }
   ]

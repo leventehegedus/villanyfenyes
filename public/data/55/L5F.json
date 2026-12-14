@@ -50,14 +50,14 @@
    "name": "Fontolva Harapók"
   },
   {
-   "id": "122",
-   "siteId": 122,
-   "name": "Törtető Maszkos Búzák"
-  },
-  {
    "id": "203",
    "siteId": 203,
    "name": "Gólvágóhíd"
+  },
+  {
+   "id": "122",
+   "siteId": 122,
+   "name": "Törtető Maszkos Búzák"
   },
   {
    "id": "1549",
@@ -178,13 +178,13 @@
   {
    "position": 8,
    "teamId": "99",
-   "played": 9,
+   "played": 10,
    "won": 3,
    "drawn": 1,
-   "lost": 5,
+   "lost": 6,
    "goalsFor": 23,
-   "goalsAgainst": 42,
-   "goalDiff": -19,
+   "goalsAgainst": 47,
+   "goalDiff": -24,
    "points": 10,
    "markers": []
   },
@@ -205,6 +205,21 @@
   },
   {
    "position": 10,
+   "teamId": "203",
+   "played": 10,
+   "won": 3,
+   "drawn": 0,
+   "lost": 7,
+   "goalsFor": 43,
+   "goalsAgainst": 78,
+   "goalDiff": -35,
+   "points": 9,
+   "markers": [
+    "lossStreak"
+   ]
+  },
+  {
+   "position": 11,
    "teamId": "122",
    "played": 9,
    "won": 2,
@@ -217,21 +232,6 @@
    "markers": [
     "lossStreak",
     "fewConceded"
-   ]
-  },
-  {
-   "position": 11,
-   "teamId": "203",
-   "played": 9,
-   "won": 2,
-   "drawn": 0,
-   "lost": 7,
-   "goalsFor": 38,
-   "goalsAgainst": 78,
-   "goalDiff": -40,
-   "points": 6,
-   "markers": [
-    "lossStreak"
    ]
   },
   {
@@ -1896,7 +1896,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
+   "detailFetchedAt": "2026-12-14T07:00:54.408Z"
   },
   {
    "id": "57458",
@@ -1935,7 +1935,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
+   "detailFetchedAt": "2026-12-14T07:00:54.408Z"
   },
   {
    "id": "57523",
@@ -1948,7 +1948,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
+   "detailFetchedAt": "2026-12-14T07:00:54.408Z"
   },
   {
    "id": "57555",
@@ -1992,7 +1992,7 @@
      "teamId": "1527"
     }
    ],
-   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
+   "detailFetchedAt": "2026-12-14T07:00:54.408Z"
   },
   {
    "id": "57535",
@@ -2005,7 +2005,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
+   "detailFetchedAt": "2026-12-14T07:00:54.408Z"
   },
   {
    "id": "57576",
@@ -2018,7 +2018,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
+   "detailFetchedAt": "2026-12-14T07:00:54.408Z"
   },
   {
    "id": "x-55-L5F-202612152000-big-bulls-fc-kecsap",
@@ -2126,13 +2126,23 @@
     "goals": 5
    },
    "seasonsCount": 5,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "201",
    "bestLeague": "L5E",
    "topScorer": null,
    "seasonsCount": 4,
+   "matchesPlayed": 10
+  },
+  {
+   "teamId": "203",
+   "bestLeague": "L5A",
+   "topScorer": {
+    "name": "Oszlányi Zsolt",
+    "goals": 3
+   },
+   "seasonsCount": 8,
    "matchesPlayed": 10
   },
   {
@@ -2143,16 +2153,6 @@
     "goals": 4
    },
    "seasonsCount": 29,
-   "matchesPlayed": 9
-  },
-  {
-   "teamId": "203",
-   "bestLeague": "L5A",
-   "topScorer": {
-    "name": "Oszlányi Zsolt",
-    "goals": 3
-   },
-   "seasonsCount": 8,
    "matchesPlayed": 9
   },
   {

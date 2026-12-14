@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 4,
     "drawn": 0,
-    "lost": 5,
-    "goalsFor": 35,
-    "goalsAgainst": 44,
+    "lost": 6,
+    "goalsFor": 40,
+    "goalsAgainst": 50,
     "points": 12
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 5,
     "points": 0
    }
+  },
+  {
+   "teamId": "1563",
+   "name": "Móricz All Stars",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 5,
+    "goalsAgainst": 6,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -220,28 +233,28 @@
    "from": {
     "seasonId": 55,
     "league": "L5H",
-    "matchId": "57640",
-    "kickoff": "2026-09-03T18:00:00.000Z",
-    "opponentId": "1556",
-    "goalsFor": 2,
-    "goalsAgainst": 8
+    "matchId": "57369",
+    "kickoff": "2026-11-26T18:00:00.000Z",
+    "opponentId": "232",
+    "goalsFor": 4,
+    "goalsAgainst": 5
    },
    "to": {
     "seasonId": 55,
     "league": "L5H",
-    "matchId": "56588",
-    "kickoff": "2026-09-09T16:00:00.000Z",
-    "opponentId": "1577",
-    "goalsFor": 4,
-    "goalsAgainst": 8
+    "matchId": "57514",
+    "kickoff": "2026-12-08T18:00:00.000Z",
+    "opponentId": "1563",
+    "goalsFor": 5,
+    "goalsAgainst": 6
    }
   }
  },
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Mórocz Bence",
