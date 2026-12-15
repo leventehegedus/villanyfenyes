@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 8,
+    "played": 9,
     "won": 2,
     "drawn": 2,
-    "lost": 4,
-    "goalsFor": 41,
-    "goalsAgainst": 45,
+    "lost": 5,
+    "goalsFor": 45,
+    "goalsAgainst": 52,
     "points": 8
    }
   }
@@ -128,6 +128,19 @@
     "goalsAgainst": 12,
     "points": 0
    }
+  },
+  {
+   "teamId": "1494",
+   "name": "FCB",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 4,
+    "goalsAgainst": 7,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -203,7 +216,7 @@
    }
   },
   "loss": {
-   "length": 2,
+   "length": 3,
    "from": {
     "seasonId": 55,
     "league": "L4D",
@@ -216,37 +229,37 @@
    "to": {
     "seasonId": 55,
     "league": "L4D",
-    "matchId": "57477",
-    "kickoff": "2026-12-01T20:00:00.000Z",
-    "opponentId": "1530",
+    "matchId": "57517",
+    "kickoff": "2026-12-09T17:00:00.000Z",
+    "opponentId": "1494",
     "goalsFor": 4,
-    "goalsAgainst": 12
+    "goalsAgainst": 7
    }
   }
  },
  "cleanSheets": 0,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Madas Balázs Gergely",
-    "goals": 7,
-    "matches": 4,
+    "goals": 8,
+    "matches": 5,
     "hatTricks": 1
+   },
+   {
+    "name": "Varga Dávid",
+    "goals": 8,
+    "matches": 4,
+    "hatTricks": 0
    },
    {
     "name": "Papp Zsombor",
     "goals": 7,
     "matches": 2,
     "hatTricks": 1
-   },
-   {
-    "name": "Varga Dávid",
-    "goals": 6,
-    "matches": 3,
-    "hatTricks": 0
    },
    {
     "name": "Dr Mitcsenkov Attila",
@@ -270,6 +283,12 @@
     "name": "Varga Matyas",
     "goals": 2,
     "matches": 2,
+    "hatTricks": 0
+   },
+   {
+    "name": "Madas Bálint Máté",
+    "goals": 1,
+    "matches": 1,
     "hatTricks": 0
    },
    {

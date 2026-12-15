@@ -25,11 +25,6 @@
    "name": "Húslovagok"
   },
   {
-   "id": "104",
-   "siteId": 104,
-   "name": "Basket Case"
-  },
-  {
    "id": "84",
    "siteId": 84,
    "name": "Töretlen FC"
@@ -38,6 +33,11 @@
    "id": "67",
    "siteId": 67,
    "name": "Kráken"
+  },
+  {
+   "id": "104",
+   "siteId": 104,
+   "name": "Basket Case"
   },
   {
    "id": "39",
@@ -69,13 +69,13 @@
   {
    "position": 1,
    "teamId": "1489",
-   "played": 10,
+   "played": 11,
    "won": 8,
    "drawn": 1,
-   "lost": 1,
+   "lost": 2,
    "goalsFor": 74,
-   "goalsAgainst": 52,
-   "goalDiff": 22,
+   "goalsAgainst": 57,
+   "goalDiff": 17,
    "points": 25,
    "markers": [
     "manyGoals",
@@ -132,6 +132,36 @@
   },
   {
    "position": 5,
+   "teamId": "84",
+   "played": 11,
+   "won": 5,
+   "drawn": 2,
+   "lost": 4,
+   "goalsFor": 51,
+   "goalsAgainst": 52,
+   "goalDiff": -1,
+   "points": 17,
+   "markers": [
+    "winStreak"
+   ]
+  },
+  {
+   "position": 6,
+   "teamId": "67",
+   "played": 10,
+   "won": 5,
+   "drawn": 2,
+   "lost": 3,
+   "goalsFor": 42,
+   "goalsAgainst": 38,
+   "goalDiff": 4,
+   "points": 17,
+   "markers": [
+    "fewConceded"
+   ]
+  },
+  {
+   "position": 7,
    "teamId": "104",
    "played": 11,
    "won": 5,
@@ -143,36 +173,6 @@
    "points": 16,
    "markers": [
     "manyGoals"
-   ]
-  },
-  {
-   "position": 6,
-   "teamId": "84",
-   "played": 10,
-   "won": 4,
-   "drawn": 2,
-   "lost": 4,
-   "goalsFor": 46,
-   "goalsAgainst": 52,
-   "goalDiff": -6,
-   "points": 14,
-   "markers": [
-    "winStreak"
-   ]
-  },
-  {
-   "position": 7,
-   "teamId": "67",
-   "played": 9,
-   "won": 4,
-   "drawn": 2,
-   "lost": 3,
-   "goalsFor": 35,
-   "goalsAgainst": 37,
-   "goalDiff": -2,
-   "points": 14,
-   "markers": [
-    "fewConceded"
    ]
   },
   {
@@ -191,13 +191,13 @@
   {
    "position": 9,
    "teamId": "40",
-   "played": 9,
+   "played": 10,
    "won": 4,
    "drawn": 0,
-   "lost": 5,
-   "goalsFor": 34,
-   "goalsAgainst": 42,
-   "goalDiff": -8,
+   "lost": 6,
+   "goalsFor": 35,
+   "goalsAgainst": 49,
+   "goalDiff": -14,
    "points": 12,
    "markers": [
     "lossStreak"
@@ -2678,7 +2678,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-14T14:04:24.307Z"
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
    "id": "57551",
@@ -2687,9 +2687,9 @@
    "awayTeamId": "67",
    "kickoff": "2026-12-09T19:00:00.000Z",
    "venue": "Bogdánfy_2",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 1,
+   "awayGoals": 7,
+   "status": "played",
    "scorers": [
     {
      "name": "Sziffer Bence",
@@ -2722,7 +2722,7 @@
      "teamId": "67"
     }
    ],
-   "detailFetchedAt": "2026-12-14T14:04:24.307Z"
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
    "id": "57570",
@@ -2731,11 +2731,27 @@
    "awayTeamId": "1489",
    "kickoff": "2026-12-11T17:00:00.000Z",
    "venue": "Bogdánfy_2",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-14T14:04:24.307Z"
+   "homeGoals": 5,
+   "awayGoals": 0,
+   "status": "played",
+   "scorers": [
+    {
+     "name": "Rieger Ádám",
+     "goals": 2,
+     "teamId": "84"
+    },
+    {
+     "name": "Tóth Artúr Benedek",
+     "goals": 2,
+     "teamId": "84"
+    },
+    {
+     "name": "Czipott Benedek",
+     "goals": 1,
+     "teamId": "84"
+    }
+   ],
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
    "id": "x-55-L3D-202612171800-veresiktas-fc-kraken",
@@ -2773,13 +2789,13 @@
     "goals": 8
    },
    "seasonsCount": 3,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "85",
    "bestLeague": "L3B",
    "topScorer": {
-    "name": "Novozánszki Zsombor",
+    "name": "Horváth Péter",
     "goals": 6
    },
    "seasonsCount": 14,
@@ -2806,6 +2822,26 @@
    "matchesPlayed": 11
   },
   {
+   "teamId": "84",
+   "bestLeague": "L3C",
+   "topScorer": {
+    "name": "Tóth Artúr Benedek",
+    "goals": 5
+   },
+   "seasonsCount": 7,
+   "matchesPlayed": 11
+  },
+  {
+   "teamId": "67",
+   "bestLeague": "L1",
+   "topScorer": {
+    "name": "Bankó Balázs",
+    "goals": 8
+   },
+   "seasonsCount": 28,
+   "matchesPlayed": 10
+  },
+  {
    "teamId": "104",
    "bestLeague": "L2A",
    "topScorer": {
@@ -2816,30 +2852,10 @@
    "matchesPlayed": 11
   },
   {
-   "teamId": "84",
-   "bestLeague": "L3C",
-   "topScorer": {
-    "name": "Tóth Artúr Benedek",
-    "goals": 5
-   },
-   "seasonsCount": 7,
-   "matchesPlayed": 10
-  },
-  {
-   "teamId": "67",
-   "bestLeague": "L1",
-   "topScorer": {
-    "name": "Bankó Balázs",
-    "goals": 8
-   },
-   "seasonsCount": 28,
-   "matchesPlayed": 9
-  },
-  {
    "teamId": "39",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Frcska Döme Ákos",
+    "name": "Tóth Ádám",
     "goals": 5
    },
    "seasonsCount": 10,
@@ -2853,7 +2869,7 @@
     "goals": 4
    },
    "seasonsCount": 19,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "196",

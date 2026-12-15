@@ -30,14 +30,14 @@
    "name": "Móricz All Stars"
   },
   {
-   "id": "1553",
-   "siteId": 1553,
-   "name": "Szamaras SE"
-  },
-  {
    "id": "232",
    "siteId": 232,
    "name": "FC Felvidéki Brazilok"
+  },
+  {
+   "id": "1553",
+   "siteId": 1553,
+   "name": "Szamaras SE"
   },
   {
    "id": "35",
@@ -144,6 +144,21 @@
   },
   {
    "position": 6,
+   "teamId": "232",
+   "played": 10,
+   "won": 5,
+   "drawn": 0,
+   "lost": 5,
+   "goalsFor": 33,
+   "goalsAgainst": 40,
+   "goalDiff": -7,
+   "points": 15,
+   "markers": [
+    "winStreak"
+   ]
+  },
+  {
+   "position": 7,
    "teamId": "1553",
    "played": 10,
    "won": 4,
@@ -154,22 +169,6 @@
    "goalDiff": -9,
    "points": 13,
    "markers": []
-  },
-  {
-   "position": 7,
-   "teamId": "232",
-   "played": 9,
-   "won": 4,
-   "drawn": 0,
-   "lost": 5,
-   "goalsFor": 29,
-   "goalsAgainst": 38,
-   "goalDiff": -9,
-   "points": 12,
-   "markers": [
-    "winStreak",
-    "fewConceded"
-   ]
   },
   {
    "position": 8,
@@ -219,16 +218,16 @@
   {
    "position": 11,
    "teamId": "225",
-   "played": 7,
+   "played": 8,
    "won": 1,
    "drawn": 0,
-   "lost": 6,
-   "goalsFor": 15,
-   "goalsAgainst": 36,
-   "goalDiff": -21,
+   "lost": 7,
+   "goalsFor": 17,
+   "goalsAgainst": 40,
+   "goalDiff": -23,
    "points": 3,
    "markers": [
-    "fewConceded"
+    "lossStreak"
    ]
   },
   {
@@ -2138,7 +2137,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-14T14:04:24.307Z"
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
    "id": "57473",
@@ -2224,9 +2223,9 @@
    "awayTeamId": "232",
    "kickoff": "2026-12-09T18:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 2,
+   "awayGoals": 4,
+   "status": "played",
    "scorers": [
     {
      "name": "Farkas Bence",
@@ -2239,7 +2238,7 @@
      "teamId": "232"
     }
    ],
-   "detailFetchedAt": "2026-12-14T14:04:24.307Z"
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
    "id": "57540",
@@ -2254,31 +2253,31 @@
    "scorers": [
     {
      "name": "Ország Levente",
-     "teamId": "1556",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1556"
     },
     {
      "name": "Görgényi András",
-     "teamId": "1556",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1556"
     },
     {
      "name": "Fehér András",
-     "teamId": "1556",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1556"
     },
     {
      "name": "Koller Aron",
-     "teamId": "1577",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1577"
     },
     {
      "name": "Berzsák Bulcsú",
-     "teamId": "1577",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1577"
     }
    ],
-   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
    "id": "57579",
@@ -2291,20 +2290,46 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-14T14:04:24.307Z"
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
-   "id": "x-55-L5H-202612141900-villanyfenyes-szepseg-das-originals-fc-felvideki-brazilok",
-   "siteId": null,
+   "id": "57634",
+   "siteId": 57634,
    "homeTeamId": "227",
    "awayTeamId": "232",
    "kickoff": "2026-12-14T19:00:00.000Z",
    "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [
+    {
+     "name": "Krahling Illés",
+     "goals": 5,
+     "teamId": "232"
+    },
+    {
+     "name": "Oláh Máté",
+     "goals": 4,
+     "teamId": "232"
+    },
+    {
+     "name": "Farkas Bence",
+     "goals": 3,
+     "teamId": "232"
+    },
+    {
+     "name": "Németh Zalán Barnabás",
+     "goals": 2,
+     "teamId": "232"
+    },
+    {
+     "name": "Sali Dávid",
+     "goals": 1,
+     "teamId": "232"
+    }
+   ],
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
    "id": "x-55-L5H-202612152000-villanyfenyes-szepseg-das-originals-busquets-serege",
@@ -2411,6 +2436,16 @@
    "matchesPlayed": 10
   },
   {
+   "teamId": "232",
+   "bestLeague": "L5E",
+   "topScorer": {
+    "name": "Krahling Illés",
+    "goals": 5
+   },
+   "seasonsCount": 4,
+   "matchesPlayed": 10
+  },
+  {
    "teamId": "1553",
    "bestLeague": "L5H",
    "topScorer": {
@@ -2419,16 +2454,6 @@
    },
    "seasonsCount": 1,
    "matchesPlayed": 10
-  },
-  {
-   "teamId": "232",
-   "bestLeague": "L5E",
-   "topScorer": {
-    "name": "Krahling Illés",
-    "goals": 4
-   },
-   "seasonsCount": 4,
-   "matchesPlayed": 9
   },
   {
    "teamId": "35",
@@ -2468,7 +2493,7 @@
     "goals": 2
    },
    "seasonsCount": 4,
-   "matchesPlayed": 7
+   "matchesPlayed": 8
   },
   {
    "teamId": "1524",

@@ -2555,8 +2555,8 @@
    "scorers": [
     {
      "name": "Dr. Altorjay Áron Gellért",
-     "goals": 5,
-     "teamId": "176"
+     "teamId": "176",
+     "goals": 5
     }
    ],
    "detailFetchedAt": "2026-12-14T14:04:24.307Z"
@@ -2603,20 +2603,41 @@
      "teamId": "26"
     }
    ],
-   "detailFetchedAt": "2026-12-14T14:04:24.307Z"
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
-   "id": "x-55-L3A-202612142000-penisz-land-a-polgar-jeno",
-   "siteId": null,
+   "id": "57632",
+   "siteId": 57632,
    "homeTeamId": "208",
    "awayTeamId": "1480",
    "kickoff": "2026-12-14T20:00:00.000Z",
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [
+    {
+     "name": "Popucza Mihály",
+     "goals": 4,
+     "teamId": "1480"
+    },
+    {
+     "name": "Molnár Martin",
+     "goals": 2,
+     "teamId": "1480"
+    },
+    {
+     "name": "Nagy Patrik",
+     "goals": 1,
+     "teamId": "1480"
+    },
+    {
+     "name": "Dudaszeg Tamás",
+     "goals": 1,
+     "teamId": "1480"
+    }
+   ],
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
    "id": "x-55-L3A-202612151700-berug-fc-krumplivanelado",
@@ -2673,7 +2694,7 @@
    "teamId": "26",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Orosz Dávid",
+    "name": "Zsoldos Áron",
     "goals": 5
    },
    "seasonsCount": 9,
@@ -2733,7 +2754,7 @@
    "teamId": "198",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Tihanyi Márton",
+    "name": "Kovács Dominik",
     "goals": 5
    },
    "seasonsCount": 11,

@@ -494,8 +494,8 @@
    "name": "Kráken",
    "titles": 0,
    "l1Seasons": 7,
-   "won": 35,
-   "goalsFor": 330
+   "won": 36,
+   "goalsFor": 337
   },
   {
    "teamId": "298",
@@ -590,8 +590,8 @@
    "name": "Esélyetek SE",
    "titles": 0,
    "l1Seasons": 10,
-   "won": 40,
-   "goalsFor": 497
+   "won": 41,
+   "goalsFor": 503
   },
   {
    "teamId": "647",
@@ -839,7 +839,7 @@
    "titles": 0,
    "l1Seasons": 4,
    "won": 22,
-   "goalsFor": 257
+   "goalsFor": 264
   },
   {
    "teamId": "244",
@@ -942,8 +942,8 @@
    "name": "Kulákok",
    "titles": 0,
    "l1Seasons": 1,
-   "won": 3,
-   "goalsFor": 43
+   "won": 4,
+   "goalsFor": 55
   },
   {
    "teamId": "238",
@@ -1186,20 +1186,20 @@
    "goalsFor": 36
   },
   {
+   "teamId": "219",
+   "name": "SÜSÜ FC",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 7,
+   "goalsFor": 56
+  },
+  {
    "teamId": "110",
    "name": "Közhely FC",
    "titles": 0,
    "l1Seasons": 0,
    "won": 6,
    "goalsFor": 80
-  },
-  {
-   "teamId": "219",
-   "name": "SÜSÜ FC",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 6,
-   "goalsFor": 40
   },
   {
    "teamId": "192",
@@ -1239,7 +1239,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 3,
-   "goalsFor": 47
+   "goalsFor": 49
   },
   {
    "teamId": "159",
@@ -1247,7 +1247,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 1,
-   "goalsFor": 27
+   "goalsFor": 28
   },
   {
    "teamId": "1489",
@@ -1282,20 +1282,20 @@
    "goalsFor": 78
   },
   {
+   "teamId": "84",
+   "name": "Töretlen FC",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 5,
+   "goalsFor": 51
+  },
+  {
    "teamId": "104",
    "name": "Basket Case",
    "titles": 0,
    "l1Seasons": 0,
    "won": 5,
    "goalsFor": 69
-  },
-  {
-   "teamId": "84",
-   "name": "Töretlen FC",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 4,
-   "goalsFor": 46
   },
   {
    "teamId": "39",
@@ -1311,7 +1311,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
-   "goalsFor": 34
+   "goalsFor": 35
   },
   {
    "teamId": "175",
@@ -1551,7 +1551,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 6,
-   "goalsFor": 41
+   "goalsFor": 46
   },
   {
    "teamId": "1504",
@@ -1590,8 +1590,8 @@
    "name": "Tipszmiksz",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 2,
-   "goalsFor": 28
+   "won": 3,
+   "goalsFor": 34
   },
   {
    "teamId": "137",
@@ -1642,6 +1642,14 @@
    "goalsFor": 52
   },
   {
+   "teamId": "1494",
+   "name": "FCB",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 4,
+   "goalsFor": 59
+  },
+  {
    "teamId": "221",
    "name": "Káptalan",
    "titles": 0,
@@ -1666,14 +1674,6 @@
    "goalsFor": 65
   },
   {
-   "teamId": "1494",
-   "name": "FCB",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 3,
-   "goalsFor": 52
-  },
-  {
    "teamId": "33",
    "name": "hoferővonat",
    "titles": 0,
@@ -1687,7 +1687,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 2,
-   "goalsFor": 41
+   "goalsFor": 45
   },
   {
    "teamId": "1537",
@@ -1754,6 +1754,14 @@
    "goalsFor": 44
   },
   {
+   "teamId": "56",
+   "name": "ZártOsztály",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 3,
+   "goalsFor": 40
+  },
+  {
    "teamId": "1562",
    "name": "CF Calma",
    "titles": 0,
@@ -1762,20 +1770,12 @@
    "goalsFor": 24
   },
   {
-   "teamId": "56",
-   "name": "ZártOsztály",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 2,
-   "goalsFor": 33
-  },
-  {
    "teamId": "120",
    "name": "Massive attack",
    "titles": 0,
    "l1Seasons": 0,
    "won": 2,
-   "goalsFor": 24
+   "goalsFor": 27
   },
   {
    "teamId": "209",
@@ -2190,8 +2190,8 @@
    "name": "Football Fanatix",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 7,
-   "goalsFor": 47
+   "won": 8,
+   "goalsFor": 52
   },
   {
    "teamId": "157",
@@ -2410,20 +2410,20 @@
    "goalsFor": 50
   },
   {
+   "teamId": "232",
+   "name": "FC Felvidéki Brazilok",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 4,
+   "goalsFor": 28
+  },
+  {
    "teamId": "1553",
    "name": "Szamaras SE",
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
    "goalsFor": 40
-  },
-  {
-   "teamId": "232",
-   "name": "FC Felvidéki Brazilok",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 3,
-   "goalsFor": 24
   },
   {
    "teamId": "35",
@@ -2455,7 +2455,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 1,
-   "goalsFor": 15
+   "goalsFor": 17
   },
   {
    "teamId": "1524",

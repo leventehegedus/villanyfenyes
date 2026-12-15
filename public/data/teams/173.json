@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 9,
-    "won": 2,
+    "played": 10,
+    "won": 3,
     "drawn": 1,
     "lost": 6,
-    "goalsFor": 28,
-    "goalsAgainst": 46,
-    "points": 7
+    "goalsFor": 34,
+    "goalsAgainst": 51,
+    "points": 10
    }
   }
  ],
@@ -141,6 +141,19 @@
     "goalsAgainst": 4,
     "points": 1
    }
+  },
+  {
+   "teamId": "86",
+   "name": "Sörfoci",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 6,
+    "goalsAgainst": 5,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -178,24 +191,24 @@
    "from": {
     "seasonId": 55,
     "league": "L4C",
-    "matchId": "57083",
-    "kickoff": "2026-10-28T20:00:00.000Z",
-    "opponentId": "1513",
-    "goalsFor": 7,
-    "goalsAgainst": 6
+    "matchId": "57504",
+    "kickoff": "2026-12-09T19:00:00.000Z",
+    "opponentId": "86",
+    "goalsFor": 6,
+    "goalsAgainst": 5
    },
    "to": {
     "seasonId": 55,
     "league": "L4C",
-    "matchId": "57083",
-    "kickoff": "2026-10-28T20:00:00.000Z",
-    "opponentId": "1513",
-    "goalsFor": 7,
-    "goalsAgainst": 6
+    "matchId": "57504",
+    "kickoff": "2026-12-09T19:00:00.000Z",
+    "opponentId": "86",
+    "goalsFor": 6,
+    "goalsAgainst": 5
    }
   },
   "unbeaten": {
-   "length": 2,
+   "length": 3,
    "from": {
     "seasonId": 55,
     "league": "L4C",
@@ -208,11 +221,11 @@
    "to": {
     "seasonId": 55,
     "league": "L4C",
-    "matchId": "57267",
-    "kickoff": "2026-11-13T19:00:00.000Z",
-    "opponentId": "1504",
-    "goalsFor": 4,
-    "goalsAgainst": 4
+    "matchId": "57504",
+    "kickoff": "2026-12-09T19:00:00.000Z",
+    "opponentId": "86",
+    "goalsFor": 6,
+    "goalsAgainst": 5
    }
   },
   "loss": {
@@ -240,14 +253,14 @@
  "cleanSheets": 0,
  "failedToScore": 2,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Lovas Zoltán",
-    "goals": 13,
-    "matches": 5,
-    "hatTricks": 1
+    "goals": 19,
+    "matches": 6,
+    "hatTricks": 2
    },
    {
     "name": "Mongyi Zoltán",

@@ -145,15 +145,17 @@
   {
    "position": 6,
    "teamId": "86",
-   "played": 9,
+   "played": 10,
    "won": 5,
    "drawn": 0,
-   "lost": 4,
-   "goalsFor": 44,
-   "goalsAgainst": 45,
-   "goalDiff": -1,
+   "lost": 5,
+   "goalsFor": 49,
+   "goalsAgainst": 51,
+   "goalDiff": -2,
    "points": 15,
-   "markers": []
+   "markers": [
+    "lossStreak"
+   ]
   },
   {
    "position": 7,
@@ -220,14 +222,14 @@
   {
    "position": 11,
    "teamId": "173",
-   "played": 9,
-   "won": 2,
+   "played": 10,
+   "won": 3,
    "drawn": 1,
    "lost": 6,
-   "goalsFor": 28,
-   "goalsAgainst": 46,
-   "goalDiff": -18,
-   "points": 7,
+   "goalsFor": 34,
+   "goalsAgainst": 51,
+   "goalDiff": -17,
+   "points": 10,
    "markers": [
     "relegation"
    ]
@@ -2485,9 +2487,9 @@
    "awayTeamId": "173",
    "kickoff": "2026-12-09T19:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 5,
+   "awayGoals": 6,
+   "status": "played",
    "scorers": [
     {
      "name": "Lovas Zoltán",
@@ -2495,7 +2497,7 @@
      "teamId": "173"
     }
    ],
-   "detailFetchedAt": "2026-12-14T14:04:24.307Z"
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
    "id": "57506",
@@ -2510,44 +2512,44 @@
    "scorers": [
     {
      "name": "Tóth Ádám",
-     "teamId": "153",
-     "goals": 1
+     "goals": 1,
+     "teamId": "153"
     },
     {
      "name": "Heller Erik",
-     "teamId": "153",
-     "goals": 1
+     "goals": 1,
+     "teamId": "153"
     },
     {
      "name": "Péter Németh",
-     "teamId": "1513",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1513"
     },
     {
      "name": "Solymosi András",
-     "teamId": "1513",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1513"
     },
     {
      "name": "Dezső Benedek",
-     "teamId": "1513",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1513"
     }
    ],
-   "detailFetchedAt": "2026-12-14T07:00:54.408Z"
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
-   "id": "x-55-L4C-202612141700-team-miller-bce-phd-goalbreakers",
-   "siteId": null,
+   "id": "57643",
+   "siteId": 57643,
    "homeTeamId": "47",
    "awayTeamId": "137",
    "kickoff": "2026-12-14T17:00:00.000Z",
    "venue": "Bogdánfy_3",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
    "id": "x-55-L4C-202612151900-tipszmiksz-pite-fc",
@@ -2648,13 +2650,13 @@
     "goals": 6
    },
    "seasonsCount": 11,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "1504",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Purosz Leonidasz",
+    "name": "Pothóczki Ábel",
     "goals": 5
    },
    "seasonsCount": 3,
@@ -2674,7 +2676,7 @@
    "teamId": "1512",
    "bestLeague": "L4C",
    "topScorer": {
-    "name": "Tóth Domonkos",
+    "name": "Kis Ádám",
     "goals": 4
    },
    "seasonsCount": 2,
@@ -2698,7 +2700,7 @@
     "goals": 7
    },
    "seasonsCount": 23,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "137",

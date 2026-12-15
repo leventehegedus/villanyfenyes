@@ -2332,7 +2332,7 @@
      "teamId": "139"
     }
    ],
-   "detailFetchedAt": "2026-12-14T07:00:54.408Z"
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
    "id": "57522",
@@ -2356,7 +2356,7 @@
      "teamId": "115"
     }
    ],
-   "detailFetchedAt": "2026-12-14T07:00:54.408Z"
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
    "id": "57521",
@@ -2380,7 +2380,7 @@
      "teamId": "170"
     }
    ],
-   "detailFetchedAt": "2026-12-14T07:00:54.408Z"
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
    "id": "57497",
@@ -2409,20 +2409,46 @@
      "teamId": "38"
     }
    ],
-   "detailFetchedAt": "2026-12-14T07:00:54.408Z"
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
-   "id": "x-55-L2A-202612141800-szeszpanyol-national-sechs",
-   "siteId": null,
+   "id": "56607",
+   "siteId": 56607,
    "homeTeamId": "38",
    "awayTeamId": "45",
    "kickoff": "2026-12-14T18:00:00.000Z",
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [
+    {
+     "name": "Erdei Krisztián",
+     "goals": 3,
+     "teamId": "38"
+    },
+    {
+     "name": "Tálas Artúr",
+     "goals": 2,
+     "teamId": "38"
+    },
+    {
+     "name": "Pesti Ádám",
+     "goals": 1,
+     "teamId": "38"
+    },
+    {
+     "name": "Hajas Ádám",
+     "goals": 1,
+     "teamId": "38"
+    },
+    {
+     "name": "Lakatos István Levente",
+     "goals": 1,
+     "teamId": "38"
+    }
+   ],
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
    "id": "x-55-L2A-202612151900-botladozo-fiuk-leverpool",
@@ -2555,7 +2581,7 @@
    "teamId": "115",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Tüttő Olivér",
+    "name": "Vigh Balázs",
     "goals": 4
    },
    "seasonsCount": 8,
@@ -2605,7 +2631,7 @@
    "teamId": "70",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Markóczy Márk",
+    "name": "Schütz Ádám",
     "goals": 6
    },
    "seasonsCount": 5,

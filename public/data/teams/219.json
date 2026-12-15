@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L3C",
    "finished": false,
-   "position": 2,
+   "position": 1,
    "teamsInLeague": 12,
    "marker": "promotion",
    "totals": {
-    "played": 7,
-    "won": 6,
+    "played": 8,
+    "won": 7,
     "drawn": 0,
     "lost": 1,
-    "goalsFor": 40,
-    "goalsAgainst": 18,
-    "points": 18
+    "goalsFor": 56,
+    "goalsAgainst": 20,
+    "points": 21
    }
   }
  ],
@@ -115,17 +115,30 @@
     "goalsAgainst": 3,
     "points": 3
    }
+  },
+  {
+   "teamId": "202",
+   "name": "Szupermegaistencsászárüber",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 16,
+    "goalsAgainst": 2,
+    "points": 3
+   }
   }
  ],
  "records": {
   "biggestWin": {
    "seasonId": 55,
    "league": "L3C",
-   "matchId": "56882",
-   "kickoff": "2026-10-07T17:00:00.000Z",
-   "opponentId": "77",
-   "goalsFor": 11,
-   "goalsAgainst": 1
+   "matchId": "57553",
+   "kickoff": "2026-12-09T17:00:00.000Z",
+   "opponentId": "202",
+   "goalsFor": 16,
+   "goalsAgainst": 2
   },
   "biggestDefeat": {
    "seasonId": 55,
@@ -139,11 +152,11 @@
   "highestScoring": {
    "seasonId": 55,
    "league": "L3C",
-   "matchId": "56882",
-   "kickoff": "2026-10-07T17:00:00.000Z",
-   "opponentId": "77",
-   "goalsFor": 11,
-   "goalsAgainst": 1
+   "matchId": "57553",
+   "kickoff": "2026-12-09T17:00:00.000Z",
+   "opponentId": "202",
+   "goalsFor": 16,
+   "goalsAgainst": 2
   }
  },
  "streaks": {
@@ -214,8 +227,8 @@
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
+  "playedMatches": 8,
+  "coveredMatches": 8,
   "rows": [
    {
     "name": "Füzesi Vince",

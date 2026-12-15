@@ -2412,7 +2412,7 @@
      "teamId": "228"
     }
    ],
-   "detailFetchedAt": "2026-12-14T14:04:24.307Z"
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
    "id": "57581",
@@ -2436,46 +2436,57 @@
      "teamId": "1483"
     }
    ],
-   "detailFetchedAt": "2026-12-14T14:04:24.307Z"
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
-   "id": "x-55-L5B-202612141700-magyi-husvilla-tona-klubb",
-   "siteId": null,
+   "id": "57606",
+   "siteId": 57606,
    "homeTeamId": "143",
    "awayTeamId": "1564",
    "kickoff": "2026-12-14T17:00:00.000Z",
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [
+    {
+     "name": "Auer Barnabás",
+     "goals": 1,
+     "teamId": "143"
+    },
+    {
+     "name": "Mikesy János",
+     "goals": 1,
+     "teamId": "143"
+    }
+   ],
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
-   "id": "x-55-L5B-202612141900-zomboss-csendes-fifa",
-   "siteId": null,
+   "id": "56674",
+   "siteId": 56674,
    "homeTeamId": "57",
    "awayTeamId": "215",
    "kickoff": "2026-12-14T19:00:00.000Z",
    "venue": "Bogdánfy_3",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
-   "id": "x-55-L5B-202612142000-sordogok-aliz-utca-fc",
-   "siteId": null,
+   "id": "57631",
+   "siteId": 57631,
    "homeTeamId": "1533",
    "awayTeamId": "1559",
    "kickoff": "2026-12-14T20:00:00.000Z",
    "venue": "Bogdánfy_3",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
    "id": "x-55-L5B-202612171900-csendes-fifa-energeng",
@@ -2599,7 +2610,7 @@
    "teamId": "1559",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Hudi Martin",
+    "name": "Budai Bálint",
     "goals": 3
    },
    "seasonsCount": 1,
@@ -2609,7 +2620,7 @@
    "teamId": "1564",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Biró Tamás",
+    "name": "Mogyorósi Áron",
     "goals": 3
    },
    "seasonsCount": 1,

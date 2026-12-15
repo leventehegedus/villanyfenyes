@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
+    "played": 9,
     "won": 4,
     "drawn": 0,
-    "lost": 4,
-    "goalsFor": 41,
-    "goalsAgainst": 36,
+    "lost": 5,
+    "goalsFor": 48,
+    "goalsAgainst": 48,
     "points": 12
    }
   },
@@ -434,6 +434,19 @@
     "goalsAgainst": 8,
     "points": 0
    }
+  },
+  {
+   "teamId": "73",
+   "name": "Kulákok",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 7,
+    "goalsAgainst": 12,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -456,13 +469,13 @@
    "goalsAgainst": 8
   },
   "highestScoring": {
-   "seasonId": 6,
-   "league": "L1",
-   "matchId": "1224",
-   "kickoff": "2024-04-08T19:00:00.000Z",
-   "opponentId": "88",
-   "goalsFor": 12,
-   "goalsAgainst": 6
+   "seasonId": 55,
+   "league": "L2B",
+   "matchId": "57499",
+   "kickoff": "2026-12-04T19:00:00.000Z",
+   "opponentId": "73",
+   "goalsFor": 7,
+   "goalsAgainst": 12
   }
  },
  "streaks": {
@@ -533,8 +546,8 @@
  "cleanSheets": 1,
  "failedToScore": 2,
  "scorers": {
-  "playedMatches": 50,
-  "coveredMatches": 50,
+  "playedMatches": 51,
+  "coveredMatches": 51,
   "rows": [
    {
     "name": "Horváth Ádám",

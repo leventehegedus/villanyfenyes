@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L4D",
    "finished": false,
-   "position": 9,
+   "position": 6,
    "teamsInLeague": 12,
-   "marker": "relegation",
+   "marker": null,
    "totals": {
-    "played": 9,
-    "won": 3,
+    "played": 10,
+    "won": 4,
     "drawn": 2,
     "lost": 4,
-    "goalsFor": 52,
-    "goalsAgainst": 45,
-    "points": 11
+    "goalsFor": 59,
+    "goalsAgainst": 49,
+    "points": 14
    }
   }
  ],
@@ -141,6 +141,19 @@
     "goalsAgainst": 3,
     "points": 1
    }
+  },
+  {
+   "teamId": "71",
+   "name": "Pasaref",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 7,
+    "goalsAgainst": 4,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -240,25 +253,25 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Schön Boldizsár",
-    "goals": 19,
-    "matches": 8,
-    "hatTricks": 4
+    "goals": 22,
+    "matches": 9,
+    "hatTricks": 5
    },
    {
     "name": "Szauer Miklós",
-    "goals": 10,
-    "matches": 6,
-    "hatTricks": 1
+    "goals": 13,
+    "matches": 7,
+    "hatTricks": 2
    },
    {
     "name": "Bayer Ákos",
-    "goals": 9,
-    "matches": 5,
+    "goals": 10,
+    "matches": 6,
     "hatTricks": 1
    },
    {

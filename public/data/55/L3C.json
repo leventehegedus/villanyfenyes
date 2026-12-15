@@ -5,14 +5,14 @@
  "sourceUrl": "https://villanyfenyesbajnoksag.hu/tabella?selected_season=55&league=L3C",
  "teams": [
   {
-   "id": "110",
-   "siteId": 110,
-   "name": "Közhely FC"
-  },
-  {
    "id": "219",
    "siteId": 219,
    "name": "SÜSÜ FC"
+  },
+  {
+   "id": "110",
+   "siteId": 110,
+   "name": "Közhely FC"
   },
   {
    "id": "192",
@@ -45,6 +45,11 @@
    "name": "EjakuLazio"
   },
   {
+   "id": "124",
+   "siteId": 124,
+   "name": "Esélyetek SE"
+  },
+  {
    "id": "77",
    "siteId": 77,
    "name": "Keverton"
@@ -55,11 +60,6 @@
    "name": "Szupermegaistencsászárüber"
   },
   {
-   "id": "124",
-   "siteId": 124,
-   "name": "Esélyetek SE"
-  },
-  {
    "id": "159",
    "siteId": 159,
    "name": "DÉVCS"
@@ -68,6 +68,24 @@
  "standings": [
   {
    "position": 1,
+   "teamId": "219",
+   "played": 10,
+   "won": 8,
+   "drawn": 0,
+   "lost": 2,
+   "goalsFor": 63,
+   "goalsAgainst": 29,
+   "goalDiff": 34,
+   "points": 24,
+   "markers": [
+    "winStreak",
+    "manyGoals",
+    "fewConceded",
+    "promotion"
+   ]
+  },
+  {
+   "position": 2,
    "teamId": "110",
    "played": 10,
    "won": 7,
@@ -79,22 +97,6 @@
    "points": 22,
    "markers": [
     "manyGoals",
-    "promotion"
-   ]
-  },
-  {
-   "position": 2,
-   "teamId": "219",
-   "played": 9,
-   "won": 7,
-   "drawn": 0,
-   "lost": 2,
-   "goalsFor": 47,
-   "goalsAgainst": 27,
-   "goalDiff": 20,
-   "points": 21,
-   "markers": [
-    "fewConceded",
     "promotion"
    ]
   },
@@ -187,6 +189,19 @@
   },
   {
    "position": 9,
+   "teamId": "124",
+   "played": 11,
+   "won": 3,
+   "drawn": 3,
+   "lost": 5,
+   "goalsFor": 50,
+   "goalsAgainst": 49,
+   "goalDiff": 1,
+   "points": 12,
+   "markers": []
+  },
+  {
+   "position": 10,
    "teamId": "77",
    "played": 11,
    "won": 3,
@@ -199,45 +214,31 @@
    "markers": []
   },
   {
-   "position": 10,
+   "position": 11,
    "teamId": "202",
-   "played": 9,
+   "played": 10,
    "won": 3,
    "drawn": 1,
-   "lost": 5,
-   "goalsFor": 47,
-   "goalsAgainst": 56,
-   "goalDiff": -9,
+   "lost": 6,
+   "goalsFor": 49,
+   "goalsAgainst": 72,
+   "goalDiff": -23,
    "points": 10,
    "markers": [
-    "lossStreak"
-   ]
-  },
-  {
-   "position": 11,
-   "teamId": "124",
-   "played": 10,
-   "won": 2,
-   "drawn": 3,
-   "lost": 5,
-   "goalsFor": 44,
-   "goalsAgainst": 48,
-   "goalDiff": -4,
-   "points": 9,
-   "markers": [
+    "lossStreak",
     "relegation"
    ]
   },
   {
    "position": 12,
    "teamId": "159",
-   "played": 9,
+   "played": 10,
    "won": 1,
    "drawn": 1,
-   "lost": 7,
-   "goalsFor": 27,
-   "goalsAgainst": 49,
-   "goalDiff": -22,
+   "lost": 8,
+   "goalsFor": 28,
+   "goalsAgainst": 55,
+   "goalDiff": -27,
    "points": 4,
    "markers": [
     "lossStreak",
@@ -2198,7 +2199,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-14T07:00:54.408Z"
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
    "id": "57447",
@@ -2245,7 +2246,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-14T07:00:54.408Z"
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
    "id": "57553",
@@ -2254,9 +2255,9 @@
    "awayTeamId": "219",
    "kickoff": "2026-12-09T17:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 2,
+   "awayGoals": 16,
+   "status": "played",
    "scorers": [
     {
      "name": "Szó Bálint",
@@ -2264,7 +2265,7 @@
      "teamId": "202"
     }
    ],
-   "detailFetchedAt": "2026-12-14T07:00:54.408Z"
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
    "id": "57560",
@@ -2312,9 +2313,9 @@
    "awayTeamId": "159",
    "kickoff": "2026-12-09T20:00:00.000Z",
    "venue": "Bogdánfy_2",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 6,
+   "awayGoals": 1,
+   "status": "played",
    "scorers": [
     {
      "name": "Langer Ákos",
@@ -2337,7 +2338,7 @@
      "teamId": "124"
     }
    ],
-   "detailFetchedAt": "2026-12-14T07:00:54.408Z"
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
    "id": "57527",
@@ -2361,7 +2362,7 @@
      "teamId": "192"
     }
    ],
-   "detailFetchedAt": "2026-12-14T07:00:54.408Z"
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
    "id": "x-55-L3C-202612151700-szupermegaistencsaszaruber-ejakulazio",
@@ -2418,6 +2419,16 @@
  ],
  "summaries": [
   {
+   "teamId": "219",
+   "bestLeague": "L3C",
+   "topScorer": {
+    "name": "Németh Konrád János",
+    "goals": 6
+   },
+   "seasonsCount": 4,
+   "matchesPlayed": 10
+  },
+  {
    "teamId": "110",
    "bestLeague": "L3A",
    "topScorer": {
@@ -2426,16 +2437,6 @@
    },
    "seasonsCount": 4,
    "matchesPlayed": 10
-  },
-  {
-   "teamId": "219",
-   "bestLeague": "L3C",
-   "topScorer": {
-    "name": "Németh Konrád János",
-    "goals": 6
-   },
-   "seasonsCount": 4,
-   "matchesPlayed": 9
   },
   {
    "teamId": "192",
@@ -2498,6 +2499,16 @@
    "matchesPlayed": 9
   },
   {
+   "teamId": "124",
+   "bestLeague": "L1",
+   "topScorer": {
+    "name": "Németh Krisztofer",
+    "goals": 4
+   },
+   "seasonsCount": 24,
+   "matchesPlayed": 11
+  },
+  {
    "teamId": "77",
    "bestLeague": "L1",
    "topScorer": {
@@ -2515,16 +2526,6 @@
     "goals": 9
    },
    "seasonsCount": 25,
-   "matchesPlayed": 9
-  },
-  {
-   "teamId": "124",
-   "bestLeague": "L1",
-   "topScorer": {
-    "name": "Németh Krisztofer",
-    "goals": 4
-   },
-   "seasonsCount": 24,
    "matchesPlayed": 10
   },
   {
@@ -2535,7 +2536,7 @@
     "goals": 4
    },
    "seasonsCount": 37,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   }
  ]
 }

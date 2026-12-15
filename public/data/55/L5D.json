@@ -2348,7 +2348,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-14T14:04:24.307Z"
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
    "id": "57548",
@@ -2470,44 +2470,44 @@
    "scorers": [
     {
      "name": "Szilágyi Imre",
-     "teamId": "51",
-     "goals": 3
+     "goals": 3,
+     "teamId": "51"
     },
     {
      "name": "Virág András Bence",
-     "teamId": "1575",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1575"
     },
     {
      "name": "Varga Domonkos",
-     "teamId": "1575",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1575"
     },
     {
      "name": "Nahum Dominik",
-     "teamId": "1575",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1575"
     },
     {
      "name": "Speer Bálint Bence",
-     "teamId": "1575",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1575"
     }
    ],
-   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
-   "id": "x-55-L5D-202612141800-k-fc-kokany-es-mokany-bt",
-   "siteId": null,
+   "id": "57588",
+   "siteId": 57588,
    "homeTeamId": "155",
    "awayTeamId": "1522",
    "kickoff": "2026-12-14T18:00:00.000Z",
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
    "id": "x-55-L5D-202612151800-inflazio-labazati-hibak",
@@ -2621,7 +2621,7 @@
    "teamId": "144",
    "bestLeague": "L3B",
    "topScorer": {
-    "name": "Gégény Bálint",
+    "name": "Drabik Péter Dániel",
     "goals": 4
    },
    "seasonsCount": 6,
@@ -2651,7 +2651,7 @@
    "teamId": "1495",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Erdős Péter Zsombot",
+    "name": "Tóth Ábel Csongor",
     "goals": 2
    },
    "seasonsCount": 3,

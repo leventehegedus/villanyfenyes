@@ -96,7 +96,6 @@
    "points": 25,
    "markers": [
     "winStreak",
-    "manyGoals",
     "promotion"
    ]
   },
@@ -2547,17 +2546,17 @@
    "detailFetchedAt": "2026-12-14T07:00:54.408Z"
   },
   {
-   "id": "x-55-L3B-202612141700-budai-bombazok-egri-kulonitmeny",
-   "siteId": null,
+   "id": "57626",
+   "siteId": 57626,
    "homeTeamId": "72",
    "awayTeamId": "119",
    "kickoff": "2026-12-14T17:00:00.000Z",
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
    "id": "x-55-L3B-202612151900-fe-c-fc-szikla",
@@ -2714,7 +2713,7 @@
    "teamId": "72",
    "bestLeague": "L3B",
    "topScorer": {
-    "name": "Stirling Balázs",
+    "name": "Zsinka László István",
     "goals": 5
    },
    "seasonsCount": 4,

@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 1,
     "drawn": 1,
-    "lost": 7,
-    "goalsFor": 27,
-    "goalsAgainst": 49,
+    "lost": 8,
+    "goalsFor": 28,
+    "goalsAgainst": 55,
     "points": 4
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 6,
     "points": 0
    }
+  },
+  {
+   "teamId": "124",
+   "name": "Esélyetek SE",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 1,
+    "goalsAgainst": 6,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -216,7 +229,7 @@
    }
   },
   "loss": {
-   "length": 3,
+   "length": 4,
    "from": {
     "seasonId": 55,
     "league": "L3C",
@@ -229,10 +242,10 @@
    "to": {
     "seasonId": 55,
     "league": "L3C",
-    "matchId": "57371",
-    "kickoff": "2026-11-23T18:00:00.000Z",
-    "opponentId": "219",
-    "goalsFor": 3,
+    "matchId": "57558",
+    "kickoff": "2026-12-09T20:00:00.000Z",
+    "opponentId": "124",
+    "goalsFor": 1,
     "goalsAgainst": 6
    }
   }
@@ -240,8 +253,8 @@
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": []
  }
 }

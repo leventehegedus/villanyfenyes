@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L3D",
    "finished": false,
-   "position": 7,
+   "position": 6,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
-    "won": 4,
+    "played": 10,
+    "won": 5,
     "drawn": 2,
     "lost": 3,
-    "goalsFor": 35,
-    "goalsAgainst": 37,
-    "points": 14
+    "goalsFor": 42,
+    "goalsAgainst": 38,
+    "points": 17
    }
   },
   {
@@ -631,6 +631,19 @@
     "goalsAgainst": 4,
     "points": 1
    }
+  },
+  {
+   "teamId": "40",
+   "name": "AS Kóma",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 7,
+    "goalsAgainst": 1,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -730,13 +743,31 @@
  "cleanSheets": 2,
  "failedToScore": 2,
  "scorers": {
-  "playedMatches": 78,
-  "coveredMatches": 78,
+  "playedMatches": 79,
+  "coveredMatches": 79,
   "rows": [
    {
     "name": "Bankó Balázs",
     "goals": 9,
     "matches": 7,
+    "hatTricks": 0
+   },
+   {
+    "name": "Horvath Karoly Zamanbek",
+    "goals": 6,
+    "matches": 5,
+    "hatTricks": 0
+   },
+   {
+    "name": "Horváth Soma",
+    "goals": 5,
+    "matches": 4,
+    "hatTricks": 0
+   },
+   {
+    "name": "Kovács Olivér",
+    "goals": 5,
+    "matches": 5,
     "hatTricks": 0
    },
    {
@@ -746,27 +777,9 @@
     "hatTricks": 0
    },
    {
-    "name": "Horvath Karoly Zamanbek",
-    "goals": 4,
-    "matches": 4,
-    "hatTricks": 0
-   },
-   {
-    "name": "Horváth Soma",
-    "goals": 4,
-    "matches": 3,
-    "hatTricks": 0
-   },
-   {
-    "name": "Kovács Olivér",
-    "goals": 4,
-    "matches": 4,
-    "hatTricks": 0
-   },
-   {
     "name": "Fodor Kristóf",
-    "goals": 3,
-    "matches": 3,
+    "goals": 4,
+    "matches": 4,
     "hatTricks": 0
    },
    {
@@ -776,13 +789,13 @@
     "hatTricks": 0
    },
    {
-    "name": "Baranya Gábor",
-    "goals": 1,
-    "matches": 1,
+    "name": "Laposa Sándor",
+    "goals": 2,
+    "matches": 2,
     "hatTricks": 0
    },
    {
-    "name": "Laposa Sándor",
+    "name": "Baranya Gábor",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0

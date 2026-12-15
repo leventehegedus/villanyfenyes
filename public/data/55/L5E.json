@@ -2440,62 +2440,114 @@
    "scorers": [
     {
      "name": "Veréb Balázs",
-     "teamId": "21",
-     "goals": 3
+     "goals": 3,
+     "teamId": "21"
     },
     {
      "name": "Pákozdi Máté Márk",
-     "teamId": "21",
-     "goals": 2
+     "goals": 2,
+     "teamId": "21"
     },
     {
      "name": "Szomolai Bálint Tibor",
-     "teamId": "21",
-     "goals": 2
+     "goals": 2,
+     "teamId": "21"
     },
     {
      "name": "Farkas Zsombor",
-     "teamId": "1486",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1486"
     },
     {
      "name": "Olgyay Benjámin",
-     "teamId": "1486",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1486"
     },
     {
      "name": "Guti Gergely",
-     "teamId": "1486",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1486"
     }
    ],
-   "detailFetchedAt": "2026-12-13T21:35:24.385Z"
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
-   "id": "x-55-L5E-202612141900-oso-fc-fek-fc",
-   "siteId": null,
+   "id": "57610",
+   "siteId": 57610,
    "homeTeamId": "1486",
    "awayTeamId": "1571",
    "kickoff": "2026-12-14T19:00:00.000Z",
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [
+    {
+     "name": "Hanyecz Péter",
+     "goals": 3,
+     "teamId": "1486"
+    },
+    {
+     "name": "Farkas Zsombor",
+     "goals": 2,
+     "teamId": "1486"
+    },
+    {
+     "name": "Józsa István Roland",
+     "goals": 1,
+     "teamId": "1486"
+    },
+    {
+     "name": "Olgyay Benjámin",
+     "goals": 1,
+     "teamId": "1486"
+    }
+   ],
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
-   "id": "x-55-L5E-202612142000-ekschon-tim-team-5",
-   "siteId": null,
+   "id": "57644",
+   "siteId": 57644,
    "homeTeamId": "171",
    "awayTeamId": "1532",
    "kickoff": "2026-12-14T20:00:00.000Z",
    "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [
+    {
+     "name": "Aradi Péter István",
+     "goals": 2,
+     "teamId": "171"
+    },
+    {
+     "name": "Le Ngoc Thai",
+     "goals": 2,
+     "teamId": "171"
+    },
+    {
+     "name": "Tasi Zsombor",
+     "goals": 2,
+     "teamId": "171"
+    },
+    {
+     "name": "Biró Bence",
+     "goals": 2,
+     "teamId": "171"
+    },
+    {
+     "name": "Kányádi Richárd",
+     "goals": 1,
+     "teamId": "171"
+    },
+    {
+     "name": "Katus Dávid Márk",
+     "goals": 1,
+     "teamId": "171"
+    }
+   ],
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
    "id": "x-55-L5E-202612151800-megnemveszithetek-team-red",
@@ -2592,7 +2644,7 @@
    "teamId": "1476",
    "bestLeague": "L5C",
    "topScorer": {
-    "name": "Simon Brúnó",
+    "name": "Vitényi Dávid",
     "goals": 4
    },
    "seasonsCount": 2,
@@ -2602,7 +2654,7 @@
    "teamId": "1571",
    "bestLeague": "L5E",
    "topScorer": {
-    "name": "Benczik-Hrncsár Áron",
+    "name": "Németh Keve Marcell",
     "goals": 2
    },
    "seasonsCount": 1,

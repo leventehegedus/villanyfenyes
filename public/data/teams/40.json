@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 4,
     "drawn": 0,
-    "lost": 5,
-    "goalsFor": 34,
-    "goalsAgainst": 42,
+    "lost": 6,
+    "goalsFor": 35,
+    "goalsAgainst": 49,
     "points": 12
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 9,
     "points": 0
    }
+  },
+  {
+   "teamId": "67",
+   "name": "Kráken",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 1,
+    "goalsAgainst": 7,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -220,28 +233,28 @@
    "from": {
     "seasonId": 55,
     "league": "L3D",
-    "matchId": "56988",
-    "kickoff": "2026-10-13T17:00:00.000Z",
-    "opponentId": "1489",
-    "goalsFor": 4,
-    "goalsAgainst": 6
+    "matchId": "57290",
+    "kickoff": "2026-11-19T19:00:00.000Z",
+    "opponentId": "39",
+    "goalsFor": 1,
+    "goalsAgainst": 5
    },
    "to": {
     "seasonId": 55,
     "league": "L3D",
-    "matchId": "57187",
-    "kickoff": "2026-11-03T20:00:00.000Z",
-    "opponentId": "104",
+    "matchId": "57551",
+    "kickoff": "2026-12-09T19:00:00.000Z",
+    "opponentId": "67",
     "goalsFor": 1,
-    "goalsAgainst": 10
+    "goalsAgainst": 7
    }
   }
  },
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Varga Lénárd Zsombor",
@@ -263,8 +276,8 @@
    },
    {
     "name": "Sziffer Bence",
-    "goals": 4,
-    "matches": 3,
+    "goals": 5,
+    "matches": 4,
     "hatTricks": 0
    },
    {

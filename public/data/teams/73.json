@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L2B",
    "finished": false,
-   "position": 11,
+   "position": 10,
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 7,
-    "won": 2,
+    "played": 8,
+    "won": 3,
     "drawn": 0,
     "lost": 5,
-    "goalsFor": 20,
-    "goalsAgainst": 57,
-    "points": 6
+    "goalsFor": 32,
+    "goalsAgainst": 64,
+    "points": 9
    }
   },
   {
@@ -159,17 +159,30 @@
     "goalsAgainst": 8,
     "points": 0
    }
+  },
+  {
+   "teamId": "28",
+   "name": "TéSz",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 12,
+    "goalsAgainst": 7,
+    "points": 3
+   }
   }
  ],
  "records": {
   "biggestWin": {
-   "seasonId": 54,
-   "league": "L1",
-   "matchId": "48243",
-   "kickoff": "2026-08-13T19:00:00.000Z",
-   "opponentId": "107",
-   "goalsFor": 9,
-   "goalsAgainst": 5
+   "seasonId": 55,
+   "league": "L2B",
+   "matchId": "57499",
+   "kickoff": "2026-12-04T19:00:00.000Z",
+   "opponentId": "28",
+   "goalsFor": 12,
+   "goalsAgainst": 7
   },
   "biggestDefeat": {
    "seasonId": 55,
@@ -258,18 +271,18 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 11,
-  "coveredMatches": 11,
+  "playedMatches": 12,
+  "coveredMatches": 12,
   "rows": [
+   {
+    "name": "Korompay Zsombor",
+    "goals": 15,
+    "matches": 2,
+    "hatTricks": 2
+   },
    {
     "name": "Hanák Zoltán",
     "goals": 4,
-    "matches": 1,
-    "hatTricks": 1
-   },
-   {
-    "name": "Korompay Zsombor",
-    "goals": 3,
     "matches": 1,
     "hatTricks": 1
    }

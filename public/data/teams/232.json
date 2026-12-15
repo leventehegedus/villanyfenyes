@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L5H",
    "finished": false,
-   "position": 7,
+   "position": 6,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
-    "won": 3,
+    "played": 9,
+    "won": 4,
     "drawn": 0,
     "lost": 5,
-    "goalsFor": 24,
-    "goalsAgainst": 34,
-    "points": 9
+    "goalsFor": 28,
+    "goalsAgainst": 36,
+    "points": 12
    }
   }
  ],
@@ -128,6 +128,19 @@
     "goalsAgainst": 4,
     "points": 3
    }
+  },
+  {
+   "teamId": "225",
+   "name": "Vakok és gyengénjátszók",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 4,
+    "goalsAgainst": 2,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -161,7 +174,7 @@
  },
  "streaks": {
   "win": {
-   "length": 1,
+   "length": 2,
    "from": {
     "seasonId": 55,
     "league": "L5H",
@@ -174,15 +187,15 @@
    "to": {
     "seasonId": 55,
     "league": "L5H",
-    "matchId": "57369",
-    "kickoff": "2026-11-26T18:00:00.000Z",
-    "opponentId": "35",
-    "goalsFor": 5,
-    "goalsAgainst": 4
+    "matchId": "57518",
+    "kickoff": "2026-12-09T18:00:00.000Z",
+    "opponentId": "225",
+    "goalsFor": 4,
+    "goalsAgainst": 2
    }
   },
   "unbeaten": {
-   "length": 1,
+   "length": 2,
    "from": {
     "seasonId": 55,
     "league": "L5H",
@@ -195,11 +208,11 @@
    "to": {
     "seasonId": 55,
     "league": "L5H",
-    "matchId": "57369",
-    "kickoff": "2026-11-26T18:00:00.000Z",
-    "opponentId": "35",
-    "goalsFor": 5,
-    "goalsAgainst": 4
+    "matchId": "57518",
+    "kickoff": "2026-12-09T18:00:00.000Z",
+    "opponentId": "225",
+    "goalsFor": 4,
+    "goalsAgainst": 2
    }
   },
   "loss": {
@@ -227,9 +240,21 @@
  "cleanSheets": 0,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
+   {
+    "name": "Farkas Bence",
+    "goals": 7,
+    "matches": 4,
+    "hatTricks": 1
+   },
+   {
+    "name": "Németh Zalán Barnabás",
+    "goals": 5,
+    "matches": 3,
+    "hatTricks": 1
+   },
    {
     "name": "Oláh Boldizsár",
     "goals": 5,
@@ -241,18 +266,6 @@
     "goals": 5,
     "matches": 3,
     "hatTricks": 0
-   },
-   {
-    "name": "Farkas Bence",
-    "goals": 4,
-    "matches": 3,
-    "hatTricks": 0
-   },
-   {
-    "name": "Németh Zalán Barnabás",
-    "goals": 4,
-    "matches": 2,
-    "hatTricks": 1
    },
    {
     "name": "Németh Bertalan",

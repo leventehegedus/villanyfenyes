@@ -87,14 +87,14 @@
   {
    "position": 2,
    "teamId": "1552",
-   "played": 9,
-   "won": 8,
+   "played": 10,
+   "won": 9,
    "drawn": 0,
    "lost": 1,
-   "goalsFor": 52,
+   "goalsFor": 57,
    "goalsAgainst": 15,
-   "goalDiff": 37,
-   "points": 24,
+   "goalDiff": 42,
+   "points": 27,
    "markers": [
     "winStreak",
     "fewConceded",
@@ -164,13 +164,13 @@
   {
    "position": 7,
    "teamId": "55",
-   "played": 9,
+   "played": 10,
    "won": 4,
    "drawn": 1,
-   "lost": 4,
+   "lost": 5,
    "goalsFor": 35,
-   "goalsAgainst": 32,
-   "goalDiff": 3,
+   "goalsAgainst": 37,
+   "goalDiff": -2,
    "points": 13,
    "markers": [
     "fewConceded"
@@ -1899,7 +1899,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-14T14:04:24.307Z"
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
    "id": "57458",
@@ -1934,11 +1934,11 @@
    "awayTeamId": "1552",
    "kickoff": "2026-12-09T20:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 0,
+   "awayGoals": 5,
+   "status": "played",
    "scorers": [],
-   "detailFetchedAt": "2026-12-14T14:04:24.307Z"
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
    "id": "57523",
@@ -1953,23 +1953,23 @@
    "scorers": [
     {
      "name": "Holló Balázs",
-     "goals": 2,
-     "teamId": "89"
+     "teamId": "89",
+     "goals": 2
     },
     {
      "name": "Kalmár Tamás",
-     "goals": 1,
-     "teamId": "89"
+     "teamId": "89",
+     "goals": 1
     },
     {
      "name": "Lipcsey Levente",
-     "goals": 1,
-     "teamId": "89"
+     "teamId": "89",
+     "goals": 1
     },
     {
      "name": "Krakkai Levente",
-     "goals": 1,
-     "teamId": "89"
+     "teamId": "89",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-14T14:04:24.307Z"
@@ -2016,7 +2016,7 @@
      "teamId": "1527"
     }
    ],
-   "detailFetchedAt": "2026-12-14T14:04:24.307Z"
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
    "id": "57535",
@@ -2029,7 +2029,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-14T14:04:24.307Z"
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
    "id": "57576",
@@ -2042,7 +2042,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-14T14:04:24.307Z"
+   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
   },
   {
    "id": "x-55-L5F-202612152000-big-bulls-fc-kecsap",
@@ -2086,11 +2086,11 @@
    "teamId": "1552",
    "bestLeague": "L5F",
    "topScorer": {
-    "name": "Kocsis Mátyás",
+    "name": "Varga Bálint",
     "goals": 4
    },
    "seasonsCount": 1,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "157",
@@ -2140,7 +2140,7 @@
     "goals": 5
    },
    "seasonsCount": 10,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "99",

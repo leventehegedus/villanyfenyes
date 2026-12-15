@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": "promotion",
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 8,
     "drawn": 1,
-    "lost": 1,
+    "lost": 2,
     "goalsFor": 74,
-    "goalsAgainst": 52,
+    "goalsAgainst": 57,
     "points": 25
    }
   }
@@ -154,6 +154,19 @@
     "goalsAgainst": 4,
     "points": 1
    }
+  },
+  {
+   "teamId": "84",
+   "name": "Töretlen FC",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 0,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -233,28 +246,28 @@
    "from": {
     "seasonId": 55,
     "league": "L3D",
-    "matchId": "56878",
-    "kickoff": "2026-10-06T16:00:00.000Z",
-    "opponentId": "1511",
-    "goalsFor": 5,
-    "goalsAgainst": 13
+    "matchId": "57570",
+    "kickoff": "2026-12-11T17:00:00.000Z",
+    "opponentId": "84",
+    "goalsFor": 0,
+    "goalsAgainst": 5
    },
    "to": {
     "seasonId": 55,
     "league": "L3D",
-    "matchId": "56878",
-    "kickoff": "2026-10-06T16:00:00.000Z",
-    "opponentId": "1511",
-    "goalsFor": 5,
-    "goalsAgainst": 13
+    "matchId": "57570",
+    "kickoff": "2026-12-11T17:00:00.000Z",
+    "opponentId": "84",
+    "goalsFor": 0,
+    "goalsAgainst": 5
    }
   }
  },
  "cleanSheets": 0,
- "failedToScore": 0,
+ "failedToScore": 1,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Kiss László Bende",
