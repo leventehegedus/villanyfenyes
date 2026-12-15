@@ -2493,8 +2493,8 @@
    "scorers": [
     {
      "name": "Lovas Zoltán",
-     "goals": 6,
-     "teamId": "173"
+     "teamId": "173",
+     "goals": 6
     }
    ],
    "detailFetchedAt": "2026-12-15T12:00:39.546Z"
@@ -2512,28 +2512,28 @@
    "scorers": [
     {
      "name": "Tóth Ádám",
-     "goals": 1,
-     "teamId": "153"
+     "teamId": "153",
+     "goals": 1
     },
     {
      "name": "Heller Erik",
-     "goals": 1,
-     "teamId": "153"
+     "teamId": "153",
+     "goals": 1
     },
     {
      "name": "Péter Németh",
-     "goals": 2,
-     "teamId": "1513"
+     "teamId": "1513",
+     "goals": 2
     },
     {
      "name": "Solymosi András",
-     "goals": 1,
-     "teamId": "1513"
+     "teamId": "1513",
+     "goals": 1
     },
     {
      "name": "Dezső Benedek",
-     "goals": 1,
-     "teamId": "1513"
+     "teamId": "1513",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-15T12:00:39.546Z"
@@ -2676,7 +2676,7 @@
    "teamId": "1512",
    "bestLeague": "L4C",
    "topScorer": {
-    "name": "Kis Ádám",
+    "name": "Péter Adrián",
     "goals": 4
    },
    "seasonsCount": 2,

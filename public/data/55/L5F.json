@@ -1987,33 +1987,33 @@
    "scorers": [
     {
      "name": "Erdősi Márk",
-     "goals": 3,
-     "teamId": "1527"
+     "teamId": "1527",
+     "goals": 3
     },
     {
      "name": "Szabó Dávid",
-     "goals": 2,
-     "teamId": "1527"
+     "teamId": "1527",
+     "goals": 2
     },
     {
      "name": "Fábián Bence",
-     "goals": 1,
-     "teamId": "1527"
+     "teamId": "1527",
+     "goals": 1
     },
     {
      "name": "Németh Botond Mór",
-     "goals": 1,
-     "teamId": "1527"
+     "teamId": "1527",
+     "goals": 1
     },
     {
      "name": "Fejes Olivér",
-     "goals": 1,
-     "teamId": "1527"
+     "teamId": "1527",
+     "goals": 1
     },
     {
      "name": "Blaskó Bálint",
-     "goals": 1,
-     "teamId": "1527"
+     "teamId": "1527",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-15T12:00:39.546Z"
@@ -2086,7 +2086,7 @@
    "teamId": "1552",
    "bestLeague": "L5F",
    "topScorer": {
-    "name": "Varga Bálint",
+    "name": "Kocsis Mátyás",
     "goals": 4
    },
    "seasonsCount": 1,

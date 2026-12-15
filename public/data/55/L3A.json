@@ -2574,33 +2574,33 @@
    "scorers": [
     {
      "name": "Csipor Előd",
-     "goals": 5,
-     "teamId": "26"
+     "teamId": "26",
+     "goals": 5
     },
     {
      "name": "Orosz Dávid",
-     "goals": 3,
-     "teamId": "26"
+     "teamId": "26",
+     "goals": 3
     },
     {
      "name": "Németh Richárd",
-     "goals": 2,
-     "teamId": "26"
+     "teamId": "26",
+     "goals": 2
     },
     {
      "name": "Dávid Bence",
-     "goals": 2,
-     "teamId": "26"
+     "teamId": "26",
+     "goals": 2
     },
     {
      "name": "Mikesy Tamás",
-     "goals": 1,
-     "teamId": "26"
+     "teamId": "26",
+     "goals": 1
     },
     {
      "name": "Selmeczi Péter",
-     "goals": 1,
-     "teamId": "26"
+     "teamId": "26",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-15T12:00:39.546Z"
@@ -2618,23 +2618,23 @@
    "scorers": [
     {
      "name": "Popucza Mihály",
-     "goals": 4,
-     "teamId": "1480"
+     "teamId": "1480",
+     "goals": 4
     },
     {
      "name": "Molnár Martin",
-     "goals": 2,
-     "teamId": "1480"
+     "teamId": "1480",
+     "goals": 2
     },
     {
      "name": "Nagy Patrik",
-     "goals": 1,
-     "teamId": "1480"
+     "teamId": "1480",
+     "goals": 1
     },
     {
      "name": "Dudaszeg Tamás",
-     "goals": 1,
-     "teamId": "1480"
+     "teamId": "1480",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-15T12:00:39.546Z"
@@ -2694,7 +2694,7 @@
    "teamId": "26",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Zsoldos Áron",
+    "name": "Dávid Bence",
     "goals": 5
    },
    "seasonsCount": 9,
@@ -2754,7 +2754,7 @@
    "teamId": "198",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Kovács Dominik",
+    "name": "Stift Máté Kálmán",
     "goals": 5
    },
    "seasonsCount": 11,

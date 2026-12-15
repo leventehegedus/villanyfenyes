@@ -2411,33 +2411,33 @@
    "scorers": [
     {
      "name": "Révész Levente",
-     "goals": 3,
-     "teamId": "152"
+     "teamId": "152",
+     "goals": 3
     },
     {
      "name": "Batizi Bence",
-     "goals": 3,
-     "teamId": "152"
+     "teamId": "152",
+     "goals": 3
     },
     {
      "name": "Szita Dániel",
-     "goals": 1,
-     "teamId": "152"
+     "teamId": "152",
+     "goals": 1
     },
     {
      "name": "Kalenda Mihály",
-     "goals": 1,
-     "teamId": "152"
+     "teamId": "152",
+     "goals": 1
     },
     {
      "name": "Ilyés József",
-     "goals": 1,
-     "teamId": "152"
+     "teamId": "152",
+     "goals": 1
     },
     {
      "name": "Kocsis Gellért",
-     "goals": 6,
-     "teamId": "1523"
+     "teamId": "1523",
+     "goals": 6
     }
    ],
    "detailFetchedAt": "2026-12-15T12:00:39.546Z"
@@ -2455,23 +2455,23 @@
    "scorers": [
     {
      "name": "Dóczy Gábor",
-     "goals": 1,
-     "teamId": "205"
+     "teamId": "205",
+     "goals": 1
     },
     {
      "name": "Mátyás Szívós",
-     "goals": 5,
-     "teamId": "1521"
+     "teamId": "1521",
+     "goals": 5
     },
     {
      "name": "Némedi Balázs",
-     "goals": 4,
-     "teamId": "1521"
+     "teamId": "1521",
+     "goals": 4
     },
     {
      "name": "Hasznos Krisztián",
-     "goals": 1,
-     "teamId": "1521"
+     "teamId": "1521",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-15T12:00:39.546Z"
@@ -2489,18 +2489,18 @@
    "scorers": [
     {
      "name": "Németh Csaba",
-     "goals": 3,
-     "teamId": "1520"
+     "teamId": "1520",
+     "goals": 3
     },
     {
      "name": "Klein Patrik",
-     "goals": 3,
-     "teamId": "1520"
+     "teamId": "1520",
+     "goals": 3
     },
     {
      "name": "Fatuska Benedek",
-     "goals": 1,
-     "teamId": "1520"
+     "teamId": "1520",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-15T12:00:39.546Z"
@@ -2580,7 +2580,7 @@
    "teamId": "126",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Nagy Ádám",
+    "name": "Himics Dávid",
     "goals": 6
    },
    "seasonsCount": 10,
@@ -2630,7 +2630,7 @@
    "teamId": "34",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Rajnai Gábor",
+    "name": "Farkas Márton",
     "goals": 5
    },
    "seasonsCount": 13,

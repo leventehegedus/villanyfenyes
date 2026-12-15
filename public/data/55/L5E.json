@@ -2440,33 +2440,33 @@
    "scorers": [
     {
      "name": "Veréb Balázs",
-     "goals": 3,
-     "teamId": "21"
+     "teamId": "21",
+     "goals": 3
     },
     {
      "name": "Pákozdi Máté Márk",
-     "goals": 2,
-     "teamId": "21"
+     "teamId": "21",
+     "goals": 2
     },
     {
      "name": "Szomolai Bálint Tibor",
-     "goals": 2,
-     "teamId": "21"
+     "teamId": "21",
+     "goals": 2
     },
     {
      "name": "Farkas Zsombor",
-     "goals": 3,
-     "teamId": "1486"
+     "teamId": "1486",
+     "goals": 3
     },
     {
      "name": "Olgyay Benjámin",
-     "goals": 2,
-     "teamId": "1486"
+     "teamId": "1486",
+     "goals": 2
     },
     {
      "name": "Guti Gergely",
-     "goals": 1,
-     "teamId": "1486"
+     "teamId": "1486",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-15T12:00:39.546Z"
@@ -2484,23 +2484,23 @@
    "scorers": [
     {
      "name": "Hanyecz Péter",
-     "goals": 3,
-     "teamId": "1486"
+     "teamId": "1486",
+     "goals": 3
     },
     {
      "name": "Farkas Zsombor",
-     "goals": 2,
-     "teamId": "1486"
+     "teamId": "1486",
+     "goals": 2
     },
     {
      "name": "Józsa István Roland",
-     "goals": 1,
-     "teamId": "1486"
+     "teamId": "1486",
+     "goals": 1
     },
     {
      "name": "Olgyay Benjámin",
-     "goals": 1,
-     "teamId": "1486"
+     "teamId": "1486",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-15T12:00:39.546Z"
@@ -2518,33 +2518,33 @@
    "scorers": [
     {
      "name": "Aradi Péter István",
-     "goals": 2,
-     "teamId": "171"
+     "teamId": "171",
+     "goals": 2
     },
     {
      "name": "Le Ngoc Thai",
-     "goals": 2,
-     "teamId": "171"
+     "teamId": "171",
+     "goals": 2
     },
     {
      "name": "Tasi Zsombor",
-     "goals": 2,
-     "teamId": "171"
+     "teamId": "171",
+     "goals": 2
     },
     {
      "name": "Biró Bence",
-     "goals": 2,
-     "teamId": "171"
+     "teamId": "171",
+     "goals": 2
     },
     {
      "name": "Kányádi Richárd",
-     "goals": 1,
-     "teamId": "171"
+     "teamId": "171",
+     "goals": 1
     },
     {
      "name": "Katus Dávid Márk",
-     "goals": 1,
-     "teamId": "171"
+     "teamId": "171",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-15T12:00:39.546Z"
@@ -2644,7 +2644,7 @@
    "teamId": "1476",
    "bestLeague": "L5C",
    "topScorer": {
-    "name": "Vitényi Dávid",
+    "name": "Simon Brúnó",
     "goals": 4
    },
    "seasonsCount": 2,
@@ -2654,7 +2654,7 @@
    "teamId": "1571",
    "bestLeague": "L5E",
    "topScorer": {
-    "name": "Németh Keve Marcell",
+    "name": "Benczik-Hrncsár Áron",
     "goals": 2
    },
    "seasonsCount": 1,

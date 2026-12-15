@@ -2229,13 +2229,13 @@
    "scorers": [
     {
      "name": "Farkas Bence",
-     "goals": 3,
-     "teamId": "232"
+     "teamId": "232",
+     "goals": 3
     },
     {
      "name": "Németh Zalán Barnabás",
-     "goals": 1,
-     "teamId": "232"
+     "teamId": "232",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-15T12:00:39.546Z"
@@ -2253,28 +2253,28 @@
    "scorers": [
     {
      "name": "Ország Levente",
-     "goals": 3,
-     "teamId": "1556"
+     "teamId": "1556",
+     "goals": 3
     },
     {
      "name": "Görgényi András",
-     "goals": 2,
-     "teamId": "1556"
+     "teamId": "1556",
+     "goals": 2
     },
     {
      "name": "Fehér András",
-     "goals": 2,
-     "teamId": "1556"
+     "teamId": "1556",
+     "goals": 2
     },
     {
      "name": "Koller Aron",
-     "goals": 3,
-     "teamId": "1577"
+     "teamId": "1577",
+     "goals": 3
     },
     {
      "name": "Berzsák Bulcsú",
-     "goals": 1,
-     "teamId": "1577"
+     "teamId": "1577",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-15T12:00:39.546Z"
@@ -2305,28 +2305,28 @@
    "scorers": [
     {
      "name": "Krahling Illés",
-     "goals": 5,
-     "teamId": "232"
+     "teamId": "232",
+     "goals": 5
     },
     {
      "name": "Oláh Máté",
-     "goals": 4,
-     "teamId": "232"
+     "teamId": "232",
+     "goals": 4
     },
     {
      "name": "Farkas Bence",
-     "goals": 3,
-     "teamId": "232"
+     "teamId": "232",
+     "goals": 3
     },
     {
      "name": "Németh Zalán Barnabás",
-     "goals": 2,
-     "teamId": "232"
+     "teamId": "232",
+     "goals": 2
     },
     {
      "name": "Sali Dávid",
-     "goals": 1,
-     "teamId": "232"
+     "teamId": "232",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-15T12:00:39.546Z"
@@ -2459,7 +2459,7 @@
    "teamId": "35",
    "bestLeague": "L3C",
    "topScorer": {
-    "name": "Mórocz Bence",
+    "name": "Kész Roland",
     "goals": 6
    },
    "seasonsCount": 6,
@@ -2489,7 +2489,7 @@
    "teamId": "225",
    "bestLeague": "L5C",
    "topScorer": {
-    "name": "Kozma Boldizsár",
+    "name": "Komáromy Áron",
     "goals": 2
    },
    "seasonsCount": 4,

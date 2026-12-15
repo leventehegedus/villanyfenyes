@@ -2429,28 +2429,28 @@
    "scorers": [
     {
      "name": "Matteo Signoretto",
-     "goals": 3,
-     "teamId": "62"
+     "teamId": "62",
+     "goals": 3
     },
     {
      "name": "Kaszab Dávid",
-     "goals": 2,
-     "teamId": "62"
+     "teamId": "62",
+     "goals": 2
     },
     {
      "name": "Daniel collada nolent",
-     "goals": 2,
-     "teamId": "62"
+     "teamId": "62",
+     "goals": 2
     },
     {
      "name": "Németh Adrián",
-     "goals": 1,
-     "teamId": "62"
+     "teamId": "62",
+     "goals": 1
     },
     {
      "name": "Andrea Ragni",
-     "goals": 1,
-     "teamId": "62"
+     "teamId": "62",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-15T12:00:39.546Z"
@@ -2566,7 +2566,7 @@
    "teamId": "62",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Pusztai Bertalan",
+    "name": "Rafael Moreira de Souza",
     "goals": 5
    },
    "seasonsCount": 5,

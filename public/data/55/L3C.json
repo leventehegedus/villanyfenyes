@@ -2261,8 +2261,8 @@
    "scorers": [
     {
      "name": "Szó Bálint",
-     "goals": 2,
-     "teamId": "202"
+     "teamId": "202",
+     "goals": 2
     }
    ],
    "detailFetchedAt": "2026-12-15T12:00:39.546Z"
@@ -2319,23 +2319,23 @@
    "scorers": [
     {
      "name": "Langer Ákos",
-     "goals": 2,
-     "teamId": "124"
+     "teamId": "124",
+     "goals": 2
     },
     {
      "name": "Németh Krisztofer",
-     "goals": 2,
-     "teamId": "124"
+     "teamId": "124",
+     "goals": 2
     },
     {
      "name": "Kiss Nimród",
-     "goals": 1,
-     "teamId": "124"
+     "teamId": "124",
+     "goals": 1
     },
     {
      "name": "Dallos Ádám",
-     "goals": 1,
-     "teamId": "124"
+     "teamId": "124",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-15T12:00:39.546Z"
@@ -2353,13 +2353,13 @@
    "scorers": [
     {
      "name": "Takács Bálint",
-     "goals": 1,
-     "teamId": "192"
+     "teamId": "192",
+     "goals": 1
     },
     {
      "name": "Bekker Norbert",
-     "goals": 1,
-     "teamId": "192"
+     "teamId": "192",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-15T12:00:39.546Z"
@@ -2442,7 +2442,7 @@
    "teamId": "192",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Varga Örs",
+    "name": "Könyves László",
     "goals": 6
    },
    "seasonsCount": 5,

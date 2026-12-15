@@ -2551,8 +2551,8 @@
    "scorers": [
     {
      "name": "Korompay Zsombor",
-     "goals": 12,
-     "teamId": "73"
+     "teamId": "73",
+     "goals": 12
     }
    ],
    "detailFetchedAt": "2026-12-15T12:00:39.546Z"
@@ -2757,7 +2757,7 @@
    "teamId": "116",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Pusztai Bertalan",
+    "name": "Luk Féreg",
     "goals": 6
    },
    "seasonsCount": 9,
@@ -2777,7 +2777,7 @@
    "teamId": "220",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Bertold Pék",
+    "name": "Lontai Bendegúz",
     "goals": 5
    },
    "seasonsCount": 16,
@@ -2837,7 +2837,7 @@
    "teamId": "31",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Husznai Albert József",
+    "name": "Kovács Bence",
     "goals": 3
    },
    "seasonsCount": 16,
