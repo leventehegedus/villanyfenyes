@@ -2517,7 +2517,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
+   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
   },
   {
    "id": "57511",
@@ -2532,18 +2532,18 @@
    "scorers": [
     {
      "name": "Bedő Sebestyén",
-     "goals": 2,
-     "teamId": "240"
+     "teamId": "240",
+     "goals": 2
     },
     {
      "name": "Demeter Bálint",
-     "goals": 2,
-     "teamId": "240"
+     "teamId": "240",
+     "goals": 2
     },
     {
      "name": "Viktor Szabó",
-     "goals": 1,
-     "teamId": "240"
+     "teamId": "240",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-16T05:56:59.337Z"
@@ -2580,7 +2580,7 @@
      "teamId": "1544"
     }
    ],
-   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
+   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
   },
   {
    "id": "57630",
@@ -2593,7 +2593,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
+   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
   },
   {
    "id": "x-55-L5C-202612161700-ment-melle-is-bomboclaat-fc",
@@ -2640,7 +2640,7 @@
    "teamId": "241",
    "bestLeague": "L5A",
    "topScorer": {
-    "name": "Péntek Péter",
+    "name": "Elekes Dániel",
     "goals": 6
    },
    "seasonsCount": 3,
@@ -2730,7 +2730,7 @@
    "teamId": "1473",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Szekeres Kornél",
+    "name": "Tóth Martin",
     "goals": 3
    },
    "seasonsCount": 4,

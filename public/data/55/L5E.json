@@ -2503,7 +2503,7 @@
      "teamId": "1486"
     }
    ],
-   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
+   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
   },
   {
    "id": "57644",
@@ -2547,7 +2547,7 @@
      "teamId": "171"
     }
    ],
-   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
+   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
   },
   {
    "id": "57608",
@@ -2559,8 +2559,29 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
+   "scorers": [
+    {
+     "name": "Pákozdi Máté Márk",
+     "goals": 3,
+     "teamId": "21"
+    },
+    {
+     "name": "Veréb Balázs",
+     "goals": 3,
+     "teamId": "21"
+    },
+    {
+     "name": "Szomolai Bálint Tibor",
+     "goals": 1,
+     "teamId": "21"
+    },
+    {
+     "name": "Feczkó Botond",
+     "goals": 1,
+     "teamId": "21"
+    }
+   ],
+   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
   },
   {
    "id": "57601",
@@ -2573,7 +2594,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
+   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
   },
   {
    "id": "x-55-L5E-202612171800-langolo-traktorok-stoplis-tilos",

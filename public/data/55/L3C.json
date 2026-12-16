@@ -2200,7 +2200,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
+   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
   },
   {
    "id": "57447",
@@ -2249,18 +2249,18 @@
    "scorers": [
     {
      "name": "Moharos Péter",
-     "goals": 3,
-     "teamId": "1496"
+     "teamId": "1496",
+     "goals": 3
     },
     {
      "name": "Áj Dávid",
-     "goals": 1,
-     "teamId": "1496"
+     "teamId": "1496",
+     "goals": 1
     },
     {
      "name": "Kun Oszkár Tibor",
-     "goals": 1,
-     "teamId": "1496"
+     "teamId": "1496",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-16T05:56:59.337Z"
@@ -2379,7 +2379,7 @@
      "teamId": "192"
     }
    ],
-   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
+   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
   },
   {
    "id": "57645",
@@ -2391,8 +2391,29 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
+   "scorers": [
+    {
+     "name": "Kállai Gábor",
+     "goals": 3,
+     "teamId": "230"
+    },
+    {
+     "name": "Veres László Dávid",
+     "goals": 2,
+     "teamId": "230"
+    },
+    {
+     "name": "Veres Bence",
+     "goals": 2,
+     "teamId": "230"
+    },
+    {
+     "name": "Péntek Levente",
+     "goals": 2,
+     "teamId": "230"
+    }
+   ],
+   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
   },
   {
    "id": "x-55-L3C-202612161700-crooks-troger-fc",
@@ -2509,7 +2530,7 @@
    "teamId": "230",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Balla Dávid",
+    "name": "Péter Hoffmann",
     "goals": 4
    },
    "seasonsCount": 37,

@@ -1899,7 +1899,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
+   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
   },
   {
    "id": "57458",
@@ -1953,23 +1953,23 @@
    "scorers": [
     {
      "name": "Holló Balázs",
-     "goals": 2,
-     "teamId": "89"
+     "teamId": "89",
+     "goals": 2
     },
     {
      "name": "Kalmár Tamás",
-     "goals": 1,
-     "teamId": "89"
+     "teamId": "89",
+     "goals": 1
     },
     {
      "name": "Lipcsey Levente",
-     "goals": 1,
-     "teamId": "89"
+     "teamId": "89",
+     "goals": 1
     },
     {
      "name": "Krakkai Levente",
-     "goals": 1,
-     "teamId": "89"
+     "teamId": "89",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-16T05:56:59.337Z"
@@ -1987,33 +1987,33 @@
    "scorers": [
     {
      "name": "Erdősi Márk",
-     "goals": 3,
-     "teamId": "1527"
+     "teamId": "1527",
+     "goals": 3
     },
     {
      "name": "Szabó Dávid",
-     "goals": 2,
-     "teamId": "1527"
+     "teamId": "1527",
+     "goals": 2
     },
     {
      "name": "Fábián Bence",
-     "goals": 1,
-     "teamId": "1527"
+     "teamId": "1527",
+     "goals": 1
     },
     {
      "name": "Németh Botond Mór",
-     "goals": 1,
-     "teamId": "1527"
+     "teamId": "1527",
+     "goals": 1
     },
     {
      "name": "Fejes Olivér",
-     "goals": 1,
-     "teamId": "1527"
+     "teamId": "1527",
+     "goals": 1
     },
     {
      "name": "Blaskó Bálint",
-     "goals": 1,
-     "teamId": "1527"
+     "teamId": "1527",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-16T05:56:59.337Z"
@@ -2029,7 +2029,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
+   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
   },
   {
    "id": "57576",
@@ -2042,7 +2042,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
+   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
   },
   {
    "id": "57621",
@@ -2055,7 +2055,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
+   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
   },
   {
    "id": "x-55-L5F-202612172000-droidhadsereg-tottenham-hatsor",
@@ -2086,7 +2086,7 @@
    "teamId": "1552",
    "bestLeague": "L5F",
    "topScorer": {
-    "name": "Kocsis Mátyás",
+    "name": "Varga Bálint",
     "goals": 4
    },
    "seasonsCount": 1,

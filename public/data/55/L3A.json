@@ -2555,8 +2555,8 @@
    "scorers": [
     {
      "name": "Dr. Altorjay Áron Gellért",
-     "goals": 5,
-     "teamId": "176"
+     "teamId": "176",
+     "goals": 5
     }
    ],
    "detailFetchedAt": "2026-12-16T05:56:59.337Z"
@@ -2603,7 +2603,7 @@
      "teamId": "26"
     }
    ],
-   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
+   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
   },
   {
    "id": "57632",
@@ -2637,7 +2637,7 @@
      "teamId": "1480"
     }
    ],
-   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
+   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
   },
   {
    "id": "57605",
@@ -2649,8 +2649,29 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
+   "scorers": [
+    {
+     "name": "Dr. Altorjay Áron Gellért",
+     "goals": 2,
+     "teamId": "176"
+    },
+    {
+     "name": "Stump Árpád",
+     "goals": 1,
+     "teamId": "176"
+    },
+    {
+     "name": "Denke Dominik",
+     "goals": 1,
+     "teamId": "176"
+    },
+    {
+     "name": "Attila Bagdi",
+     "goals": 1,
+     "teamId": "176"
+    }
+   ],
+   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
   },
   {
    "id": "x-55-L3A-202612171700-kopeszelet-more-czuczor-more-party",
@@ -2694,7 +2715,7 @@
    "teamId": "26",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Orosz Dávid",
+    "name": "Németh Richárd",
     "goals": 5
    },
    "seasonsCount": 9,
@@ -2784,7 +2805,7 @@
    "teamId": "176",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Dr. Altorjay Áron Gellért",
+    "name": "Holka Szilárd",
     "goals": 5
    },
    "seasonsCount": 25,

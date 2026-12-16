@@ -2789,7 +2789,7 @@
      "teamId": "1515"
     }
    ],
-   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
+   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
   },
   {
    "id": "57597",
@@ -2802,7 +2802,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
+   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
   },
   {
    "id": "57642",
@@ -2815,7 +2815,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
+   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
   },
   {
    "id": "57614",
@@ -2827,8 +2827,24 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
+   "scorers": [
+    {
+     "name": "Kálóczi István",
+     "goals": 3,
+     "teamId": "50"
+    },
+    {
+     "name": "Szabó Bátor László",
+     "goals": 1,
+     "teamId": "50"
+    },
+    {
+     "name": "Ficze Levente László",
+     "goals": 1,
+     "teamId": "50"
+    }
+   ],
+   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
   },
   {
    "id": "x-55-L4D-202612171700-hoferovonat-kaptalan",
@@ -2909,7 +2925,7 @@
    "teamId": "221",
    "bestLeague": "L4D",
    "topScorer": {
-    "name": "Bangó-Fi Domonkos",
+    "name": "Marton Lázár",
     "goals": 6
    },
    "seasonsCount": 4,

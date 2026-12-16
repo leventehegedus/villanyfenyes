@@ -2669,7 +2669,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
+   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
   },
   {
    "id": "57533",
@@ -2684,8 +2684,8 @@
    "scorers": [
     {
      "name": "Fekete Levente",
-     "goals": 5,
-     "teamId": "135"
+     "teamId": "135",
+     "goals": 5
     }
    ],
    "detailFetchedAt": "2026-12-16T05:56:59.337Z"
@@ -2701,7 +2701,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
+   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
   },
   {
    "id": "57566",
@@ -2714,7 +2714,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
+   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
   },
   {
    "id": "57636",
@@ -2727,7 +2727,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
+   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
   },
   {
    "id": "x-55-L5G-202612181700-george-fc-footbalekok",
@@ -2778,7 +2778,7 @@
    "teamId": "1557",
    "bestLeague": "L5G",
    "topScorer": {
-    "name": "Meixner Sándor Ferenc",
+    "name": "Barnabás Baczynski",
     "goals": 3
    },
    "seasonsCount": 1,
@@ -2788,7 +2788,7 @@
    "teamId": "1488",
    "bestLeague": "L5D",
    "topScorer": {
-    "name": "Dékány Péter",
+    "name": "Lukács Ákos",
     "goals": 5
    },
    "seasonsCount": 3,
@@ -2828,7 +2828,7 @@
    "teamId": "212",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Balogh Marcell János",
+    "name": "Németh Norbert",
     "goals": 4
    },
    "seasonsCount": 8,
@@ -2858,7 +2858,7 @@
    "teamId": "1572",
    "bestLeague": "L5G",
    "topScorer": {
-    "name": "Petrik Solt András",
+    "name": "Sabáli Soma",
     "goals": 2
    },
    "seasonsCount": 1,
