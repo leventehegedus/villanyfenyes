@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 4,
     "drawn": 3,
-    "lost": 2,
-    "goalsFor": 51,
-    "goalsAgainst": 36,
+    "lost": 3,
+    "goalsFor": 54,
+    "goalsAgainst": 40,
     "points": 15
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 3,
     "points": 3
    }
+  },
+  {
+   "teamId": "1528",
+   "name": "A Focicsapat",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 3,
+    "goalsAgainst": 4,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -156,9 +169,9 @@
   "biggestDefeat": {
    "seasonId": 55,
    "league": "L4D",
-   "matchId": "56830",
-   "kickoff": "2026-11-10T19:00:00.000Z",
-   "opponentId": "1515",
+   "matchId": "57642",
+   "kickoff": "2026-12-15T17:00:00.000Z",
+   "opponentId": "1528",
    "goalsFor": 3,
    "goalsAgainst": 4
   },
@@ -220,18 +233,18 @@
    "from": {
     "seasonId": 55,
     "league": "L4D",
-    "matchId": "56830",
-    "kickoff": "2026-11-10T19:00:00.000Z",
-    "opponentId": "1515",
+    "matchId": "57642",
+    "kickoff": "2026-12-15T17:00:00.000Z",
+    "opponentId": "1528",
     "goalsFor": 3,
     "goalsAgainst": 4
    },
    "to": {
     "seasonId": 55,
     "league": "L4D",
-    "matchId": "56830",
-    "kickoff": "2026-11-10T19:00:00.000Z",
-    "opponentId": "1515",
+    "matchId": "57642",
+    "kickoff": "2026-12-15T17:00:00.000Z",
+    "opponentId": "1528",
     "goalsFor": 3,
     "goalsAgainst": 4
    }
@@ -240,8 +253,8 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Lukács Zénó",
@@ -256,27 +269,27 @@
     "hatTricks": 1
    },
    {
+    "name": "Lukács Krisztián",
+    "goals": 7,
+    "matches": 5,
+    "hatTricks": 1
+   },
+   {
     "name": "Jakab Máté",
     "goals": 6,
     "matches": 5,
     "hatTricks": 0
    },
    {
-    "name": "Lukács Krisztián",
-    "goals": 6,
-    "matches": 4,
-    "hatTricks": 1
-   },
-   {
     "name": "Pap Ervin",
-    "goals": 5,
-    "matches": 5,
+    "goals": 6,
+    "matches": 6,
     "hatTricks": 0
    },
    {
     "name": "Kovács Ronald",
-    "goals": 4,
-    "matches": 3,
+    "goals": 5,
+    "matches": 4,
     "hatTricks": 0
    },
    {

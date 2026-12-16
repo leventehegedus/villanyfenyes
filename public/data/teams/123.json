@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": "promotion",
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 7,
     "drawn": 1,
-    "lost": 1,
-    "goalsFor": 58,
-    "goalsAgainst": 31,
+    "lost": 2,
+    "goalsFor": 61,
+    "goalsAgainst": 36,
     "points": 22
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 2,
     "points": 3
    }
+  },
+  {
+   "teamId": "81",
+   "name": "BallDogs",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 3,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -220,28 +233,28 @@
    "from": {
     "seasonId": 55,
     "league": "L2B",
-    "matchId": "56824",
-    "kickoff": "2026-10-01T18:00:00.000Z",
-    "opponentId": "37",
-    "goalsFor": 5,
-    "goalsAgainst": 11
+    "matchId": "57625",
+    "kickoff": "2026-12-15T17:00:00.000Z",
+    "opponentId": "81",
+    "goalsFor": 3,
+    "goalsAgainst": 5
    },
    "to": {
     "seasonId": 55,
     "league": "L2B",
-    "matchId": "56824",
-    "kickoff": "2026-10-01T18:00:00.000Z",
-    "opponentId": "37",
-    "goalsFor": 5,
-    "goalsAgainst": 11
+    "matchId": "57625",
+    "kickoff": "2026-12-15T17:00:00.000Z",
+    "opponentId": "81",
+    "goalsFor": 3,
+    "goalsAgainst": 5
    }
   }
  },
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Mendebaba Szásá",
@@ -251,14 +264,14 @@
    },
    {
     "name": "Albrecht Armand",
-    "goals": 7,
-    "matches": 5,
+    "goals": 8,
+    "matches": 6,
     "hatTricks": 0
    },
    {
     "name": "Kecskeméti Róbert Zoltán",
-    "goals": 7,
-    "matches": 5,
+    "goals": 8,
+    "matches": 6,
     "hatTricks": 0
    },
    {
@@ -286,13 +299,13 @@
     "hatTricks": 0
    },
    {
-    "name": "Barna Zsombor Bence",
-    "goals": 1,
-    "matches": 1,
+    "name": "Demeter Ádám",
+    "goals": 2,
+    "matches": 2,
     "hatTricks": 0
    },
    {
-    "name": "Demeter Ádám",
+    "name": "Barna Zsombor Bence",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0

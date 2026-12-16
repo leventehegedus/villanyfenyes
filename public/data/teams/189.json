@@ -10,16 +10,16 @@
    "label": "2026 - Ősz",
    "league": "L4D",
    "finished": false,
-   "position": 5,
+   "position": 7,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 4,
     "drawn": 0,
-    "lost": 5,
-    "goalsFor": 52,
-    "goalsAgainst": 66,
+    "lost": 6,
+    "goalsFor": 54,
+    "goalsAgainst": 71,
     "points": 12
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 5,
     "points": 3
    }
+  },
+  {
+   "teamId": "50",
+   "name": "Goats FC",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 2,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -240,13 +253,13 @@
  "cleanSheets": 0,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Kiss Balázs",
-    "goals": 11,
-    "matches": 3,
+    "goals": 13,
+    "matches": 4,
     "hatTricks": 2
    },
    {

@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 3,
     "drawn": 1,
-    "lost": 6,
-    "goalsFor": 49,
-    "goalsAgainst": 72,
+    "lost": 7,
+    "goalsFor": 53,
+    "goalsAgainst": 81,
     "points": 10
    }
   }
@@ -154,6 +154,19 @@
     "goalsAgainst": 16,
     "points": 0
    }
+  },
+  {
+   "teamId": "230",
+   "name": "EjakuLazio",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 4,
+    "goalsAgainst": 9,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -229,7 +242,7 @@
    }
   },
   "loss": {
-   "length": 3,
+   "length": 4,
    "from": {
     "seasonId": 55,
     "league": "L3C",
@@ -242,25 +255,25 @@
    "to": {
     "seasonId": 55,
     "league": "L3C",
-    "matchId": "57553",
-    "kickoff": "2026-12-09T17:00:00.000Z",
-    "opponentId": "219",
-    "goalsFor": 2,
-    "goalsAgainst": 16
+    "matchId": "57645",
+    "kickoff": "2026-12-15T17:00:00.000Z",
+    "opponentId": "230",
+    "goalsFor": 4,
+    "goalsAgainst": 9
    }
   }
  },
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Szó Bálint",
-    "goals": 39,
-    "matches": 9,
-    "hatTricks": 7
+    "goals": 43,
+    "matches": 10,
+    "hatTricks": 8
    },
    {
     "name": "Ezer Ádám",

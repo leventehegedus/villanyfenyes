@@ -2559,7 +2559,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
+   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
   },
   {
    "id": "57611",
@@ -2571,8 +2571,29 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
+   "scorers": [
+    {
+     "name": "Bakucz Dániel Attila",
+     "goals": 1,
+     "teamId": "43"
+    },
+    {
+     "name": "Theobald Bence",
+     "goals": 1,
+     "teamId": "43"
+    },
+    {
+     "name": "Bálint Varga",
+     "goals": 1,
+     "teamId": "43"
+    },
+    {
+     "name": "Kovács Áron",
+     "goals": 1,
+     "teamId": "43"
+    }
+   ],
+   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
   },
   {
    "id": "x-55-L3B-202612162000-no-czuczor-no-party-vizes-zsomle",
@@ -2716,7 +2737,7 @@
    "teamId": "72",
    "bestLeague": "L3B",
    "topScorer": {
-    "name": "Zsinka László István",
+    "name": "Stirling Balázs",
     "goals": 5
    },
    "seasonsCount": 4,

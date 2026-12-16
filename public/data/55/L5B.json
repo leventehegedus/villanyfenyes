@@ -30,6 +30,11 @@
    "name": "Joga Bonito"
   },
   {
+   "id": "143",
+   "siteId": 143,
+   "name": "Magyi"
+  },
+  {
    "id": "1483",
    "siteId": 1483,
    "name": "Al Kohol"
@@ -38,11 +43,6 @@
    "id": "58",
    "siteId": 58,
    "name": "Jó az X"
-  },
-  {
-   "id": "143",
-   "siteId": 143,
-   "name": "Magyi"
   },
   {
    "id": "215",
@@ -149,6 +149,19 @@
   },
   {
    "position": 6,
+   "teamId": "143",
+   "played": 11,
+   "won": 4,
+   "drawn": 2,
+   "lost": 5,
+   "goalsFor": 32,
+   "goalsAgainst": 40,
+   "goalDiff": -8,
+   "points": 14,
+   "markers": []
+  },
+  {
+   "position": 7,
    "teamId": "1483",
    "played": 10,
    "won": 4,
@@ -163,7 +176,7 @@
    ]
   },
   {
-   "position": 7,
+   "position": 8,
    "teamId": "58",
    "played": 9,
    "won": 3,
@@ -172,21 +185,6 @@
    "goalsFor": 33,
    "goalsAgainst": 39,
    "goalDiff": -6,
-   "points": 11,
-   "markers": [
-    "fewConceded"
-   ]
-  },
-  {
-   "position": 8,
-   "teamId": "143",
-   "played": 10,
-   "won": 3,
-   "drawn": 2,
-   "lost": 5,
-   "goalsFor": 30,
-   "goalsAgainst": 39,
-   "goalDiff": -9,
    "points": 11,
    "markers": [
     "fewConceded"
@@ -223,15 +221,17 @@
   {
    "position": 11,
    "teamId": "1564",
-   "played": 10,
+   "played": 11,
    "won": 2,
    "drawn": 1,
-   "lost": 7,
-   "goalsFor": 44,
-   "goalsAgainst": 53,
-   "goalDiff": -9,
+   "lost": 8,
+   "goalsFor": 45,
+   "goalsAgainst": 55,
+   "goalDiff": -10,
    "points": 7,
-   "markers": []
+   "markers": [
+    "lossStreak"
+   ]
   },
   {
    "position": 12,
@@ -2439,7 +2439,7 @@
      "teamId": "1483"
     }
    ],
-   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
+   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
   },
   {
    "id": "57606",
@@ -2448,9 +2448,9 @@
    "awayTeamId": "1564",
    "kickoff": "2026-12-14T17:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 2,
+   "awayGoals": 1,
+   "status": "played",
    "scorers": [
     {
      "name": "Auer Barnabás",
@@ -2461,9 +2461,14 @@
      "name": "Mikesy János",
      "goals": 1,
      "teamId": "143"
+    },
+    {
+     "name": "ádám szakács",
+     "goals": 1,
+     "teamId": "1564"
     }
    ],
-   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
+   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
   },
   {
    "id": "56674",
@@ -2476,7 +2481,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
+   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
   },
   {
    "id": "57631",
@@ -2525,7 +2530,7 @@
      "teamId": "1559"
     }
    ],
-   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
+   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
   },
   {
    "id": "x-55-L5B-202612171900-csendes-fifa-energeng",
@@ -2606,6 +2611,16 @@
    "matchesPlayed": 11
   },
   {
+   "teamId": "143",
+   "bestLeague": "L3B",
+   "topScorer": {
+    "name": "Rózsa Benedek",
+    "goals": 6
+   },
+   "seasonsCount": 29,
+   "matchesPlayed": 11
+  },
+  {
    "teamId": "1483",
    "bestLeague": "L3C",
    "topScorer": {
@@ -2624,16 +2639,6 @@
    },
    "seasonsCount": 22,
    "matchesPlayed": 9
-  },
-  {
-   "teamId": "143",
-   "bestLeague": "L3B",
-   "topScorer": {
-    "name": "Rózsa Benedek",
-    "goals": 6
-   },
-   "seasonsCount": 29,
-   "matchesPlayed": 10
   },
   {
    "teamId": "215",
@@ -2663,7 +2668,7 @@
     "goals": 3
    },
    "seasonsCount": 1,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "57",

@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L3C",
    "finished": false,
-   "position": 8,
+   "position": 6,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
-    "won": 3,
+    "played": 9,
+    "won": 4,
     "drawn": 0,
     "lost": 5,
-    "goalsFor": 25,
-    "goalsAgainst": 37,
-    "points": 9
+    "goalsFor": 34,
+    "goalsAgainst": 41,
+    "points": 12
    }
   },
   {
@@ -1077,6 +1077,19 @@
     "goalsAgainst": 5,
     "points": 0
    }
+  },
+  {
+   "teamId": "202",
+   "name": "Szupermegaistencsászárüber",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 9,
+    "goalsAgainst": 4,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -1176,8 +1189,8 @@
  "cleanSheets": 10,
  "failedToScore": 18,
  "scorers": {
-  "playedMatches": 144,
-  "coveredMatches": 144,
+  "playedMatches": 145,
+  "coveredMatches": 145,
   "rows": [
    {
     "name": "Lehel Péter András",
@@ -1189,6 +1202,12 @@
     "name": "Péter Hoffmann",
     "goals": 7,
     "matches": 3,
+    "hatTricks": 1
+   },
+   {
+    "name": "Kállai Gábor",
+    "goals": 6,
+    "matches": 4,
     "hatTricks": 1
    },
    {
@@ -1216,8 +1235,8 @@
     "hatTricks": 1
    },
    {
-    "name": "Kállai Gábor",
-    "goals": 3,
+    "name": "Veres László Dávid",
+    "goals": 4,
     "matches": 3,
     "hatTricks": 0
    },
@@ -1228,14 +1247,14 @@
     "hatTricks": 0
    },
    {
-    "name": "Veres László Dávid",
-    "goals": 2,
+    "name": "Veres Bence",
+    "goals": 3,
     "matches": 2,
     "hatTricks": 0
    },
    {
-    "name": "Veres Bence",
-    "goals": 1,
+    "name": "Péntek Levente",
+    "goals": 2,
     "matches": 1,
     "hatTricks": 0
    }

@@ -20,6 +20,11 @@
    "name": "Toilet Time"
   },
   {
+   "id": "81",
+   "siteId": 81,
+   "name": "BallDogs"
+  },
+  {
    "id": "28",
    "siteId": 28,
    "name": "TéSz"
@@ -43,11 +48,6 @@
    "id": "29",
    "siteId": 29,
    "name": "Tunyacsáp"
-  },
-  {
-   "id": "81",
-   "siteId": 81,
-   "name": "BallDogs"
   },
   {
    "id": "73",
@@ -86,16 +86,15 @@
   {
    "position": 2,
    "teamId": "123",
-   "played": 10,
+   "played": 11,
    "won": 8,
    "drawn": 1,
-   "lost": 1,
-   "goalsFor": 62,
-   "goalsAgainst": 33,
-   "goalDiff": 29,
+   "lost": 2,
+   "goalsFor": 65,
+   "goalsAgainst": 38,
+   "goalDiff": 27,
    "points": 25,
    "markers": [
-    "winStreak",
     "manyGoals",
     "fewConceded",
     "promotion"
@@ -119,6 +118,21 @@
   },
   {
    "position": 4,
+   "teamId": "81",
+   "played": 11,
+   "won": 5,
+   "drawn": 1,
+   "lost": 5,
+   "goalsFor": 46,
+   "goalsAgainst": 45,
+   "goalDiff": 1,
+   "points": 16,
+   "markers": [
+    "winStreak"
+   ]
+  },
+  {
+   "position": 5,
    "teamId": "28",
    "played": 11,
    "won": 5,
@@ -131,7 +145,7 @@
    "markers": []
   },
   {
-   "position": 5,
+   "position": 6,
    "teamId": "220",
    "played": 10,
    "won": 4,
@@ -146,7 +160,7 @@
    ]
   },
   {
-   "position": 6,
+   "position": 7,
    "teamId": "154",
    "played": 10,
    "won": 5,
@@ -159,7 +173,7 @@
    "markers": []
   },
   {
-   "position": 7,
+   "position": 8,
    "teamId": "197",
    "played": 11,
    "won": 4,
@@ -172,7 +186,7 @@
    "markers": []
   },
   {
-   "position": 8,
+   "position": 9,
    "teamId": "29",
    "played": 11,
    "won": 4,
@@ -182,19 +196,6 @@
    "goalsAgainst": 52,
    "goalDiff": -3,
    "points": 14,
-   "markers": []
-  },
-  {
-   "position": 9,
-   "teamId": "81",
-   "played": 10,
-   "won": 4,
-   "drawn": 1,
-   "lost": 5,
-   "goalsFor": 41,
-   "goalsAgainst": 42,
-   "goalDiff": -1,
-   "points": 13,
    "markers": [
     "relegation"
    ]
@@ -2686,9 +2687,9 @@
    "awayTeamId": "123",
    "kickoff": "2026-12-15T17:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 5,
+   "awayGoals": 3,
+   "status": "played",
    "scorers": [
     {
      "name": "Szilárdi Kristóf",
@@ -2709,9 +2710,24 @@
      "name": "Kiss Bence",
      "goals": 1,
      "teamId": "81"
+    },
+    {
+     "name": "Demeter Ádám",
+     "goals": 1,
+     "teamId": "123"
+    },
+    {
+     "name": "Albrecht Armand",
+     "goals": 1,
+     "teamId": "123"
+    },
+    {
+     "name": "Kecskeméti Róbert Zoltán",
+     "goals": 1,
+     "teamId": "123"
     }
    ],
-   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
+   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
   },
   {
    "id": "x-55-L2B-202612161700-vergewalti-gang-jo-loves-bedobas",
@@ -2722,7 +2738,7 @@
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
+   "status": "unknown",
    "scorers": null,
    "detailFetchedAt": null
   },
@@ -2772,7 +2788,7 @@
     "goals": 16
    },
    "seasonsCount": 10,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "116",
@@ -2782,6 +2798,16 @@
     "goals": 6
    },
    "seasonsCount": 9,
+   "matchesPlayed": 11
+  },
+  {
+   "teamId": "81",
+   "bestLeague": "L2A",
+   "topScorer": {
+    "name": "Biró Botond",
+    "goals": 5
+   },
+   "seasonsCount": 5,
    "matchesPlayed": 11
   },
   {
@@ -2798,7 +2824,7 @@
    "teamId": "220",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Lontai Bendegúz",
+    "name": "Bertold Pék",
     "goals": 5
    },
    "seasonsCount": 16,
@@ -2835,16 +2861,6 @@
    "matchesPlayed": 11
   },
   {
-   "teamId": "81",
-   "bestLeague": "L2A",
-   "topScorer": {
-    "name": "Biró Botond",
-    "goals": 5
-   },
-   "seasonsCount": 5,
-   "matchesPlayed": 10
-  },
-  {
    "teamId": "73",
    "bestLeague": "L1",
    "topScorer": {
@@ -2858,7 +2874,7 @@
    "teamId": "31",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Hencsei Zsombor",
+    "name": "Szabó Gergely",
     "goals": 3
    },
    "seasonsCount": 16,

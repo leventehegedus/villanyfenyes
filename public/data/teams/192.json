@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 6,
     "drawn": 1,
-    "lost": 2,
-    "goalsFor": 48,
-    "goalsAgainst": 28,
+    "lost": 3,
+    "goalsFor": 50,
+    "goalsAgainst": 31,
     "points": 19
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 5,
     "points": 1
    }
+  },
+  {
+   "teamId": "41",
+   "name": "Sonkástojás",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 2,
+    "goalsAgainst": 3,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -240,8 +253,8 @@
  "cleanSheets": 2,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Könyves László",
@@ -251,14 +264,14 @@
    },
    {
     "name": "Bekker Norbert",
-    "goals": 7,
-    "matches": 3,
+    "goals": 8,
+    "matches": 4,
     "hatTricks": 1
    },
    {
     "name": "Takács Bálint",
-    "goals": 7,
-    "matches": 3,
+    "goals": 8,
+    "matches": 4,
     "hatTricks": 1
    },
    {

@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 7,
     "drawn": 2,
-    "lost": 1,
-    "goalsFor": 58,
-    "goalsAgainst": 39,
+    "lost": 2,
+    "goalsFor": 62,
+    "goalsAgainst": 46,
     "points": 23
    }
   }
@@ -154,6 +154,19 @@
     "goalsAgainst": 3,
     "points": 1
    }
+  },
+  {
+   "teamId": "1520",
+   "name": "Ibiza",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 4,
+    "goalsAgainst": 7,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -233,52 +246,52 @@
    "from": {
     "seasonId": 55,
     "league": "L4A",
-    "matchId": "57142",
-    "kickoff": "2026-10-30T19:00:00.000Z",
-    "opponentId": "1521",
-    "goalsFor": 5,
-    "goalsAgainst": 11
+    "matchId": "57647",
+    "kickoff": "2026-12-14T18:00:00.000Z",
+    "opponentId": "1520",
+    "goalsFor": 4,
+    "goalsAgainst": 7
    },
    "to": {
     "seasonId": 55,
     "league": "L4A",
-    "matchId": "57142",
-    "kickoff": "2026-10-30T19:00:00.000Z",
-    "opponentId": "1521",
-    "goalsFor": 5,
-    "goalsAgainst": 11
+    "matchId": "57647",
+    "kickoff": "2026-12-14T18:00:00.000Z",
+    "opponentId": "1520",
+    "goalsFor": 4,
+    "goalsAgainst": 7
    }
   }
  },
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Ádám Zsuga",
-    "goals": 11,
-    "matches": 6,
+    "goals": 12,
+    "matches": 7,
     "hatTricks": 2
    },
    {
     "name": "Ficzere Dániel",
-    "goals": 9,
-    "matches": 6,
+    "goals": 10,
+    "matches": 7,
     "hatTricks": 1
+   },
+   {
+    "name": "Kántor Tibor",
+    "goals": 8,
+    "matches": 8,
+    "hatTricks": 0
    },
    {
     "name": "Nagy Ádám",
     "goals": 8,
     "matches": 3,
     "hatTricks": 1
-   },
-   {
-    "name": "Kántor Tibor",
-    "goals": 7,
-    "matches": 7,
-    "hatTricks": 0
    },
    {
     "name": "Hollósi Gergely",
@@ -294,8 +307,8 @@
    },
    {
     "name": "Kristóf Barnabás Szabó",
-    "goals": 4,
-    "matches": 4,
+    "goals": 5,
+    "matches": 5,
     "hatTricks": 0
    },
    {

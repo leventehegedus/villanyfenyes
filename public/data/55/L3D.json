@@ -2678,7 +2678,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
+   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
   },
   {
    "id": "57551",
@@ -2737,21 +2737,21 @@
    "scorers": [
     {
      "name": "Rieger Ádám",
-     "teamId": "84",
-     "goals": 2
+     "goals": 2,
+     "teamId": "84"
     },
     {
      "name": "Tóth Artúr Benedek",
-     "teamId": "84",
-     "goals": 2
+     "goals": 2,
+     "teamId": "84"
     },
     {
      "name": "Czipott Benedek",
-     "teamId": "84",
-     "goals": 1
+     "goals": 1,
+     "teamId": "84"
     }
    ],
-   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
+   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
   },
   {
    "id": "x-55-L3D-202612171800-veresiktas-fc-kraken",
@@ -2795,7 +2795,7 @@
    "teamId": "85",
    "bestLeague": "L3B",
    "topScorer": {
-    "name": "Novozánszki Zsombor",
+    "name": "Horváth Péter",
     "goals": 6
    },
    "seasonsCount": 14,
@@ -2825,7 +2825,7 @@
    "teamId": "84",
    "bestLeague": "L3C",
    "topScorer": {
-    "name": "Grósz Bence",
+    "name": "Tóth Artúr Benedek",
     "goals": 5
    },
    "seasonsCount": 7,

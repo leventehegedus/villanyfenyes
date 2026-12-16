@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L4D",
    "finished": false,
-   "position": 8,
+   "position": 4,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
-    "won": 4,
+    "played": 10,
+    "won": 5,
     "drawn": 1,
     "lost": 4,
-    "goalsFor": 36,
-    "goalsAgainst": 48,
-    "points": 13
+    "goalsFor": 40,
+    "goalsAgainst": 51,
+    "points": 16
    }
   }
  ],
@@ -141,6 +141,19 @@
     "goalsAgainst": 10,
     "points": 0
    }
+  },
+  {
+   "teamId": "96",
+   "name": "Egyenlők",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 4,
+    "goalsAgainst": 3,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -240,20 +253,20 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
+   {
+    "name": "Nagy Levente",
+    "goals": 9,
+    "matches": 5,
+    "hatTricks": 1
+   },
    {
     "name": "Dancsik Barnabás",
     "goals": 8,
     "matches": 4,
     "hatTricks": 1
-   },
-   {
-    "name": "Nagy Levente",
-    "goals": 6,
-    "matches": 4,
-    "hatTricks": 0
    },
    {
     "name": "Gerencsér Máté",
@@ -263,8 +276,8 @@
    },
    {
     "name": "Demeter Olivér",
-    "goals": 2,
-    "matches": 2,
+    "goals": 3,
+    "matches": 3,
     "hatTricks": 0
    },
    {

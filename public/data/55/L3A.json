@@ -30,6 +30,11 @@
    "name": "100-as odds"
   },
   {
+   "id": "176",
+   "siteId": 176,
+   "name": "KrumpliVanEladó"
+  },
+  {
    "id": "161",
    "siteId": 161,
    "name": "more czuczor more party"
@@ -53,11 +58,6 @@
    "id": "95",
    "siteId": 95,
    "name": "fc akármi"
-  },
-  {
-   "id": "176",
-   "siteId": 176,
-   "name": "KrumpliVanEladó"
   },
   {
    "id": "208",
@@ -120,15 +120,16 @@
   {
    "position": 4,
    "teamId": "82",
-   "played": 10,
+   "played": 11,
    "won": 6,
    "drawn": 0,
-   "lost": 4,
+   "lost": 5,
    "goalsFor": 60,
-   "goalsAgainst": 46,
-   "goalDiff": 14,
+   "goalsAgainst": 51,
+   "goalDiff": 9,
    "points": 18,
    "markers": [
+    "lossStreak",
     "manyGoals"
    ]
   },
@@ -147,6 +148,21 @@
   },
   {
    "position": 6,
+   "teamId": "176",
+   "played": 11,
+   "won": 4,
+   "drawn": 1,
+   "lost": 6,
+   "goalsFor": 38,
+   "goalsAgainst": 47,
+   "goalDiff": -9,
+   "points": 13,
+   "markers": [
+    "winStreak"
+   ]
+  },
+  {
+   "position": 7,
    "teamId": "161",
    "played": 10,
    "won": 4,
@@ -162,7 +178,7 @@
    ]
   },
   {
-   "position": 7,
+   "position": 8,
    "teamId": "18",
    "played": 10,
    "won": 4,
@@ -175,7 +191,7 @@
    "markers": []
   },
   {
-   "position": 8,
+   "position": 9,
    "teamId": "198",
    "played": 10,
    "won": 3,
@@ -185,12 +201,10 @@
    "goalsAgainst": 55,
    "goalDiff": 4,
    "points": 12,
-   "markers": [
-    "manyGoals"
-   ]
+   "markers": []
   },
   {
-   "position": 9,
+   "position": 10,
    "teamId": "1479",
    "played": 11,
    "won": 3,
@@ -205,7 +219,7 @@
    ]
   },
   {
-   "position": 10,
+   "position": 11,
    "teamId": "95",
    "played": 11,
    "won": 3,
@@ -214,19 +228,6 @@
    "goalsFor": 53,
    "goalsAgainst": 84,
    "goalDiff": -31,
-   "points": 10,
-   "markers": []
-  },
-  {
-   "position": 11,
-   "teamId": "176",
-   "played": 10,
-   "won": 3,
-   "drawn": 1,
-   "lost": 6,
-   "goalsFor": 33,
-   "goalsAgainst": 47,
-   "goalDiff": -14,
    "points": 10,
    "markers": [
     "relegation"
@@ -2603,7 +2604,7 @@
      "teamId": "26"
     }
    ],
-   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
+   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
   },
   {
    "id": "57632",
@@ -2637,7 +2638,7 @@
      "teamId": "1480"
     }
    ],
-   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
+   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
   },
   {
    "id": "57605",
@@ -2646,9 +2647,9 @@
    "awayTeamId": "176",
    "kickoff": "2026-12-15T17:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 0,
+   "awayGoals": 5,
+   "status": "played",
    "scorers": [
     {
      "name": "Dr. Altorjay Áron Gellért",
@@ -2671,7 +2672,7 @@
      "teamId": "176"
     }
    ],
-   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
+   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
   },
   {
    "id": "x-55-L3A-202612171700-kopeszelet-more-czuczor-more-party",
@@ -2715,7 +2716,7 @@
    "teamId": "26",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Németh Richárd",
+    "name": "Dávid Bence",
     "goals": 5
    },
    "seasonsCount": 9,
@@ -2739,7 +2740,7 @@
     "goals": 6
    },
    "seasonsCount": 31,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "165",
@@ -2749,6 +2750,16 @@
     "goals": 9
    },
    "seasonsCount": 16,
+   "matchesPlayed": 11
+  },
+  {
+   "teamId": "176",
+   "bestLeague": "L2A",
+   "topScorer": {
+    "name": "Holka Szilárd",
+    "goals": 5
+   },
+   "seasonsCount": 25,
    "matchesPlayed": 11
   },
   {
@@ -2775,7 +2786,7 @@
    "teamId": "198",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Tihanyi Márton",
+    "name": "Stift Máté Kálmán",
     "goals": 5
    },
    "seasonsCount": 11,
@@ -2800,16 +2811,6 @@
    },
    "seasonsCount": 17,
    "matchesPlayed": 11
-  },
-  {
-   "teamId": "176",
-   "bestLeague": "L2A",
-   "topScorer": {
-    "name": "Holka Szilárd",
-    "goals": 5
-   },
-   "seasonsCount": 25,
-   "matchesPlayed": 10
   },
   {
    "teamId": "208",

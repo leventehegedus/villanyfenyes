@@ -69,16 +69,17 @@
   {
    "position": 1,
    "teamId": "1520",
-   "played": 10,
-   "won": 8,
+   "played": 11,
+   "won": 9,
    "drawn": 1,
    "lost": 1,
-   "goalsFor": 58,
-   "goalsAgainst": 30,
-   "goalDiff": 28,
-   "points": 25,
+   "goalsFor": 65,
+   "goalsAgainst": 34,
+   "goalDiff": 31,
+   "points": 28,
    "markers": [
     "winStreak",
+    "manyGoals",
     "fewConceded",
     "promotion"
    ]
@@ -118,16 +119,16 @@
   {
    "position": 4,
    "teamId": "126",
-   "played": 10,
+   "played": 11,
    "won": 7,
    "drawn": 2,
-   "lost": 1,
-   "goalsFor": 58,
-   "goalsAgainst": 39,
-   "goalDiff": 19,
+   "lost": 2,
+   "goalsFor": 62,
+   "goalsAgainst": 46,
+   "goalDiff": 16,
    "points": 23,
    "markers": [
-    "fewConceded"
+    "manyGoals"
    ]
   },
   {
@@ -2485,10 +2486,30 @@
    "awayTeamId": "1520",
    "kickoff": "2026-12-14T18:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 4,
+   "awayGoals": 7,
+   "status": "played",
    "scorers": [
+    {
+     "name": "Ficzere Dániel",
+     "goals": 1,
+     "teamId": "126"
+    },
+    {
+     "name": "Kántor Tibor",
+     "goals": 1,
+     "teamId": "126"
+    },
+    {
+     "name": "Kristóf Barnabás Szabó",
+     "goals": 1,
+     "teamId": "126"
+    },
+    {
+     "name": "Ádám Zsuga",
+     "goals": 1,
+     "teamId": "126"
+    },
     {
      "name": "Németh Csaba",
      "goals": 3,
@@ -2505,7 +2526,7 @@
      "teamId": "1520"
     }
    ],
-   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
+   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
   },
   {
    "id": "x-55-L4A-202612171700-buda-ballers-entspannter-team",
@@ -2556,7 +2577,7 @@
     "goals": 9
    },
    "seasonsCount": 2,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "1521",
@@ -2586,7 +2607,7 @@
     "goals": 6
    },
    "seasonsCount": 10,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "172",
@@ -2632,7 +2653,7 @@
    "teamId": "34",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Farkas Márton",
+    "name": "Rajnai Gábor",
     "goals": 5
    },
    "seasonsCount": 13,

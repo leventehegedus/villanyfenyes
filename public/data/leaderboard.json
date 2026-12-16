@@ -342,8 +342,8 @@
    "name": "EjakuLazio",
    "titles": 0,
    "l1Seasons": 13,
-   "won": 53,
-   "goalsFor": 564
+   "won": 54,
+   "goalsFor": 573
   },
   {
    "teamId": "964",
@@ -926,8 +926,8 @@
    "name": "Sonkástojás",
    "titles": 0,
    "l1Seasons": 1,
-   "won": 6,
-   "goalsFor": 59
+   "won": 7,
+   "goalsFor": 62
   },
   {
    "teamId": "116",
@@ -1015,15 +1015,15 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 7,
-   "goalsFor": 58
+   "goalsFor": 61
   },
   {
    "teamId": "81",
    "name": "BallDogs",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 3,
-   "goalsFor": 36
+   "won": 4,
+   "goalsFor": 41
   },
   {
    "teamId": "31",
@@ -1058,6 +1058,14 @@
    "goalsFor": 51
   },
   {
+   "teamId": "176",
+   "name": "KrumpliVanEladó",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 4,
+   "goalsFor": 36
+  },
+  {
    "teamId": "198",
    "name": "KungFuci",
    "titles": 0,
@@ -1080,14 +1088,6 @@
    "l1Seasons": 0,
    "won": 3,
    "goalsFor": 53
-  },
-  {
-   "teamId": "176",
-   "name": "KrumpliVanEladó",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 3,
-   "goalsFor": 31
   },
   {
    "teamId": "208",
@@ -1207,7 +1207,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 6,
-   "goalsFor": 48
+   "goalsFor": 50
   },
   {
    "teamId": "1496",
@@ -1239,7 +1239,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 3,
-   "goalsFor": 49
+   "goalsFor": 53
   },
   {
    "teamId": "159",
@@ -1334,8 +1334,8 @@
    "name": "Ibiza",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 7,
-   "goalsFor": 53
+   "won": 8,
+   "goalsFor": 60
   },
   {
    "teamId": "1521",
@@ -1359,7 +1359,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 7,
-   "goalsFor": 58
+   "goalsFor": 62
   },
   {
    "teamId": "172",
@@ -1554,28 +1554,20 @@
    "goalsFor": 46
   },
   {
-   "teamId": "1504",
-   "name": "Fényév FC",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 4,
-   "goalsFor": 43
-  },
-  {
-   "teamId": "210",
-   "name": "PITE FC",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 3,
-   "goalsFor": 29
-  },
-  {
    "teamId": "1512",
    "name": "Los Magos",
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
    "goalsFor": 40
+  },
+  {
+   "teamId": "1504",
+   "name": "Fényév FC",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 4,
+   "goalsFor": 43
   },
   {
    "teamId": "131",
@@ -1586,12 +1578,20 @@
    "goalsFor": 24
   },
   {
+   "teamId": "210",
+   "name": "PITE FC",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 3,
+   "goalsFor": 32
+  },
+  {
    "teamId": "173",
    "name": "Tipszmiksz",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 3,
-   "goalsFor": 34
+   "won": 4,
+   "goalsFor": 41
   },
   {
    "teamId": "137",
@@ -1623,7 +1623,23 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
-   "goalsFor": 51
+   "goalsFor": 54
+  },
+  {
+   "teamId": "1528",
+   "name": "A Focicsapat",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 5,
+   "goalsFor": 40
+  },
+  {
+   "teamId": "50",
+   "name": "Goats FC",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 4,
+   "goalsFor": 70
   },
   {
    "teamId": "65",
@@ -1639,7 +1655,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
-   "goalsFor": 52
+   "goalsFor": 54
   },
   {
    "teamId": "1494",
@@ -1656,22 +1672,6 @@
    "l1Seasons": 0,
    "won": 4,
    "goalsFor": 40
-  },
-  {
-   "teamId": "1528",
-   "name": "A Focicsapat",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 4,
-   "goalsFor": 36
-  },
-  {
-   "teamId": "50",
-   "name": "Goats FC",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 3,
-   "goalsFor": 65
   },
   {
    "teamId": "33",
@@ -1767,7 +1767,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 1,
-   "goalsFor": 24
+   "goalsFor": 26
   },
   {
    "teamId": "120",
@@ -1778,20 +1778,20 @@
    "goalsFor": 27
   },
   {
+   "teamId": "169",
+   "name": "Se Villa Se Kanál",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 1,
+   "goalsFor": 33
+  },
+  {
    "teamId": "209",
    "name": "FC SÖR",
    "titles": 0,
    "l1Seasons": 0,
    "won": 1,
    "goalsFor": 32
-  },
-  {
-   "teamId": "169",
-   "name": "Se Villa Se Kanál",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 1,
-   "goalsFor": 31
   },
   {
    "teamId": "1533",
@@ -1834,6 +1834,14 @@
    "goalsFor": 66
   },
   {
+   "teamId": "143",
+   "name": "Magyi",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 4,
+   "goalsFor": 32
+  },
+  {
    "teamId": "1483",
    "name": "Al Kohol",
    "titles": 0,
@@ -1848,14 +1856,6 @@
    "l1Seasons": 0,
    "won": 2,
    "goalsFor": 28
-  },
-  {
-   "teamId": "143",
-   "name": "Magyi",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 3,
-   "goalsFor": 30
   },
   {
    "teamId": "215",
@@ -1879,7 +1879,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 2,
-   "goalsFor": 44
+   "goalsFor": 45
   },
   {
    "teamId": "57",

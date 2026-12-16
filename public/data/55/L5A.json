@@ -55,14 +55,14 @@
    "name": "Massive attack"
   },
   {
-   "id": "209",
-   "siteId": 209,
-   "name": "FC SÖR"
-  },
-  {
    "id": "169",
    "siteId": 169,
    "name": "Se Villa Se Kanál"
+  },
+  {
+   "id": "209",
+   "siteId": 209,
+   "name": "FC SÖR"
   }
  ],
  "standings": [
@@ -193,14 +193,14 @@
   {
    "position": 9,
    "teamId": "1562",
-   "played": 9,
+   "played": 10,
    "won": 2,
-   "drawn": 3,
+   "drawn": 4,
    "lost": 4,
-   "goalsFor": 28,
-   "goalsAgainst": 47,
+   "goalsFor": 30,
+   "goalsAgainst": 49,
    "goalDiff": -19,
-   "points": 9,
+   "points": 10,
    "markers": []
   },
   {
@@ -220,6 +220,19 @@
   },
   {
    "position": 11,
+   "teamId": "169",
+   "played": 11,
+   "won": 1,
+   "drawn": 3,
+   "lost": 7,
+   "goalsFor": 33,
+   "goalsAgainst": 70,
+   "goalDiff": -37,
+   "points": 6,
+   "markers": []
+  },
+  {
+   "position": 12,
    "teamId": "209",
    "played": 9,
    "won": 1,
@@ -230,21 +243,6 @@
    "goalDiff": -9,
    "points": 5,
    "markers": []
-  },
-  {
-   "position": 12,
-   "teamId": "169",
-   "played": 10,
-   "won": 1,
-   "drawn": 2,
-   "lost": 7,
-   "goalsFor": 31,
-   "goalsAgainst": 68,
-   "goalDiff": -37,
-   "points": 5,
-   "markers": [
-    "lossStreak"
-   ]
   }
  ],
  "matches": [
@@ -2541,17 +2539,27 @@
    "awayTeamId": "1562",
    "kickoff": "2026-12-11T17:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 2,
+   "awayGoals": 2,
+   "status": "played",
    "scorers": [
+    {
+     "name": "Horváth Kristóf",
+     "goals": 1,
+     "teamId": "169"
+    },
+    {
+     "name": "Nérer Donát",
+     "goals": 1,
+     "teamId": "169"
+    },
     {
      "name": "Bodri Bánk",
      "goals": 2,
      "teamId": "1562"
     }
    ],
-   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
+   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
   },
   {
    "id": "57641",
@@ -2570,7 +2578,7 @@
      "teamId": "56"
     }
    ],
-   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
+   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
   },
   {
    "id": "57589",
@@ -2599,7 +2607,7 @@
      "teamId": "209"
     }
    ],
-   "detailFetchedAt": "2026-12-16T07:57:40.184Z"
+   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
   },
   {
    "id": "x-55-L5A-202612161800-a-kispad-legjobbjai-bkg",
@@ -2717,7 +2725,7 @@
     "goals": 4
    },
    "seasonsCount": 1,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "120",
@@ -2730,6 +2738,16 @@
    "matchesPlayed": 9
   },
   {
+   "teamId": "169",
+   "bestLeague": "L5A",
+   "topScorer": {
+    "name": "Madarász viktor",
+    "goals": 4
+   },
+   "seasonsCount": 4,
+   "matchesPlayed": 11
+  },
+  {
    "teamId": "209",
    "bestLeague": "L3A",
    "topScorer": {
@@ -2738,16 +2756,6 @@
    },
    "seasonsCount": 5,
    "matchesPlayed": 9
-  },
-  {
-   "teamId": "169",
-   "bestLeague": "L5A",
-   "topScorer": {
-    "name": "Madarász viktor",
-    "goals": 4
-   },
-   "seasonsCount": 4,
-   "matchesPlayed": 10
   }
  ]
 }

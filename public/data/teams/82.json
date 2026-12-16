@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 6,
     "drawn": 0,
-    "lost": 4,
+    "lost": 5,
     "goalsFor": 60,
-    "goalsAgainst": 46,
+    "goalsAgainst": 51,
     "points": 18
    }
   },
@@ -512,6 +512,19 @@
     "goalsAgainst": 5,
     "points": 0
    }
+  },
+  {
+   "teamId": "176",
+   "name": "KrumpliVanEladó",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 0,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -609,10 +622,10 @@
   }
  },
  "cleanSheets": 1,
- "failedToScore": 3,
+ "failedToScore": 4,
  "scorers": {
-  "playedMatches": 51,
-  "coveredMatches": 51,
+  "playedMatches": 52,
+  "coveredMatches": 52,
   "rows": [
    {
     "name": "Forró Jonatán",

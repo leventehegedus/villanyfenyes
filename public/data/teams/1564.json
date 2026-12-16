@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 2,
     "drawn": 1,
-    "lost": 7,
-    "goalsFor": 44,
-    "goalsAgainst": 53,
+    "lost": 8,
+    "goalsFor": 45,
+    "goalsAgainst": 55,
     "points": 7
    }
   }
@@ -154,6 +154,19 @@
     "goalsAgainst": 2,
     "points": 0
    }
+  },
+  {
+   "teamId": "143",
+   "name": "Magyi",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 1,
+    "goalsAgainst": 2,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -253,8 +266,8 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Biró Tamás",
@@ -287,15 +300,15 @@
     "hatTricks": 1
    },
    {
-    "name": "Szóllás-Bartl Barnabás",
+    "name": "ádám szakács",
     "goals": 2,
     "matches": 2,
     "hatTricks": 0
    },
    {
-    "name": "ádám szakács",
-    "goals": 1,
-    "matches": 1,
+    "name": "Szóllás-Bartl Barnabás",
+    "goals": 2,
+    "matches": 2,
     "hatTricks": 0
    },
    {
