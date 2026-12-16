@@ -2548,7 +2548,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
+   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
   },
   {
    "id": "57590",
@@ -2563,39 +2563,39 @@
    "scorers": [
     {
      "name": "Lovas Zoltán",
-     "goals": 5,
-     "teamId": "173"
+     "teamId": "173",
+     "goals": 5
     },
     {
      "name": "Rideg Máté",
-     "goals": 1,
-     "teamId": "173"
+     "teamId": "173",
+     "goals": 1
     },
     {
      "name": "Mongyi Zoltán",
-     "goals": 1,
-     "teamId": "173"
+     "teamId": "173",
+     "goals": 1
     },
     {
      "name": "Wochna Bence",
-     "goals": 3,
-     "teamId": "210"
+     "teamId": "210",
+     "goals": 3
     }
    ],
    "detailFetchedAt": "2026-12-16T17:14:09.395Z"
   },
   {
-   "id": "x-55-L4C-202612161800-sorfoci-fenyev-fc",
-   "siteId": null,
+   "id": "57604",
+   "siteId": 57604,
    "homeTeamId": "86",
    "awayTeamId": "1504",
    "kickoff": "2026-12-16T18:00:00.000Z",
    "venue": "Bogdánfy_3",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
   },
   {
    "id": "x-55-L4C-202612171800-roby-bacsi-bunbandaja-selecao",
@@ -2676,7 +2676,7 @@
    "teamId": "1512",
    "bestLeague": "L4C",
    "topScorer": {
-    "name": "Tóth Domonkos",
+    "name": "Kis Ádám",
     "goals": 4
    },
    "seasonsCount": 2,

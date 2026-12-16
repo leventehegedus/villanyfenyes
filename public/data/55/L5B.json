@@ -2439,7 +2439,7 @@
      "teamId": "1483"
     }
    ],
-   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
+   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
   },
   {
    "id": "57606",
@@ -2454,18 +2454,18 @@
    "scorers": [
     {
      "name": "Auer Barnabás",
-     "goals": 1,
-     "teamId": "143"
+     "teamId": "143",
+     "goals": 1
     },
     {
      "name": "Mikesy János",
-     "goals": 1,
-     "teamId": "143"
+     "teamId": "143",
+     "goals": 1
     },
     {
      "name": "ádám szakács",
-     "goals": 1,
-     "teamId": "1564"
+     "teamId": "1564",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-16T17:14:09.395Z"
@@ -2481,7 +2481,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
+   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
   },
   {
    "id": "57631",
@@ -2530,7 +2530,7 @@
      "teamId": "1559"
     }
    ],
-   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
+   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
   },
   {
    "id": "x-55-L5B-202612171900-csendes-fifa-energeng",
@@ -2654,7 +2654,7 @@
    "teamId": "1559",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Loósz Benedek",
+    "name": "Hudi Martin",
     "goals": 3
    },
    "seasonsCount": 1,
@@ -2664,7 +2664,7 @@
    "teamId": "1564",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Mogyorósi Áron",
+    "name": "Biró Tamás",
     "goals": 3
    },
    "seasonsCount": 1,

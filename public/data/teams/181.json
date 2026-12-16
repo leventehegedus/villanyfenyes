@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 4,
     "drawn": 0,
-    "lost": 5,
-    "goalsFor": 37,
-    "goalsAgainst": 39,
+    "lost": 6,
+    "goalsFor": 41,
+    "goalsAgainst": 49,
     "points": 12
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 5,
     "points": 0
    }
+  },
+  {
+   "teamId": "1544",
+   "name": "Stoczek Wanderers FC",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 4,
+    "goalsAgainst": 10,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -165,10 +178,10 @@
   "highestScoring": {
    "seasonId": 55,
    "league": "L5C",
-   "matchId": "56964",
-   "kickoff": "2026-10-15T19:00:00.000Z",
-   "opponentId": "241",
-   "goalsFor": 3,
+   "matchId": "57573",
+   "kickoff": "2026-12-11T17:00:00.000Z",
+   "opponentId": "1544",
+   "goalsFor": 4,
    "goalsAgainst": 10
   }
  },
@@ -220,40 +233,40 @@
    "from": {
     "seasonId": 55,
     "league": "L5C",
-    "matchId": "56964",
-    "kickoff": "2026-10-15T19:00:00.000Z",
-    "opponentId": "241",
-    "goalsFor": 3,
-    "goalsAgainst": 10
+    "matchId": "57446",
+    "kickoff": "2026-12-02T20:00:00.000Z",
+    "opponentId": "1509",
+    "goalsFor": 2,
+    "goalsAgainst": 5
    },
    "to": {
     "seasonId": 55,
     "league": "L5C",
-    "matchId": "57089",
-    "kickoff": "2026-10-28T19:00:00.000Z",
-    "opponentId": "216",
-    "goalsFor": 3,
-    "goalsAgainst": 6
+    "matchId": "57573",
+    "kickoff": "2026-12-11T17:00:00.000Z",
+    "opponentId": "1544",
+    "goalsFor": 4,
+    "goalsAgainst": 10
    }
   }
  },
  "cleanSheets": 2,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
+   {
+    "name": "dr. Filipszki Gábor",
+    "goals": 11,
+    "matches": 7,
+    "hatTricks": 1
+   },
    {
     "name": "Hajdu Dominik",
     "goals": 8,
     "matches": 3,
     "hatTricks": 2
-   },
-   {
-    "name": "dr. Filipszki Gábor",
-    "goals": 7,
-    "matches": 6,
-    "hatTricks": 0
    },
    {
     "name": "Baranyai Boldizsár Márton",

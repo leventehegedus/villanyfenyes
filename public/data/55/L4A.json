@@ -2492,38 +2492,38 @@
    "scorers": [
     {
      "name": "Ficzere Dániel",
-     "goals": 1,
-     "teamId": "126"
+     "teamId": "126",
+     "goals": 1
     },
     {
      "name": "Kántor Tibor",
-     "goals": 1,
-     "teamId": "126"
+     "teamId": "126",
+     "goals": 1
     },
     {
      "name": "Kristóf Barnabás Szabó",
-     "goals": 1,
-     "teamId": "126"
+     "teamId": "126",
+     "goals": 1
     },
     {
      "name": "Ádám Zsuga",
-     "goals": 1,
-     "teamId": "126"
+     "teamId": "126",
+     "goals": 1
     },
     {
      "name": "Németh Csaba",
-     "goals": 3,
-     "teamId": "1520"
+     "teamId": "1520",
+     "goals": 3
     },
     {
      "name": "Klein Patrik",
-     "goals": 3,
-     "teamId": "1520"
+     "teamId": "1520",
+     "goals": 3
     },
     {
      "name": "Fatuska Benedek",
-     "goals": 1,
-     "teamId": "1520"
+     "teamId": "1520",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-16T17:14:09.395Z"
@@ -2653,7 +2653,7 @@
    "teamId": "34",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Rajnai Gábor",
+    "name": "Farkas Márton",
     "goals": 5
    },
    "seasonsCount": 13,

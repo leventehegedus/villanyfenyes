@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L5C",
    "finished": false,
-   "position": 2,
+   "position": 1,
    "teamsInLeague": 12,
    "marker": "promotion",
    "totals": {
-    "played": 10,
-    "won": 8,
+    "played": 11,
+    "won": 9,
     "drawn": 0,
     "lost": 2,
-    "goalsFor": 80,
-    "goalsAgainst": 44,
-    "points": 24
+    "goalsFor": 90,
+    "goalsAgainst": 48,
+    "points": 27
    }
   }
  ],
@@ -154,6 +154,19 @@
     "goalsAgainst": 3,
     "points": 3
    }
+  },
+  {
+   "teamId": "181",
+   "name": "Brazilok",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 10,
+    "goalsAgainst": 4,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -187,7 +200,7 @@
  },
  "streaks": {
   "win": {
-   "length": 4,
+   "length": 5,
    "from": {
     "seasonId": 55,
     "league": "L5C",
@@ -200,15 +213,15 @@
    "to": {
     "seasonId": 55,
     "league": "L5C",
-    "matchId": "57441",
-    "kickoff": "2026-12-02T19:00:00.000Z",
-    "opponentId": "1473",
-    "goalsFor": 12,
-    "goalsAgainst": 3
+    "matchId": "57573",
+    "kickoff": "2026-12-11T17:00:00.000Z",
+    "opponentId": "181",
+    "goalsFor": 10,
+    "goalsAgainst": 4
    }
   },
   "unbeaten": {
-   "length": 4,
+   "length": 5,
    "from": {
     "seasonId": 55,
     "league": "L5C",
@@ -221,11 +234,11 @@
    "to": {
     "seasonId": 55,
     "league": "L5C",
-    "matchId": "57441",
-    "kickoff": "2026-12-02T19:00:00.000Z",
-    "opponentId": "1473",
-    "goalsFor": 12,
-    "goalsAgainst": 3
+    "matchId": "57573",
+    "kickoff": "2026-12-11T17:00:00.000Z",
+    "opponentId": "181",
+    "goalsFor": 10,
+    "goalsAgainst": 4
    }
   },
   "loss": {
@@ -253,32 +266,32 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Pálffy Tamás",
-    "goals": 36,
-    "matches": 8,
-    "hatTricks": 8
-   },
-   {
-    "name": "Pados Szilárd Marcell",
-    "goals": 11,
-    "matches": 7,
-    "hatTricks": 1
+    "goals": 40,
+    "matches": 9,
+    "hatTricks": 9
    },
    {
     "name": "Nagy Vince",
-    "goals": 10,
-    "matches": 3,
+    "goals": 12,
+    "matches": 4,
+    "hatTricks": 1
+   },
+   {
+    "name": "Pados Szilárd Marcell",
+    "goals": 12,
+    "matches": 8,
     "hatTricks": 1
    },
    {
     "name": "Tóth-Milei Ábel Félix",
-    "goals": 7,
-    "matches": 5,
-    "hatTricks": 1
+    "goals": 10,
+    "matches": 6,
+    "hatTricks": 2
    },
    {
     "name": "Karsai Áron",

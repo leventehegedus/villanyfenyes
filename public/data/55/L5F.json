@@ -2028,8 +2028,24 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
+   "scorers": [
+    {
+     "name": "Purda Soma",
+     "goals": 5,
+     "teamId": "1549"
+    },
+    {
+     "name": "Ladányi Dániel",
+     "goals": 2,
+     "teamId": "1549"
+    },
+    {
+     "name": "Pál Mihály",
+     "goals": 2,
+     "teamId": "1549"
+    }
+   ],
+   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
   },
   {
    "id": "57576",
@@ -2042,7 +2058,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
+   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
   },
   {
    "id": "57621",
@@ -2055,7 +2071,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
+   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
   },
   {
    "id": "x-55-L5F-202612172000-droidhadsereg-tottenham-hatsor",

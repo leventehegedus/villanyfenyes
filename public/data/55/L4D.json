@@ -2786,7 +2786,7 @@
      "teamId": "1515"
     }
    ],
-   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
+   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
   },
   {
    "id": "57597",
@@ -2799,7 +2799,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
+   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
   },
   {
    "id": "57642",
@@ -2814,28 +2814,28 @@
    "scorers": [
     {
      "name": "Pap Ervin",
-     "goals": 1,
-     "teamId": "96"
+     "teamId": "96",
+     "goals": 1
     },
     {
      "name": "Lukács Krisztián",
-     "goals": 1,
-     "teamId": "96"
+     "teamId": "96",
+     "goals": 1
     },
     {
      "name": "Kovács Ronald",
-     "goals": 1,
-     "teamId": "96"
+     "teamId": "96",
+     "goals": 1
     },
     {
      "name": "Nagy Levente",
-     "goals": 3,
-     "teamId": "1528"
+     "teamId": "1528",
+     "goals": 3
     },
     {
      "name": "Demeter Olivér",
-     "goals": 1,
-     "teamId": "1528"
+     "teamId": "1528",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-16T17:14:09.395Z"
@@ -2853,23 +2853,23 @@
    "scorers": [
     {
      "name": "Kálóczi István",
-     "goals": 3,
-     "teamId": "50"
+     "teamId": "50",
+     "goals": 3
     },
     {
      "name": "Szabó Bátor László",
-     "goals": 1,
-     "teamId": "50"
+     "teamId": "50",
+     "goals": 1
     },
     {
      "name": "Ficze Levente László",
-     "goals": 1,
-     "teamId": "50"
+     "teamId": "50",
+     "goals": 1
     },
     {
      "name": "Kiss Balázs",
-     "goals": 2,
-     "teamId": "189"
+     "teamId": "189",
+     "goals": 2
     }
    ],
    "detailFetchedAt": "2026-12-16T17:14:09.395Z"
@@ -2933,7 +2933,7 @@
    "teamId": "50",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Kálóczi István",
+    "name": "Bakó Dávid",
     "goals": 7
    },
    "seasonsCount": 7,
@@ -2973,7 +2973,7 @@
    "teamId": "221",
    "bestLeague": "L4D",
    "topScorer": {
-    "name": "Marton Lázár",
+    "name": "Bangó-Fi Domonkos",
     "goals": 6
    },
    "seasonsCount": 4,
@@ -3003,7 +3003,7 @@
    "teamId": "1537",
    "bestLeague": "L4D",
    "topScorer": {
-    "name": "Szilágyi Bálint Zsolt",
+    "name": "Lukács Gergő",
     "goals": 5
    },
    "seasonsCount": 2,

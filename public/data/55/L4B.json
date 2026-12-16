@@ -2336,7 +2336,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
+   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
   },
   {
    "id": "57516",
@@ -2453,46 +2453,46 @@
      "teamId": "62"
     }
    ],
-   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
+   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
   },
   {
-   "id": "x-55-L4B-202612161900-froccskosok-gyros-fc",
-   "siteId": null,
+   "id": "57347",
+   "siteId": 57347,
    "homeTeamId": "102",
    "awayTeamId": "106",
    "kickoff": "2026-12-16T19:00:00.000Z",
    "venue": "Bogdánfy_3",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
   },
   {
-   "id": "x-55-L4B-202612162000-twisters-haver-fc",
-   "siteId": null,
+   "id": "57583",
+   "siteId": 57583,
    "homeTeamId": "1507",
    "awayTeamId": "1508",
    "kickoff": "2026-12-16T20:00:00.000Z",
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
   },
   {
-   "id": "x-55-L4B-202612162000-viktory-fc-asztalon-villa",
-   "siteId": null,
+   "id": "57623",
+   "siteId": 57623,
    "homeTeamId": "130",
    "awayTeamId": "141",
    "kickoff": "2026-12-16T20:00:00.000Z",
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
   },
   {
    "id": "x-55-L4B-202612181800-szig-stars-delben-kocsma",

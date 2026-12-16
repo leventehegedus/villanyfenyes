@@ -2361,7 +2361,7 @@
      "teamId": "195"
     }
    ],
-   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
+   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
   },
   {
    "id": "57548",
@@ -2483,28 +2483,28 @@
    "scorers": [
     {
      "name": "Szilágyi Imre",
-     "goals": 3,
-     "teamId": "51"
+     "teamId": "51",
+     "goals": 3
     },
     {
      "name": "Virág András Bence",
-     "goals": 3,
-     "teamId": "1575"
+     "teamId": "1575",
+     "goals": 3
     },
     {
      "name": "Varga Domonkos",
-     "goals": 1,
-     "teamId": "1575"
+     "teamId": "1575",
+     "goals": 1
     },
     {
      "name": "Nahum Dominik",
-     "goals": 1,
-     "teamId": "1575"
+     "teamId": "1575",
+     "goals": 1
     },
     {
      "name": "Speer Bálint Bence",
-     "goals": 1,
-     "teamId": "1575"
+     "teamId": "1575",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-16T17:14:09.395Z"
@@ -2526,7 +2526,7 @@
      "teamId": "1522"
     }
    ],
-   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
+   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
   },
   {
    "id": "57602",
@@ -2539,20 +2539,20 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
+   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
   },
   {
-   "id": "x-55-L5D-202612162000-gatya-fc-toki-taka-fc",
-   "siteId": null,
+   "id": "57628",
+   "siteId": 57628,
    "homeTeamId": "195",
    "awayTeamId": "1495",
    "kickoff": "2026-12-16T20:00:00.000Z",
    "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
   }
  ],
  "summaries": [
@@ -2640,7 +2640,7 @@
    "teamId": "144",
    "bestLeague": "L3B",
    "topScorer": {
-    "name": "Lovász Benjámin",
+    "name": "Gégény Bálint",
     "goals": 4
    },
    "seasonsCount": 6,
@@ -2670,7 +2670,7 @@
    "teamId": "1495",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Tóth Botond",
+    "name": "Szücs Máté",
     "goals": 2
    },
    "seasonsCount": 3,

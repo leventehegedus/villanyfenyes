@@ -5,14 +5,14 @@
  "sourceUrl": "https://villanyfenyesbajnoksag.hu/tabella?selected_season=55&league=L5C",
  "teams": [
   {
-   "id": "241",
-   "siteId": 241,
-   "name": "Bomboclaat FC"
-  },
-  {
    "id": "1544",
    "siteId": 1544,
    "name": "Stoczek Wanderers FC"
+  },
+  {
+   "id": "241",
+   "siteId": 241,
+   "name": "Bomboclaat FC"
   },
   {
    "id": "132",
@@ -68,6 +68,23 @@
  "standings": [
   {
    "position": 1,
+   "teamId": "1544",
+   "played": 11,
+   "won": 9,
+   "drawn": 0,
+   "lost": 2,
+   "goalsFor": 90,
+   "goalsAgainst": 48,
+   "goalDiff": 42,
+   "points": 27,
+   "markers": [
+    "winStreak",
+    "manyGoals",
+    "promotion"
+   ]
+  },
+  {
+   "position": 2,
    "teamId": "241",
    "played": 10,
    "won": 8,
@@ -81,23 +98,6 @@
     "winStreak",
     "manyGoals",
     "fewConceded",
-    "promotion"
-   ]
-  },
-  {
-   "position": 2,
-   "teamId": "1544",
-   "played": 10,
-   "won": 8,
-   "drawn": 0,
-   "lost": 2,
-   "goalsFor": 80,
-   "goalsAgainst": 44,
-   "goalDiff": 36,
-   "points": 24,
-   "markers": [
-    "winStreak",
-    "manyGoals",
     "promotion"
    ]
   },
@@ -175,15 +175,17 @@
   {
    "position": 8,
    "teamId": "181",
-   "played": 10,
+   "played": 11,
    "won": 5,
    "drawn": 0,
-   "lost": 5,
-   "goalsFor": 46,
-   "goalsAgainst": 41,
-   "goalDiff": 5,
+   "lost": 6,
+   "goalsFor": 50,
+   "goalsAgainst": 51,
+   "goalDiff": -1,
    "points": 15,
-   "markers": []
+   "markers": [
+    "lossStreak"
+   ]
   },
   {
    "position": 9,
@@ -2517,7 +2519,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
+   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
   },
   {
    "id": "57511",
@@ -2555,10 +2557,15 @@
    "awayTeamId": "1544",
    "kickoff": "2026-12-11T17:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 4,
+   "awayGoals": 10,
+   "status": "played",
    "scorers": [
+    {
+     "name": "dr. Filipszki Gábor",
+     "goals": 4,
+     "teamId": "181"
+    },
     {
      "name": "Pálffy Tamás",
      "goals": 4,
@@ -2580,7 +2587,7 @@
      "teamId": "1544"
     }
    ],
-   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
+   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
   },
   {
    "id": "57630",
@@ -2593,11 +2600,11 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
+   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
   },
   {
-   "id": "x-55-L5C-202612161700-ment-melle-is-bomboclaat-fc",
-   "siteId": null,
+   "id": "57635",
+   "siteId": 57635,
    "homeTeamId": "132",
    "awayTeamId": "241",
    "kickoff": "2026-12-16T17:00:00.000Z",
@@ -2605,8 +2612,8 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": null,
-   "detailFetchedAt": null
+   "scorers": [],
+   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
   },
   {
    "id": "x-55-L5C-202612171900-eszkfc-szopokas-poverad",
@@ -2637,16 +2644,6 @@
  ],
  "summaries": [
   {
-   "teamId": "241",
-   "bestLeague": "L5A",
-   "topScorer": {
-    "name": "Elekes Dániel",
-    "goals": 6
-   },
-   "seasonsCount": 3,
-   "matchesPlayed": 10
-  },
-  {
    "teamId": "1544",
    "bestLeague": "L3D",
    "topScorer": {
@@ -2654,6 +2651,16 @@
     "goals": 7
    },
    "seasonsCount": 2,
+   "matchesPlayed": 11
+  },
+  {
+   "teamId": "241",
+   "bestLeague": "L5A",
+   "topScorer": {
+    "name": "Krizsan Balazs",
+    "goals": 6
+   },
+   "seasonsCount": 3,
    "matchesPlayed": 10
   },
   {
@@ -2714,7 +2721,7 @@
     "goals": 5
    },
    "seasonsCount": 9,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "1565",
@@ -2730,7 +2737,7 @@
    "teamId": "1473",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Tóth Martin",
+    "name": "Szekeres Kornél",
     "goals": 3
    },
    "seasonsCount": 4,

@@ -2604,7 +2604,7 @@
      "teamId": "26"
     }
    ],
-   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
+   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
   },
   {
    "id": "57632",
@@ -2638,7 +2638,7 @@
      "teamId": "1480"
     }
    ],
-   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
+   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
   },
   {
    "id": "57605",
@@ -2653,23 +2653,23 @@
    "scorers": [
     {
      "name": "Dr. Altorjay Áron Gellért",
-     "goals": 2,
-     "teamId": "176"
+     "teamId": "176",
+     "goals": 2
     },
     {
      "name": "Stump Árpád",
-     "goals": 1,
-     "teamId": "176"
+     "teamId": "176",
+     "goals": 1
     },
     {
      "name": "Denke Dominik",
-     "goals": 1,
-     "teamId": "176"
+     "teamId": "176",
+     "goals": 1
     },
     {
      "name": "Attila Bagdi",
-     "goals": 1,
-     "teamId": "176"
+     "teamId": "176",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-16T17:14:09.395Z"
@@ -2716,7 +2716,7 @@
    "teamId": "26",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Dávid Bence",
+    "name": "Orosz Dávid",
     "goals": 5
    },
    "seasonsCount": 9,
@@ -2786,7 +2786,7 @@
    "teamId": "198",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Stift Máté Kálmán",
+    "name": "Tihanyi Márton",
     "goals": 5
    },
    "seasonsCount": 11,

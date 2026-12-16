@@ -2545,18 +2545,18 @@
    "scorers": [
     {
      "name": "Horváth Kristóf",
-     "goals": 1,
-     "teamId": "169"
+     "teamId": "169",
+     "goals": 1
     },
     {
      "name": "Nérer Donát",
-     "goals": 1,
-     "teamId": "169"
+     "teamId": "169",
+     "goals": 1
     },
     {
      "name": "Bodri Bánk",
-     "goals": 2,
-     "teamId": "1562"
+     "teamId": "1562",
+     "goals": 2
     }
    ],
    "detailFetchedAt": "2026-12-16T17:14:09.395Z"
@@ -2578,7 +2578,7 @@
      "teamId": "56"
     }
    ],
-   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
+   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
   },
   {
    "id": "57589",
@@ -2607,33 +2607,33 @@
      "teamId": "209"
     }
    ],
-   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
+   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
   },
   {
-   "id": "x-55-L5A-202612161800-a-kispad-legjobbjai-bkg",
-   "siteId": null,
+   "id": "57617",
+   "siteId": 57617,
    "homeTeamId": "19",
    "awayTeamId": "44",
    "kickoff": "2026-12-16T18:00:00.000Z",
    "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
   },
   {
-   "id": "x-55-L5A-202612161900-fc-mennyivanmeg-cf-calma",
-   "siteId": null,
+   "id": "57594",
+   "siteId": 57594,
    "homeTeamId": "1526",
    "awayTeamId": "1562",
    "kickoff": "2026-12-16T19:00:00.000Z",
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
   }
  ],
  "summaries": [

@@ -2693,45 +2693,45 @@
    "scorers": [
     {
      "name": "Szilárdi Kristóf",
-     "goals": 2,
-     "teamId": "81"
+     "teamId": "81",
+     "goals": 2
     },
     {
      "name": "Horváth Ákos",
-     "goals": 1,
-     "teamId": "81"
+     "teamId": "81",
+     "goals": 1
     },
     {
      "name": "Biró Botond",
-     "goals": 1,
-     "teamId": "81"
+     "teamId": "81",
+     "goals": 1
     },
     {
      "name": "Kiss Bence",
-     "goals": 1,
-     "teamId": "81"
+     "teamId": "81",
+     "goals": 1
     },
     {
      "name": "Demeter Ádám",
-     "goals": 1,
-     "teamId": "123"
+     "teamId": "123",
+     "goals": 1
     },
     {
      "name": "Albrecht Armand",
-     "goals": 1,
-     "teamId": "123"
+     "teamId": "123",
+     "goals": 1
     },
     {
      "name": "Kecskeméti Róbert Zoltán",
-     "goals": 1,
-     "teamId": "123"
+     "teamId": "123",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-16T17:14:09.395Z"
   },
   {
-   "id": "x-55-L2B-202612161700-vergewalti-gang-jo-loves-bedobas",
-   "siteId": null,
+   "id": "57598",
+   "siteId": 57598,
    "homeTeamId": "182",
    "awayTeamId": "220",
    "kickoff": "2026-12-16T17:00:00.000Z",
@@ -2739,21 +2739,21 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": null,
-   "detailFetchedAt": null
+   "scorers": [],
+   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
   },
   {
-   "id": "x-55-L2B-202612161900-kulakok-cefre-town",
-   "siteId": null,
+   "id": "57612",
+   "siteId": 57612,
    "homeTeamId": "73",
    "awayTeamId": "154",
    "kickoff": "2026-12-16T19:00:00.000Z",
    "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
   },
   {
    "id": "x-55-L2B-202612312100-cefre-town-dzsum-dzsum",
