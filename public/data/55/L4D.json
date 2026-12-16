@@ -2765,31 +2765,31 @@
    "scorers": [
     {
      "name": "Könye Nátán",
-     "teamId": "1515",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1515"
     },
     {
      "name": "Kelemen Ábel",
-     "teamId": "1515",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1515"
     },
     {
      "name": "Surányi László",
-     "teamId": "1515",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1515"
     },
     {
      "name": "Bitz Attila",
-     "teamId": "1515",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1515"
     },
     {
      "name": "Makkos Gergely",
-     "teamId": "1515",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1515"
     }
    ],
-   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
    "id": "57597",
@@ -2802,33 +2802,33 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
-   "id": "x-55-L4D-202612151700-egyenlok-a-focicsapat",
-   "siteId": null,
+   "id": "57642",
+   "siteId": 57642,
    "homeTeamId": "96",
    "awayTeamId": "1528",
    "kickoff": "2026-12-15T17:00:00.000Z",
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
-   "id": "x-55-L4D-202612151900-goats-fc-al-kaloida",
-   "siteId": null,
+   "id": "57614",
+   "siteId": 57614,
    "homeTeamId": "50",
    "awayTeamId": "189",
    "kickoff": "2026-12-15T19:00:00.000Z",
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
    "id": "x-55-L4D-202612171700-hoferovonat-kaptalan",
@@ -2909,7 +2909,7 @@
    "teamId": "221",
    "bestLeague": "L4D",
    "topScorer": {
-    "name": "Marton Lázár",
+    "name": "Bangó-Fi Domonkos",
     "goals": 6
    },
    "seasonsCount": 4,
@@ -2929,7 +2929,7 @@
    "teamId": "50",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Kálóczi István",
+    "name": "Bakó Dávid",
     "goals": 7
    },
    "seasonsCount": 7,
@@ -2959,7 +2959,7 @@
    "teamId": "1537",
    "bestLeague": "L4D",
    "topScorer": {
-    "name": "Szilágyi Bálint Zsolt",
+    "name": "Lukács Gergő",
     "goals": 5
    },
    "seasonsCount": 2,

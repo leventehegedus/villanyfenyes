@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 7,
+    "played": 8,
     "won": 3,
     "drawn": 0,
-    "lost": 4,
+    "lost": 5,
     "goalsFor": 25,
-    "goalsAgainst": 32,
+    "goalsAgainst": 37,
     "points": 9
    }
   },
@@ -1064,6 +1064,19 @@
     "goalsAgainst": 6,
     "points": 0
    }
+  },
+  {
+   "teamId": "1496",
+   "name": "Tröger Fc",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 0,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -1161,10 +1174,10 @@
   }
  },
  "cleanSheets": 10,
- "failedToScore": 17,
+ "failedToScore": 18,
  "scorers": {
-  "playedMatches": 143,
-  "coveredMatches": 143,
+  "playedMatches": 144,
+  "coveredMatches": 144,
   "rows": [
    {
     "name": "Lehel Péter András",

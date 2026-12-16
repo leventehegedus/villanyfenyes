@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
-    "won": 5,
+    "played": 10,
+    "won": 6,
     "drawn": 1,
     "lost": 3,
-    "goalsFor": 35,
+    "goalsFor": 40,
     "goalsAgainst": 32,
-    "points": 16
+    "points": 19
    }
   }
  ],
@@ -141,6 +141,19 @@
     "goalsAgainst": 3,
     "points": 0
    }
+  },
+  {
+   "teamId": "230",
+   "name": "EjakuLazio",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 0,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -237,22 +250,22 @@
    }
   }
  },
- "cleanSheets": 1,
+ "cleanSheets": 2,
  "failedToScore": 2,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Moharos Péter",
-    "goals": 14,
-    "matches": 5,
-    "hatTricks": 4
+    "goals": 17,
+    "matches": 6,
+    "hatTricks": 5
    },
    {
     "name": "Áj Dávid",
-    "goals": 6,
-    "matches": 6,
+    "goals": 7,
+    "matches": 7,
     "hatTricks": 0
    },
    {
@@ -263,8 +276,8 @@
    },
    {
     "name": "Kun Oszkár Tibor",
-    "goals": 3,
-    "matches": 3,
+    "goals": 4,
+    "matches": 4,
     "hatTricks": 0
    },
    {

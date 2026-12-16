@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 2,
     "drawn": 1,
-    "lost": 6,
+    "lost": 7,
     "goalsFor": 39,
-    "goalsAgainst": 65,
+    "goalsAgainst": 70,
     "points": 7
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 12,
     "points": 0
    }
+  },
+  {
+   "teamId": "240",
+   "name": "DEG(eneráltak)",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 0,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -216,7 +229,7 @@
    }
   },
   "loss": {
-   "length": 3,
+   "length": 4,
    "from": {
     "seasonId": 55,
     "league": "L5C",
@@ -229,19 +242,19 @@
    "to": {
     "seasonId": 55,
     "league": "L5C",
-    "matchId": "57441",
-    "kickoff": "2026-12-02T19:00:00.000Z",
-    "opponentId": "1544",
-    "goalsFor": 3,
-    "goalsAgainst": 12
+    "matchId": "57511",
+    "kickoff": "2026-12-08T20:00:00.000Z",
+    "opponentId": "240",
+    "goalsFor": 0,
+    "goalsAgainst": 5
    }
   }
  },
  "cleanSheets": 1,
- "failedToScore": 0,
+ "failedToScore": 1,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Szekeres Kornél",

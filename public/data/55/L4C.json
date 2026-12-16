@@ -2549,20 +2549,20 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
-   "id": "x-55-L4C-202612151900-tipszmiksz-pite-fc",
-   "siteId": null,
+   "id": "57590",
+   "siteId": 57590,
    "homeTeamId": "173",
    "awayTeamId": "210",
    "kickoff": "2026-12-15T19:00:00.000Z",
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
    "id": "x-55-L4C-202612161800-sorfoci-fenyev-fc",
@@ -2676,7 +2676,7 @@
    "teamId": "1512",
    "bestLeague": "L4C",
    "topScorer": {
-    "name": "Péter Adrián",
+    "name": "Kis Ádám",
     "goals": 4
    },
    "seasonsCount": 2,

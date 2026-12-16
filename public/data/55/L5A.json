@@ -5,6 +5,11 @@
  "sourceUrl": "https://villanyfenyesbajnoksag.hu/tabella?selected_season=55&league=L5A",
  "teams": [
   {
+   "id": "42",
+   "siteId": 42,
+   "name": "Gépgólyák"
+  },
+  {
    "id": "19",
    "siteId": 19,
    "name": "A kispad legjobbjai"
@@ -13,11 +18,6 @@
    "id": "1526",
    "siteId": 1526,
    "name": "FC MENNYIVANMÉG"
-  },
-  {
-   "id": "42",
-   "siteId": 42,
-   "name": "Gépgólyák"
   },
   {
    "id": "1550",
@@ -68,6 +68,24 @@
  "standings": [
   {
    "position": 1,
+   "teamId": "42",
+   "played": 11,
+   "won": 9,
+   "drawn": 1,
+   "lost": 1,
+   "goalsFor": 76,
+   "goalsAgainst": 39,
+   "goalDiff": 37,
+   "points": 28,
+   "markers": [
+    "winStreak",
+    "manyGoals",
+    "fewConceded",
+    "promotion"
+   ]
+  },
+  {
+   "position": 2,
    "teamId": "19",
    "played": 10,
    "won": 9,
@@ -84,7 +102,7 @@
    ]
   },
   {
-   "position": 2,
+   "position": 3,
    "teamId": "1526",
    "played": 10,
    "won": 9,
@@ -97,24 +115,7 @@
    "markers": [
     "winStreak",
     "manyGoals",
-    "fewConceded",
-    "promotion"
-   ]
-  },
-  {
-   "position": 3,
-   "teamId": "42",
-   "played": 10,
-   "won": 8,
-   "drawn": 1,
-   "lost": 1,
-   "goalsFor": 71,
-   "goalsAgainst": 39,
-   "goalDiff": 32,
-   "points": 25,
-   "markers": [
-    "winStreak",
-    "manyGoals"
+    "fewConceded"
    ]
   },
   {
@@ -136,17 +137,15 @@
   {
    "position": 5,
    "teamId": "151",
-   "played": 10,
+   "played": 11,
    "won": 4,
    "drawn": 1,
-   "lost": 5,
+   "lost": 6,
    "goalsFor": 45,
-   "goalsAgainst": 56,
-   "goalDiff": -11,
+   "goalsAgainst": 61,
+   "goalDiff": -16,
    "points": 13,
-   "markers": [
-    "winStreak"
-   ]
+   "markers": []
   },
   {
    "position": 6,
@@ -2523,17 +2522,17 @@
    "awayTeamId": "151",
    "kickoff": "2026-12-10T17:00:00.000Z",
    "venue": "Bogdánfy_2",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 5,
+   "awayGoals": 0,
+   "status": "played",
    "scorers": [
     {
      "name": "Lenner András",
-     "teamId": "42",
-     "goals": 5
+     "goals": 5,
+     "teamId": "42"
     }
    ],
-   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
    "id": "57532",
@@ -2548,11 +2547,11 @@
    "scorers": [
     {
      "name": "Bodri Bánk",
-     "teamId": "1562",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1562"
     }
    ],
-   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
    "id": "57641",
@@ -2564,8 +2563,14 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
+   "scorers": [
+    {
+     "name": "Vatai Dávid",
+     "goals": 2,
+     "teamId": "56"
+    }
+   ],
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
    "id": "57589",
@@ -2580,21 +2585,21 @@
    "scorers": [
     {
      "name": "Czencz Gábor",
-     "teamId": "209",
-     "goals": 2
+     "goals": 2,
+     "teamId": "209"
     },
     {
      "name": "Pflanzner Ákos",
-     "teamId": "209",
-     "goals": 2
+     "goals": 2,
+     "teamId": "209"
     },
     {
      "name": "Ágoston Tatár",
-     "teamId": "209",
-     "goals": 1
+     "goals": 1,
+     "teamId": "209"
     }
    ],
-   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
    "id": "x-55-L5A-202612161800-a-kispad-legjobbjai-bkg",
@@ -2625,6 +2630,16 @@
  ],
  "summaries": [
   {
+   "teamId": "42",
+   "bestLeague": "L3C",
+   "topScorer": {
+    "name": "Takács Ábel",
+    "goals": 6
+   },
+   "seasonsCount": 8,
+   "matchesPlayed": 11
+  },
+  {
    "teamId": "19",
    "bestLeague": "L2A",
    "topScorer": {
@@ -2645,16 +2660,6 @@
    "matchesPlayed": 10
   },
   {
-   "teamId": "42",
-   "bestLeague": "L3C",
-   "topScorer": {
-    "name": "Takács Ábel",
-    "goals": 6
-   },
-   "seasonsCount": 8,
-   "matchesPlayed": 10
-  },
-  {
    "teamId": "1550",
    "bestLeague": "L5A",
    "topScorer": {
@@ -2672,7 +2677,7 @@
     "goals": 10
    },
    "seasonsCount": 18,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "1493",

@@ -98,6 +98,7 @@
    "markers": [
     "winStreak",
     "manyGoals",
+    "fewConceded",
     "promotion"
    ]
   },
@@ -2137,7 +2138,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
    "id": "57473",
@@ -2290,7 +2291,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
    "id": "57634",
@@ -2305,44 +2306,44 @@
    "scorers": [
     {
      "name": "Krahling Illés",
-     "teamId": "232",
-     "goals": 5
+     "goals": 5,
+     "teamId": "232"
     },
     {
      "name": "Oláh Máté",
-     "teamId": "232",
-     "goals": 4
+     "goals": 4,
+     "teamId": "232"
     },
     {
      "name": "Farkas Bence",
-     "teamId": "232",
-     "goals": 3
+     "goals": 3,
+     "teamId": "232"
     },
     {
      "name": "Németh Zalán Barnabás",
-     "teamId": "232",
-     "goals": 2
+     "goals": 2,
+     "teamId": "232"
     },
     {
      "name": "Sali Dávid",
-     "teamId": "232",
-     "goals": 1
+     "goals": 1,
+     "teamId": "232"
     }
    ],
-   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
-   "id": "x-55-L5H-202612152000-villanyfenyes-szepseg-das-originals-busquets-serege",
-   "siteId": null,
+   "id": "56530",
+   "siteId": 56530,
    "homeTeamId": "227",
    "awayTeamId": "1566",
    "kickoff": "2026-12-15T20:00:00.000Z",
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
    "id": "x-55-L5H-202612161900-dorsum-rosario-juniors",
@@ -2459,7 +2460,7 @@
    "teamId": "35",
    "bestLeague": "L3C",
    "topScorer": {
-    "name": "Kész Roland",
+    "name": "Mórocz Bence",
     "goals": 6
    },
    "seasonsCount": 6,
@@ -2489,7 +2490,7 @@
    "teamId": "225",
    "bestLeague": "L5C",
    "topScorer": {
-    "name": "Komáromy Áron",
+    "name": "Lenkei Botond",
     "goals": 2
    },
    "seasonsCount": 4,

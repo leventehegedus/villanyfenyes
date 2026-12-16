@@ -102,8 +102,8 @@
    "name": "Inteam CF",
    "titles": 0,
    "l1Seasons": 1,
-   "won": 9,
-   "goalsFor": 108
+   "won": 10,
+   "goalsFor": 119
   },
   {
    "teamId": "1266",
@@ -622,8 +622,8 @@
    "name": "FC Gyulai Kolbászok powered by Vácszentlászló SC",
    "titles": 0,
    "l1Seasons": 5,
-   "won": 26,
-   "goalsFor": 263
+   "won": 27,
+   "goalsFor": 267
   },
   {
    "teamId": "179",
@@ -631,7 +631,7 @@
    "titles": 1,
    "l1Seasons": 7,
    "won": 44,
-   "goalsFor": 383
+   "goalsFor": 384
   },
   {
    "teamId": "620",
@@ -910,8 +910,8 @@
    "name": "Botladozó Fiúk",
    "titles": 0,
    "l1Seasons": 1,
-   "won": 5,
-   "goalsFor": 72
+   "won": 6,
+   "goalsFor": 75
   },
   {
    "teamId": "220",
@@ -1007,7 +1007,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 0,
-   "goalsFor": 30
+   "goalsFor": 33
   },
   {
    "teamId": "123",
@@ -1214,8 +1214,8 @@
    "name": "Tröger Fc",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 5,
-   "goalsFor": 35
+   "won": 6,
+   "goalsFor": 40
   },
   {
    "teamId": "133",
@@ -1698,6 +1698,14 @@
    "goalsFor": 43
   },
   {
+   "teamId": "42",
+   "name": "Gépgólyák",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 9,
+   "goalsFor": 76
+  },
+  {
    "teamId": "19",
    "name": "A kispad legjobbjai",
    "titles": 0,
@@ -1712,14 +1720,6 @@
    "l1Seasons": 0,
    "won": 8,
    "goalsFor": 64
-  },
-  {
-   "teamId": "42",
-   "name": "Gépgólyák",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 8,
-   "goalsFor": 71
   },
   {
    "teamId": "1550",
@@ -1802,20 +1802,20 @@
    "goalsFor": 65
   },
   {
+   "teamId": "228",
+   "name": "Energeng",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 8,
+   "goalsFor": 46
+  },
+  {
    "teamId": "24",
    "name": "A jó, a rossz és a dagadt",
    "titles": 0,
    "l1Seasons": 0,
    "won": 7,
    "goalsFor": 61
-  },
-  {
-   "teamId": "228",
-   "name": "Energeng",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 7,
-   "goalsFor": 42
   },
   {
    "teamId": "125",
@@ -1842,6 +1842,14 @@
    "goalsFor": 55
   },
   {
+   "teamId": "58",
+   "name": "Jó az X",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 2,
+   "goalsFor": 28
+  },
+  {
    "teamId": "143",
    "name": "Magyi",
    "titles": 0,
@@ -1856,14 +1864,6 @@
    "l1Seasons": 0,
    "won": 3,
    "goalsFor": 26
-  },
-  {
-   "teamId": "58",
-   "name": "Jó az X",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 2,
-   "goalsFor": 28
   },
   {
    "teamId": "1559",
@@ -1887,7 +1887,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 2,
-   "goalsFor": 27
+   "goalsFor": 29
   },
   {
    "teamId": "241",
@@ -1922,12 +1922,12 @@
    "goalsFor": 71
   },
   {
-   "teamId": "1531",
-   "name": "FC Bárkalona",
+   "teamId": "240",
+   "name": "DEG(eneráltak)",
    "titles": 0,
    "l1Seasons": 0,
    "won": 5,
-   "goalsFor": 56
+   "goalsFor": 39
   },
   {
    "teamId": "216",
@@ -1938,12 +1938,12 @@
    "goalsFor": 51
   },
   {
-   "teamId": "240",
-   "name": "DEG(eneráltak)",
+   "teamId": "1531",
+   "name": "FC Bárkalona",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 4,
-   "goalsFor": 34
+   "won": 5,
+   "goalsFor": 56
   },
   {
    "teamId": "181",
@@ -2182,8 +2182,8 @@
    "name": "John Pork's eleven",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 9,
-   "goalsFor": 69
+   "won": 10,
+   "goalsFor": 78
   },
   {
    "teamId": "1552",
@@ -2215,7 +2215,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 5,
-   "goalsFor": 41
+   "goalsFor": 44
   },
   {
    "teamId": "1568",
@@ -2322,6 +2322,14 @@
    "goalsFor": 35
   },
   {
+   "teamId": "135",
+   "name": "Szakik",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 4,
+   "goalsFor": 38
+  },
+  {
    "teamId": "1570",
    "name": "Gugugaga gang",
    "titles": 0,
@@ -2346,14 +2354,6 @@
    "goalsFor": 36
   },
   {
-   "teamId": "135",
-   "name": "Szakik",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 3,
-   "goalsFor": 33
-  },
-  {
    "teamId": "59",
    "name": "BeCsúszók",
    "titles": 0,
@@ -2367,7 +2367,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 0,
-   "goalsFor": 35
+   "goalsFor": 37
   },
   {
    "teamId": "1566",

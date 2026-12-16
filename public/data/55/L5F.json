@@ -69,14 +69,14 @@
   {
    "position": 1,
    "teamId": "1527",
-   "played": 9,
-   "won": 9,
+   "played": 10,
+   "won": 10,
    "drawn": 0,
    "lost": 0,
-   "goalsFor": 69,
-   "goalsAgainst": 19,
-   "goalDiff": 50,
-   "points": 27,
+   "goalsFor": 78,
+   "goalsAgainst": 22,
+   "goalDiff": 56,
+   "points": 30,
    "markers": [
     "winStreak",
     "manyGoals",
@@ -135,13 +135,13 @@
   {
    "position": 5,
    "teamId": "178",
-   "played": 8,
+   "played": 9,
    "won": 5,
    "drawn": 0,
-   "lost": 3,
-   "goalsFor": 41,
-   "goalsAgainst": 27,
-   "goalDiff": 14,
+   "lost": 4,
+   "goalsFor": 44,
+   "goalsAgainst": 36,
+   "goalDiff": 8,
    "points": 15,
    "markers": [
     "lossStreak",
@@ -1899,7 +1899,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
    "id": "57458",
@@ -1953,26 +1953,26 @@
    "scorers": [
     {
      "name": "Holló Balázs",
-     "teamId": "89",
-     "goals": 2
+     "goals": 2,
+     "teamId": "89"
     },
     {
      "name": "Kalmár Tamás",
-     "teamId": "89",
-     "goals": 1
+     "goals": 1,
+     "teamId": "89"
     },
     {
      "name": "Lipcsey Levente",
-     "teamId": "89",
-     "goals": 1
+     "goals": 1,
+     "teamId": "89"
     },
     {
      "name": "Krakkai Levente",
-     "teamId": "89",
-     "goals": 1
+     "goals": 1,
+     "teamId": "89"
     }
    ],
-   "detailFetchedAt": "2026-12-14T14:04:24.307Z"
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
    "id": "57555",
@@ -1981,42 +1981,42 @@
    "awayTeamId": "1527",
    "kickoff": "2026-12-10T20:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 3,
+   "awayGoals": 9,
+   "status": "played",
    "scorers": [
     {
      "name": "Erdősi Márk",
-     "teamId": "1527",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1527"
     },
     {
      "name": "Szabó Dávid",
-     "teamId": "1527",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1527"
     },
     {
      "name": "Fábián Bence",
-     "teamId": "1527",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1527"
     },
     {
      "name": "Németh Botond Mór",
-     "teamId": "1527",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1527"
     },
     {
      "name": "Fejes Olivér",
-     "teamId": "1527",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1527"
     },
     {
      "name": "Blaskó Bálint",
-     "teamId": "1527",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1527"
     }
    ],
-   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
    "id": "57535",
@@ -2029,7 +2029,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
    "id": "57576",
@@ -2042,20 +2042,20 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
-   "id": "x-55-L5F-202612152000-big-bulls-fc-kecsap",
-   "siteId": null,
+   "id": "57621",
+   "siteId": 57621,
    "homeTeamId": "89",
    "awayTeamId": "1549",
    "kickoff": "2026-12-15T20:00:00.000Z",
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
    "id": "x-55-L5F-202612172000-droidhadsereg-tottenham-hatsor",
@@ -2080,7 +2080,7 @@
     "goals": 6
    },
    "seasonsCount": 2,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "1552",
@@ -2120,7 +2120,7 @@
     "goals": 6
    },
    "seasonsCount": 4,
-   "matchesPlayed": 8
+   "matchesPlayed": 9
   },
   {
    "teamId": "1568",

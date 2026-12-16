@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L5B",
    "finished": false,
-   "position": 3,
+   "position": 2,
    "teamsInLeague": 12,
-   "marker": null,
+   "marker": "promotion",
    "totals": {
-    "played": 9,
-    "won": 7,
+    "played": 10,
+    "won": 8,
     "drawn": 0,
     "lost": 2,
-    "goalsFor": 42,
-    "goalsAgainst": 27,
-    "points": 21
+    "goalsFor": 46,
+    "goalsAgainst": 29,
+    "points": 24
    }
   }
  ],
@@ -141,6 +141,19 @@
     "goalsAgainst": 1,
     "points": 3
    }
+  },
+  {
+   "teamId": "57",
+   "name": "Zomboss",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 4,
+    "goalsAgainst": 2,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -240,8 +253,8 @@
  "cleanSheets": 0,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Simon Péter",
@@ -277,6 +290,12 @@
     "name": "Hoós Marcell",
     "goals": 5,
     "matches": 2,
+    "hatTricks": 1
+   },
+   {
+    "name": "Váry Ottó",
+    "goals": 4,
+    "matches": 1,
     "hatTricks": 1
    }
   ]

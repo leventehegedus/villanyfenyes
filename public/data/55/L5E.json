@@ -2484,26 +2484,26 @@
    "scorers": [
     {
      "name": "Hanyecz Péter",
-     "teamId": "1486",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1486"
     },
     {
      "name": "Farkas Zsombor",
-     "teamId": "1486",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1486"
     },
     {
      "name": "Józsa István Roland",
-     "teamId": "1486",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1486"
     },
     {
      "name": "Olgyay Benjámin",
-     "teamId": "1486",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1486"
     }
    ],
-   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
    "id": "57644",
@@ -2518,62 +2518,62 @@
    "scorers": [
     {
      "name": "Aradi Péter István",
-     "teamId": "171",
-     "goals": 2
+     "goals": 2,
+     "teamId": "171"
     },
     {
      "name": "Le Ngoc Thai",
-     "teamId": "171",
-     "goals": 2
+     "goals": 2,
+     "teamId": "171"
     },
     {
      "name": "Tasi Zsombor",
-     "teamId": "171",
-     "goals": 2
+     "goals": 2,
+     "teamId": "171"
     },
     {
      "name": "Biró Bence",
-     "teamId": "171",
-     "goals": 2
+     "goals": 2,
+     "teamId": "171"
     },
     {
      "name": "Kányádi Richárd",
-     "teamId": "171",
-     "goals": 1
+     "goals": 1,
+     "teamId": "171"
     },
     {
      "name": "Katus Dávid Márk",
-     "teamId": "171",
-     "goals": 1
+     "goals": 1,
+     "teamId": "171"
     }
    ],
-   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
-   "id": "x-55-L5E-202612151800-megnemveszithetek-team-red",
-   "siteId": null,
+   "id": "57608",
+   "siteId": 57608,
    "homeTeamId": "21",
    "awayTeamId": "1561",
    "kickoff": "2026-12-15T18:00:00.000Z",
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
-   "id": "x-55-L5E-202612152000-balo-fc-boccs-boccs",
-   "siteId": null,
+   "id": "57601",
+   "siteId": 57601,
    "homeTeamId": "63",
    "awayTeamId": "193",
    "kickoff": "2026-12-15T20:00:00.000Z",
    "venue": "Bogdánfy_3",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
    "id": "x-55-L5E-202612171800-langolo-traktorok-stoplis-tilos",
@@ -2644,7 +2644,7 @@
    "teamId": "1476",
    "bestLeague": "L5C",
    "topScorer": {
-    "name": "Simon Brúnó",
+    "name": "Vitényi Dávid",
     "goals": 4
    },
    "seasonsCount": 2,

@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 7,
+    "played": 8,
     "won": 2,
     "drawn": 0,
-    "lost": 5,
-    "goalsFor": 34,
-    "goalsAgainst": 48,
+    "lost": 6,
+    "goalsFor": 35,
+    "goalsAgainst": 52,
     "points": 6
    }
   },
@@ -155,12 +155,12 @@
    "teamId": "170",
    "name": "FC Gyulai Kolbászok powered by Vácszentlászló SC",
    "totals": {
-    "played": 4,
+    "played": 5,
     "won": 1,
     "drawn": 0,
-    "lost": 3,
-    "goalsFor": 16,
-    "goalsAgainst": 22,
+    "lost": 4,
+    "goalsFor": 17,
+    "goalsAgainst": 26,
     "points": 3
    }
   },
@@ -758,7 +758,7 @@
    }
   },
   "loss": {
-   "length": 5,
+   "length": 6,
    "from": {
     "seasonId": 55,
     "league": "L2A",
@@ -771,19 +771,19 @@
    "to": {
     "seasonId": 55,
     "league": "L2A",
-    "matchId": "57318",
-    "kickoff": "2026-11-19T19:00:00.000Z",
-    "opponentId": "45",
-    "goalsFor": 3,
-    "goalsAgainst": 6
+    "matchId": "57521",
+    "kickoff": "2026-12-10T20:00:00.000Z",
+    "opponentId": "170",
+    "goalsFor": 1,
+    "goalsAgainst": 4
    }
   }
  },
  "cleanSheets": 5,
  "failedToScore": 2,
  "scorers": {
-  "playedMatches": 84,
-  "coveredMatches": 84,
+  "playedMatches": 85,
+  "coveredMatches": 85,
   "rows": [
    {
     "name": "Nagy Kristóf",

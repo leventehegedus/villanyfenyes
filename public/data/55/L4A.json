@@ -126,7 +126,9 @@
    "goalsAgainst": 39,
    "goalDiff": 19,
    "points": 23,
-   "markers": []
+   "markers": [
+    "fewConceded"
+   ]
   },
   {
    "position": 5,
@@ -2489,21 +2491,21 @@
    "scorers": [
     {
      "name": "Németh Csaba",
-     "teamId": "1520",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1520"
     },
     {
      "name": "Klein Patrik",
-     "teamId": "1520",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1520"
     },
     {
      "name": "Fatuska Benedek",
-     "teamId": "1520",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1520"
     }
    ],
-   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
    "id": "x-55-L4A-202612171700-buda-ballers-entspannter-team",
@@ -2580,7 +2582,7 @@
    "teamId": "126",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Himics Dávid",
+    "name": "Ádám Zsuga",
     "goals": 6
    },
    "seasonsCount": 10,
@@ -2600,7 +2602,7 @@
    "teamId": "36",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Fazakas Csaba",
+    "name": "Sziráki Tamás",
     "goals": 5
    },
    "seasonsCount": 5,
@@ -2620,7 +2622,7 @@
    "teamId": "1471",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Daróczi Péter",
+    "name": "Vámosi Marcell",
     "goals": 3
    },
    "seasonsCount": 4,

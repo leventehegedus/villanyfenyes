@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L2A",
    "finished": false,
-   "position": 7,
+   "position": 5,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
-    "won": 4,
+    "played": 10,
+    "won": 5,
     "drawn": 0,
     "lost": 5,
-    "goalsFor": 35,
+    "goalsFor": 38,
     "goalsAgainst": 51,
-    "points": 12
+    "points": 15
    }
   },
   {
@@ -289,6 +289,19 @@
     "goalsAgainst": 7,
     "points": 3
    }
+  },
+  {
+   "teamId": "45",
+   "name": "National Sechs",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 3,
+    "goalsAgainst": 0,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -385,11 +398,11 @@
    }
   }
  },
- "cleanSheets": 0,
+ "cleanSheets": 1,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 20,
-  "coveredMatches": 20,
+  "playedMatches": 21,
+  "coveredMatches": 21,
   "rows": [
    {
     "name": "Tüttő Olivér",
@@ -399,14 +412,14 @@
    },
    {
     "name": "Vigh Balázs",
-    "goals": 12,
-    "matches": 7,
+    "goals": 14,
+    "matches": 8,
     "hatTricks": 1
    },
    {
     "name": "Balogh Bálint",
-    "goals": 9,
-    "matches": 8,
+    "goals": 10,
+    "matches": 9,
     "hatTricks": 0
    },
    {

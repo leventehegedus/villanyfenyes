@@ -118,16 +118,15 @@
   {
    "position": 4,
    "teamId": "1496",
-   "played": 9,
-   "won": 5,
+   "played": 10,
+   "won": 6,
    "drawn": 1,
    "lost": 3,
-   "goalsFor": 35,
+   "goalsFor": 40,
    "goalsAgainst": 32,
-   "goalDiff": 3,
-   "points": 16,
+   "goalDiff": 8,
+   "points": 19,
    "markers": [
-    "lossStreak",
     "fewConceded"
    ]
   },
@@ -177,15 +176,17 @@
   {
    "position": 8,
    "teamId": "230",
-   "played": 9,
+   "played": 10,
    "won": 4,
    "drawn": 0,
-   "lost": 5,
+   "lost": 6,
    "goalsFor": 32,
-   "goalsAgainst": 39,
-   "goalDiff": -7,
+   "goalsAgainst": 44,
+   "goalDiff": -12,
    "points": 12,
-   "markers": []
+   "markers": [
+    "lossStreak"
+   ]
   },
   {
    "position": 9,
@@ -2199,7 +2200,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
    "id": "57447",
@@ -2242,11 +2243,27 @@
    "awayTeamId": "1496",
    "kickoff": "2026-12-08T17:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
+   "homeGoals": 0,
+   "awayGoals": 5,
+   "status": "played",
+   "scorers": [
+    {
+     "name": "Moharos Péter",
+     "goals": 3,
+     "teamId": "1496"
+    },
+    {
+     "name": "Áj Dávid",
+     "goals": 1,
+     "teamId": "1496"
+    },
+    {
+     "name": "Kun Oszkár Tibor",
+     "goals": 1,
+     "teamId": "1496"
+    }
+   ],
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
    "id": "57553",
@@ -2353,29 +2370,29 @@
    "scorers": [
     {
      "name": "Takács Bálint",
-     "teamId": "192",
-     "goals": 1
+     "goals": 1,
+     "teamId": "192"
     },
     {
      "name": "Bekker Norbert",
-     "teamId": "192",
-     "goals": 1
+     "goals": 1,
+     "teamId": "192"
     }
    ],
-   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
-   "id": "x-55-L3C-202612151700-szupermegaistencsaszaruber-ejakulazio",
-   "siteId": null,
+   "id": "57645",
+   "siteId": 57645,
    "homeTeamId": "202",
    "awayTeamId": "230",
    "kickoff": "2026-12-15T17:00:00.000Z",
    "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
    "id": "x-55-L3C-202612161700-crooks-troger-fc",
@@ -2442,7 +2459,7 @@
    "teamId": "192",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Könyves László",
+    "name": "Varga Örs",
     "goals": 6
    },
    "seasonsCount": 5,
@@ -2456,7 +2473,7 @@
     "goals": 12
    },
    "seasonsCount": 3,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "133",
@@ -2496,7 +2513,7 @@
     "goals": 4
    },
    "seasonsCount": 37,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "124",

@@ -96,6 +96,7 @@
    "points": 25,
    "markers": [
     "winStreak",
+    "fewConceded",
     "promotion"
    ]
   },
@@ -214,7 +215,9 @@
    "goalsAgainst": 39,
    "goalDiff": -9,
    "points": 11,
-   "markers": []
+   "markers": [
+    "fewConceded"
+   ]
   },
   {
    "position": 11,
@@ -2556,20 +2559,20 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
-   "id": "x-55-L3B-202612151900-fe-c-fc-szikla",
-   "siteId": null,
+   "id": "57611",
+   "siteId": 57611,
    "homeTeamId": "43",
    "awayTeamId": "162",
    "kickoff": "2026-12-15T19:00:00.000Z",
    "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
    "id": "x-55-L3B-202612162000-no-czuczor-no-party-vizes-zsomle",

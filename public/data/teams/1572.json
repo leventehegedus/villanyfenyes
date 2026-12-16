@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 0,
     "drawn": 4,
-    "lost": 5,
-    "goalsFor": 35,
-    "goalsAgainst": 48,
+    "lost": 6,
+    "goalsFor": 37,
+    "goalsAgainst": 53,
     "points": 4
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 5,
     "points": 1
    }
+  },
+  {
+   "teamId": "135",
+   "name": "Szakik",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 2,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -212,8 +225,8 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Szőcs András",

@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L5C",
    "finished": false,
-   "position": 7,
+   "position": 5,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
-    "won": 4,
+    "played": 9,
+    "won": 5,
     "drawn": 0,
     "lost": 4,
-    "goalsFor": 34,
+    "goalsFor": 39,
     "goalsAgainst": 39,
-    "points": 12
+    "points": 15
    }
   }
  ],
@@ -128,17 +128,30 @@
     "goalsAgainst": 6,
     "points": 0
    }
+  },
+  {
+   "teamId": "1473",
+   "name": "El Westham United",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 0,
+    "points": 3
+   }
   }
  ],
  "records": {
   "biggestWin": {
    "seasonId": 55,
    "league": "L5C",
-   "matchId": "56801",
-   "kickoff": "2026-09-21T16:00:00.000Z",
-   "opponentId": "216",
-   "goalsFor": 7,
-   "goalsAgainst": 4
+   "matchId": "57511",
+   "kickoff": "2026-12-08T20:00:00.000Z",
+   "opponentId": "1473",
+   "goalsFor": 5,
+   "goalsAgainst": 0
   },
   "biggestDefeat": {
    "seasonId": 55,
@@ -224,16 +237,16 @@
    }
   }
  },
- "cleanSheets": 0,
+ "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Viktor Szabó",
-    "goals": 11,
-    "matches": 6,
+    "goals": 12,
+    "matches": 7,
     "hatTricks": 1
    },
    {
@@ -241,6 +254,18 @@
     "goals": 7,
     "matches": 5,
     "hatTricks": 1
+   },
+   {
+    "name": "Bedő Sebestyén",
+    "goals": 4,
+    "matches": 3,
+    "hatTricks": 0
+   },
+   {
+    "name": "Demeter Bálint",
+    "goals": 4,
+    "matches": 3,
+    "hatTricks": 0
    },
    {
     "name": "Pálya Ádám",
@@ -252,18 +277,6 @@
     "name": "Szivák Gábor",
     "goals": 3,
     "matches": 3,
-    "hatTricks": 0
-   },
-   {
-    "name": "Bedő Sebestyén",
-    "goals": 2,
-    "matches": 2,
-    "hatTricks": 0
-   },
-   {
-    "name": "Demeter Bálint",
-    "goals": 2,
-    "matches": 2,
     "hatTricks": 0
    },
    {

@@ -25,9 +25,9 @@
    "name": "PINATINAIKOS"
   },
   {
-   "id": "1531",
-   "siteId": 1531,
-   "name": "FC Bárkalona"
+   "id": "240",
+   "siteId": 240,
+   "name": "DEG(eneráltak)"
   },
   {
    "id": "216",
@@ -35,9 +35,9 @@
    "name": "ESZKFC"
   },
   {
-   "id": "240",
-   "siteId": 240,
-   "name": "DEG(eneráltak)"
+   "id": "1531",
+   "siteId": 1531,
+   "name": "FC Bárkalona"
   },
   {
    "id": "181",
@@ -133,18 +133,16 @@
   },
   {
    "position": 5,
-   "teamId": "1531",
+   "teamId": "240",
    "played": 10,
-   "won": 5,
+   "won": 6,
    "drawn": 0,
-   "lost": 5,
-   "goalsFor": 56,
-   "goalsAgainst": 46,
-   "goalDiff": 10,
-   "points": 15,
-   "markers": [
-    "lossStreak"
-   ]
+   "lost": 4,
+   "goalsFor": 47,
+   "goalsAgainst": 43,
+   "goalDiff": 4,
+   "points": 18,
+   "markers": []
   },
   {
    "position": 6,
@@ -161,16 +159,18 @@
   },
   {
    "position": 7,
-   "teamId": "240",
-   "played": 9,
+   "teamId": "1531",
+   "played": 10,
    "won": 5,
    "drawn": 0,
-   "lost": 4,
-   "goalsFor": 42,
-   "goalsAgainst": 43,
-   "goalDiff": -1,
+   "lost": 5,
+   "goalsFor": 56,
+   "goalsAgainst": 46,
+   "goalDiff": 10,
    "points": 15,
-   "markers": []
+   "markers": [
+    "lossStreak"
+   ]
   },
   {
    "position": 8,
@@ -203,13 +203,13 @@
   {
    "position": 10,
    "teamId": "1473",
-   "played": 10,
+   "played": 11,
    "won": 2,
    "drawn": 1,
-   "lost": 7,
+   "lost": 8,
    "goalsFor": 40,
-   "goalsAgainst": 83,
-   "goalDiff": -43,
+   "goalsAgainst": 88,
+   "goalDiff": -48,
    "points": 7,
    "markers": [
     "lossStreak"
@@ -2517,7 +2517,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
    "id": "57511",
@@ -2526,11 +2526,27 @@
    "awayTeamId": "1473",
    "kickoff": "2026-12-08T20:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
+   "homeGoals": 5,
+   "awayGoals": 0,
+   "status": "played",
+   "scorers": [
+    {
+     "name": "Bedő Sebestyén",
+     "goals": 2,
+     "teamId": "240"
+    },
+    {
+     "name": "Demeter Bálint",
+     "goals": 2,
+     "teamId": "240"
+    },
+    {
+     "name": "Viktor Szabó",
+     "goals": 1,
+     "teamId": "240"
+    }
+   ],
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
    "id": "57573",
@@ -2545,39 +2561,39 @@
    "scorers": [
     {
      "name": "Pálffy Tamás",
-     "teamId": "1544",
-     "goals": 4
+     "goals": 4,
+     "teamId": "1544"
     },
     {
      "name": "Tóth-Milei Ábel Félix",
-     "teamId": "1544",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1544"
     },
     {
      "name": "Nagy Vince",
-     "teamId": "1544",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1544"
     },
     {
      "name": "Pados Szilárd Marcell",
-     "teamId": "1544",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1544"
     }
    ],
-   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
-   "id": "x-55-L5C-202612151800-deg-eneraltak-pinatinaikos",
-   "siteId": null,
+   "id": "57630",
+   "siteId": 57630,
    "homeTeamId": "240",
    "awayTeamId": "1509",
    "kickoff": "2026-12-15T18:00:00.000Z",
    "venue": "Bogdánfy_3",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
    "id": "x-55-L5C-202612161700-ment-melle-is-bomboclaat-fc",
@@ -2624,7 +2640,7 @@
    "teamId": "241",
    "bestLeague": "L5A",
    "topScorer": {
-    "name": "Elekes Dániel",
+    "name": "Péntek Péter",
     "goals": 6
    },
    "seasonsCount": 3,
@@ -2661,13 +2677,13 @@
    "matchesPlayed": 10
   },
   {
-   "teamId": "1531",
-   "bestLeague": "L5B",
+   "teamId": "240",
+   "bestLeague": "L5A",
    "topScorer": {
-    "name": "Hajnal Ábris",
-    "goals": 6
+    "name": "Balás Áron",
+    "goals": 8
    },
-   "seasonsCount": 2,
+   "seasonsCount": 3,
    "matchesPlayed": 10
   },
   {
@@ -2681,14 +2697,14 @@
    "matchesPlayed": 9
   },
   {
-   "teamId": "240",
-   "bestLeague": "L5A",
+   "teamId": "1531",
+   "bestLeague": "L5B",
    "topScorer": {
-    "name": "Balás Áron",
-    "goals": 8
+    "name": "Hajnal Ábris",
+    "goals": 6
    },
-   "seasonsCount": 3,
-   "matchesPlayed": 9
+   "seasonsCount": 2,
+   "matchesPlayed": 10
   },
   {
    "teamId": "181",
@@ -2714,11 +2730,11 @@
    "teamId": "1473",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Tóth Martin",
+    "name": "Szekeres Kornél",
     "goals": 3
    },
    "seasonsCount": 4,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "75",

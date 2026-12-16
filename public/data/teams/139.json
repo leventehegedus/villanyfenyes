@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": "promotion",
    "totals": {
-    "played": 8,
-    "won": 7,
+    "played": 9,
+    "won": 8,
     "drawn": 0,
     "lost": 1,
-    "goalsFor": 67,
-    "goalsAgainst": 39,
-    "points": 21
+    "goalsFor": 78,
+    "goalsAgainst": 42,
+    "points": 24
    }
   },
   {
@@ -289,6 +289,19 @@
     "goalsAgainst": 0,
     "points": 3
    }
+  },
+  {
+   "teamId": "70",
+   "name": "Apacza FC",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 11,
+    "goalsAgainst": 3,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -322,7 +335,7 @@
  },
  "streaks": {
   "win": {
-   "length": 4,
+   "length": 5,
    "from": {
     "seasonId": 55,
     "league": "L2A",
@@ -335,15 +348,15 @@
    "to": {
     "seasonId": 55,
     "league": "L2A",
-    "matchId": "57386",
-    "kickoff": "2026-11-24T20:00:00.000Z",
-    "opponentId": "23",
-    "goalsFor": 4,
-    "goalsAgainst": 0
+    "matchId": "57538",
+    "kickoff": "2026-12-10T19:00:00.000Z",
+    "opponentId": "70",
+    "goalsFor": 11,
+    "goalsAgainst": 3
    }
   },
   "unbeaten": {
-   "length": 4,
+   "length": 5,
    "from": {
     "seasonId": 55,
     "league": "L2A",
@@ -356,11 +369,11 @@
    "to": {
     "seasonId": 55,
     "league": "L2A",
-    "matchId": "57386",
-    "kickoff": "2026-11-24T20:00:00.000Z",
-    "opponentId": "23",
-    "goalsFor": 4,
-    "goalsAgainst": 0
+    "matchId": "57538",
+    "kickoff": "2026-12-10T19:00:00.000Z",
+    "opponentId": "70",
+    "goalsFor": 11,
+    "goalsAgainst": 3
    }
   },
   "loss": {
@@ -388,14 +401,14 @@
  "cleanSheets": 1,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 19,
-  "coveredMatches": 19,
+  "playedMatches": 20,
+  "coveredMatches": 20,
   "rows": [
    {
     "name": "Békefi Bálint",
-    "goals": 23,
-    "matches": 6,
-    "hatTricks": 4
+    "goals": 29,
+    "matches": 7,
+    "hatTricks": 5
    },
    {
     "name": "Bacsa Zalán Péter",
@@ -405,9 +418,21 @@
    },
    {
     "name": "Rimóczi Gergő",
+    "goals": 7,
+    "matches": 5,
+    "hatTricks": 1
+   },
+   {
+    "name": "Haynes Aaron",
+    "goals": 6,
+    "matches": 2,
+    "hatTricks": 1
+   },
+   {
+    "name": "Kelemen Mátyás",
     "goals": 6,
     "matches": 4,
-    "hatTricks": 1
+    "hatTricks": 0
    },
    {
     "name": "Szőke István",
@@ -416,21 +441,9 @@
     "hatTricks": 0
    },
    {
-    "name": "Kelemen Mátyás",
-    "goals": 5,
-    "matches": 3,
-    "hatTricks": 0
-   },
-   {
-    "name": "Haynes Aaron",
-    "goals": 4,
-    "matches": 1,
-    "hatTricks": 1
-   },
-   {
     "name": "Sipos Andor",
-    "goals": 4,
-    "matches": 3,
+    "goals": 5,
+    "matches": 4,
     "hatTricks": 0
    },
    {

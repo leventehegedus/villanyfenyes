@@ -115,7 +115,8 @@
    "points": 24,
    "markers": [
     "lossStreak",
-    "manyGoals"
+    "manyGoals",
+    "fewConceded"
    ]
   },
   {
@@ -171,7 +172,8 @@
    "goalDiff": 4,
    "points": 12,
    "markers": [
-    "lossStreak"
+    "lossStreak",
+    "fewConceded"
    ]
   },
   {
@@ -2348,7 +2350,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
    "id": "57548",
@@ -2506,21 +2508,27 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
+   "scorers": [
+    {
+     "name": "Ungvári Miklós",
+     "goals": 1,
+     "teamId": "1522"
+    }
+   ],
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
-   "id": "x-55-L5D-202612151800-inflazio-labazati-hibak",
-   "siteId": null,
+   "id": "57602",
+   "siteId": 57602,
    "homeTeamId": "144",
    "awayTeamId": "1484",
    "kickoff": "2026-12-15T18:00:00.000Z",
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
    "id": "x-55-L5D-202612162000-gatya-fc-toki-taka-fc",

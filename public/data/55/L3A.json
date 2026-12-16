@@ -2555,11 +2555,11 @@
    "scorers": [
     {
      "name": "Dr. Altorjay Áron Gellért",
-     "teamId": "176",
-     "goals": 5
+     "goals": 5,
+     "teamId": "176"
     }
    ],
-   "detailFetchedAt": "2026-12-14T14:04:24.307Z"
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
    "id": "57524",
@@ -2574,36 +2574,36 @@
    "scorers": [
     {
      "name": "Csipor Előd",
-     "teamId": "26",
-     "goals": 5
+     "goals": 5,
+     "teamId": "26"
     },
     {
      "name": "Orosz Dávid",
-     "teamId": "26",
-     "goals": 3
+     "goals": 3,
+     "teamId": "26"
     },
     {
      "name": "Németh Richárd",
-     "teamId": "26",
-     "goals": 2
+     "goals": 2,
+     "teamId": "26"
     },
     {
      "name": "Dávid Bence",
-     "teamId": "26",
-     "goals": 2
+     "goals": 2,
+     "teamId": "26"
     },
     {
      "name": "Mikesy Tamás",
-     "teamId": "26",
-     "goals": 1
+     "goals": 1,
+     "teamId": "26"
     },
     {
      "name": "Selmeczi Péter",
-     "teamId": "26",
-     "goals": 1
+     "goals": 1,
+     "teamId": "26"
     }
    ],
-   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
    "id": "57632",
@@ -2618,39 +2618,39 @@
    "scorers": [
     {
      "name": "Popucza Mihály",
-     "teamId": "1480",
-     "goals": 4
+     "goals": 4,
+     "teamId": "1480"
     },
     {
      "name": "Molnár Martin",
-     "teamId": "1480",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1480"
     },
     {
      "name": "Nagy Patrik",
-     "teamId": "1480",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1480"
     },
     {
      "name": "Dudaszeg Tamás",
-     "teamId": "1480",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1480"
     }
    ],
-   "detailFetchedAt": "2026-12-15T12:00:39.546Z"
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
-   "id": "x-55-L3A-202612151700-berug-fc-krumplivanelado",
-   "siteId": null,
+   "id": "57605",
+   "siteId": 57605,
    "homeTeamId": "82",
    "awayTeamId": "176",
    "kickoff": "2026-12-15T17:00:00.000Z",
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
    "id": "x-55-L3A-202612171700-kopeszelet-more-czuczor-more-party",
@@ -2694,7 +2694,7 @@
    "teamId": "26",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Dávid Bence",
+    "name": "Orosz Dávid",
     "goals": 5
    },
    "seasonsCount": 9,
@@ -2754,7 +2754,7 @@
    "teamId": "198",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Stift Máté Kálmán",
+    "name": "Tihanyi Márton",
     "goals": 5
    },
    "seasonsCount": 11,

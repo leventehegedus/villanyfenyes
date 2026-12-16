@@ -2633,64 +2633,64 @@
    "scorers": [
     {
      "name": "Kovács Bence",
-     "teamId": "31",
-     "goals": 2
+     "goals": 2,
+     "teamId": "31"
     },
     {
      "name": "Hencsei Zsombor",
-     "teamId": "31",
-     "goals": 2
+     "goals": 2,
+     "teamId": "31"
     },
     {
      "name": "Horváth Kristóf",
-     "teamId": "31",
-     "goals": 1
+     "goals": 1,
+     "teamId": "31"
     },
     {
      "name": "Káplár Bazil Benedek",
-     "teamId": "31",
-     "goals": 1
+     "goals": 1,
+     "teamId": "31"
     },
     {
      "name": "Szabó Gergely",
-     "teamId": "31",
-     "goals": 1
+     "goals": 1,
+     "teamId": "31"
     },
     {
      "name": "Ferhan Gábor",
-     "teamId": "197",
-     "goals": 2
+     "goals": 2,
+     "teamId": "197"
     },
     {
      "name": "Rideg Tamás",
-     "teamId": "197",
-     "goals": 2
+     "goals": 2,
+     "teamId": "197"
     },
     {
      "name": "Demeter Dávid",
-     "teamId": "197",
-     "goals": 1
+     "goals": 1,
+     "teamId": "197"
     },
     {
      "name": "Reczer Norbert",
-     "teamId": "197",
-     "goals": 1
+     "goals": 1,
+     "teamId": "197"
     }
    ],
-   "detailFetchedAt": "2026-12-14T14:04:24.307Z"
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
-   "id": "x-55-L2B-202612151700-balldogs-dzsum-dzsum",
-   "siteId": null,
+   "id": "57625",
+   "siteId": 57625,
    "homeTeamId": "81",
    "awayTeamId": "123",
    "kickoff": "2026-12-15T17:00:00.000Z",
    "venue": "Bogdánfy_3",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-16T05:56:59.337Z"
   },
   {
    "id": "x-55-L2B-202612161700-vergewalti-gang-jo-loves-bedobas",
@@ -2777,7 +2777,7 @@
    "teamId": "220",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Lontai Bendegúz",
+    "name": "Bertold Pék",
     "goals": 5
    },
    "seasonsCount": 16,
@@ -2837,7 +2837,7 @@
    "teamId": "31",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Kovács Bence",
+    "name": "Husznai Albert József",
     "goals": 3
    },
    "seasonsCount": 16,

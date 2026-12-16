@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": "promotion",
    "totals": {
-    "played": 8,
-    "won": 6,
+    "played": 9,
+    "won": 7,
     "drawn": 1,
     "lost": 1,
-    "goalsFor": 33,
-    "goalsAgainst": 21,
-    "points": 19
+    "goalsFor": 37,
+    "goalsAgainst": 22,
+    "points": 22
    }
   },
   {
@@ -119,13 +119,13 @@
    "teamId": "179",
    "name": "Drink Team",
    "totals": {
-    "played": 4,
-    "won": 3,
+    "played": 5,
+    "won": 4,
     "drawn": 0,
     "lost": 1,
-    "goalsFor": 22,
-    "goalsAgainst": 16,
-    "points": 9
+    "goalsFor": 26,
+    "goalsAgainst": 17,
+    "points": 12
    }
   },
   {
@@ -733,8 +733,8 @@
  "cleanSheets": 3,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 62,
-  "coveredMatches": 62,
+  "playedMatches": 63,
+  "coveredMatches": 63,
   "rows": [
    {
     "name": "Kecskeméti Balázs",
@@ -761,6 +761,18 @@
     "hatTricks": 0
    },
    {
+    "name": "Stift Máté Kálmán",
+    "goals": 4,
+    "matches": 3,
+    "hatTricks": 0
+   },
+   {
+    "name": "Fertig Dávid",
+    "goals": 3,
+    "matches": 2,
+    "hatTricks": 0
+   },
+   {
     "name": "Jimoh Dániel Adenike",
     "goals": 3,
     "matches": 2,
@@ -770,18 +782,6 @@
     "name": "Marczis Máté",
     "goals": 3,
     "matches": 2,
-    "hatTricks": 0
-   },
-   {
-    "name": "Stift Máté Kálmán",
-    "goals": 2,
-    "matches": 2,
-    "hatTricks": 0
-   },
-   {
-    "name": "Fertig Dávid",
-    "goals": 1,
-    "matches": 1,
     "hatTricks": 0
    },
    {
