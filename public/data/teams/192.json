@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 6,
     "drawn": 1,
-    "lost": 3,
+    "lost": 4,
     "goalsFor": 50,
-    "goalsAgainst": 31,
+    "goalsAgainst": 36,
     "points": 19
    }
   }
@@ -154,6 +154,19 @@
     "goalsAgainst": 3,
     "points": 0
    }
+  },
+  {
+   "teamId": "110",
+   "name": "Közhely FC",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 0,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -169,10 +182,10 @@
   "biggestDefeat": {
    "seasonId": 55,
    "league": "L3C",
-   "matchId": "57050",
-   "kickoff": "2026-10-20T16:00:00.000Z",
-   "opponentId": "219",
-   "goalsFor": 2,
+   "matchId": "57591",
+   "kickoff": "2026-12-16T18:00:00.000Z",
+   "opponentId": "110",
+   "goalsFor": 0,
    "goalsAgainst": 5
   },
   "highestScoring": {
@@ -233,28 +246,28 @@
    "from": {
     "seasonId": 55,
     "league": "L3C",
-    "matchId": "57050",
-    "kickoff": "2026-10-20T16:00:00.000Z",
-    "opponentId": "219",
+    "matchId": "57527",
+    "kickoff": "2026-12-11T18:00:00.000Z",
+    "opponentId": "41",
     "goalsFor": 2,
-    "goalsAgainst": 5
+    "goalsAgainst": 3
    },
    "to": {
     "seasonId": 55,
     "league": "L3C",
-    "matchId": "57097",
-    "kickoff": "2026-10-30T17:00:00.000Z",
-    "opponentId": "202",
-    "goalsFor": 5,
-    "goalsAgainst": 6
+    "matchId": "57591",
+    "kickoff": "2026-12-16T18:00:00.000Z",
+    "opponentId": "110",
+    "goalsFor": 0,
+    "goalsAgainst": 5
    }
   }
  },
  "cleanSheets": 2,
- "failedToScore": 0,
+ "failedToScore": 1,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Könyves László",

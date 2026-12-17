@@ -2454,7 +2454,7 @@
      "teamId": "38"
     }
    ],
-   "detailFetchedAt": "2026-12-17T13:03:20.255Z"
+   "detailFetchedAt": "2026-12-17T19:44:58.748Z"
   },
   {
    "id": "57618",
@@ -2467,7 +2467,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-17T13:03:20.255Z"
+   "detailFetchedAt": "2026-12-17T19:44:58.748Z"
   },
   {
    "id": "57624",
@@ -2480,7 +2480,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-17T13:03:20.255Z"
+   "detailFetchedAt": "2026-12-17T19:44:58.748Z"
   },
   {
    "id": "57587",
@@ -2514,20 +2514,20 @@
      "teamId": "170"
     }
    ],
-   "detailFetchedAt": "2026-12-17T13:03:20.255Z"
+   "detailFetchedAt": "2026-12-17T19:44:58.748Z"
   },
   {
-   "id": "x-55-L2A-202612171700-absinthe-fc-drink-team",
-   "siteId": null,
+   "id": "57646",
+   "siteId": 57646,
    "homeTeamId": "109",
    "awayTeamId": "179",
    "kickoff": "2026-12-17T17:00:00.000Z",
    "venue": "Bogdánfy_3",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-17T19:44:58.748Z"
   },
   {
    "id": "x-55-L2A-202612172000-szeszpanyol-inteam-cf",

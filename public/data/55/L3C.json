@@ -5,14 +5,14 @@
  "sourceUrl": "https://villanyfenyesbajnoksag.hu/tabella?selected_season=55&league=L3C",
  "teams": [
   {
-   "id": "219",
-   "siteId": 219,
-   "name": "SÜSÜ FC"
-  },
-  {
    "id": "110",
    "siteId": 110,
    "name": "Közhely FC"
+  },
+  {
+   "id": "219",
+   "siteId": 219,
+   "name": "SÜSÜ FC"
   },
   {
    "id": "192",
@@ -68,6 +68,23 @@
  "standings": [
   {
    "position": 1,
+   "teamId": "110",
+   "played": 11,
+   "won": 8,
+   "drawn": 1,
+   "lost": 2,
+   "goalsFor": 94,
+   "goalsAgainst": 45,
+   "goalDiff": 49,
+   "points": 25,
+   "markers": [
+    "winStreak",
+    "manyGoals",
+    "promotion"
+   ]
+  },
+  {
+   "position": 2,
    "teamId": "219",
    "played": 10,
    "won": 8,
@@ -85,33 +102,18 @@
    ]
   },
   {
-   "position": 2,
-   "teamId": "110",
-   "played": 10,
-   "won": 7,
-   "drawn": 1,
-   "lost": 2,
-   "goalsFor": 89,
-   "goalsAgainst": 45,
-   "goalDiff": 44,
-   "points": 22,
-   "markers": [
-    "manyGoals",
-    "promotion"
-   ]
-  },
-  {
    "position": 3,
    "teamId": "192",
-   "played": 10,
+   "played": 11,
    "won": 6,
    "drawn": 1,
-   "lost": 3,
+   "lost": 4,
    "goalsFor": 50,
-   "goalsAgainst": 31,
-   "goalDiff": 19,
+   "goalsAgainst": 36,
+   "goalDiff": 14,
    "points": 19,
    "markers": [
+    "lossStreak",
     "fewConceded"
    ]
   },
@@ -2397,31 +2399,31 @@
    "scorers": [
     {
      "name": "Szó Bálint",
-     "teamId": "202",
-     "goals": 4
+     "goals": 4,
+     "teamId": "202"
     },
     {
      "name": "Kállai Gábor",
-     "teamId": "230",
-     "goals": 3
+     "goals": 3,
+     "teamId": "230"
     },
     {
      "name": "Veres László Dávid",
-     "teamId": "230",
-     "goals": 2
+     "goals": 2,
+     "teamId": "230"
     },
     {
      "name": "Veres Bence",
-     "teamId": "230",
-     "goals": 2
+     "goals": 2,
+     "teamId": "230"
     },
     {
      "name": "Péntek Levente",
-     "teamId": "230",
-     "goals": 2
+     "goals": 2,
+     "teamId": "230"
     }
    ],
-   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
+   "detailFetchedAt": "2026-12-17T19:44:58.748Z"
   },
   {
    "id": "56897",
@@ -2434,7 +2436,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
+   "detailFetchedAt": "2026-12-17T19:44:58.748Z"
   },
   {
    "id": "57591",
@@ -2443,9 +2445,9 @@
    "awayTeamId": "192",
    "kickoff": "2026-12-16T18:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 5,
+   "awayGoals": 0,
+   "status": "played",
    "scorers": [
     {
      "name": "Szilágyi Bálint Zsolt",
@@ -2473,7 +2475,7 @@
      "teamId": "110"
     }
    ],
-   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
+   "detailFetchedAt": "2026-12-17T19:44:58.748Z"
   },
   {
    "id": "x-55-L3C-202612171900-atletico-vasutas-se-devcs",
@@ -2484,12 +2486,22 @@
    "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
+   "status": "unknown",
    "scorers": null,
    "detailFetchedAt": null
   }
  ],
  "summaries": [
+  {
+   "teamId": "110",
+   "bestLeague": "L3A",
+   "topScorer": {
+    "name": "Pieskó Tamás Bendegúz",
+    "goals": 8
+   },
+   "seasonsCount": 4,
+   "matchesPlayed": 11
+  },
   {
    "teamId": "219",
    "bestLeague": "L3C",
@@ -2501,24 +2513,14 @@
    "matchesPlayed": 10
   },
   {
-   "teamId": "110",
-   "bestLeague": "L3A",
-   "topScorer": {
-    "name": "Pieskó Tamás Bendegúz",
-    "goals": 8
-   },
-   "seasonsCount": 4,
-   "matchesPlayed": 10
-  },
-  {
    "teamId": "192",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Varga Örs",
+    "name": "Könyves László",
     "goals": 6
    },
    "seasonsCount": 5,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "1496",

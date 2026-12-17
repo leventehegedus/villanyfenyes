@@ -2492,54 +2492,54 @@
    "scorers": [
     {
      "name": "Ficzere Dániel",
-     "teamId": "126",
-     "goals": 1
+     "goals": 1,
+     "teamId": "126"
     },
     {
      "name": "Kántor Tibor",
-     "teamId": "126",
-     "goals": 1
+     "goals": 1,
+     "teamId": "126"
     },
     {
      "name": "Kristóf Barnabás Szabó",
-     "teamId": "126",
-     "goals": 1
+     "goals": 1,
+     "teamId": "126"
     },
     {
      "name": "Ádám Zsuga",
-     "teamId": "126",
-     "goals": 1
+     "goals": 1,
+     "teamId": "126"
     },
     {
      "name": "Németh Csaba",
-     "teamId": "1520",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1520"
     },
     {
      "name": "Klein Patrik",
-     "teamId": "1520",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1520"
     },
     {
      "name": "Fatuska Benedek",
-     "teamId": "1520",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1520"
     }
    ],
-   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
+   "detailFetchedAt": "2026-12-17T19:44:58.748Z"
   },
   {
-   "id": "x-55-L4A-202612171700-buda-ballers-entspannter-team",
-   "siteId": null,
+   "id": "57586",
+   "siteId": 57586,
    "homeTeamId": "1471",
    "awayTeamId": "1523",
    "kickoff": "2026-12-17T17:00:00.000Z",
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-17T19:44:58.748Z"
   },
   {
    "id": "x-55-L4A-202612171900-kispalyasok-jse",
@@ -2550,7 +2550,7 @@
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
+   "status": "unknown",
    "scorers": null,
    "detailFetchedAt": null
   },
@@ -2603,7 +2603,7 @@
    "teamId": "126",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Ádám Zsuga",
+    "name": "Himics Dávid",
     "goals": 6
    },
    "seasonsCount": 10,
@@ -2623,7 +2623,7 @@
    "teamId": "36",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Sziráki Tamás",
+    "name": "Fazakas Csaba",
     "goals": 5
    },
    "seasonsCount": 5,
@@ -2643,7 +2643,7 @@
    "teamId": "1471",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Szabó Tamás",
+    "name": "Daróczi Péter",
     "goals": 3
    },
    "seasonsCount": 4,

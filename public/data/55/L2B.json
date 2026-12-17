@@ -2693,41 +2693,41 @@
    "scorers": [
     {
      "name": "Szilárdi Kristóf",
-     "teamId": "81",
-     "goals": 2
+     "goals": 2,
+     "teamId": "81"
     },
     {
      "name": "Horváth Ákos",
-     "teamId": "81",
-     "goals": 1
+     "goals": 1,
+     "teamId": "81"
     },
     {
      "name": "Biró Botond",
-     "teamId": "81",
-     "goals": 1
+     "goals": 1,
+     "teamId": "81"
     },
     {
      "name": "Kiss Bence",
-     "teamId": "81",
-     "goals": 1
+     "goals": 1,
+     "teamId": "81"
     },
     {
      "name": "Demeter Ádám",
-     "teamId": "123",
-     "goals": 1
+     "goals": 1,
+     "teamId": "123"
     },
     {
      "name": "Albrecht Armand",
-     "teamId": "123",
-     "goals": 1
+     "goals": 1,
+     "teamId": "123"
     },
     {
      "name": "Kecskeméti Róbert Zoltán",
-     "teamId": "123",
-     "goals": 1
+     "goals": 1,
+     "teamId": "123"
     }
    ],
-   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
+   "detailFetchedAt": "2026-12-17T19:44:58.748Z"
   },
   {
    "id": "57598",
@@ -2740,7 +2740,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-17T13:03:20.255Z"
+   "detailFetchedAt": "2026-12-17T19:44:58.748Z"
   },
   {
    "id": "57612",
@@ -2779,7 +2779,7 @@
      "teamId": "154"
     }
    ],
-   "detailFetchedAt": "2026-12-17T13:03:20.255Z"
+   "detailFetchedAt": "2026-12-17T19:44:58.748Z"
   },
   {
    "id": "x-55-L2B-202612312100-cefre-town-dzsum-dzsum",
@@ -2900,7 +2900,7 @@
    "teamId": "31",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Kovács Bence",
+    "name": "Hencsei Zsombor",
     "goals": 3
    },
    "seasonsCount": 16,

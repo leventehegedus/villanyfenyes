@@ -2517,7 +2517,7 @@
      "teamId": "1571"
     }
    ],
-   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
+   "detailFetchedAt": "2026-12-17T19:44:58.748Z"
   },
   {
    "id": "57644",
@@ -2561,7 +2561,7 @@
      "teamId": "171"
     }
    ],
-   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
+   "detailFetchedAt": "2026-12-17T19:44:58.748Z"
   },
   {
    "id": "57608",
@@ -2595,7 +2595,7 @@
      "teamId": "21"
     }
    ],
-   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
+   "detailFetchedAt": "2026-12-17T19:44:58.748Z"
   },
   {
    "id": "57601",
@@ -2624,7 +2624,7 @@
      "teamId": "63"
     }
    ],
-   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
+   "detailFetchedAt": "2026-12-17T19:44:58.748Z"
   },
   {
    "id": "x-55-L5E-202612171800-langolo-traktorok-stoplis-tilos",
@@ -2635,7 +2635,7 @@
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
+   "status": "unknown",
    "scorers": null,
    "detailFetchedAt": null
   }
@@ -2695,7 +2695,7 @@
    "teamId": "1476",
    "bestLeague": "L5C",
    "topScorer": {
-    "name": "Simon Brúnó",
+    "name": "Vitényi Dávid",
     "goals": 4
    },
    "seasonsCount": 2,
@@ -2705,7 +2705,7 @@
    "teamId": "1571",
    "bestLeague": "L5E",
    "topScorer": {
-    "name": "Nemes Gáspár József",
+    "name": "Benczik-Hrncsár Áron",
     "goals": 2
    },
    "seasonsCount": 1,

@@ -2641,7 +2641,7 @@
      "teamId": "1480"
     }
    ],
-   "detailFetchedAt": "2026-12-17T13:03:20.255Z"
+   "detailFetchedAt": "2026-12-17T19:44:58.748Z"
   },
   {
    "id": "57605",
@@ -2656,39 +2656,39 @@
    "scorers": [
     {
      "name": "Dr. Altorjay Áron Gellért",
-     "teamId": "176",
-     "goals": 2
+     "goals": 2,
+     "teamId": "176"
     },
     {
      "name": "Stump Árpád",
-     "teamId": "176",
-     "goals": 1
+     "goals": 1,
+     "teamId": "176"
     },
     {
      "name": "Denke Dominik",
-     "teamId": "176",
-     "goals": 1
+     "goals": 1,
+     "teamId": "176"
     },
     {
      "name": "Attila Bagdi",
-     "teamId": "176",
-     "goals": 1
+     "goals": 1,
+     "teamId": "176"
     }
    ],
-   "detailFetchedAt": "2026-12-16T17:14:09.395Z"
+   "detailFetchedAt": "2026-12-17T19:44:58.748Z"
   },
   {
-   "id": "x-55-L3A-202612171700-kopeszelet-more-czuczor-more-party",
-   "siteId": null,
+   "id": "57637",
+   "siteId": 57637,
    "homeTeamId": "26",
    "awayTeamId": "161",
    "kickoff": "2026-12-17T17:00:00.000Z",
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-17T19:44:58.748Z"
   },
   {
    "id": "x-55-L3A-202612171800-stabilizatorok-domino-kijev",
@@ -2699,7 +2699,7 @@
    "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
+   "status": "unknown",
    "scorers": null,
    "detailFetchedAt": null
   }
@@ -2719,7 +2719,7 @@
    "teamId": "26",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Orosz Dávid",
+    "name": "Zsoldos Áron",
     "goals": 5
    },
    "seasonsCount": 9,
