@@ -2399,28 +2399,28 @@
    "scorers": [
     {
      "name": "Szó Bálint",
-     "goals": 4,
-     "teamId": "202"
+     "teamId": "202",
+     "goals": 4
     },
     {
      "name": "Kállai Gábor",
-     "goals": 3,
-     "teamId": "230"
+     "teamId": "230",
+     "goals": 3
     },
     {
      "name": "Veres László Dávid",
-     "goals": 2,
-     "teamId": "230"
+     "teamId": "230",
+     "goals": 2
     },
     {
      "name": "Veres Bence",
-     "goals": 2,
-     "teamId": "230"
+     "teamId": "230",
+     "goals": 2
     },
     {
      "name": "Péntek Levente",
-     "goals": 2,
-     "teamId": "230"
+     "teamId": "230",
+     "goals": 2
     }
    ],
    "detailFetchedAt": "2026-12-17T19:44:58.748Z"
@@ -2451,35 +2451,35 @@
    "scorers": [
     {
      "name": "Szilágyi Bálint Zsolt",
-     "goals": 1,
-     "teamId": "110"
+     "teamId": "110",
+     "goals": 1
     },
     {
      "name": "Kőmives Tamás",
-     "goals": 1,
-     "teamId": "110"
+     "teamId": "110",
+     "goals": 1
     },
     {
      "name": "Pieskó Tamás Bendegúz",
-     "goals": 1,
-     "teamId": "110"
+     "teamId": "110",
+     "goals": 1
     },
     {
      "name": "Bátori Péter Máté",
-     "goals": 1,
-     "teamId": "110"
+     "teamId": "110",
+     "goals": 1
     },
     {
      "name": "Veres András",
-     "goals": 1,
-     "teamId": "110"
+     "teamId": "110",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-17T19:44:58.748Z"
   },
   {
-   "id": "x-55-L3C-202612171900-atletico-vasutas-se-devcs",
-   "siteId": null,
+   "id": "57607",
+   "siteId": 57607,
    "homeTeamId": "118",
    "awayTeamId": "159",
    "kickoff": "2026-12-17T19:00:00.000Z",
@@ -2487,8 +2487,8 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": null,
-   "detailFetchedAt": null
+   "scorers": [],
+   "detailFetchedAt": "2026-12-17T21:06:12.592Z"
   }
  ],
  "summaries": [
@@ -2516,7 +2516,7 @@
    "teamId": "192",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Könyves László",
+    "name": "Varga Örs",
     "goals": 6
    },
    "seasonsCount": 5,

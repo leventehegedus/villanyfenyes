@@ -2492,38 +2492,38 @@
    "scorers": [
     {
      "name": "Ficzere Dániel",
-     "goals": 1,
-     "teamId": "126"
+     "teamId": "126",
+     "goals": 1
     },
     {
      "name": "Kántor Tibor",
-     "goals": 1,
-     "teamId": "126"
+     "teamId": "126",
+     "goals": 1
     },
     {
      "name": "Kristóf Barnabás Szabó",
-     "goals": 1,
-     "teamId": "126"
+     "teamId": "126",
+     "goals": 1
     },
     {
      "name": "Ádám Zsuga",
-     "goals": 1,
-     "teamId": "126"
+     "teamId": "126",
+     "goals": 1
     },
     {
      "name": "Németh Csaba",
-     "goals": 3,
-     "teamId": "1520"
+     "teamId": "1520",
+     "goals": 3
     },
     {
      "name": "Klein Patrik",
-     "goals": 3,
-     "teamId": "1520"
+     "teamId": "1520",
+     "goals": 3
     },
     {
      "name": "Fatuska Benedek",
-     "goals": 1,
-     "teamId": "1520"
+     "teamId": "1520",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-17T19:44:58.748Z"
@@ -2542,8 +2542,8 @@
    "detailFetchedAt": "2026-12-17T19:44:58.748Z"
   },
   {
-   "id": "x-55-L4A-202612171900-kispalyasok-jse",
-   "siteId": null,
+   "id": "57595",
+   "siteId": 57595,
    "homeTeamId": "20",
    "awayTeamId": "1521",
    "kickoff": "2026-12-17T19:00:00.000Z",
@@ -2551,8 +2551,8 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": null,
-   "detailFetchedAt": null
+   "scorers": [],
+   "detailFetchedAt": "2026-12-17T21:06:12.592Z"
   },
   {
    "id": "x-55-L4A-202612182000-semmi-dadda-kfc-light",
@@ -2603,7 +2603,7 @@
    "teamId": "126",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Himics Dávid",
+    "name": "Ádám Zsuga",
     "goals": 6
    },
    "seasonsCount": 10,
@@ -2623,7 +2623,7 @@
    "teamId": "36",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Fazakas Csaba",
+    "name": "Sziráki Tamás",
     "goals": 5
    },
    "seasonsCount": 5,
@@ -2643,7 +2643,7 @@
    "teamId": "1471",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Daróczi Péter",
+    "name": "Vámosi Marcell",
     "goals": 3
    },
    "seasonsCount": 4,

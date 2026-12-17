@@ -2754,8 +2754,8 @@
    "detailFetchedAt": "2026-12-16T17:14:09.395Z"
   },
   {
-   "id": "x-55-L3D-202612171800-veresiktas-fc-kraken",
-   "siteId": null,
+   "id": "57596",
+   "siteId": 57596,
    "homeTeamId": "39",
    "awayTeamId": "67",
    "kickoff": "2026-12-17T18:00:00.000Z",
@@ -2763,8 +2763,8 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": null,
-   "detailFetchedAt": null
+   "scorers": [],
+   "detailFetchedAt": "2026-12-17T21:06:12.592Z"
   },
   {
    "id": "x-55-L3D-202612181900-as-koma-elo-ige",
@@ -2825,7 +2825,7 @@
    "teamId": "84",
    "bestLeague": "L3C",
    "topScorer": {
-    "name": "Tóth Artúr Benedek",
+    "name": "Rieger Ádám",
     "goals": 5
    },
    "seasonsCount": 7,

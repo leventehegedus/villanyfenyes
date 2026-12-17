@@ -2622,23 +2622,23 @@
    "scorers": [
     {
      "name": "Popucza Mihály",
-     "goals": 4,
-     "teamId": "1480"
+     "teamId": "1480",
+     "goals": 4
     },
     {
      "name": "Molnár Martin",
-     "goals": 2,
-     "teamId": "1480"
+     "teamId": "1480",
+     "goals": 2
     },
     {
      "name": "Nagy Patrik",
-     "goals": 1,
-     "teamId": "1480"
+     "teamId": "1480",
+     "goals": 1
     },
     {
      "name": "Dudaszeg Tamás",
-     "goals": 1,
-     "teamId": "1480"
+     "teamId": "1480",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-17T19:44:58.748Z"
@@ -2656,23 +2656,23 @@
    "scorers": [
     {
      "name": "Dr. Altorjay Áron Gellért",
-     "goals": 2,
-     "teamId": "176"
+     "teamId": "176",
+     "goals": 2
     },
     {
      "name": "Stump Árpád",
-     "goals": 1,
-     "teamId": "176"
+     "teamId": "176",
+     "goals": 1
     },
     {
      "name": "Denke Dominik",
-     "goals": 1,
-     "teamId": "176"
+     "teamId": "176",
+     "goals": 1
     },
     {
      "name": "Attila Bagdi",
-     "goals": 1,
-     "teamId": "176"
+     "teamId": "176",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-17T19:44:58.748Z"
@@ -2691,8 +2691,8 @@
    "detailFetchedAt": "2026-12-17T19:44:58.748Z"
   },
   {
-   "id": "x-55-L3A-202612171800-stabilizatorok-domino-kijev",
-   "siteId": null,
+   "id": "48363",
+   "siteId": 48363,
    "homeTeamId": "18",
    "awayTeamId": "60",
    "kickoff": "2026-12-17T18:00:00.000Z",
@@ -2700,8 +2700,8 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": null,
-   "detailFetchedAt": null
+   "scorers": [],
+   "detailFetchedAt": "2026-12-17T21:06:12.592Z"
   }
  ],
  "summaries": [

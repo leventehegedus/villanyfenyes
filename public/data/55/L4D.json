@@ -2815,28 +2815,28 @@
    "scorers": [
     {
      "name": "Pap Ervin",
-     "goals": 1,
-     "teamId": "96"
+     "teamId": "96",
+     "goals": 1
     },
     {
      "name": "Lukács Krisztián",
-     "goals": 1,
-     "teamId": "96"
+     "teamId": "96",
+     "goals": 1
     },
     {
      "name": "Kovács Ronald",
-     "goals": 1,
-     "teamId": "96"
+     "teamId": "96",
+     "goals": 1
     },
     {
      "name": "Nagy Levente",
-     "goals": 3,
-     "teamId": "1528"
+     "teamId": "1528",
+     "goals": 3
     },
     {
      "name": "Demeter Olivér",
-     "goals": 1,
-     "teamId": "1528"
+     "teamId": "1528",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-17T19:44:58.748Z"
@@ -2854,23 +2854,23 @@
    "scorers": [
     {
      "name": "Kálóczi István",
-     "goals": 3,
-     "teamId": "50"
+     "teamId": "50",
+     "goals": 3
     },
     {
      "name": "Szabó Bátor László",
-     "goals": 1,
-     "teamId": "50"
+     "teamId": "50",
+     "goals": 1
     },
     {
      "name": "Ficze Levente László",
-     "goals": 1,
-     "teamId": "50"
+     "teamId": "50",
+     "goals": 1
     },
     {
      "name": "Kiss Balázs",
-     "goals": 2,
-     "teamId": "189"
+     "teamId": "189",
+     "goals": 2
     }
    ],
    "detailFetchedAt": "2026-12-17T19:44:58.748Z"
@@ -2974,7 +2974,7 @@
    "teamId": "221",
    "bestLeague": "L4D",
    "topScorer": {
-    "name": "Bangó-Fi Domonkos",
+    "name": "Marton Lázár",
     "goals": 6
    },
    "seasonsCount": 4,

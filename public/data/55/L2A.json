@@ -2430,28 +2430,28 @@
    "scorers": [
     {
      "name": "Erdei Krisztián",
-     "goals": 3,
-     "teamId": "38"
+     "teamId": "38",
+     "goals": 3
     },
     {
      "name": "Tálas Artúr",
-     "goals": 2,
-     "teamId": "38"
+     "teamId": "38",
+     "goals": 2
     },
     {
      "name": "Pesti Ádám",
-     "goals": 1,
-     "teamId": "38"
+     "teamId": "38",
+     "goals": 1
     },
     {
      "name": "Hajas Ádám",
-     "goals": 1,
-     "teamId": "38"
+     "teamId": "38",
+     "goals": 1
     },
     {
      "name": "Lakatos István Levente",
-     "goals": 1,
-     "teamId": "38"
+     "teamId": "38",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-17T19:44:58.748Z"
@@ -2495,23 +2495,23 @@
    "scorers": [
     {
      "name": "Fertig Dávid",
-     "goals": 3,
-     "teamId": "170"
+     "teamId": "170",
+     "goals": 3
     },
     {
      "name": "Sebestény János",
-     "goals": 1,
-     "teamId": "170"
+     "teamId": "170",
+     "goals": 1
     },
     {
      "name": "Kiss Szabolcs",
-     "goals": 1,
-     "teamId": "170"
+     "teamId": "170",
+     "goals": 1
     },
     {
      "name": "Nagy Dániel",
-     "goals": 1,
-     "teamId": "170"
+     "teamId": "170",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-17T19:44:58.748Z"
@@ -2538,7 +2538,7 @@
    "venue": "Bogdánfy_1",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
+   "status": "unknown",
    "scorers": null,
    "detailFetchedAt": null
   }
