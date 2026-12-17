@@ -55,14 +55,14 @@
    "name": "Minden héten háború"
   },
   {
-   "id": "168",
-   "siteId": 168,
-   "name": "Babyblue"
-  },
-  {
    "id": "72",
    "siteId": 72,
    "name": "Budai Bombázók"
+  },
+  {
+   "id": "168",
+   "siteId": 168,
+   "name": "Babyblue"
   }
  ],
  "standings": [
@@ -119,16 +119,16 @@
   {
    "position": 4,
    "teamId": "119",
-   "played": 10,
+   "played": 11,
    "won": 6,
    "drawn": 0,
-   "lost": 4,
+   "lost": 5,
    "goalsFor": 56,
-   "goalsAgainst": 35,
-   "goalDiff": 21,
+   "goalsAgainst": 40,
+   "goalDiff": 16,
    "points": 18,
    "markers": [
-    "fewConceded"
+    "lossStreak"
    ]
   },
   {
@@ -221,6 +221,21 @@
   },
   {
    "position": 11,
+   "teamId": "72",
+   "played": 11,
+   "won": 2,
+   "drawn": 1,
+   "lost": 8,
+   "goalsFor": 44,
+   "goalsAgainst": 59,
+   "goalDiff": -15,
+   "points": 7,
+   "markers": [
+    "relegation"
+   ]
+  },
+  {
+   "position": 12,
    "teamId": "168",
    "played": 11,
    "won": 2,
@@ -230,22 +245,6 @@
    "goalsAgainst": 63,
    "goalDiff": -24,
    "points": 6,
-   "markers": [
-    "lossStreak",
-    "relegation"
-   ]
-  },
-  {
-   "position": 12,
-   "teamId": "72",
-   "played": 10,
-   "won": 1,
-   "drawn": 1,
-   "lost": 8,
-   "goalsFor": 39,
-   "goalsAgainst": 59,
-   "goalDiff": -20,
-   "points": 4,
    "markers": [
     "lossStreak",
     "relegation"
@@ -2555,11 +2554,11 @@
    "awayTeamId": "119",
    "kickoff": "2026-12-14T17:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 5,
+   "awayGoals": 0,
+   "status": "played",
    "scorers": [],
-   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
+   "detailFetchedAt": "2026-12-17T13:03:20.255Z"
   },
   {
    "id": "57611",
@@ -2593,7 +2592,7 @@
      "teamId": "43"
     }
    ],
-   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
+   "detailFetchedAt": "2026-12-17T13:03:20.255Z"
   },
   {
    "id": "57633",
@@ -2605,8 +2604,14 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
+   "scorers": [
+    {
+     "name": "Ruzsovits Máté",
+     "goals": 3,
+     "teamId": "30"
+    }
+   ],
+   "detailFetchedAt": "2026-12-17T13:03:20.255Z"
   },
   {
    "id": "x-55-L3B-202612182000-minden-heten-haboru-csibeszek",
@@ -2637,7 +2642,7 @@
    "teamId": "30",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Stift Máté Kálmán",
+    "name": "Méhes Levente",
     "goals": 4
    },
    "seasonsCount": 20,
@@ -2661,7 +2666,7 @@
     "goals": 6
    },
    "seasonsCount": 4,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "146",
@@ -2724,6 +2729,16 @@
    "matchesPlayed": 10
   },
   {
+   "teamId": "72",
+   "bestLeague": "L3B",
+   "topScorer": {
+    "name": "Stirling Balázs",
+    "goals": 5
+   },
+   "seasonsCount": 4,
+   "matchesPlayed": 11
+  },
+  {
    "teamId": "168",
    "bestLeague": "L2A",
    "topScorer": {
@@ -2732,16 +2747,6 @@
    },
    "seasonsCount": 10,
    "matchesPlayed": 11
-  },
-  {
-   "teamId": "72",
-   "bestLeague": "L3B",
-   "topScorer": {
-    "name": "Zsinka László István",
-    "goals": 5
-   },
-   "seasonsCount": 4,
-   "matchesPlayed": 10
   }
  ]
 }

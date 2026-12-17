@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L3B",
    "finished": false,
-   "position": 12,
+   "position": 11,
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 9,
-    "won": 1,
+    "played": 10,
+    "won": 2,
     "drawn": 1,
     "lost": 7,
-    "goalsFor": 36,
+    "goalsFor": 41,
     "goalsAgainst": 55,
-    "points": 4
+    "points": 7
    }
   }
  ],
@@ -141,6 +141,19 @@
     "goalsAgainst": 7,
     "points": 0
    }
+  },
+  {
+   "teamId": "119",
+   "name": "Egri Különítmény",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 0,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -178,20 +191,20 @@
    "from": {
     "seasonId": 55,
     "league": "L3B",
-    "matchId": "56546",
-    "kickoff": "2026-09-02T17:00:00.000Z",
-    "opponentId": "162",
-    "goalsFor": 8,
-    "goalsAgainst": 2
+    "matchId": "57626",
+    "kickoff": "2026-12-14T17:00:00.000Z",
+    "opponentId": "119",
+    "goalsFor": 5,
+    "goalsAgainst": 0
    },
    "to": {
     "seasonId": 55,
     "league": "L3B",
-    "matchId": "56546",
-    "kickoff": "2026-09-02T17:00:00.000Z",
-    "opponentId": "162",
-    "goalsFor": 8,
-    "goalsAgainst": 2
+    "matchId": "57626",
+    "kickoff": "2026-12-14T17:00:00.000Z",
+    "opponentId": "119",
+    "goalsFor": 5,
+    "goalsAgainst": 0
    }
   },
   "unbeaten": {
@@ -199,20 +212,20 @@
    "from": {
     "seasonId": 55,
     "league": "L3B",
-    "matchId": "56973",
-    "kickoff": "2026-10-14T19:00:00.000Z",
-    "opponentId": "233",
-    "goalsFor": 6,
-    "goalsAgainst": 6
+    "matchId": "57626",
+    "kickoff": "2026-12-14T17:00:00.000Z",
+    "opponentId": "119",
+    "goalsFor": 5,
+    "goalsAgainst": 0
    },
    "to": {
     "seasonId": 55,
     "league": "L3B",
-    "matchId": "56973",
-    "kickoff": "2026-10-14T19:00:00.000Z",
-    "opponentId": "233",
-    "goalsFor": 6,
-    "goalsAgainst": 6
+    "matchId": "57626",
+    "kickoff": "2026-12-14T17:00:00.000Z",
+    "opponentId": "119",
+    "goalsFor": 5,
+    "goalsAgainst": 0
    }
   },
   "loss": {
@@ -237,11 +250,11 @@
    }
   }
  },
- "cleanSheets": 0,
+ "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Balázs Ádám Makk",

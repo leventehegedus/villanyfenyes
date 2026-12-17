@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 6,
     "drawn": 0,
-    "lost": 4,
+    "lost": 5,
     "goalsFor": 56,
-    "goalsAgainst": 35,
+    "goalsAgainst": 40,
     "points": 18
    }
   }
@@ -154,6 +154,19 @@
     "goalsAgainst": 3,
     "points": 0
    }
+  },
+  {
+   "teamId": "72",
+   "name": "Budai Bombázók",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 0,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -169,11 +182,11 @@
   "biggestDefeat": {
    "seasonId": 55,
    "league": "L3B",
-   "matchId": "56767",
-   "kickoff": "2026-09-21T19:00:00.000Z",
-   "opponentId": "162",
-   "goalsFor": 3,
-   "goalsAgainst": 8
+   "matchId": "57626",
+   "kickoff": "2026-12-14T17:00:00.000Z",
+   "opponentId": "72",
+   "goalsFor": 0,
+   "goalsAgainst": 5
   },
   "highestScoring": {
    "seasonId": 55,
@@ -233,28 +246,28 @@
    "from": {
     "seasonId": 55,
     "league": "L3B",
-    "matchId": "56974",
-    "kickoff": "2026-10-13T18:00:00.000Z",
-    "opponentId": "30",
-    "goalsFor": 2,
+    "matchId": "57489",
+    "kickoff": "2026-12-04T17:00:00.000Z",
+    "opponentId": "190",
+    "goalsFor": 0,
     "goalsAgainst": 3
    },
    "to": {
     "seasonId": 55,
     "league": "L3B",
-    "matchId": "57135",
-    "kickoff": "2026-10-30T20:00:00.000Z",
-    "opponentId": "98",
-    "goalsFor": 3,
-    "goalsAgainst": 4
+    "matchId": "57626",
+    "kickoff": "2026-12-14T17:00:00.000Z",
+    "opponentId": "72",
+    "goalsFor": 0,
+    "goalsAgainst": 5
    }
   }
  },
  "cleanSheets": 1,
- "failedToScore": 1,
+ "failedToScore": 2,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Halász Dominik",

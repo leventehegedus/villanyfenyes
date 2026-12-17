@@ -2740,7 +2740,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
+   "detailFetchedAt": "2026-12-17T13:03:20.255Z"
   },
   {
    "id": "57612",
@@ -2752,8 +2752,34 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
+   "scorers": [
+    {
+     "name": "Juhász Csongor",
+     "goals": 3,
+     "teamId": "154"
+    },
+    {
+     "name": "Hegedüs Dániel",
+     "goals": 2,
+     "teamId": "154"
+    },
+    {
+     "name": "Hornyák Krisztofer",
+     "goals": 1,
+     "teamId": "154"
+    },
+    {
+     "name": "Hegedüs Balázs",
+     "goals": 1,
+     "teamId": "154"
+    },
+    {
+     "name": "Gergely Juhasz",
+     "goals": 1,
+     "teamId": "154"
+    }
+   ],
+   "detailFetchedAt": "2026-12-17T13:03:20.255Z"
   },
   {
    "id": "x-55-L2B-202612312100-cefre-town-dzsum-dzsum",
@@ -2874,7 +2900,7 @@
    "teamId": "31",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Hencsei Zsombor",
+    "name": "Kovács Bence",
     "goals": 3
    },
    "seasonsCount": 16,

@@ -2519,7 +2519,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
+   "detailFetchedAt": "2026-12-17T13:03:20.255Z"
   },
   {
    "id": "57511",
@@ -2600,7 +2600,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
+   "detailFetchedAt": "2026-12-17T13:03:20.255Z"
   },
   {
    "id": "57635",
@@ -2612,8 +2612,19 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
+   "scorers": [
+    {
+     "name": "Varga Bálint",
+     "goals": 3,
+     "teamId": "132"
+    },
+    {
+     "name": "Könye Nátán",
+     "goals": 1,
+     "teamId": "132"
+    }
+   ],
+   "detailFetchedAt": "2026-12-17T13:03:20.255Z"
   },
   {
    "id": "x-55-L5C-202612171900-eszkfc-szopokas-poverad",
@@ -2657,7 +2668,7 @@
    "teamId": "241",
    "bestLeague": "L5A",
    "topScorer": {
-    "name": "Péntek Péter",
+    "name": "Elekes Dániel",
     "goals": 6
    },
    "seasonsCount": 3,

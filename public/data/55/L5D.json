@@ -2350,13 +2350,13 @@
    "scorers": [
     {
      "name": "Óváry Márton",
-     "goals": 2,
-     "teamId": "195"
+     "teamId": "195",
+     "goals": 2
     },
     {
      "name": "Nagy Milán",
-     "goals": 1,
-     "teamId": "195"
+     "teamId": "195",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-17T05:51:48.684Z"
@@ -2524,7 +2524,7 @@
      "teamId": "1522"
     }
    ],
-   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
+   "detailFetchedAt": "2026-12-17T13:03:20.255Z"
   },
   {
    "id": "57602",
@@ -2537,7 +2537,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
+   "detailFetchedAt": "2026-12-17T13:03:20.255Z"
   },
   {
    "id": "57628",
@@ -2550,7 +2550,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
+   "detailFetchedAt": "2026-12-17T13:03:20.255Z"
   }
  ],
  "summaries": [
@@ -2638,7 +2638,7 @@
    "teamId": "144",
    "bestLeague": "L3B",
    "topScorer": {
-    "name": "Gégény Bálint",
+    "name": "Deák Gergő",
     "goals": 4
    },
    "seasonsCount": 6,

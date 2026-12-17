@@ -2763,28 +2763,28 @@
    "scorers": [
     {
      "name": "Könye Nátán",
-     "goals": 1,
-     "teamId": "1515"
+     "teamId": "1515",
+     "goals": 1
     },
     {
      "name": "Kelemen Ábel",
-     "goals": 1,
-     "teamId": "1515"
+     "teamId": "1515",
+     "goals": 1
     },
     {
      "name": "Surányi László",
-     "goals": 1,
-     "teamId": "1515"
+     "teamId": "1515",
+     "goals": 1
     },
     {
      "name": "Bitz Attila",
-     "goals": 1,
-     "teamId": "1515"
+     "teamId": "1515",
+     "goals": 1
     },
     {
      "name": "Makkos Gergely",
-     "goals": 1,
-     "teamId": "1515"
+     "teamId": "1515",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-17T05:51:48.684Z"
@@ -2800,7 +2800,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
+   "detailFetchedAt": "2026-12-17T13:03:20.255Z"
   },
   {
    "id": "57642",

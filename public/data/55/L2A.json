@@ -2401,18 +2401,18 @@
    "scorers": [
     {
      "name": "Erdei Krisztián",
-     "goals": 2,
-     "teamId": "38"
+     "teamId": "38",
+     "goals": 2
     },
     {
      "name": "Tálas Artúr",
-     "goals": 2,
-     "teamId": "38"
+     "teamId": "38",
+     "goals": 2
     },
     {
      "name": "Lakatos István Levente",
-     "goals": 1,
-     "teamId": "38"
+     "teamId": "38",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-17T05:51:48.684Z"
@@ -2454,7 +2454,7 @@
      "teamId": "38"
     }
    ],
-   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
+   "detailFetchedAt": "2026-12-17T13:03:20.255Z"
   },
   {
    "id": "57618",
@@ -2467,7 +2467,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
+   "detailFetchedAt": "2026-12-17T13:03:20.255Z"
   },
   {
    "id": "57624",
@@ -2480,7 +2480,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
+   "detailFetchedAt": "2026-12-17T13:03:20.255Z"
   },
   {
    "id": "57587",
@@ -2492,8 +2492,29 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
+   "scorers": [
+    {
+     "name": "Fertig Dávid",
+     "goals": 3,
+     "teamId": "170"
+    },
+    {
+     "name": "Sebestény János",
+     "goals": 1,
+     "teamId": "170"
+    },
+    {
+     "name": "Kiss Szabolcs",
+     "goals": 1,
+     "teamId": "170"
+    },
+    {
+     "name": "Nagy Dániel",
+     "goals": 1,
+     "teamId": "170"
+    }
+   ],
+   "detailFetchedAt": "2026-12-17T13:03:20.255Z"
   },
   {
    "id": "x-55-L2A-202612171700-absinthe-fc-drink-team",
@@ -2567,7 +2588,7 @@
    "teamId": "115",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Zoltán Prantner",
+    "name": "Vigh Balázs",
     "goals": 4
    },
    "seasonsCount": 8,
