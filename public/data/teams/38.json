@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 6,
-    "won": 5,
+    "played": 7,
+    "won": 6,
     "drawn": 0,
     "lost": 1,
-    "goalsFor": 50,
-    "goalsAgainst": 23,
-    "points": 15
+    "goalsFor": 55,
+    "goalsAgainst": 27,
+    "points": 18
    }
   }
  ],
@@ -100,6 +100,19 @@
     "lost": 0,
     "goalsFor": 9,
     "goalsAgainst": 2,
+    "points": 3
+   }
+  },
+  {
+   "teamId": "23",
+   "name": "CS Tanszék",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 4,
     "points": 3
    }
   }
@@ -201,25 +214,25 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 6,
-  "coveredMatches": 6,
+  "playedMatches": 7,
+  "coveredMatches": 7,
   "rows": [
    {
     "name": "Erdei Krisztián",
-    "goals": 13,
-    "matches": 6,
+    "goals": 15,
+    "matches": 7,
     "hatTricks": 1
    },
    {
     "name": "Lakatos István Levente",
-    "goals": 12,
-    "matches": 6,
+    "goals": 13,
+    "matches": 7,
     "hatTricks": 2
    },
    {
     "name": "Tálas Artúr",
-    "goals": 6,
-    "matches": 5,
+    "goals": 8,
+    "matches": 6,
     "hatTricks": 0
    },
    {

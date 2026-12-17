@@ -2757,37 +2757,37 @@
    "awayTeamId": "1515",
    "kickoff": "2026-12-11T19:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 0,
+   "awayGoals": 5,
+   "status": "played",
    "scorers": [
     {
      "name": "Könye Nátán",
-     "teamId": "1515",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1515"
     },
     {
      "name": "Kelemen Ábel",
-     "teamId": "1515",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1515"
     },
     {
      "name": "Surányi László",
-     "teamId": "1515",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1515"
     },
     {
      "name": "Bitz Attila",
-     "teamId": "1515",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1515"
     },
     {
      "name": "Makkos Gergely",
-     "teamId": "1515",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1515"
     }
    ],
-   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
+   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
   },
   {
    "id": "57597",
@@ -2800,7 +2800,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
+   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
   },
   {
    "id": "57642",
@@ -2934,7 +2934,7 @@
    "teamId": "50",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Kálóczi István",
+    "name": "Bakó Dávid",
     "goals": 7
    },
    "seasonsCount": 7,
@@ -3004,7 +3004,7 @@
    "teamId": "1537",
    "bestLeague": "L4D",
    "topScorer": {
-    "name": "Szilágyi Bálint Zsolt",
+    "name": "Lukács Gergő",
     "goals": 5
    },
    "seasonsCount": 2,

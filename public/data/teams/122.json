@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 7,
+    "played": 8,
     "won": 1,
     "drawn": 0,
-    "lost": 6,
-    "goalsFor": 9,
-    "goalsAgainst": 25,
+    "lost": 7,
+    "goalsFor": 13,
+    "goalsAgainst": 34,
     "points": 3
    }
   }
@@ -115,6 +115,19 @@
     "goalsAgainst": 5,
     "points": 0
    }
+  },
+  {
+   "teamId": "1549",
+   "name": "Kecsap",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 4,
+    "goalsAgainst": 9,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -130,20 +143,20 @@
   "biggestDefeat": {
    "seasonId": 55,
    "league": "L5F",
-   "matchId": "57484",
-   "kickoff": "2026-12-04T20:00:00.000Z",
-   "opponentId": "1568",
-   "goalsFor": 0,
-   "goalsAgainst": 5
+   "matchId": "57535",
+   "kickoff": "2026-12-10T20:00:00.000Z",
+   "opponentId": "1549",
+   "goalsFor": 4,
+   "goalsAgainst": 9
   },
   "highestScoring": {
    "seasonId": 55,
    "league": "L5F",
-   "matchId": "57155",
-   "kickoff": "2026-11-02T19:00:00.000Z",
-   "opponentId": "99",
-   "goalsFor": 8,
-   "goalsAgainst": 1
+   "matchId": "57535",
+   "kickoff": "2026-12-10T20:00:00.000Z",
+   "opponentId": "1549",
+   "goalsFor": 4,
+   "goalsAgainst": 9
   }
  },
  "streaks": {
@@ -214,8 +227,8 @@
  "cleanSheets": 0,
  "failedToScore": 5,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
+  "playedMatches": 8,
+  "coveredMatches": 8,
   "rows": []
  }
 }

@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 4,
-    "drawn": 2,
+    "drawn": 3,
     "lost": 4,
-    "goalsFor": 55,
-    "goalsAgainst": 54,
-    "points": 14
+    "goalsFor": 57,
+    "goalsAgainst": 56,
+    "points": 15
    }
   }
  ],
@@ -154,6 +154,19 @@
     "goalsAgainst": 6,
     "points": 3
    }
+  },
+  {
+   "teamId": "58",
+   "name": "Jó az X",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 1,
+    "lost": 0,
+    "goalsFor": 2,
+    "goalsAgainst": 2,
+    "points": 1
+   }
   }
  ],
  "records": {
@@ -253,8 +266,8 @@
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Schrick Benjámin",
@@ -264,8 +277,8 @@
    },
    {
     "name": "Kemecsei Kristóf Ákos",
-    "goals": 6,
-    "matches": 2,
+    "goals": 8,
+    "matches": 3,
     "hatTricks": 1
    },
    {

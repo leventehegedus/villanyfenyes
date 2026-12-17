@@ -2395,27 +2395,27 @@
    "awayTeamId": "38",
    "kickoff": "2026-12-11T20:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 4,
+   "awayGoals": 5,
+   "status": "played",
    "scorers": [
     {
      "name": "Erdei Krisztián",
-     "teamId": "38",
-     "goals": 2
+     "goals": 2,
+     "teamId": "38"
     },
     {
      "name": "Tálas Artúr",
-     "teamId": "38",
-     "goals": 2
+     "goals": 2,
+     "teamId": "38"
     },
     {
      "name": "Lakatos István Levente",
-     "teamId": "38",
-     "goals": 1
+     "goals": 1,
+     "teamId": "38"
     }
    ],
-   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
+   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
   },
   {
    "id": "56607",
@@ -2430,31 +2430,31 @@
    "scorers": [
     {
      "name": "Erdei Krisztián",
-     "teamId": "38",
-     "goals": 3
+     "goals": 3,
+     "teamId": "38"
     },
     {
      "name": "Tálas Artúr",
-     "teamId": "38",
-     "goals": 2
+     "goals": 2,
+     "teamId": "38"
     },
     {
      "name": "Pesti Ádám",
-     "teamId": "38",
-     "goals": 1
+     "goals": 1,
+     "teamId": "38"
     },
     {
      "name": "Hajas Ádám",
-     "teamId": "38",
-     "goals": 1
+     "goals": 1,
+     "teamId": "38"
     },
     {
      "name": "Lakatos István Levente",
-     "teamId": "38",
-     "goals": 1
+     "goals": 1,
+     "teamId": "38"
     }
    ],
-   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
+   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
   },
   {
    "id": "57618",
@@ -2467,7 +2467,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
+   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
   },
   {
    "id": "57624",
@@ -2480,7 +2480,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
+   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
   },
   {
    "id": "57587",
@@ -2493,7 +2493,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
+   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
   },
   {
    "id": "x-55-L2A-202612171700-absinthe-fc-drink-team",
@@ -2567,7 +2567,7 @@
    "teamId": "115",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Vigh Balázs",
+    "name": "Zoltán Prantner",
     "goals": 4
    },
    "seasonsCount": 8,

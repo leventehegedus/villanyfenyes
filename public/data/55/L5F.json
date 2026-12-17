@@ -2024,27 +2024,27 @@
    "awayTeamId": "1549",
    "kickoff": "2026-12-10T20:00:00.000Z",
    "venue": "Bogdánfy_2",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 4,
+   "awayGoals": 9,
+   "status": "played",
    "scorers": [
     {
      "name": "Purda Soma",
-     "teamId": "1549",
-     "goals": 5
+     "goals": 5,
+     "teamId": "1549"
     },
     {
      "name": "Ladányi Dániel",
-     "teamId": "1549",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1549"
     },
     {
      "name": "Pál Mihály",
-     "teamId": "1549",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1549"
     }
    ],
-   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
+   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
   },
   {
    "id": "57576",
@@ -2057,7 +2057,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
+   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
   },
   {
    "id": "57621",
@@ -2070,7 +2070,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
+   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
   },
   {
    "id": "x-55-L5F-202612172000-droidhadsereg-tottenham-hatsor",
@@ -2101,7 +2101,7 @@
    "teamId": "1552",
    "bestLeague": "L5F",
    "topScorer": {
-    "name": "Kocsis Mátyás",
+    "name": "Varga Bálint",
     "goals": 4
    },
    "seasonsCount": 1,

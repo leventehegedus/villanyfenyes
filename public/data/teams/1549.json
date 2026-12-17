@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
-    "won": 1,
+    "played": 10,
+    "won": 2,
     "drawn": 1,
     "lost": 7,
-    "goalsFor": 24,
-    "goalsAgainst": 53,
-    "points": 4
+    "goalsFor": 33,
+    "goalsAgainst": 57,
+    "points": 7
    }
   }
  ],
@@ -141,15 +141,28 @@
     "goalsAgainst": 5,
     "points": 0
    }
+  },
+  {
+   "teamId": "122",
+   "name": "Törtető Maszkos Búzák",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 9,
+    "goalsAgainst": 4,
+    "points": 3
+   }
   }
  ],
  "records": {
   "biggestWin": {
    "seasonId": 55,
    "league": "L5F",
-   "matchId": "57368",
-   "kickoff": "2026-11-27T20:00:00.000Z",
-   "opponentId": "203",
+   "matchId": "57535",
+   "kickoff": "2026-12-10T20:00:00.000Z",
+   "opponentId": "122",
    "goalsFor": 9,
    "goalsAgainst": 4
   },
@@ -178,18 +191,18 @@
    "from": {
     "seasonId": 55,
     "league": "L5F",
-    "matchId": "57368",
-    "kickoff": "2026-11-27T20:00:00.000Z",
-    "opponentId": "203",
+    "matchId": "57535",
+    "kickoff": "2026-12-10T20:00:00.000Z",
+    "opponentId": "122",
     "goalsFor": 9,
     "goalsAgainst": 4
    },
    "to": {
     "seasonId": 55,
     "league": "L5F",
-    "matchId": "57368",
-    "kickoff": "2026-11-27T20:00:00.000Z",
-    "opponentId": "203",
+    "matchId": "57535",
+    "kickoff": "2026-12-10T20:00:00.000Z",
+    "opponentId": "122",
     "goalsFor": 9,
     "goalsAgainst": 4
    }
@@ -199,18 +212,18 @@
    "from": {
     "seasonId": 55,
     "league": "L5F",
-    "matchId": "57368",
-    "kickoff": "2026-11-27T20:00:00.000Z",
-    "opponentId": "203",
+    "matchId": "57535",
+    "kickoff": "2026-12-10T20:00:00.000Z",
+    "opponentId": "122",
     "goalsFor": 9,
     "goalsAgainst": 4
    },
    "to": {
     "seasonId": 55,
     "league": "L5F",
-    "matchId": "57368",
-    "kickoff": "2026-11-27T20:00:00.000Z",
-    "opponentId": "203",
+    "matchId": "57535",
+    "kickoff": "2026-12-10T20:00:00.000Z",
+    "opponentId": "122",
     "goalsFor": 9,
     "goalsAgainst": 4
    }
@@ -240,31 +253,31 @@
  "cleanSheets": 0,
  "failedToScore": 3,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Pál Mihály",
-    "goals": 8,
-    "matches": 3,
+    "goals": 10,
+    "matches": 4,
     "hatTricks": 2
    },
    {
     "name": "Purda Soma",
+    "goals": 10,
+    "matches": 2,
+    "hatTricks": 2
+   },
+   {
+    "name": "Ladányi Dániel",
     "goals": 5,
-    "matches": 1,
-    "hatTricks": 1
+    "matches": 3,
+    "hatTricks": 0
    },
    {
     "name": "Barabás-Kiss Zétény",
     "goals": 4,
     "matches": 3,
-    "hatTricks": 0
-   },
-   {
-    "name": "Ladányi Dániel",
-    "goals": 3,
-    "matches": 2,
     "hatTricks": 0
    },
    {

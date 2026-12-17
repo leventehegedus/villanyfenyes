@@ -2337,7 +2337,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
+   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
   },
   {
    "id": "57516",
@@ -2424,37 +2424,37 @@
    "awayTeamId": "62",
    "kickoff": "2026-12-11T19:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 0,
+   "awayGoals": 9,
+   "status": "played",
    "scorers": [
     {
      "name": "Matteo Signoretto",
-     "teamId": "62",
-     "goals": 3
+     "goals": 3,
+     "teamId": "62"
     },
     {
      "name": "Kaszab Dávid",
-     "teamId": "62",
-     "goals": 2
+     "goals": 2,
+     "teamId": "62"
     },
     {
      "name": "Daniel collada nolent",
-     "teamId": "62",
-     "goals": 2
+     "goals": 2,
+     "teamId": "62"
     },
     {
      "name": "Németh Adrián",
-     "teamId": "62",
-     "goals": 1
+     "goals": 1,
+     "teamId": "62"
     },
     {
      "name": "Andrea Ragni",
-     "teamId": "62",
-     "goals": 1
+     "goals": 1,
+     "teamId": "62"
     }
    ],
-   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
+   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
   },
   {
    "id": "57347",
@@ -2467,7 +2467,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
+   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
   },
   {
    "id": "57583",
@@ -2479,8 +2479,24 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
+   "scorers": [
+    {
+     "name": "Olgyay Benjámin",
+     "goals": 4,
+     "teamId": "1508"
+    },
+    {
+     "name": "Labancz Zoltán",
+     "goals": 3,
+     "teamId": "1508"
+    },
+    {
+     "name": "Mocsári Zétény",
+     "goals": 1,
+     "teamId": "1508"
+    }
+   ],
+   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
   },
   {
    "id": "57623",
@@ -2493,7 +2509,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
+   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
   },
   {
    "id": "x-55-L4B-202612181800-szig-stars-delben-kocsma",

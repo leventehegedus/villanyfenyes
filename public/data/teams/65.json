@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 4,
     "drawn": 3,
-    "lost": 2,
+    "lost": 3,
     "goalsFor": 34,
-    "goalsAgainst": 24,
+    "goalsAgainst": 29,
     "points": 15
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 6,
     "points": 0
    }
+  },
+  {
+   "teamId": "1515",
+   "name": "Seskoffender",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 0,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -156,11 +169,11 @@
   "biggestDefeat": {
    "seasonId": 55,
    "league": "L4D",
-   "matchId": "57467",
-   "kickoff": "2026-12-03T18:00:00.000Z",
-   "opponentId": "96",
-   "goalsFor": 3,
-   "goalsAgainst": 6
+   "matchId": "57577",
+   "kickoff": "2026-12-11T19:00:00.000Z",
+   "opponentId": "1515",
+   "goalsFor": 0,
+   "goalsAgainst": 5
   },
   "highestScoring": {
    "seasonId": 55,
@@ -216,7 +229,7 @@
    }
   },
   "loss": {
-   "length": 1,
+   "length": 2,
    "from": {
     "seasonId": 55,
     "league": "L4D",
@@ -229,19 +242,19 @@
    "to": {
     "seasonId": 55,
     "league": "L4D",
-    "matchId": "57467",
-    "kickoff": "2026-12-03T18:00:00.000Z",
-    "opponentId": "96",
-    "goalsFor": 3,
-    "goalsAgainst": 6
+    "matchId": "57577",
+    "kickoff": "2026-12-11T19:00:00.000Z",
+    "opponentId": "1515",
+    "goalsFor": 0,
+    "goalsAgainst": 5
    }
   }
  },
  "cleanSheets": 2,
- "failedToScore": 0,
+ "failedToScore": 1,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Mezei Adrián",

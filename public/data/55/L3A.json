@@ -2572,42 +2572,42 @@
    "awayTeamId": "198",
    "kickoff": "2026-12-11T20:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 14,
+   "awayGoals": 2,
+   "status": "played",
    "scorers": [
     {
      "name": "Csipor Előd",
-     "teamId": "26",
-     "goals": 5
+     "goals": 5,
+     "teamId": "26"
     },
     {
      "name": "Orosz Dávid",
-     "teamId": "26",
-     "goals": 3
+     "goals": 3,
+     "teamId": "26"
     },
     {
      "name": "Németh Richárd",
-     "teamId": "26",
-     "goals": 2
+     "goals": 2,
+     "teamId": "26"
     },
     {
      "name": "Dávid Bence",
-     "teamId": "26",
-     "goals": 2
+     "goals": 2,
+     "teamId": "26"
     },
     {
      "name": "Mikesy Tamás",
-     "teamId": "26",
-     "goals": 1
+     "goals": 1,
+     "teamId": "26"
     },
     {
      "name": "Selmeczi Péter",
-     "teamId": "26",
-     "goals": 1
+     "goals": 1,
+     "teamId": "26"
     }
    ],
-   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
+   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
   },
   {
    "id": "57632",
@@ -2622,26 +2622,26 @@
    "scorers": [
     {
      "name": "Popucza Mihály",
-     "teamId": "1480",
-     "goals": 4
+     "goals": 4,
+     "teamId": "1480"
     },
     {
      "name": "Molnár Martin",
-     "teamId": "1480",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1480"
     },
     {
      "name": "Nagy Patrik",
-     "teamId": "1480",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1480"
     },
     {
      "name": "Dudaszeg Tamás",
-     "teamId": "1480",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1480"
     }
    ],
-   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
+   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
   },
   {
    "id": "57605",

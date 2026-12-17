@@ -2344,22 +2344,22 @@
    "awayTeamId": "195",
    "kickoff": "2026-12-07T19:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 3,
+   "awayGoals": 3,
+   "status": "played",
    "scorers": [
     {
      "name": "Óváry Márton",
-     "teamId": "195",
-     "goals": 2
+     "goals": 2,
+     "teamId": "195"
     },
     {
      "name": "Nagy Milán",
-     "teamId": "195",
-     "goals": 1
+     "goals": 1,
+     "teamId": "195"
     }
    ],
-   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
+   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
   },
   {
    "id": "57548",
@@ -2520,11 +2520,11 @@
    "scorers": [
     {
      "name": "Ungvári Miklós",
-     "teamId": "1522",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1522"
     }
    ],
-   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
+   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
   },
   {
    "id": "57602",
@@ -2537,7 +2537,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
+   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
   },
   {
    "id": "57628",
@@ -2550,7 +2550,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
+   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
   }
  ],
  "summaries": [

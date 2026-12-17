@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 4,
     "drawn": 0,
-    "lost": 5,
+    "lost": 6,
     "goalsFor": 36,
-    "goalsAgainst": 37,
+    "goalsAgainst": 46,
     "points": 12
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 5,
     "points": 0
    }
+  },
+  {
+   "teamId": "62",
+   "name": "Whiskey Tango Foxtrot",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 0,
+    "goalsAgainst": 9,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -156,11 +169,11 @@
   "biggestDefeat": {
    "seasonId": 55,
    "league": "L4B",
-   "matchId": "57026",
-   "kickoff": "2026-10-19T17:00:00.000Z",
-   "opponentId": "1482",
-   "goalsFor": 1,
-   "goalsAgainst": 6
+   "matchId": "57580",
+   "kickoff": "2026-12-11T19:00:00.000Z",
+   "opponentId": "62",
+   "goalsFor": 0,
+   "goalsAgainst": 9
   },
   "highestScoring": {
    "seasonId": 55,
@@ -238,10 +251,10 @@
   }
  },
  "cleanSheets": 0,
- "failedToScore": 0,
+ "failedToScore": 1,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Attila Barátki",

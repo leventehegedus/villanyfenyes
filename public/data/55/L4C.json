@@ -2548,7 +2548,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
+   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
   },
   {
    "id": "57590",
@@ -2594,8 +2594,29 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-16T23:23:56.724Z"
+   "scorers": [
+    {
+     "name": "Nádasdi Péter",
+     "goals": 3,
+     "teamId": "1504"
+    },
+    {
+     "name": "Bantó Csaba Szabolcs",
+     "goals": 2,
+     "teamId": "1504"
+    },
+    {
+     "name": "Pothóczki Ábel",
+     "goals": 1,
+     "teamId": "1504"
+    },
+    {
+     "name": "Vranik Krisztian",
+     "goals": 1,
+     "teamId": "1504"
+    }
+   ],
+   "detailFetchedAt": "2026-12-17T05:51:48.684Z"
   },
   {
    "id": "x-55-L4C-202612171800-roby-bacsi-bunbandaja-selecao",
@@ -2676,7 +2697,7 @@
    "teamId": "1512",
    "bestLeague": "L4C",
    "topScorer": {
-    "name": "Péter Adrián",
+    "name": "Kis Ádám",
     "goals": 4
    },
    "seasonsCount": 2,
@@ -2686,7 +2707,7 @@
    "teamId": "1504",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Purosz Leonidasz",
+    "name": "Pothóczki Ábel",
     "goals": 5
    },
    "seasonsCount": 3,

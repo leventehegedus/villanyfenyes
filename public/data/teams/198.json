@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 3,
     "drawn": 3,
-    "lost": 3,
-    "goalsFor": 50,
-    "goalsAgainst": 42,
+    "lost": 4,
+    "goalsFor": 52,
+    "goalsAgainst": 56,
     "points": 12
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 6,
     "points": 1
    }
+  },
+  {
+   "teamId": "26",
+   "name": "Kópészelet",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 2,
+    "goalsAgainst": 14,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -156,20 +169,20 @@
   "biggestDefeat": {
    "seasonId": 55,
    "league": "L3A",
-   "matchId": "56780",
-   "kickoff": "2026-09-21T18:00:00.000Z",
-   "opponentId": "176",
-   "goalsFor": 1,
-   "goalsAgainst": 6
+   "matchId": "57524",
+   "kickoff": "2026-12-11T20:00:00.000Z",
+   "opponentId": "26",
+   "goalsFor": 2,
+   "goalsAgainst": 14
   },
   "highestScoring": {
    "seasonId": 55,
    "league": "L3A",
-   "matchId": "56624",
-   "kickoff": "2026-09-23T16:00:00.000Z",
-   "opponentId": "95",
-   "goalsFor": 12,
-   "goalsAgainst": 3
+   "matchId": "57524",
+   "kickoff": "2026-12-11T20:00:00.000Z",
+   "opponentId": "26",
+   "goalsFor": 2,
+   "goalsAgainst": 14
   }
  },
  "streaks": {
@@ -220,28 +233,28 @@
    "from": {
     "seasonId": 55,
     "league": "L3A",
-    "matchId": "48367",
-    "kickoff": "2026-10-26T18:00:00.000Z",
-    "opponentId": "18",
-    "goalsFor": 3,
-    "goalsAgainst": 4
+    "matchId": "57524",
+    "kickoff": "2026-12-11T20:00:00.000Z",
+    "opponentId": "26",
+    "goalsFor": 2,
+    "goalsAgainst": 14
    },
    "to": {
     "seasonId": 55,
     "league": "L3A",
-    "matchId": "48367",
-    "kickoff": "2026-10-26T18:00:00.000Z",
-    "opponentId": "18",
-    "goalsFor": 3,
-    "goalsAgainst": 4
+    "matchId": "57524",
+    "kickoff": "2026-12-11T20:00:00.000Z",
+    "opponentId": "26",
+    "goalsFor": 2,
+    "goalsAgainst": 14
    }
   }
  },
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Tihanyi Márton",
