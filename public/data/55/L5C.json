@@ -2563,28 +2563,28 @@
    "scorers": [
     {
      "name": "dr. Filipszki Gábor",
-     "goals": 4,
-     "teamId": "181"
+     "teamId": "181",
+     "goals": 4
     },
     {
      "name": "Pálffy Tamás",
-     "goals": 4,
-     "teamId": "1544"
+     "teamId": "1544",
+     "goals": 4
     },
     {
      "name": "Tóth-Milei Ábel Félix",
-     "goals": 3,
-     "teamId": "1544"
+     "teamId": "1544",
+     "goals": 3
     },
     {
      "name": "Nagy Vince",
-     "goals": 2,
-     "teamId": "1544"
+     "teamId": "1544",
+     "goals": 2
     },
     {
      "name": "Pados Szilárd Marcell",
-     "goals": 1,
-     "teamId": "1544"
+     "teamId": "1544",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-16T23:23:56.724Z"
@@ -2657,7 +2657,7 @@
    "teamId": "241",
    "bestLeague": "L5A",
    "topScorer": {
-    "name": "Krizsan Balazs",
+    "name": "Elekes Dániel",
     "goals": 6
    },
    "seasonsCount": 3,
@@ -2737,7 +2737,7 @@
    "teamId": "1473",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Szekeres Kornél",
+    "name": "Tóth Martin",
     "goals": 3
    },
    "seasonsCount": 4,

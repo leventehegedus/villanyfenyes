@@ -970,20 +970,20 @@
    "goalsFor": 29
   },
   {
-   "teamId": "45",
-   "name": "National Sechs",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 6,
-   "goalsFor": 68
-  },
-  {
    "teamId": "38",
    "name": "Szeszpanyol",
    "titles": 0,
    "l1Seasons": 0,
    "won": 5,
    "goalsFor": 50
+  },
+  {
+   "teamId": "45",
+   "name": "National Sechs",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 6,
+   "goalsFor": 68
   },
   {
    "teamId": "188",
@@ -1770,6 +1770,14 @@
    "goalsFor": 26
   },
   {
+   "teamId": "209",
+   "name": "FC SÖR",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 1,
+   "goalsFor": 32
+  },
+  {
    "teamId": "120",
    "name": "Massive attack",
    "titles": 0,
@@ -1784,14 +1792,6 @@
    "l1Seasons": 0,
    "won": 1,
    "goalsFor": 33
-  },
-  {
-   "teamId": "209",
-   "name": "FC SÖR",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 1,
-   "goalsFor": 32
   },
   {
    "teamId": "1533",
@@ -1834,20 +1834,20 @@
    "goalsFor": 66
   },
   {
-   "teamId": "143",
-   "name": "Magyi",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 4,
-   "goalsFor": 32
-  },
-  {
    "teamId": "1483",
    "name": "Al Kohol",
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
    "goalsFor": 55
+  },
+  {
+   "teamId": "143",
+   "name": "Magyi",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 4,
+   "goalsFor": 32
   },
   {
    "teamId": "58",
@@ -2258,20 +2258,20 @@
    "goalsFor": 28
   },
   {
-   "teamId": "122",
-   "name": "Törtető Maszkos Búzák",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 1,
-   "goalsFor": 9
-  },
-  {
    "teamId": "1549",
    "name": "Kecsap",
    "titles": 0,
    "l1Seasons": 0,
    "won": 1,
    "goalsFor": 24
+  },
+  {
+   "teamId": "122",
+   "name": "Törtető Maszkos Búzák",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 1,
+   "goalsFor": 9
   },
   {
    "teamId": "1534",

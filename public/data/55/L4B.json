@@ -134,16 +134,17 @@
   {
    "position": 5,
    "teamId": "62",
-   "played": 10,
-   "won": 6,
+   "played": 11,
+   "won": 7,
    "drawn": 1,
    "lost": 3,
-   "goalsFor": 58,
+   "goalsFor": 67,
    "goalsAgainst": 43,
-   "goalDiff": 15,
-   "points": 19,
+   "goalDiff": 24,
+   "points": 22,
    "markers": [
-    "winStreak"
+    "winStreak",
+    "manyGoals"
    ]
   },
   {
@@ -162,16 +163,16 @@
   {
    "position": 7,
    "teamId": "32",
-   "played": 9,
+   "played": 10,
    "won": 4,
    "drawn": 0,
-   "lost": 5,
+   "lost": 6,
    "goalsFor": 36,
-   "goalsAgainst": 37,
-   "goalDiff": -1,
+   "goalsAgainst": 46,
+   "goalDiff": -10,
    "points": 12,
    "markers": [
-    "fewConceded"
+    "lossStreak"
    ]
   },
   {
@@ -2429,28 +2430,28 @@
    "scorers": [
     {
      "name": "Matteo Signoretto",
-     "goals": 3,
-     "teamId": "62"
+     "teamId": "62",
+     "goals": 3
     },
     {
      "name": "Kaszab Dávid",
-     "goals": 2,
-     "teamId": "62"
+     "teamId": "62",
+     "goals": 2
     },
     {
      "name": "Daniel collada nolent",
-     "goals": 2,
-     "teamId": "62"
+     "teamId": "62",
+     "goals": 2
     },
     {
      "name": "Németh Adrián",
-     "goals": 1,
-     "teamId": "62"
+     "teamId": "62",
+     "goals": 1
     },
     {
      "name": "Andrea Ragni",
-     "goals": 1,
-     "teamId": "62"
+     "teamId": "62",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-16T23:23:56.724Z"
@@ -2566,11 +2567,11 @@
    "teamId": "62",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Rafael Moreira de Souza",
+    "name": "Pusztai Bertalan",
     "goals": 5
    },
    "seasonsCount": 5,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "80",
@@ -2590,7 +2591,7 @@
     "goals": 6
    },
    "seasonsCount": 8,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "106",

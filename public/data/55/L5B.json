@@ -30,14 +30,14 @@
    "name": "Joga Bonito"
   },
   {
-   "id": "143",
-   "siteId": 143,
-   "name": "Magyi"
-  },
-  {
    "id": "1483",
    "siteId": 1483,
    "name": "Al Kohol"
+  },
+  {
+   "id": "143",
+   "siteId": 143,
+   "name": "Magyi"
   },
   {
    "id": "58",
@@ -149,6 +149,19 @@
   },
   {
    "position": 6,
+   "teamId": "1483",
+   "played": 11,
+   "won": 4,
+   "drawn": 3,
+   "lost": 4,
+   "goalsFor": 57,
+   "goalsAgainst": 56,
+   "goalDiff": 1,
+   "points": 15,
+   "markers": []
+  },
+  {
+   "position": 7,
    "teamId": "143",
    "played": 11,
    "won": 4,
@@ -161,34 +174,17 @@
    "markers": []
   },
   {
-   "position": 7,
-   "teamId": "1483",
-   "played": 10,
-   "won": 4,
-   "drawn": 2,
-   "lost": 4,
-   "goalsFor": 55,
-   "goalsAgainst": 54,
-   "goalDiff": 1,
-   "points": 14,
-   "markers": [
-    "winStreak"
-   ]
-  },
-  {
    "position": 8,
    "teamId": "58",
-   "played": 9,
+   "played": 10,
    "won": 3,
-   "drawn": 2,
+   "drawn": 3,
    "lost": 4,
-   "goalsFor": 33,
-   "goalsAgainst": 39,
+   "goalsFor": 35,
+   "goalsAgainst": 41,
    "goalDiff": -6,
-   "points": 11,
-   "markers": [
-    "fewConceded"
-   ]
+   "points": 12,
+   "markers": []
   },
   {
    "position": 9,
@@ -2430,13 +2426,13 @@
    "scorers": [
     {
      "name": "Sudár Roland",
-     "goals": 3,
-     "teamId": "58"
+     "teamId": "58",
+     "goals": 3
     },
     {
      "name": "Kemecsei Kristóf Ákos",
-     "goals": 2,
-     "teamId": "1483"
+     "teamId": "1483",
+     "goals": 2
     }
    ],
    "detailFetchedAt": "2026-12-16T23:23:56.724Z"
@@ -2496,38 +2492,38 @@
    "scorers": [
     {
      "name": "Felszner Márk",
-     "goals": 5,
-     "teamId": "1533"
+     "teamId": "1533",
+     "goals": 5
     },
     {
      "name": "Susán Henrik",
-     "goals": 2,
-     "teamId": "1533"
+     "teamId": "1533",
+     "goals": 2
     },
     {
      "name": "Turcsik Szabolcs István",
-     "goals": 2,
-     "teamId": "1533"
+     "teamId": "1533",
+     "goals": 2
     },
     {
      "name": "Szász Gergely Gábor",
-     "goals": 1,
-     "teamId": "1533"
+     "teamId": "1533",
+     "goals": 1
     },
     {
      "name": "Koszorús Dániel",
-     "goals": 3,
-     "teamId": "1559"
+     "teamId": "1559",
+     "goals": 3
     },
     {
      "name": "Vámosi Márk",
-     "goals": 2,
-     "teamId": "1559"
+     "teamId": "1559",
+     "goals": 2
     },
     {
      "name": "Budai Bálint",
-     "goals": 2,
-     "teamId": "1559"
+     "teamId": "1559",
+     "goals": 2
     }
    ],
    "detailFetchedAt": "2026-12-16T23:23:56.724Z"
@@ -2611,6 +2607,16 @@
    "matchesPlayed": 11
   },
   {
+   "teamId": "1483",
+   "bestLeague": "L3C",
+   "topScorer": {
+    "name": "Schrick Benjámin",
+    "goals": 9
+   },
+   "seasonsCount": 4,
+   "matchesPlayed": 11
+  },
+  {
    "teamId": "143",
    "bestLeague": "L3B",
    "topScorer": {
@@ -2621,16 +2627,6 @@
    "matchesPlayed": 11
   },
   {
-   "teamId": "1483",
-   "bestLeague": "L3C",
-   "topScorer": {
-    "name": "Schrick Benjámin",
-    "goals": 9
-   },
-   "seasonsCount": 4,
-   "matchesPlayed": 10
-  },
-  {
    "teamId": "58",
    "bestLeague": "L2A",
    "topScorer": {
@@ -2638,7 +2634,7 @@
     "goals": 6
    },
    "seasonsCount": 22,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "215",
@@ -2654,7 +2650,7 @@
    "teamId": "1559",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Hudi Martin",
+    "name": "Koszorús Dániel",
     "goals": 3
    },
    "seasonsCount": 1,

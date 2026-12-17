@@ -15,14 +15,14 @@
    "name": "Inteam CF"
   },
   {
-   "id": "45",
-   "siteId": 45,
-   "name": "National Sechs"
-  },
-  {
    "id": "38",
    "siteId": 38,
    "name": "Szeszpanyol"
+  },
+  {
+   "id": "45",
+   "siteId": 45,
+   "name": "National Sechs"
   },
   {
    "id": "115",
@@ -101,6 +101,23 @@
   },
   {
    "position": 3,
+   "teamId": "38",
+   "played": 8,
+   "won": 7,
+   "drawn": 0,
+   "lost": 1,
+   "goalsFor": 68,
+   "goalsAgainst": 31,
+   "goalDiff": 37,
+   "points": 21,
+   "markers": [
+    "winStreak",
+    "manyGoals",
+    "fewConceded"
+   ]
+  },
+  {
+   "position": 4,
    "teamId": "45",
    "played": 10,
    "won": 6,
@@ -113,23 +130,6 @@
    "markers": [
     "lossStreak",
     "manyGoals"
-   ]
-  },
-  {
-   "position": 4,
-   "teamId": "38",
-   "played": 7,
-   "won": 6,
-   "drawn": 0,
-   "lost": 1,
-   "goalsFor": 63,
-   "goalsAgainst": 27,
-   "goalDiff": 36,
-   "points": 18,
-   "markers": [
-    "winStreak",
-    "manyGoals",
-    "fewConceded"
    ]
   },
   {
@@ -165,13 +165,13 @@
   {
    "position": 7,
    "teamId": "23",
-   "played": 10,
+   "played": 11,
    "won": 4,
    "drawn": 1,
-   "lost": 5,
-   "goalsFor": 53,
-   "goalsAgainst": 48,
-   "goalDiff": 5,
+   "lost": 6,
+   "goalsFor": 57,
+   "goalsAgainst": 53,
+   "goalDiff": 4,
    "points": 13,
    "markers": []
   },
@@ -2401,18 +2401,18 @@
    "scorers": [
     {
      "name": "Erdei Krisztián",
-     "goals": 2,
-     "teamId": "38"
+     "teamId": "38",
+     "goals": 2
     },
     {
      "name": "Tálas Artúr",
-     "goals": 2,
-     "teamId": "38"
+     "teamId": "38",
+     "goals": 2
     },
     {
      "name": "Lakatos István Levente",
-     "goals": 1,
-     "teamId": "38"
+     "teamId": "38",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-16T23:23:56.724Z"
@@ -2430,28 +2430,28 @@
    "scorers": [
     {
      "name": "Erdei Krisztián",
-     "goals": 3,
-     "teamId": "38"
+     "teamId": "38",
+     "goals": 3
     },
     {
      "name": "Tálas Artúr",
-     "goals": 2,
-     "teamId": "38"
+     "teamId": "38",
+     "goals": 2
     },
     {
      "name": "Pesti Ádám",
-     "goals": 1,
-     "teamId": "38"
+     "teamId": "38",
+     "goals": 1
     },
     {
      "name": "Hajas Ádám",
-     "goals": 1,
-     "teamId": "38"
+     "teamId": "38",
+     "goals": 1
     },
     {
      "name": "Lakatos István Levente",
-     "goals": 1,
-     "teamId": "38"
+     "teamId": "38",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-16T23:23:56.724Z"
@@ -2544,6 +2544,16 @@
    "matchesPlayed": 10
   },
   {
+   "teamId": "38",
+   "bestLeague": "L2A",
+   "topScorer": {
+    "name": "Erdei Krisztián",
+    "goals": 7
+   },
+   "seasonsCount": 13,
+   "matchesPlayed": 8
+  },
+  {
    "teamId": "45",
    "bestLeague": "L2A",
    "topScorer": {
@@ -2554,20 +2564,10 @@
    "matchesPlayed": 10
   },
   {
-   "teamId": "38",
-   "bestLeague": "L2A",
-   "topScorer": {
-    "name": "Erdei Krisztián",
-    "goals": 7
-   },
-   "seasonsCount": 13,
-   "matchesPlayed": 7
-  },
-  {
    "teamId": "115",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Tüttő Olivér",
+    "name": "Vigh Balázs",
     "goals": 4
    },
    "seasonsCount": 8,
@@ -2591,7 +2591,7 @@
     "goals": 9
    },
    "seasonsCount": 8,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "48",
@@ -2637,7 +2637,7 @@
    "teamId": "70",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Markóczy Márk",
+    "name": "Schütz Ádám",
     "goals": 6
    },
    "seasonsCount": 5,

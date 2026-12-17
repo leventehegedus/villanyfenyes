@@ -55,28 +55,28 @@
    "name": "Gólvágóhíd"
   },
   {
-   "id": "122",
-   "siteId": 122,
-   "name": "Törtető Maszkos Búzák"
-  },
-  {
    "id": "1549",
    "siteId": 1549,
    "name": "Kecsap"
+  },
+  {
+   "id": "122",
+   "siteId": 122,
+   "name": "Törtető Maszkos Búzák"
   }
  ],
  "standings": [
   {
    "position": 1,
    "teamId": "1527",
-   "played": 10,
-   "won": 10,
+   "played": 11,
+   "won": 11,
    "drawn": 0,
    "lost": 0,
-   "goalsFor": 78,
+   "goalsFor": 83,
    "goalsAgainst": 22,
-   "goalDiff": 56,
-   "points": 30,
+   "goalDiff": 61,
+   "points": 33,
    "markers": [
     "winStreak",
     "manyGoals",
@@ -87,13 +87,13 @@
   {
    "position": 2,
    "teamId": "1552",
-   "played": 10,
+   "played": 11,
    "won": 9,
    "drawn": 0,
-   "lost": 1,
+   "lost": 2,
    "goalsFor": 57,
-   "goalsAgainst": 15,
-   "goalDiff": 42,
+   "goalsAgainst": 20,
+   "goalDiff": 37,
    "points": 27,
    "markers": [
     "winStreak",
@@ -223,32 +223,31 @@
   },
   {
    "position": 11,
-   "teamId": "122",
-   "played": 9,
+   "teamId": "1549",
+   "played": 10,
    "won": 2,
    "drawn": 1,
-   "lost": 6,
-   "goalsFor": 19,
-   "goalsAgainst": 32,
-   "goalDiff": -13,
+   "lost": 7,
+   "goalsFor": 33,
+   "goalsAgainst": 57,
+   "goalDiff": -24,
    "points": 7,
-   "markers": [
-    "lossStreak",
-    "fewConceded"
-   ]
+   "markers": []
   },
   {
    "position": 12,
-   "teamId": "1549",
-   "played": 9,
-   "won": 1,
+   "teamId": "122",
+   "played": 10,
+   "won": 2,
    "drawn": 1,
    "lost": 7,
-   "goalsFor": 24,
-   "goalsAgainst": 53,
-   "goalDiff": -29,
-   "points": 4,
-   "markers": []
+   "goalsFor": 23,
+   "goalsAgainst": 41,
+   "goalDiff": -18,
+   "points": 7,
+   "markers": [
+    "lossStreak"
+   ]
   }
  ],
  "matches": [
@@ -2031,18 +2030,18 @@
    "scorers": [
     {
      "name": "Purda Soma",
-     "goals": 5,
-     "teamId": "1549"
+     "teamId": "1549",
+     "goals": 5
     },
     {
      "name": "Ladányi Dániel",
-     "goals": 2,
-     "teamId": "1549"
+     "teamId": "1549",
+     "goals": 2
     },
     {
      "name": "Pál Mihály",
-     "goals": 2,
-     "teamId": "1549"
+     "teamId": "1549",
+     "goals": 2
     }
    ],
    "detailFetchedAt": "2026-12-16T23:23:56.724Z"
@@ -2096,7 +2095,7 @@
     "goals": 6
    },
    "seasonsCount": 2,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "1552",
@@ -2106,7 +2105,7 @@
     "goals": 4
    },
    "seasonsCount": 1,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "157",
@@ -2186,16 +2185,6 @@
    "matchesPlayed": 10
   },
   {
-   "teamId": "122",
-   "bestLeague": "L3D",
-   "topScorer": {
-    "name": "Kristóf Koplányi",
-    "goals": 4
-   },
-   "seasonsCount": 29,
-   "matchesPlayed": 9
-  },
-  {
    "teamId": "1549",
    "bestLeague": "L5F",
    "topScorer": {
@@ -2203,7 +2192,17 @@
     "goals": 5
    },
    "seasonsCount": 1,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
+  },
+  {
+   "teamId": "122",
+   "bestLeague": "L3D",
+   "topScorer": {
+    "name": "Kristóf Koplányi",
+    "goals": 4
+   },
+   "seasonsCount": 29,
+   "matchesPlayed": 10
   }
  ]
 }
