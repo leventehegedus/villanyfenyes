@@ -2520,11 +2520,11 @@
    "scorers": [
     {
      "name": "Ungvári Miklós",
-     "teamId": "1522",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1522"
     }
    ],
-   "detailFetchedAt": "2026-12-18T00:27:34.709Z"
+   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
   },
   {
    "id": "57602",
@@ -2537,7 +2537,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-18T00:27:34.709Z"
+   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
   },
   {
    "id": "57628",
@@ -2550,7 +2550,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-18T00:27:34.709Z"
+   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
   }
  ],
  "summaries": [
@@ -2668,7 +2668,7 @@
    "teamId": "1495",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Tóth Ábel Csongor",
+    "name": "Szücs Máté",
     "goals": 2
    },
    "seasonsCount": 3,

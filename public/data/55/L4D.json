@@ -2800,7 +2800,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-17T19:44:58.748Z"
+   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
   },
   {
    "id": "57642",
@@ -2885,8 +2885,24 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-17T19:44:58.748Z"
+   "scorers": [
+    {
+     "name": "Stranyóczky László",
+     "goals": 3,
+     "teamId": "33"
+    },
+    {
+     "name": "Csávás Bálint",
+     "goals": 1,
+     "teamId": "33"
+    },
+    {
+     "name": "Marosi Marcell",
+     "goals": 1,
+     "teamId": "33"
+    }
+   ],
+   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
   }
  ],
  "summaries": [
@@ -2934,7 +2950,7 @@
    "teamId": "50",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Bakó Dávid",
+    "name": "Kálóczi István",
     "goals": 7
    },
    "seasonsCount": 7,
@@ -3004,7 +3020,7 @@
    "teamId": "1537",
    "bestLeague": "L4D",
    "topScorer": {
-    "name": "Lukács Gergő",
+    "name": "Szilágyi Bálint Zsolt",
     "goals": 5
    },
    "seasonsCount": 2,

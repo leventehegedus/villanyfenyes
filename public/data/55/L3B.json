@@ -2573,26 +2573,26 @@
    "scorers": [
     {
      "name": "Bakucz Dániel Attila",
-     "teamId": "43",
-     "goals": 1
+     "goals": 1,
+     "teamId": "43"
     },
     {
      "name": "Theobald Bence",
-     "teamId": "43",
-     "goals": 1
+     "goals": 1,
+     "teamId": "43"
     },
     {
      "name": "Bálint Varga",
-     "teamId": "43",
-     "goals": 1
+     "goals": 1,
+     "teamId": "43"
     },
     {
      "name": "Kovács Áron",
-     "teamId": "43",
-     "goals": 1
+     "goals": 1,
+     "teamId": "43"
     }
    ],
-   "detailFetchedAt": "2026-12-18T00:27:34.709Z"
+   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
   },
   {
    "id": "57633",
@@ -2607,11 +2607,11 @@
    "scorers": [
     {
      "name": "Ruzsovits Máté",
-     "teamId": "30",
-     "goals": 3
+     "goals": 3,
+     "teamId": "30"
     }
    ],
-   "detailFetchedAt": "2026-12-18T00:27:34.709Z"
+   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
   },
   {
    "id": "x-55-L3B-202612182000-minden-heten-haboru-csibeszek",
@@ -2672,7 +2672,7 @@
    "teamId": "146",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Alács Mihály",
+    "name": "Mándi Ferenc",
     "goals": 5
    },
    "seasonsCount": 12,
@@ -2732,7 +2732,7 @@
    "teamId": "72",
    "bestLeague": "L3B",
    "topScorer": {
-    "name": "Stirling Balázs",
+    "name": "Schütz Ádám",
     "goals": 5
    },
    "seasonsCount": 4,

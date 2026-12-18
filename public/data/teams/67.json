@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L3D",
    "finished": false,
-   "position": 6,
+   "position": 4,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
-    "won": 5,
+    "played": 11,
+    "won": 6,
     "drawn": 2,
     "lost": 3,
-    "goalsFor": 42,
-    "goalsAgainst": 38,
-    "points": 17
+    "goalsFor": 45,
+    "goalsAgainst": 40,
+    "points": 20
    }
   },
   {
@@ -644,6 +644,19 @@
     "goalsAgainst": 1,
     "points": 3
    }
+  },
+  {
+   "teamId": "39",
+   "name": "Veresiktas FC",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 3,
+    "goalsAgainst": 2,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -743,8 +756,8 @@
  "cleanSheets": 2,
  "failedToScore": 2,
  "scorers": {
-  "playedMatches": 79,
-  "coveredMatches": 79,
+  "playedMatches": 80,
+  "coveredMatches": 80,
   "rows": [
    {
     "name": "Bankó Balázs",
@@ -784,8 +797,14 @@
    },
    {
     "name": "Szalai Ádám",
-    "goals": 3,
-    "matches": 3,
+    "goals": 4,
+    "matches": 4,
+    "hatTricks": 0
+   },
+   {
+    "name": "Baranya Gábor",
+    "goals": 2,
+    "matches": 2,
     "hatTricks": 0
    },
    {
@@ -795,7 +814,7 @@
     "hatTricks": 0
    },
    {
-    "name": "Baranya Gábor",
+    "name": "Sörös Balázs",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0

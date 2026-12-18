@@ -20,6 +20,11 @@
    "name": "Élő Ige"
   },
   {
+   "id": "67",
+   "siteId": 67,
+   "name": "Kráken"
+  },
+  {
    "id": "52",
    "siteId": 52,
    "name": "Húslovagok"
@@ -28,11 +33,6 @@
    "id": "84",
    "siteId": 84,
    "name": "Töretlen FC"
-  },
-  {
-   "id": "67",
-   "siteId": 67,
-   "name": "Kráken"
   },
   {
    "id": "104",
@@ -117,6 +117,21 @@
   },
   {
    "position": 4,
+   "teamId": "67",
+   "played": 11,
+   "won": 6,
+   "drawn": 2,
+   "lost": 3,
+   "goalsFor": 45,
+   "goalsAgainst": 40,
+   "goalDiff": 5,
+   "points": 20,
+   "markers": [
+    "winStreak"
+   ]
+  },
+  {
+   "position": 5,
    "teamId": "52",
    "played": 11,
    "won": 5,
@@ -131,7 +146,7 @@
    ]
   },
   {
-   "position": 5,
+   "position": 6,
    "teamId": "84",
    "played": 11,
    "won": 5,
@@ -143,21 +158,6 @@
    "points": 17,
    "markers": [
     "winStreak"
-   ]
-  },
-  {
-   "position": 6,
-   "teamId": "67",
-   "played": 10,
-   "won": 5,
-   "drawn": 2,
-   "lost": 3,
-   "goalsFor": 42,
-   "goalsAgainst": 38,
-   "goalDiff": 4,
-   "points": 17,
-   "markers": [
-    "fewConceded"
    ]
   },
   {
@@ -178,13 +178,13 @@
   {
    "position": 8,
    "teamId": "39",
-   "played": 10,
+   "played": 11,
    "won": 3,
    "drawn": 4,
-   "lost": 3,
-   "goalsFor": 42,
-   "goalsAgainst": 53,
-   "goalDiff": -11,
+   "lost": 4,
+   "goalsFor": 44,
+   "goalsAgainst": 56,
+   "goalDiff": -12,
    "points": 13,
    "markers": []
   },
@@ -2678,7 +2678,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-18T00:27:34.709Z"
+   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
   },
   {
    "id": "57551",
@@ -2760,11 +2760,37 @@
    "awayTeamId": "67",
    "kickoff": "2026-12-17T18:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-18T00:27:34.709Z"
+   "homeGoals": 2,
+   "awayGoals": 3,
+   "status": "played",
+   "scorers": [
+    {
+     "name": "Bányay Csongor",
+     "goals": 1,
+     "teamId": "39"
+    },
+    {
+     "name": "Budai Bence",
+     "goals": 1,
+     "teamId": "39"
+    },
+    {
+     "name": "Sörös Balázs",
+     "goals": 1,
+     "teamId": "67"
+    },
+    {
+     "name": "Szalai Ádám",
+     "goals": 1,
+     "teamId": "67"
+    },
+    {
+     "name": "Baranya Gábor",
+     "goals": 1,
+     "teamId": "67"
+    }
+   ],
+   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
   },
   {
    "id": "x-55-L3D-202612181900-as-koma-elo-ige",
@@ -2812,6 +2838,16 @@
    "matchesPlayed": 10
   },
   {
+   "teamId": "67",
+   "bestLeague": "L1",
+   "topScorer": {
+    "name": "Bankó Balázs",
+    "goals": 8
+   },
+   "seasonsCount": 28,
+   "matchesPlayed": 11
+  },
+  {
    "teamId": "52",
    "bestLeague": "L3D",
    "topScorer": {
@@ -2825,21 +2861,11 @@
    "teamId": "84",
    "bestLeague": "L3C",
    "topScorer": {
-    "name": "Grósz Bence",
+    "name": "Pálfay András",
     "goals": 5
    },
    "seasonsCount": 7,
    "matchesPlayed": 11
-  },
-  {
-   "teamId": "67",
-   "bestLeague": "L1",
-   "topScorer": {
-    "name": "Bankó Balázs",
-    "goals": 8
-   },
-   "seasonsCount": 28,
-   "matchesPlayed": 10
   },
   {
    "teamId": "104",
@@ -2859,7 +2885,7 @@
     "goals": 5
    },
    "seasonsCount": 10,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "40",

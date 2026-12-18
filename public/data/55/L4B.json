@@ -2337,7 +2337,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-18T00:34:56.956Z"
+   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
   },
   {
    "id": "57516",
@@ -2467,7 +2467,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-18T00:34:56.956Z"
+   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
   },
   {
    "id": "57583",
@@ -2496,7 +2496,7 @@
      "teamId": "1508"
     }
    ],
-   "detailFetchedAt": "2026-12-18T00:34:56.956Z"
+   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
   },
   {
    "id": "57623",
@@ -2508,8 +2508,24 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-18T00:34:56.956Z"
+   "scorers": [
+    {
+     "name": "Takács Gábor",
+     "goals": 2,
+     "teamId": "141"
+    },
+    {
+     "name": "Vizi Zsolt",
+     "goals": 1,
+     "teamId": "141"
+    },
+    {
+     "name": "Kovács Balázs",
+     "goals": 1,
+     "teamId": "141"
+    }
+   ],
+   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
   },
   {
    "id": "x-55-L4B-202612181800-szig-stars-delben-kocsma",
@@ -2583,7 +2599,7 @@
    "teamId": "62",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Pusztai Bertalan",
+    "name": "Rafael Moreira de Souza",
     "goals": 5
    },
    "seasonsCount": 5,
