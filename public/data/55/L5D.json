@@ -2520,8 +2520,8 @@
    "scorers": [
     {
      "name": "Ungvári Miklós",
-     "goals": 1,
-     "teamId": "1522"
+     "teamId": "1522",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-18T21:03:02.414Z"
@@ -2638,7 +2638,7 @@
    "teamId": "144",
    "bestLeague": "L3B",
    "topScorer": {
-    "name": "Deák Gergő",
+    "name": "Gégény Bálint",
     "goals": 4
    },
    "seasonsCount": 6,
@@ -2668,7 +2668,7 @@
    "teamId": "1495",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Erdős Péter Zsombot",
+    "name": "Szücs Máté",
     "goals": 2
    },
    "seasonsCount": 3,

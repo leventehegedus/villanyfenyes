@@ -2492,38 +2492,38 @@
    "scorers": [
     {
      "name": "Ficzere Dániel",
-     "goals": 1,
-     "teamId": "126"
+     "teamId": "126",
+     "goals": 1
     },
     {
      "name": "Kántor Tibor",
-     "goals": 1,
-     "teamId": "126"
+     "teamId": "126",
+     "goals": 1
     },
     {
      "name": "Kristóf Barnabás Szabó",
-     "goals": 1,
-     "teamId": "126"
+     "teamId": "126",
+     "goals": 1
     },
     {
      "name": "Ádám Zsuga",
-     "goals": 1,
-     "teamId": "126"
+     "teamId": "126",
+     "goals": 1
     },
     {
      "name": "Németh Csaba",
-     "goals": 3,
-     "teamId": "1520"
+     "teamId": "1520",
+     "goals": 3
     },
     {
      "name": "Klein Patrik",
-     "goals": 3,
-     "teamId": "1520"
+     "teamId": "1520",
+     "goals": 3
     },
     {
      "name": "Fatuska Benedek",
-     "goals": 1,
-     "teamId": "1520"
+     "teamId": "1520",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-18T21:03:02.414Z"
@@ -2570,33 +2570,33 @@
    "scorers": [
     {
      "name": "Mátyás Szívós",
-     "goals": 7,
-     "teamId": "1521"
+     "teamId": "1521",
+     "goals": 7
     },
     {
      "name": "Némedi Ákos",
-     "goals": 3,
-     "teamId": "1521"
+     "teamId": "1521",
+     "goals": 3
     },
     {
      "name": "Prága Kristóf",
-     "goals": 3,
-     "teamId": "1521"
+     "teamId": "1521",
+     "goals": 3
     },
     {
      "name": "Némedi Balázs",
-     "goals": 2,
-     "teamId": "1521"
+     "teamId": "1521",
+     "goals": 2
     },
     {
      "name": "Pomázi Bálint",
-     "goals": 2,
-     "teamId": "1521"
+     "teamId": "1521",
+     "goals": 2
     },
     {
      "name": "Hasznos Krisztián",
-     "goals": 1,
-     "teamId": "1521"
+     "teamId": "1521",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-18T21:03:02.414Z"
@@ -2650,7 +2650,7 @@
    "teamId": "126",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Ádám Zsuga",
+    "name": "Himics Dávid",
     "goals": 6
    },
    "seasonsCount": 10,
@@ -2670,7 +2670,7 @@
    "teamId": "36",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Sziráki Tamás",
+    "name": "Fazakas Csaba",
     "goals": 5
    },
    "seasonsCount": 5,
@@ -2680,7 +2680,7 @@
    "teamId": "1471",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Vámosi Marcell",
+    "name": "Daróczi Péter",
     "goals": 3
    },
    "seasonsCount": 4,

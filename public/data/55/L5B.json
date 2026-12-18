@@ -2450,18 +2450,18 @@
    "scorers": [
     {
      "name": "Auer Barnabás",
-     "goals": 1,
-     "teamId": "143"
+     "teamId": "143",
+     "goals": 1
     },
     {
      "name": "Mikesy János",
-     "goals": 1,
-     "teamId": "143"
+     "teamId": "143",
+     "goals": 1
     },
     {
      "name": "ádám szakács",
-     "goals": 1,
-     "teamId": "1564"
+     "teamId": "1564",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-18T21:03:02.414Z"
@@ -2492,38 +2492,38 @@
    "scorers": [
     {
      "name": "Felszner Márk",
-     "goals": 5,
-     "teamId": "1533"
+     "teamId": "1533",
+     "goals": 5
     },
     {
      "name": "Susán Henrik",
-     "goals": 2,
-     "teamId": "1533"
+     "teamId": "1533",
+     "goals": 2
     },
     {
      "name": "Turcsik Szabolcs István",
-     "goals": 2,
-     "teamId": "1533"
+     "teamId": "1533",
+     "goals": 2
     },
     {
      "name": "Szász Gergely Gábor",
-     "goals": 1,
-     "teamId": "1533"
+     "teamId": "1533",
+     "goals": 1
     },
     {
      "name": "Koszorús Dániel",
-     "goals": 3,
-     "teamId": "1559"
+     "teamId": "1559",
+     "goals": 3
     },
     {
      "name": "Vámosi Márk",
-     "goals": 2,
-     "teamId": "1559"
+     "teamId": "1559",
+     "goals": 2
     },
     {
      "name": "Budai Bálint",
-     "goals": 2,
-     "teamId": "1559"
+     "teamId": "1559",
+     "goals": 2
     }
    ],
    "detailFetchedAt": "2026-12-18T21:03:02.414Z"
@@ -2541,8 +2541,8 @@
    "scorers": [
     {
      "name": "Váry Ottó",
-     "goals": 6,
-     "teamId": "228"
+     "teamId": "228",
+     "goals": 6
     }
    ],
    "detailFetchedAt": "2026-12-18T21:03:02.414Z"

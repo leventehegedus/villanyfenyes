@@ -2693,38 +2693,38 @@
    "scorers": [
     {
      "name": "Szilárdi Kristóf",
-     "goals": 2,
-     "teamId": "81"
+     "teamId": "81",
+     "goals": 2
     },
     {
      "name": "Horváth Ákos",
-     "goals": 1,
-     "teamId": "81"
+     "teamId": "81",
+     "goals": 1
     },
     {
      "name": "Biró Botond",
-     "goals": 1,
-     "teamId": "81"
+     "teamId": "81",
+     "goals": 1
     },
     {
      "name": "Kiss Bence",
-     "goals": 1,
-     "teamId": "81"
+     "teamId": "81",
+     "goals": 1
     },
     {
      "name": "Demeter Ádám",
-     "goals": 1,
-     "teamId": "123"
+     "teamId": "123",
+     "goals": 1
     },
     {
      "name": "Albrecht Armand",
-     "goals": 1,
-     "teamId": "123"
+     "teamId": "123",
+     "goals": 1
     },
     {
      "name": "Kecskeméti Róbert Zoltán",
-     "goals": 1,
-     "teamId": "123"
+     "teamId": "123",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-18T21:03:02.414Z"
@@ -2742,8 +2742,8 @@
    "scorers": [
     {
      "name": "Vörös László",
-     "goals": 5,
-     "teamId": "220"
+     "teamId": "220",
+     "goals": 5
     }
    ],
    "detailFetchedAt": "2026-12-18T21:03:02.414Z"
@@ -2761,28 +2761,28 @@
    "scorers": [
     {
      "name": "Juhász Csongor",
-     "goals": 3,
-     "teamId": "154"
+     "teamId": "154",
+     "goals": 3
     },
     {
      "name": "Hegedüs Dániel",
-     "goals": 2,
-     "teamId": "154"
+     "teamId": "154",
+     "goals": 2
     },
     {
      "name": "Hornyák Krisztofer",
-     "goals": 1,
-     "teamId": "154"
+     "teamId": "154",
+     "goals": 1
     },
     {
      "name": "Hegedüs Balázs",
-     "goals": 1,
-     "teamId": "154"
+     "teamId": "154",
+     "goals": 1
     },
     {
      "name": "Gergely Juhasz",
-     "goals": 1,
-     "teamId": "154"
+     "teamId": "154",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-18T21:03:02.414Z"
