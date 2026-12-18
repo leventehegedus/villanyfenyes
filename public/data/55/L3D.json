@@ -2678,7 +2678,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
+   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
   },
   {
    "id": "57551",
@@ -2766,28 +2766,28 @@
    "scorers": [
     {
      "name": "Bányay Csongor",
-     "goals": 1,
-     "teamId": "39"
+     "teamId": "39",
+     "goals": 1
     },
     {
      "name": "Budai Bence",
-     "goals": 1,
-     "teamId": "39"
+     "teamId": "39",
+     "goals": 1
     },
     {
      "name": "Sörös Balázs",
-     "goals": 1,
-     "teamId": "67"
+     "teamId": "67",
+     "goals": 1
     },
     {
      "name": "Szalai Ádám",
-     "goals": 1,
-     "teamId": "67"
+     "teamId": "67",
+     "goals": 1
     },
     {
      "name": "Baranya Gábor",
-     "goals": 1,
-     "teamId": "67"
+     "teamId": "67",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-18T09:35:50.605Z"
@@ -2861,7 +2861,7 @@
    "teamId": "84",
    "bestLeague": "L3C",
    "topScorer": {
-    "name": "Pálfay András",
+    "name": "Tóth Artúr Benedek",
     "goals": 5
    },
    "seasonsCount": 7,
@@ -2881,7 +2881,7 @@
    "teamId": "39",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Tóth Ádám",
+    "name": "Frcska Döme Ákos",
     "goals": 5
    },
    "seasonsCount": 10,

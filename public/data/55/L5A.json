@@ -5,14 +5,14 @@
  "sourceUrl": "https://villanyfenyesbajnoksag.hu/tabella?selected_season=55&league=L5A",
  "teams": [
   {
-   "id": "42",
-   "siteId": 42,
-   "name": "Gépgólyák"
-  },
-  {
    "id": "19",
    "siteId": 19,
    "name": "A kispad legjobbjai"
+  },
+  {
+   "id": "42",
+   "siteId": 42,
+   "name": "Gépgólyák"
   },
   {
    "id": "1526",
@@ -68,6 +68,23 @@
  "standings": [
   {
    "position": 1,
+   "teamId": "19",
+   "played": 11,
+   "won": 10,
+   "drawn": 0,
+   "lost": 1,
+   "goalsFor": 47,
+   "goalsAgainst": 26,
+   "goalDiff": 21,
+   "points": 30,
+   "markers": [
+    "winStreak",
+    "fewConceded",
+    "promotion"
+   ]
+  },
+  {
+   "position": 2,
    "teamId": "42",
    "played": 11,
    "won": 9,
@@ -80,23 +97,6 @@
    "markers": [
     "winStreak",
     "manyGoals",
-    "fewConceded",
-    "promotion"
-   ]
-  },
-  {
-   "position": 2,
-   "teamId": "19",
-   "played": 10,
-   "won": 9,
-   "drawn": 0,
-   "lost": 1,
-   "goalsFor": 45,
-   "goalsAgainst": 25,
-   "goalDiff": 20,
-   "points": 27,
-   "markers": [
-    "winStreak",
     "fewConceded",
     "promotion"
    ]
@@ -165,13 +165,13 @@
   {
    "position": 7,
    "teamId": "44",
-   "played": 10,
+   "played": 11,
    "won": 3,
    "drawn": 1,
-   "lost": 6,
-   "goalsFor": 48,
-   "goalsAgainst": 50,
-   "goalDiff": -2,
+   "lost": 7,
+   "goalsFor": 49,
+   "goalsAgainst": 52,
+   "goalDiff": -3,
    "points": 10,
    "markers": [
     "lossStreak"
@@ -2578,7 +2578,7 @@
      "teamId": "56"
     }
    ],
-   "detailFetchedAt": "2026-12-17T13:03:20.255Z"
+   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
   },
   {
    "id": "57589",
@@ -2607,7 +2607,7 @@
      "teamId": "209"
     }
    ],
-   "detailFetchedAt": "2026-12-17T13:03:20.255Z"
+   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
   },
   {
    "id": "57617",
@@ -2616,17 +2616,22 @@
    "awayTeamId": "44",
    "kickoff": "2026-12-16T18:00:00.000Z",
    "venue": "Bogdánfy_2",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 2,
+   "awayGoals": 1,
+   "status": "played",
    "scorers": [
     {
      "name": "Kelemen Zoltán",
      "goals": 2,
      "teamId": "19"
+    },
+    {
+     "name": "Kitzinger Tamás",
+     "goals": 1,
+     "teamId": "44"
     }
    ],
-   "detailFetchedAt": "2026-12-17T13:03:20.255Z"
+   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
   },
   {
    "id": "57594",
@@ -2675,10 +2680,20 @@
      "teamId": "1562"
     }
    ],
-   "detailFetchedAt": "2026-12-17T13:03:20.255Z"
+   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
   }
  ],
  "summaries": [
+  {
+   "teamId": "19",
+   "bestLeague": "L2A",
+   "topScorer": {
+    "name": "Karancs Iván",
+    "goals": 4
+   },
+   "seasonsCount": 37,
+   "matchesPlayed": 11
+  },
   {
    "teamId": "42",
    "bestLeague": "L3C",
@@ -2688,16 +2703,6 @@
    },
    "seasonsCount": 8,
    "matchesPlayed": 11
-  },
-  {
-   "teamId": "19",
-   "bestLeague": "L2A",
-   "topScorer": {
-    "name": "Karancs Iván",
-    "goals": 4
-   },
-   "seasonsCount": 37,
-   "matchesPlayed": 10
   },
   {
    "teamId": "1526",
@@ -2747,7 +2752,7 @@
     "goals": 6
    },
    "seasonsCount": 34,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "56",

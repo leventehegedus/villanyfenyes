@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L4A",
    "finished": false,
-   "position": 8,
+   "position": 7,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
-    "won": 4,
+    "played": 11,
+    "won": 5,
     "drawn": 0,
     "lost": 6,
-    "goalsFor": 41,
-    "goalsAgainst": 41,
-    "points": 12
+    "goalsFor": 45,
+    "goalsAgainst": 44,
+    "points": 15
    }
   }
  ],
@@ -154,6 +154,19 @@
     "goalsAgainst": 5,
     "points": 0
    }
+  },
+  {
+   "teamId": "1523",
+   "name": "Entspannter Team",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 4,
+    "goalsAgainst": 3,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -253,9 +266,15 @@
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
+   {
+    "name": "Papp Zsombor István",
+    "goals": 7,
+    "matches": 3,
+    "hatTricks": 2
+   },
    {
     "name": "Daróczi Péter",
     "goals": 6,
@@ -263,10 +282,10 @@
     "hatTricks": 1
    },
    {
-    "name": "Papp Zsombor István",
-    "goals": 6,
-    "matches": 2,
-    "hatTricks": 2
+    "name": "Oláh Tamás",
+    "goals": 5,
+    "matches": 3,
+    "hatTricks": 1
    },
    {
     "name": "Bathó Bence",
@@ -300,12 +319,6 @@
    },
    {
     "name": "Erdei Bálint Máté",
-    "goals": 2,
-    "matches": 2,
-    "hatTricks": 0
-   },
-   {
-    "name": "Oláh Tamás",
     "goals": 2,
     "matches": 2,
     "hatTricks": 0

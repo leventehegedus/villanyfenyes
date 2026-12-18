@@ -2548,7 +2548,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
+   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
   },
   {
    "id": "57590",
@@ -2616,7 +2616,7 @@
      "teamId": "1504"
     }
    ],
-   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
+   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
   },
   {
    "id": "57609",
@@ -2628,8 +2628,19 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
+   "scorers": [
+    {
+     "name": "Ürmös Zoltán",
+     "goals": 2,
+     "teamId": "153"
+    },
+    {
+     "name": "Kitzinger Tamás",
+     "goals": 1,
+     "teamId": "153"
+    }
+   ],
+   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
   }
  ],
  "summaries": [
@@ -2707,7 +2718,7 @@
    "teamId": "1504",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Purosz Leonidasz",
+    "name": "Pothóczki Ábel",
     "goals": 5
    },
    "seasonsCount": 3,

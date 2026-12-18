@@ -2606,7 +2606,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
+   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
   },
   {
    "id": "57635",
@@ -2658,7 +2658,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
+   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
   },
   {
    "id": "57554",
@@ -2670,8 +2670,34 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
+   "scorers": [
+    {
+     "name": "Könye Nátán",
+     "goals": 3,
+     "teamId": "132"
+    },
+    {
+     "name": "Fátyol Balázs",
+     "goals": 3,
+     "teamId": "132"
+    },
+    {
+     "name": "Száller Dániel",
+     "goals": 2,
+     "teamId": "132"
+    },
+    {
+     "name": "Varga Bálint",
+     "goals": 1,
+     "teamId": "132"
+    },
+    {
+     "name": "Papp Levente",
+     "goals": 1,
+     "teamId": "132"
+    }
+   ],
+   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
   }
  ],
  "summaries": [

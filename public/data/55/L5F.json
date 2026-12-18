@@ -2057,7 +2057,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-18T00:27:34.709Z"
+   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
   },
   {
    "id": "57621",
@@ -2070,7 +2070,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-18T00:27:34.709Z"
+   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
   },
   {
    "id": "57585",
@@ -2082,8 +2082,34 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-18T00:27:34.709Z"
+   "scorers": [
+    {
+     "name": "Fábián András",
+     "goals": 2,
+     "teamId": "55"
+    },
+    {
+     "name": "Leidal Gábor",
+     "goals": 2,
+     "teamId": "55"
+    },
+    {
+     "name": "Fábián Hunor",
+     "goals": 2,
+     "teamId": "55"
+    },
+    {
+     "name": "Ignátkó Bence",
+     "goals": 2,
+     "teamId": "55"
+    },
+    {
+     "name": "Gaskó Simon",
+     "goals": 1,
+     "teamId": "55"
+    }
+   ],
+   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
   }
  ],
  "summaries": [
@@ -2101,7 +2127,7 @@
    "teamId": "1552",
    "bestLeague": "L5F",
    "topScorer": {
-    "name": "Varga Bálint",
+    "name": "Kocsis Mátyás",
     "goals": 4
    },
    "seasonsCount": 1,

@@ -45,14 +45,14 @@
    "name": "FCB"
   },
   {
-   "id": "221",
-   "siteId": 221,
-   "name": "Káptalan"
-  },
-  {
    "id": "33",
    "siteId": 33,
    "name": "hoferővonat"
+  },
+  {
+   "id": "221",
+   "siteId": 221,
+   "name": "Káptalan"
   },
   {
    "id": "71",
@@ -191,32 +191,32 @@
   },
   {
    "position": 9,
-   "teamId": "221",
-   "played": 10,
+   "teamId": "33",
+   "played": 11,
    "won": 4,
    "drawn": 1,
-   "lost": 5,
-   "goalsFor": 40,
-   "goalsAgainst": 54,
-   "goalDiff": -14,
+   "lost": 6,
+   "goalsFor": 43,
+   "goalsAgainst": 71,
+   "goalDiff": -28,
    "points": 13,
    "markers": [
-    "lossStreak",
     "relegation"
    ]
   },
   {
    "position": 10,
-   "teamId": "33",
-   "played": 10,
-   "won": 3,
+   "teamId": "221",
+   "played": 11,
+   "won": 4,
    "drawn": 1,
    "lost": 6,
-   "goalsFor": 38,
-   "goalsAgainst": 67,
-   "goalDiff": -29,
-   "points": 10,
+   "goalsFor": 44,
+   "goalsAgainst": 59,
+   "goalDiff": -15,
+   "points": 13,
    "markers": [
+    "lossStreak",
     "relegation"
    ]
   },
@@ -2800,7 +2800,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
+   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
   },
   {
    "id": "57642",
@@ -2882,9 +2882,9 @@
    "awayTeamId": "221",
    "kickoff": "2026-12-17T17:00:00.000Z",
    "venue": "Bogdánfy_2",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 5,
+   "awayGoals": 4,
+   "status": "played",
    "scorers": [
     {
      "name": "Stranyóczky László",
@@ -2900,9 +2900,24 @@
      "name": "Marosi Marcell",
      "goals": 1,
      "teamId": "33"
+    },
+    {
+     "name": "Bangó-Fi Domonkos",
+     "goals": 2,
+     "teamId": "221"
+    },
+    {
+     "name": "Almer Benedek",
+     "goals": 1,
+     "teamId": "221"
+    },
+    {
+     "name": "Nickl Ákos Dániel",
+     "goals": 1,
+     "teamId": "221"
     }
    ],
-   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
+   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
   }
  ],
  "summaries": [
@@ -2950,7 +2965,7 @@
    "teamId": "50",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Kálóczi István",
+    "name": "Bakó Dávid",
     "goals": 7
    },
    "seasonsCount": 7,
@@ -2987,16 +3002,6 @@
    "matchesPlayed": 11
   },
   {
-   "teamId": "221",
-   "bestLeague": "L4D",
-   "topScorer": {
-    "name": "Marton Lázár",
-    "goals": 6
-   },
-   "seasonsCount": 4,
-   "matchesPlayed": 10
-  },
-  {
    "teamId": "33",
    "bestLeague": "L3A",
    "topScorer": {
@@ -3004,7 +3009,17 @@
     "goals": 6
    },
    "seasonsCount": 10,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
+  },
+  {
+   "teamId": "221",
+   "bestLeague": "L4D",
+   "topScorer": {
+    "name": "Bangó-Fi Domonkos",
+    "goals": 6
+   },
+   "seasonsCount": 4,
+   "matchesPlayed": 11
   },
   {
    "teamId": "71",
@@ -3020,7 +3035,7 @@
    "teamId": "1537",
    "bestLeague": "L4D",
    "topScorer": {
-    "name": "Szilágyi Bálint Zsolt",
+    "name": "Lukács Gergő",
     "goals": 5
    },
    "seasonsCount": 2,

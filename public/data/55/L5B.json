@@ -2477,7 +2477,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
+   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
   },
   {
    "id": "57631",
@@ -2526,7 +2526,7 @@
      "teamId": "1559"
     }
    ],
-   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
+   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
   },
   {
    "id": "57622",
@@ -2545,7 +2545,7 @@
      "teamId": "228"
     }
    ],
-   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
+   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
   },
   {
    "id": "x-55-L5B-202612181700-a-jo-a-rossz-es-a-dagadt-jo-az-x",
@@ -2556,7 +2556,7 @@
    "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
+   "status": "unknown",
    "scorers": null,
    "detailFetchedAt": null
   }
@@ -2656,7 +2656,7 @@
    "teamId": "1559",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Hudi Martin",
+    "name": "Koszorús Dániel",
     "goals": 3
    },
    "seasonsCount": 1,

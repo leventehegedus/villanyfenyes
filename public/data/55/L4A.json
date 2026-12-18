@@ -35,14 +35,14 @@
    "name": "Gabriel Jesus"
   },
   {
-   "id": "152",
-   "siteId": 152,
-   "name": "Nocc Kánti"
-  },
-  {
    "id": "1471",
    "siteId": 1471,
    "name": "Buda Ballers"
+  },
+  {
+   "id": "152",
+   "siteId": 152,
+   "name": "Nocc Kánti"
   },
   {
    "id": "34",
@@ -159,6 +159,19 @@
   },
   {
    "position": 7,
+   "teamId": "1471",
+   "played": 11,
+   "won": 5,
+   "drawn": 0,
+   "lost": 6,
+   "goalsFor": 45,
+   "goalsAgainst": 44,
+   "goalDiff": 1,
+   "points": 15,
+   "markers": []
+  },
+  {
+   "position": 8,
    "teamId": "152",
    "played": 11,
    "won": 4,
@@ -168,19 +181,6 @@
    "goalsAgainst": 47,
    "goalDiff": -6,
    "points": 14,
-   "markers": []
-  },
-  {
-   "position": 8,
-   "teamId": "1471",
-   "played": 10,
-   "won": 4,
-   "drawn": 0,
-   "lost": 6,
-   "goalsFor": 41,
-   "goalsAgainst": 41,
-   "goalDiff": 0,
-   "points": 12,
    "markers": []
   },
   {
@@ -233,13 +233,13 @@
   {
    "position": 12,
    "teamId": "1523",
-   "played": 10,
+   "played": 11,
    "won": 1,
    "drawn": 0,
-   "lost": 9,
-   "goalsFor": 33,
-   "goalsAgainst": 62,
-   "goalDiff": -29,
+   "lost": 10,
+   "goalsFor": 36,
+   "goalsAgainst": 66,
+   "goalDiff": -30,
    "points": 3,
    "markers": [
     "lossStreak",
@@ -2535,17 +2535,27 @@
    "awayTeamId": "1523",
    "kickoff": "2026-12-17T17:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 4,
+   "awayGoals": 3,
+   "status": "played",
    "scorers": [
+    {
+     "name": "Oláh Tamás",
+     "goals": 3,
+     "teamId": "1471"
+    },
+    {
+     "name": "Papp Zsombor István",
+     "goals": 1,
+     "teamId": "1471"
+    },
     {
      "name": "Jánosi Imre Hunor",
      "goals": 3,
      "teamId": "1523"
     }
    ],
-   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
+   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
   },
   {
    "id": "57595",
@@ -2589,7 +2599,7 @@
      "teamId": "1521"
     }
    ],
-   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
+   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
   },
   {
    "id": "x-55-L4A-202612182000-semmi-dadda-kfc-light",
@@ -2667,6 +2677,16 @@
    "matchesPlayed": 11
   },
   {
+   "teamId": "1471",
+   "bestLeague": "L4A",
+   "topScorer": {
+    "name": "Oláh Tamás",
+    "goals": 3
+   },
+   "seasonsCount": 4,
+   "matchesPlayed": 11
+  },
+  {
    "teamId": "152",
    "bestLeague": "L3B",
    "topScorer": {
@@ -2677,20 +2697,10 @@
    "matchesPlayed": 11
   },
   {
-   "teamId": "1471",
-   "bestLeague": "L4A",
-   "topScorer": {
-    "name": "Papp Zsombor István",
-    "goals": 3
-   },
-   "seasonsCount": 4,
-   "matchesPlayed": 10
-  },
-  {
    "teamId": "34",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Farkas Márton",
+    "name": "Rajnai Gábor",
     "goals": 5
    },
    "seasonsCount": 13,
@@ -2724,7 +2734,7 @@
     "goals": 6
    },
    "seasonsCount": 2,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   }
  ]
 }

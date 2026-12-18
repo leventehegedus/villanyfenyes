@@ -2739,8 +2739,14 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
+   "scorers": [
+    {
+     "name": "Vörös László",
+     "goals": 5,
+     "teamId": "220"
+    }
+   ],
+   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
   },
   {
    "id": "57612",
@@ -2779,7 +2785,7 @@
      "teamId": "154"
     }
    ],
-   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
+   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
   },
   {
    "id": "x-55-L2B-202612312100-cefre-town-dzsum-dzsum",
@@ -2820,7 +2826,7 @@
    "teamId": "116",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Luk Féreg",
+    "name": "Pusztai Bertalan",
     "goals": 6
    },
    "seasonsCount": 9,
@@ -2850,7 +2856,7 @@
    "teamId": "220",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Bertold Pék",
+    "name": "Dudás Zoltán",
     "goals": 5
    },
    "seasonsCount": 16,
@@ -2900,7 +2906,7 @@
    "teamId": "31",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Kovács Bence",
+    "name": "Szabó Gergely",
     "goals": 3
    },
    "seasonsCount": 16,

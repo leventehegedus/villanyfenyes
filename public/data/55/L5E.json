@@ -2517,7 +2517,7 @@
      "teamId": "1571"
     }
    ],
-   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
+   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
   },
   {
    "id": "57644",
@@ -2561,7 +2561,7 @@
      "teamId": "171"
     }
    ],
-   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
+   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
   },
   {
    "id": "57608",
@@ -2595,7 +2595,7 @@
      "teamId": "21"
     }
    ],
-   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
+   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
   },
   {
    "id": "57601",
@@ -2624,7 +2624,7 @@
      "teamId": "63"
     }
    ],
-   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
+   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
   },
   {
    "id": "57615",
@@ -2636,8 +2636,34 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
+   "scorers": [
+    {
+     "name": "Novák Milán",
+     "goals": 2,
+     "teamId": "163"
+    },
+    {
+     "name": "Hamburger Tamás",
+     "goals": 2,
+     "teamId": "163"
+    },
+    {
+     "name": "Papdi Tamás",
+     "goals": 1,
+     "teamId": "163"
+    },
+    {
+     "name": "László Péter Miklós",
+     "goals": 1,
+     "teamId": "163"
+    },
+    {
+     "name": "Viliam Kovács",
+     "goals": 1,
+     "teamId": "163"
+    }
+   ],
+   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
   }
  ],
  "summaries": [
@@ -2665,7 +2691,7 @@
    "teamId": "163",
    "bestLeague": "L3D",
    "topScorer": {
-    "name": "Viliam Kovács",
+    "name": "Walton Mihály",
     "goals": 6
    },
    "seasonsCount": 26,
@@ -2695,7 +2721,7 @@
    "teamId": "1476",
    "bestLeague": "L5C",
    "topScorer": {
-    "name": "Vitényi Dávid",
+    "name": "Simon Brúnó",
     "goals": 4
    },
    "seasonsCount": 2,
@@ -2705,7 +2731,7 @@
    "teamId": "1571",
    "bestLeague": "L5E",
    "topScorer": {
-    "name": "Benczik-Hrncsár Áron",
+    "name": "Németh Keve Marcell",
     "goals": 2
    },
    "seasonsCount": 1,
@@ -2725,7 +2751,7 @@
    "teamId": "1532",
    "bestLeague": "L5A",
    "topScorer": {
-    "name": "Kalapos Titusz",
+    "name": "Czibula Márk Milán",
     "goals": 3
    },
    "seasonsCount": 2,
@@ -2745,7 +2771,7 @@
    "teamId": "1561",
    "bestLeague": "L5E",
    "topScorer": {
-    "name": "Gergely Szilárd",
+    "name": "Kozák Márton",
     "goals": 3
    },
    "seasonsCount": 1,
