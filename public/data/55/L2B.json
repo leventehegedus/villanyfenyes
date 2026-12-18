@@ -2755,28 +2755,28 @@
    "scorers": [
     {
      "name": "Juhász Csongor",
-     "goals": 3,
-     "teamId": "154"
+     "teamId": "154",
+     "goals": 3
     },
     {
      "name": "Hegedüs Dániel",
-     "goals": 2,
-     "teamId": "154"
+     "teamId": "154",
+     "goals": 2
     },
     {
      "name": "Hornyák Krisztofer",
-     "goals": 1,
-     "teamId": "154"
+     "teamId": "154",
+     "goals": 1
     },
     {
      "name": "Hegedüs Balázs",
-     "goals": 1,
-     "teamId": "154"
+     "teamId": "154",
+     "goals": 1
     },
     {
      "name": "Gergely Juhasz",
-     "goals": 1,
-     "teamId": "154"
+     "teamId": "154",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-18T00:27:34.709Z"
@@ -2850,7 +2850,7 @@
    "teamId": "220",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Bertold Pék",
+    "name": "Lontai Bendegúz",
     "goals": 5
    },
    "seasonsCount": 16,
@@ -2900,7 +2900,7 @@
    "teamId": "31",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Szabó Gergely",
+    "name": "Kovács Bence",
     "goals": 3
    },
    "seasonsCount": 16,

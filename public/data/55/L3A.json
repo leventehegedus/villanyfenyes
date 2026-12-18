@@ -2622,23 +2622,23 @@
    "scorers": [
     {
      "name": "Popucza Mihály",
-     "goals": 4,
-     "teamId": "1480"
+     "teamId": "1480",
+     "goals": 4
     },
     {
      "name": "Molnár Martin",
-     "goals": 2,
-     "teamId": "1480"
+     "teamId": "1480",
+     "goals": 2
     },
     {
      "name": "Nagy Patrik",
-     "goals": 1,
-     "teamId": "1480"
+     "teamId": "1480",
+     "goals": 1
     },
     {
      "name": "Dudaszeg Tamás",
-     "goals": 1,
-     "teamId": "1480"
+     "teamId": "1480",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-18T00:27:34.709Z"
@@ -2719,7 +2719,7 @@
    "teamId": "26",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Zsoldos Áron",
+    "name": "Orosz Dávid",
     "goals": 5
    },
    "seasonsCount": 9,

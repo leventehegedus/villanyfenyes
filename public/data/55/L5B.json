@@ -2492,38 +2492,38 @@
    "scorers": [
     {
      "name": "Felszner Márk",
-     "goals": 5,
-     "teamId": "1533"
+     "teamId": "1533",
+     "goals": 5
     },
     {
      "name": "Susán Henrik",
-     "goals": 2,
-     "teamId": "1533"
+     "teamId": "1533",
+     "goals": 2
     },
     {
      "name": "Turcsik Szabolcs István",
-     "goals": 2,
-     "teamId": "1533"
+     "teamId": "1533",
+     "goals": 2
     },
     {
      "name": "Szász Gergely Gábor",
-     "goals": 1,
-     "teamId": "1533"
+     "teamId": "1533",
+     "goals": 1
     },
     {
      "name": "Koszorús Dániel",
-     "goals": 3,
-     "teamId": "1559"
+     "teamId": "1559",
+     "goals": 3
     },
     {
      "name": "Vámosi Márk",
-     "goals": 2,
-     "teamId": "1559"
+     "teamId": "1559",
+     "goals": 2
     },
     {
      "name": "Budai Bálint",
-     "goals": 2,
-     "teamId": "1559"
+     "teamId": "1559",
+     "goals": 2
     }
    ],
    "detailFetchedAt": "2026-12-18T00:27:34.709Z"
@@ -2650,7 +2650,7 @@
    "teamId": "1559",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Hudi Martin",
+    "name": "Budai Bálint",
     "goals": 3
    },
    "seasonsCount": 1,
@@ -2660,7 +2660,7 @@
    "teamId": "1564",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Biró Tamás",
+    "name": "Mogyorósi Áron",
     "goals": 3
    },
    "seasonsCount": 1,

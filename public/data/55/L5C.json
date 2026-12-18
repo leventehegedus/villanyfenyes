@@ -2521,8 +2521,8 @@
    "scorers": [
     {
      "name": "Agárdi Antal",
-     "goals": 1,
-     "teamId": "216"
+     "teamId": "216",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-18T00:27:34.709Z"
@@ -2621,28 +2621,28 @@
    "scorers": [
     {
      "name": "Varga Bálint",
-     "goals": 3,
-     "teamId": "132"
+     "teamId": "132",
+     "goals": 3
     },
     {
      "name": "Könye Nátán",
-     "goals": 1,
-     "teamId": "132"
+     "teamId": "132",
+     "goals": 1
     },
     {
      "name": "Elekes Dániel",
-     "goals": 4,
-     "teamId": "241"
+     "teamId": "241",
+     "goals": 4
     },
     {
      "name": "Dolánszky Dávid",
-     "goals": 2,
-     "teamId": "241"
+     "teamId": "241",
+     "goals": 2
     },
     {
      "name": "Centgraf András",
-     "goals": 1,
-     "teamId": "241"
+     "teamId": "241",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-18T00:27:34.709Z"
@@ -2679,7 +2679,7 @@
    "teamId": "241",
    "bestLeague": "L5A",
    "topScorer": {
-    "name": "Elekes Dániel",
+    "name": "Krizsan Balazs",
     "goals": 6
    },
    "seasonsCount": 3,
@@ -2769,7 +2769,7 @@
    "teamId": "1473",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Tóth Martin",
+    "name": "Szekeres Kornél",
     "goals": 3
    },
    "seasonsCount": 4,
