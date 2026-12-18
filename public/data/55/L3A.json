@@ -2622,26 +2622,26 @@
    "scorers": [
     {
      "name": "Popucza Mihály",
-     "teamId": "1480",
-     "goals": 4
+     "goals": 4,
+     "teamId": "1480"
     },
     {
      "name": "Molnár Martin",
-     "teamId": "1480",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1480"
     },
     {
      "name": "Nagy Patrik",
-     "teamId": "1480",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1480"
     },
     {
      "name": "Dudaszeg Tamás",
-     "teamId": "1480",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1480"
     }
    ],
-   "detailFetchedAt": "2026-12-17T19:44:58.748Z"
+   "detailFetchedAt": "2026-12-18T00:27:34.709Z"
   },
   {
    "id": "57605",
@@ -2688,7 +2688,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-17T19:44:58.748Z"
+   "detailFetchedAt": "2026-12-18T00:27:34.709Z"
   },
   {
    "id": "48363",
@@ -2701,7 +2701,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-17T21:06:12.592Z"
+   "detailFetchedAt": "2026-12-18T00:27:34.709Z"
   }
  ],
  "summaries": [

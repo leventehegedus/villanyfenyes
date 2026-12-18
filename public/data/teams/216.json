@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 5,
     "drawn": 0,
-    "lost": 4,
-    "goalsFor": 51,
-    "goalsAgainst": 51,
+    "lost": 5,
+    "goalsFor": 52,
+    "goalsAgainst": 53,
     "points": 15
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 14,
     "points": 0
    }
+  },
+  {
+   "teamId": "113",
+   "name": "Cőce FC",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 1,
+    "goalsAgainst": 2,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -216,7 +229,7 @@
    }
   },
   "loss": {
-   "length": 1,
+   "length": 2,
    "from": {
     "seasonId": 55,
     "league": "L5C",
@@ -229,24 +242,24 @@
    "to": {
     "seasonId": 55,
     "league": "L5C",
-    "matchId": "57390",
-    "kickoff": "2026-11-26T18:00:00.000Z",
-    "opponentId": "241",
-    "goalsFor": 2,
-    "goalsAgainst": 14
+    "matchId": "57512",
+    "kickoff": "2026-12-07T20:00:00.000Z",
+    "opponentId": "113",
+    "goalsFor": 1,
+    "goalsAgainst": 2
    }
   }
  },
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Agárdi Antal",
-    "goals": 15,
-    "matches": 4,
+    "goals": 16,
+    "matches": 5,
     "hatTricks": 4
    },
    {

@@ -5,14 +5,14 @@
  "sourceUrl": "https://villanyfenyesbajnoksag.hu/tabella?selected_season=55&league=L5C",
  "teams": [
   {
-   "id": "1544",
-   "siteId": 1544,
-   "name": "Stoczek Wanderers FC"
-  },
-  {
    "id": "241",
    "siteId": 241,
    "name": "Bomboclaat FC"
+  },
+  {
+   "id": "1544",
+   "siteId": 1544,
+   "name": "Stoczek Wanderers FC"
   },
   {
    "id": "132",
@@ -68,6 +68,24 @@
  "standings": [
   {
    "position": 1,
+   "teamId": "241",
+   "played": 11,
+   "won": 9,
+   "drawn": 0,
+   "lost": 2,
+   "goalsFor": 82,
+   "goalsAgainst": 30,
+   "goalDiff": 52,
+   "points": 27,
+   "markers": [
+    "winStreak",
+    "manyGoals",
+    "fewConceded",
+    "promotion"
+   ]
+  },
+  {
+   "position": 2,
    "teamId": "1544",
    "played": 11,
    "won": 9,
@@ -84,33 +102,15 @@
    ]
   },
   {
-   "position": 2,
-   "teamId": "241",
-   "played": 10,
-   "won": 8,
-   "drawn": 0,
-   "lost": 2,
-   "goalsFor": 75,
-   "goalsAgainst": 26,
-   "goalDiff": 49,
-   "points": 24,
-   "markers": [
-    "winStreak",
-    "manyGoals",
-    "fewConceded",
-    "promotion"
-   ]
-  },
-  {
    "position": 3,
    "teamId": "132",
-   "played": 9,
+   "played": 10,
    "won": 7,
    "drawn": 0,
-   "lost": 2,
-   "goalsFor": 55,
-   "goalsAgainst": 42,
-   "goalDiff": 13,
+   "lost": 3,
+   "goalsFor": 59,
+   "goalsAgainst": 49,
+   "goalDiff": 10,
    "points": 21,
    "markers": []
   },
@@ -147,15 +147,17 @@
   {
    "position": 6,
    "teamId": "216",
-   "played": 9,
+   "played": 10,
    "won": 5,
    "drawn": 0,
-   "lost": 4,
-   "goalsFor": 51,
-   "goalsAgainst": 51,
-   "goalDiff": 0,
+   "lost": 5,
+   "goalsFor": 52,
+   "goalsAgainst": 53,
+   "goalDiff": -1,
    "points": 15,
-   "markers": []
+   "markers": [
+    "lossStreak"
+   ]
   },
   {
    "position": 7,
@@ -233,17 +235,15 @@
   {
    "position": 12,
    "teamId": "113",
-   "played": 10,
-   "won": 1,
+   "played": 11,
+   "won": 2,
    "drawn": 0,
    "lost": 9,
-   "goalsFor": 18,
-   "goalsAgainst": 64,
-   "goalDiff": -46,
-   "points": 3,
-   "markers": [
-    "lossStreak"
-   ]
+   "goalsFor": 20,
+   "goalsAgainst": 65,
+   "goalDiff": -45,
+   "points": 6,
+   "markers": []
   }
  ],
  "matches": [
@@ -2515,11 +2515,17 @@
    "awayTeamId": "216",
    "kickoff": "2026-12-07T20:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-17T19:44:58.748Z"
+   "homeGoals": 2,
+   "awayGoals": 1,
+   "status": "played",
+   "scorers": [
+    {
+     "name": "Agárdi Antal",
+     "goals": 1,
+     "teamId": "216"
+    }
+   ],
+   "detailFetchedAt": "2026-12-18T00:27:34.709Z"
   },
   {
    "id": "57511",
@@ -2600,7 +2606,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-17T19:44:58.748Z"
+   "detailFetchedAt": "2026-12-18T00:27:34.709Z"
   },
   {
    "id": "57635",
@@ -2609,22 +2615,37 @@
    "awayTeamId": "241",
    "kickoff": "2026-12-16T17:00:00.000Z",
    "venue": "Bogdánfy_2",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 4,
+   "awayGoals": 7,
+   "status": "played",
    "scorers": [
     {
      "name": "Varga Bálint",
-     "teamId": "132",
-     "goals": 3
+     "goals": 3,
+     "teamId": "132"
     },
     {
      "name": "Könye Nátán",
-     "teamId": "132",
-     "goals": 1
+     "goals": 1,
+     "teamId": "132"
+    },
+    {
+     "name": "Elekes Dániel",
+     "goals": 4,
+     "teamId": "241"
+    },
+    {
+     "name": "Dolánszky Dávid",
+     "goals": 2,
+     "teamId": "241"
+    },
+    {
+     "name": "Centgraf András",
+     "goals": 1,
+     "teamId": "241"
     }
    ],
-   "detailFetchedAt": "2026-12-17T19:44:58.748Z"
+   "detailFetchedAt": "2026-12-18T00:27:34.709Z"
   },
   {
    "id": "57599",
@@ -2637,11 +2658,11 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-17T21:06:12.592Z"
+   "detailFetchedAt": "2026-12-18T00:27:34.709Z"
   },
   {
-   "id": "x-55-L5C-202612172000-ment-melle-is-fc-barkalona",
-   "siteId": null,
+   "id": "57554",
+   "siteId": 57554,
    "homeTeamId": "132",
    "awayTeamId": "1531",
    "kickoff": "2026-12-17T20:00:00.000Z",
@@ -2649,11 +2670,21 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": null,
-   "detailFetchedAt": null
+   "scorers": [],
+   "detailFetchedAt": "2026-12-18T00:27:34.709Z"
   }
  ],
  "summaries": [
+  {
+   "teamId": "241",
+   "bestLeague": "L5A",
+   "topScorer": {
+    "name": "Elekes Dániel",
+    "goals": 6
+   },
+   "seasonsCount": 3,
+   "matchesPlayed": 11
+  },
   {
    "teamId": "1544",
    "bestLeague": "L3D",
@@ -2665,16 +2696,6 @@
    "matchesPlayed": 11
   },
   {
-   "teamId": "241",
-   "bestLeague": "L5A",
-   "topScorer": {
-    "name": "Elekes Dániel",
-    "goals": 6
-   },
-   "seasonsCount": 3,
-   "matchesPlayed": 10
-  },
-  {
    "teamId": "132",
    "bestLeague": "L3A",
    "topScorer": {
@@ -2682,7 +2703,7 @@
     "goals": 5
    },
    "seasonsCount": 5,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "1509",
@@ -2712,7 +2733,7 @@
     "goals": 5
    },
    "seasonsCount": 12,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "1531",
@@ -2772,7 +2793,7 @@
     "goals": 3
    },
    "seasonsCount": 15,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   }
  ]
 }
