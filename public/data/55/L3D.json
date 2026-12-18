@@ -2678,7 +2678,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
+   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
   },
   {
    "id": "57551",
@@ -2793,17 +2793,17 @@
    "detailFetchedAt": "2026-12-18T09:35:50.605Z"
   },
   {
-   "id": "x-55-L3D-202612181900-as-koma-elo-ige",
-   "siteId": null,
+   "id": "56856",
+   "siteId": 56856,
    "homeTeamId": "40",
    "awayTeamId": "1511",
    "kickoff": "2026-12-18T19:00:00.000Z",
    "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
   }
  ],
  "summaries": [
@@ -2861,7 +2861,7 @@
    "teamId": "84",
    "bestLeague": "L3C",
    "topScorer": {
-    "name": "Tóth Artúr Benedek",
+    "name": "Grósz Bence",
     "goals": 5
    },
    "seasonsCount": 7,

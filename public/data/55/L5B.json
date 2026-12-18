@@ -2450,21 +2450,21 @@
    "scorers": [
     {
      "name": "Auer Barnabás",
-     "teamId": "143",
-     "goals": 1
+     "goals": 1,
+     "teamId": "143"
     },
     {
      "name": "Mikesy János",
-     "teamId": "143",
-     "goals": 1
+     "goals": 1,
+     "teamId": "143"
     },
     {
      "name": "ádám szakács",
-     "teamId": "1564",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1564"
     }
    ],
-   "detailFetchedAt": "2026-12-17T19:44:58.748Z"
+   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
   },
   {
    "id": "56674",
@@ -2477,7 +2477,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
+   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
   },
   {
    "id": "57631",
@@ -2526,7 +2526,7 @@
      "teamId": "1559"
     }
    ],
-   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
+   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
   },
   {
    "id": "57622",
@@ -2545,11 +2545,11 @@
      "teamId": "228"
     }
    ],
-   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
+   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
   },
   {
-   "id": "x-55-L5B-202612181700-a-jo-a-rossz-es-a-dagadt-jo-az-x",
-   "siteId": null,
+   "id": "56698",
+   "siteId": 56698,
    "homeTeamId": "24",
    "awayTeamId": "58",
    "kickoff": "2026-12-18T17:00:00.000Z",
@@ -2557,8 +2557,8 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": null,
-   "detailFetchedAt": null
+   "scorers": [],
+   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
   }
  ],
  "summaries": [
@@ -2656,7 +2656,7 @@
    "teamId": "1559",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Koszorús Dániel",
+    "name": "Budai Bálint",
     "goals": 3
    },
    "seasonsCount": 1,
@@ -2666,7 +2666,7 @@
    "teamId": "1564",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Biró Tamás",
+    "name": "Mogyorósi Áron",
     "goals": 3
    },
    "seasonsCount": 1,

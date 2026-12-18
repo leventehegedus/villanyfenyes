@@ -2641,7 +2641,7 @@
      "teamId": "1480"
     }
    ],
-   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
+   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
   },
   {
    "id": "57605",
@@ -2656,26 +2656,26 @@
    "scorers": [
     {
      "name": "Dr. Altorjay Áron Gellért",
-     "teamId": "176",
-     "goals": 2
+     "goals": 2,
+     "teamId": "176"
     },
     {
      "name": "Stump Árpád",
-     "teamId": "176",
-     "goals": 1
+     "goals": 1,
+     "teamId": "176"
     },
     {
      "name": "Denke Dominik",
-     "teamId": "176",
-     "goals": 1
+     "goals": 1,
+     "teamId": "176"
     },
     {
      "name": "Attila Bagdi",
-     "teamId": "176",
-     "goals": 1
+     "goals": 1,
+     "teamId": "176"
     }
    ],
-   "detailFetchedAt": "2026-12-17T19:44:58.748Z"
+   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
   },
   {
    "id": "57637",
@@ -2688,7 +2688,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
+   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
   },
   {
    "id": "48363",
@@ -2701,7 +2701,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
+   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
   }
  ],
  "summaries": [

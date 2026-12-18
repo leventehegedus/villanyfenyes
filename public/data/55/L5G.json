@@ -2669,7 +2669,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
+   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
   },
   {
    "id": "57533",
@@ -2701,7 +2701,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
+   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
   },
   {
    "id": "57566",
@@ -2714,7 +2714,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
+   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
   },
   {
    "id": "57636",
@@ -2727,11 +2727,11 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
+   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
   },
   {
-   "id": "x-55-L5G-202612181700-george-fc-footbalekok",
-   "siteId": null,
+   "id": "57261",
+   "siteId": 57261,
    "homeTeamId": "1534",
    "awayTeamId": "1557",
    "kickoff": "2026-12-18T17:00:00.000Z",
@@ -2739,8 +2739,8 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": null,
-   "detailFetchedAt": null
+   "scorers": [],
+   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
   }
  ],
  "summaries": [
@@ -2778,7 +2778,7 @@
    "teamId": "1557",
    "bestLeague": "L5G",
    "topScorer": {
-    "name": "Barnabás Baczynski",
+    "name": "Meixner Sándor Ferenc",
     "goals": 3
    },
    "seasonsCount": 1,
@@ -2828,7 +2828,7 @@
    "teamId": "212",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Gecsei Bendegúz István",
+    "name": "Balogh Marcell János",
     "goals": 4
    },
    "seasonsCount": 8,
@@ -2838,7 +2838,7 @@
    "teamId": "1518",
    "bestLeague": "L5G",
    "topScorer": {
-    "name": "Székács Kristóf",
+    "name": "Hegedűs András",
     "goals": 4
    },
    "seasonsCount": 2,
@@ -2858,7 +2858,7 @@
    "teamId": "1572",
    "bestLeague": "L5G",
    "topScorer": {
-    "name": "Nádudvari Patrik",
+    "name": "Buzás Luca",
     "goals": 2
    },
    "seasonsCount": 1,

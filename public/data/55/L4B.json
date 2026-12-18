@@ -2467,7 +2467,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
+   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
   },
   {
    "id": "57583",
@@ -2496,7 +2496,7 @@
      "teamId": "1508"
     }
    ],
-   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
+   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
   },
   {
    "id": "57623",
@@ -2525,33 +2525,33 @@
      "teamId": "141"
     }
    ],
-   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
+   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
   },
   {
-   "id": "x-55-L4B-202612181800-szig-stars-delben-kocsma",
-   "siteId": null,
+   "id": "57620",
+   "siteId": 57620,
    "homeTeamId": "80",
    "awayTeamId": "217",
    "kickoff": "2026-12-18T18:00:00.000Z",
    "venue": "Bogdánfy_2",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
   },
   {
-   "id": "x-55-L4B-202612181800-grund-se-szurkemackok",
-   "siteId": null,
+   "id": "57422",
+   "siteId": 57422,
    "homeTeamId": "32",
    "awayTeamId": "54",
    "kickoff": "2026-12-18T18:00:00.000Z",
    "venue": "Bogdánfy_3",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
-   "scorers": null,
-   "detailFetchedAt": null
+   "status": "unknown",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
   }
  ],
  "summaries": [
@@ -2599,7 +2599,7 @@
    "teamId": "62",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Rafael Moreira de Souza",
+    "name": "Pusztai Bertalan",
     "goals": 5
    },
    "seasonsCount": 5,

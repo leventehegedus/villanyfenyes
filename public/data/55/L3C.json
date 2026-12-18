@@ -2399,31 +2399,31 @@
    "scorers": [
     {
      "name": "Szó Bálint",
-     "teamId": "202",
-     "goals": 4
+     "goals": 4,
+     "teamId": "202"
     },
     {
      "name": "Kállai Gábor",
-     "teamId": "230",
-     "goals": 3
+     "goals": 3,
+     "teamId": "230"
     },
     {
      "name": "Veres László Dávid",
-     "teamId": "230",
-     "goals": 2
+     "goals": 2,
+     "teamId": "230"
     },
     {
      "name": "Veres Bence",
-     "teamId": "230",
-     "goals": 2
+     "goals": 2,
+     "teamId": "230"
     },
     {
      "name": "Péntek Levente",
-     "teamId": "230",
-     "goals": 2
+     "goals": 2,
+     "teamId": "230"
     }
    ],
-   "detailFetchedAt": "2026-12-17T19:44:58.748Z"
+   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
   },
   {
    "id": "56897",
@@ -2436,7 +2436,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
+   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
   },
   {
    "id": "57591",
@@ -2451,31 +2451,31 @@
    "scorers": [
     {
      "name": "Szilágyi Bálint Zsolt",
-     "teamId": "110",
-     "goals": 1
+     "goals": 1,
+     "teamId": "110"
     },
     {
      "name": "Kőmives Tamás",
-     "teamId": "110",
-     "goals": 1
+     "goals": 1,
+     "teamId": "110"
     },
     {
      "name": "Pieskó Tamás Bendegúz",
-     "teamId": "110",
-     "goals": 1
+     "goals": 1,
+     "teamId": "110"
     },
     {
      "name": "Bátori Péter Máté",
-     "teamId": "110",
-     "goals": 1
+     "goals": 1,
+     "teamId": "110"
     },
     {
      "name": "Veres András",
-     "teamId": "110",
-     "goals": 1
+     "goals": 1,
+     "teamId": "110"
     }
    ],
-   "detailFetchedAt": "2026-12-17T19:44:58.748Z"
+   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
   },
   {
    "id": "57607",
@@ -2488,7 +2488,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-18T09:35:50.605Z"
+   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
   }
  ],
  "summaries": [

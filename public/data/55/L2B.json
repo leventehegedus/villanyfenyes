@@ -2693,41 +2693,41 @@
    "scorers": [
     {
      "name": "Szilárdi Kristóf",
-     "teamId": "81",
-     "goals": 2
+     "goals": 2,
+     "teamId": "81"
     },
     {
      "name": "Horváth Ákos",
-     "teamId": "81",
-     "goals": 1
+     "goals": 1,
+     "teamId": "81"
     },
     {
      "name": "Biró Botond",
-     "teamId": "81",
-     "goals": 1
+     "goals": 1,
+     "teamId": "81"
     },
     {
      "name": "Kiss Bence",
-     "teamId": "81",
-     "goals": 1
+     "goals": 1,
+     "teamId": "81"
     },
     {
      "name": "Demeter Ádám",
-     "teamId": "123",
-     "goals": 1
+     "goals": 1,
+     "teamId": "123"
     },
     {
      "name": "Albrecht Armand",
-     "teamId": "123",
-     "goals": 1
+     "goals": 1,
+     "teamId": "123"
     },
     {
      "name": "Kecskeméti Róbert Zoltán",
-     "teamId": "123",
-     "goals": 1
+     "goals": 1,
+     "teamId": "123"
     }
    ],
-   "detailFetchedAt": "2026-12-17T19:44:58.748Z"
+   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
   },
   {
    "id": "57598",
@@ -2746,7 +2746,7 @@
      "teamId": "220"
     }
    ],
-   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
+   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
   },
   {
    "id": "57612",
@@ -2785,7 +2785,7 @@
      "teamId": "154"
     }
    ],
-   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
+   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
   },
   {
    "id": "x-55-L2B-202612312100-cefre-town-dzsum-dzsum",
@@ -2826,7 +2826,7 @@
    "teamId": "116",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Pusztai Bertalan",
+    "name": "Luk Féreg",
     "goals": 6
    },
    "seasonsCount": 9,
@@ -2856,7 +2856,7 @@
    "teamId": "220",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Dudás Zoltán",
+    "name": "Bertold Pék",
     "goals": 5
    },
    "seasonsCount": 16,

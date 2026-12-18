@@ -2492,41 +2492,41 @@
    "scorers": [
     {
      "name": "Ficzere Dániel",
-     "teamId": "126",
-     "goals": 1
+     "goals": 1,
+     "teamId": "126"
     },
     {
      "name": "Kántor Tibor",
-     "teamId": "126",
-     "goals": 1
+     "goals": 1,
+     "teamId": "126"
     },
     {
      "name": "Kristóf Barnabás Szabó",
-     "teamId": "126",
-     "goals": 1
+     "goals": 1,
+     "teamId": "126"
     },
     {
      "name": "Ádám Zsuga",
-     "teamId": "126",
-     "goals": 1
+     "goals": 1,
+     "teamId": "126"
     },
     {
      "name": "Németh Csaba",
-     "teamId": "1520",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1520"
     },
     {
      "name": "Klein Patrik",
-     "teamId": "1520",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1520"
     },
     {
      "name": "Fatuska Benedek",
-     "teamId": "1520",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1520"
     }
    ],
-   "detailFetchedAt": "2026-12-17T19:44:58.748Z"
+   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
   },
   {
    "id": "57586",
@@ -2541,18 +2541,18 @@
    "scorers": [
     {
      "name": "Oláh Tamás",
-     "goals": 3,
-     "teamId": "1471"
+     "teamId": "1471",
+     "goals": 3
     },
     {
      "name": "Papp Zsombor István",
-     "goals": 1,
-     "teamId": "1471"
+     "teamId": "1471",
+     "goals": 1
     },
     {
      "name": "Jánosi Imre Hunor",
-     "goals": 3,
-     "teamId": "1523"
+     "teamId": "1523",
+     "goals": 3
     }
    ],
    "detailFetchedAt": "2026-12-18T17:43:08.653Z"
@@ -2599,7 +2599,7 @@
      "teamId": "1521"
     }
    ],
-   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
+   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
   },
   {
    "id": "x-55-L4A-202612182000-semmi-dadda-kfc-light",
@@ -2610,7 +2610,7 @@
    "venue": "Bogdánfy_4",
    "homeGoals": null,
    "awayGoals": null,
-   "status": "scheduled",
+   "status": "unknown",
    "scorers": null,
    "detailFetchedAt": null
   }
@@ -2650,7 +2650,7 @@
    "teamId": "126",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Himics Dávid",
+    "name": "Ádám Zsuga",
     "goals": 6
    },
    "seasonsCount": 10,
@@ -2670,7 +2670,7 @@
    "teamId": "36",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Fazakas Csaba",
+    "name": "Sziráki Tamás",
     "goals": 5
    },
    "seasonsCount": 5,
@@ -2680,7 +2680,7 @@
    "teamId": "1471",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Oláh Tamás",
+    "name": "Vámosi Marcell",
     "goals": 3
    },
    "seasonsCount": 4,
@@ -2700,7 +2700,7 @@
    "teamId": "34",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Rajnai Gábor",
+    "name": "Farkas Márton",
     "goals": 5
    },
    "seasonsCount": 13,

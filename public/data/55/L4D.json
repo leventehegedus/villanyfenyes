@@ -2800,7 +2800,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
+   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
   },
   {
    "id": "57642",
@@ -2815,31 +2815,31 @@
    "scorers": [
     {
      "name": "Pap Ervin",
-     "teamId": "96",
-     "goals": 1
+     "goals": 1,
+     "teamId": "96"
     },
     {
      "name": "Lukács Krisztián",
-     "teamId": "96",
-     "goals": 1
+     "goals": 1,
+     "teamId": "96"
     },
     {
      "name": "Kovács Ronald",
-     "teamId": "96",
-     "goals": 1
+     "goals": 1,
+     "teamId": "96"
     },
     {
      "name": "Nagy Levente",
-     "teamId": "1528",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1528"
     },
     {
      "name": "Demeter Olivér",
-     "teamId": "1528",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1528"
     }
    ],
-   "detailFetchedAt": "2026-12-17T19:44:58.748Z"
+   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
   },
   {
    "id": "57614",
@@ -2854,26 +2854,26 @@
    "scorers": [
     {
      "name": "Kálóczi István",
-     "teamId": "50",
-     "goals": 3
+     "goals": 3,
+     "teamId": "50"
     },
     {
      "name": "Szabó Bátor László",
-     "teamId": "50",
-     "goals": 1
+     "goals": 1,
+     "teamId": "50"
     },
     {
      "name": "Ficze Levente László",
-     "teamId": "50",
-     "goals": 1
+     "goals": 1,
+     "teamId": "50"
     },
     {
      "name": "Kiss Balázs",
-     "teamId": "189",
-     "goals": 2
+     "goals": 2,
+     "teamId": "189"
     }
    ],
-   "detailFetchedAt": "2026-12-17T19:44:58.748Z"
+   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
   },
   {
    "id": "56682",
@@ -2888,33 +2888,33 @@
    "scorers": [
     {
      "name": "Stranyóczky László",
-     "goals": 3,
-     "teamId": "33"
+     "teamId": "33",
+     "goals": 3
     },
     {
      "name": "Csávás Bálint",
-     "goals": 1,
-     "teamId": "33"
+     "teamId": "33",
+     "goals": 1
     },
     {
      "name": "Marosi Marcell",
-     "goals": 1,
-     "teamId": "33"
+     "teamId": "33",
+     "goals": 1
     },
     {
      "name": "Bangó-Fi Domonkos",
-     "goals": 2,
-     "teamId": "221"
+     "teamId": "221",
+     "goals": 2
     },
     {
      "name": "Almer Benedek",
-     "goals": 1,
-     "teamId": "221"
+     "teamId": "221",
+     "goals": 1
     },
     {
      "name": "Nickl Ákos Dániel",
-     "goals": 1,
-     "teamId": "221"
+     "teamId": "221",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-18T17:43:08.653Z"

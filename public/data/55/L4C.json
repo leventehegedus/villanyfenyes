@@ -2548,7 +2548,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
+   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
   },
   {
    "id": "57590",
@@ -2563,26 +2563,26 @@
    "scorers": [
     {
      "name": "Lovas Zoltán",
-     "teamId": "173",
-     "goals": 5
+     "goals": 5,
+     "teamId": "173"
     },
     {
      "name": "Rideg Máté",
-     "teamId": "173",
-     "goals": 1
+     "goals": 1,
+     "teamId": "173"
     },
     {
      "name": "Mongyi Zoltán",
-     "teamId": "173",
-     "goals": 1
+     "goals": 1,
+     "teamId": "173"
     },
     {
      "name": "Wochna Bence",
-     "teamId": "210",
-     "goals": 3
+     "goals": 3,
+     "teamId": "210"
     }
    ],
-   "detailFetchedAt": "2026-12-17T19:44:58.748Z"
+   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
   },
   {
    "id": "57604",
@@ -2616,7 +2616,7 @@
      "teamId": "1504"
     }
    ],
-   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
+   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
   },
   {
    "id": "57609",
@@ -2640,7 +2640,7 @@
      "teamId": "153"
     }
    ],
-   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
+   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
   }
  ],
  "summaries": [
@@ -2708,7 +2708,7 @@
    "teamId": "1512",
    "bestLeague": "L4C",
    "topScorer": {
-    "name": "Péter Adrián",
+    "name": "Kis Ádám",
     "goals": 4
    },
    "seasonsCount": 2,
