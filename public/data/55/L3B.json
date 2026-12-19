@@ -2589,7 +2589,7 @@
      "teamId": "43"
     }
    ],
-   "detailFetchedAt": "2026-12-19T17:04:37.285Z"
+   "detailFetchedAt": "2026-12-19T20:11:38.598Z"
   },
   {
    "id": "57633",
@@ -2608,7 +2608,7 @@
      "teamId": "30"
     }
    ],
-   "detailFetchedAt": "2026-12-19T17:04:37.285Z"
+   "detailFetchedAt": "2026-12-19T20:11:38.598Z"
   },
   {
    "id": "56680",
@@ -2623,13 +2623,13 @@
    "scorers": [
     {
      "name": "Tóth Gellért",
-     "goals": 1,
-     "teamId": "27"
+     "teamId": "27",
+     "goals": 1
     },
     {
      "name": "Sörös Balázs",
-     "goals": 1,
-     "teamId": "190"
+     "teamId": "190",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-19T17:04:37.285Z"

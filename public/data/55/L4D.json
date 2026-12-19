@@ -2800,7 +2800,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-19T17:04:37.285Z"
+   "detailFetchedAt": "2026-12-19T20:11:38.598Z"
   },
   {
    "id": "57642",
@@ -2888,36 +2888,36 @@
    "scorers": [
     {
      "name": "Stranyóczky László",
-     "teamId": "33",
-     "goals": 3
+     "goals": 3,
+     "teamId": "33"
     },
     {
      "name": "Csávás Bálint",
-     "teamId": "33",
-     "goals": 1
+     "goals": 1,
+     "teamId": "33"
     },
     {
      "name": "Marosi Marcell",
-     "teamId": "33",
-     "goals": 1
+     "goals": 1,
+     "teamId": "33"
     },
     {
      "name": "Bangó-Fi Domonkos",
-     "teamId": "221",
-     "goals": 2
+     "goals": 2,
+     "teamId": "221"
     },
     {
      "name": "Almer Benedek",
-     "teamId": "221",
-     "goals": 1
+     "goals": 1,
+     "teamId": "221"
     },
     {
      "name": "Nickl Ákos Dániel",
-     "teamId": "221",
-     "goals": 1
+     "goals": 1,
+     "teamId": "221"
     }
    ],
-   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
+   "detailFetchedAt": "2026-12-19T20:11:38.598Z"
   }
  ],
  "summaries": [
@@ -2965,7 +2965,7 @@
    "teamId": "50",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Kálóczi István",
+    "name": "Bakó Dávid",
     "goals": 7
    },
    "seasonsCount": 7,
@@ -3035,7 +3035,7 @@
    "teamId": "1537",
    "bestLeague": "L4D",
    "topScorer": {
-    "name": "Szilágyi Bálint Zsolt",
+    "name": "Lukács Gergő",
     "goals": 5
    },
    "seasonsCount": 2,

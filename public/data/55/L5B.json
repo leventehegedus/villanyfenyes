@@ -2476,8 +2476,19 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-19T17:04:37.285Z"
+   "scorers": [
+    {
+     "name": "Takács Dániel András",
+     "goals": 3,
+     "teamId": "57"
+    },
+    {
+     "name": "Tóth Gergely",
+     "goals": 2,
+     "teamId": "57"
+    }
+   ],
+   "detailFetchedAt": "2026-12-19T20:11:38.598Z"
   },
   {
    "id": "57631",
@@ -2526,7 +2537,7 @@
      "teamId": "1559"
     }
    ],
-   "detailFetchedAt": "2026-12-19T17:04:37.285Z"
+   "detailFetchedAt": "2026-12-19T20:11:38.598Z"
   },
   {
    "id": "57622",
@@ -2545,7 +2556,7 @@
      "teamId": "228"
     }
    ],
-   "detailFetchedAt": "2026-12-19T17:04:37.285Z"
+   "detailFetchedAt": "2026-12-19T20:11:38.598Z"
   },
   {
    "id": "56698",
@@ -2564,7 +2575,7 @@
      "teamId": "58"
     }
    ],
-   "detailFetchedAt": "2026-12-19T17:04:37.285Z"
+   "detailFetchedAt": "2026-12-19T20:11:38.598Z"
   }
  ],
  "summaries": [
@@ -2662,7 +2673,7 @@
    "teamId": "1559",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Budai Bálint",
+    "name": "Hudi Martin",
     "goals": 3
    },
    "seasonsCount": 1,
@@ -2672,7 +2683,7 @@
    "teamId": "1564",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Mogyorósi Áron",
+    "name": "Biró Tamás",
     "goals": 3
    },
    "seasonsCount": 1,

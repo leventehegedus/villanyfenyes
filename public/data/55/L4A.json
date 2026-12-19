@@ -2541,21 +2541,21 @@
    "scorers": [
     {
      "name": "Oláh Tamás",
-     "teamId": "1471",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1471"
     },
     {
      "name": "Papp Zsombor István",
-     "teamId": "1471",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1471"
     },
     {
      "name": "Jánosi Imre Hunor",
-     "teamId": "1523",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1523"
     }
    ],
-   "detailFetchedAt": "2026-12-18T17:43:08.653Z"
+   "detailFetchedAt": "2026-12-19T20:11:38.598Z"
   },
   {
    "id": "57595",
@@ -2599,7 +2599,7 @@
      "teamId": "1521"
     }
    ],
-   "detailFetchedAt": "2026-12-19T17:04:37.285Z"
+   "detailFetchedAt": "2026-12-19T20:11:38.598Z"
   },
   {
    "id": "57302",
@@ -2618,7 +2618,7 @@
      "teamId": "34"
     }
    ],
-   "detailFetchedAt": "2026-12-19T17:04:37.285Z"
+   "detailFetchedAt": "2026-12-19T20:11:38.598Z"
   }
  ],
  "summaries": [
