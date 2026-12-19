@@ -10,14 +10,14 @@
    "name": "Energ team"
   },
   {
-   "id": "85",
-   "siteId": 85,
-   "name": "AFST"
-  },
-  {
    "id": "1511",
    "siteId": 1511,
    "name": "Élő Ige"
+  },
+  {
+   "id": "85",
+   "siteId": 85,
+   "name": "AFST"
   },
   {
    "id": "67",
@@ -84,6 +84,23 @@
   },
   {
    "position": 2,
+   "teamId": "1511",
+   "played": 11,
+   "won": 7,
+   "drawn": 2,
+   "lost": 2,
+   "goalsFor": 80,
+   "goalsAgainst": 51,
+   "goalDiff": 29,
+   "points": 23,
+   "markers": [
+    "winStreak",
+    "manyGoals",
+    "promotion"
+   ]
+  },
+  {
+   "position": 3,
    "teamId": "85",
    "played": 11,
    "won": 7,
@@ -93,23 +110,6 @@
    "goalsAgainst": 55,
    "goalDiff": 20,
    "points": 22,
-   "markers": [
-    "winStreak",
-    "manyGoals",
-    "promotion"
-   ]
-  },
-  {
-   "position": 3,
-   "teamId": "1511",
-   "played": 10,
-   "won": 6,
-   "drawn": 2,
-   "lost": 2,
-   "goalsFor": 75,
-   "goalsAgainst": 51,
-   "goalDiff": 24,
-   "points": 20,
    "markers": [
     "winStreak",
     "manyGoals"
@@ -191,13 +191,13 @@
   {
    "position": 9,
    "teamId": "40",
-   "played": 10,
+   "played": 11,
    "won": 4,
    "drawn": 0,
-   "lost": 6,
+   "lost": 7,
    "goalsFor": 35,
-   "goalsAgainst": 49,
-   "goalDiff": -14,
+   "goalsAgainst": 54,
+   "goalDiff": -19,
    "points": 12,
    "markers": [
     "lossStreak"
@@ -2678,7 +2678,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-19T12:06:18.500Z"
+   "detailFetchedAt": "2026-12-19T17:04:37.285Z"
   },
   {
    "id": "57551",
@@ -2766,28 +2766,28 @@
    "scorers": [
     {
      "name": "Bányay Csongor",
-     "goals": 1,
-     "teamId": "39"
+     "teamId": "39",
+     "goals": 1
     },
     {
      "name": "Budai Bence",
-     "goals": 1,
-     "teamId": "39"
+     "teamId": "39",
+     "goals": 1
     },
     {
      "name": "Sörös Balázs",
-     "goals": 1,
-     "teamId": "67"
+     "teamId": "67",
+     "goals": 1
     },
     {
      "name": "Szalai Ádám",
-     "goals": 1,
-     "teamId": "67"
+     "teamId": "67",
+     "goals": 1
     },
     {
      "name": "Baranya Gábor",
-     "goals": 1,
-     "teamId": "67"
+     "teamId": "67",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-19T12:06:18.500Z"
@@ -2799,11 +2799,11 @@
    "awayTeamId": "1511",
    "kickoff": "2026-12-18T19:00:00.000Z",
    "venue": "Bogdánfy_2",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 0,
+   "awayGoals": 5,
+   "status": "played",
    "scorers": [],
-   "detailFetchedAt": "2026-12-19T12:06:18.500Z"
+   "detailFetchedAt": "2026-12-19T17:04:37.285Z"
   }
  ],
  "summaries": [
@@ -2818,6 +2818,16 @@
    "matchesPlayed": 11
   },
   {
+   "teamId": "1511",
+   "bestLeague": "L3D",
+   "topScorer": {
+    "name": "Peter Salamon",
+    "goals": 6
+   },
+   "seasonsCount": 2,
+   "matchesPlayed": 11
+  },
+  {
    "teamId": "85",
    "bestLeague": "L3B",
    "topScorer": {
@@ -2826,16 +2836,6 @@
    },
    "seasonsCount": 14,
    "matchesPlayed": 11
-  },
-  {
-   "teamId": "1511",
-   "bestLeague": "L3D",
-   "topScorer": {
-    "name": "Peter Salamon",
-    "goals": 6
-   },
-   "seasonsCount": 2,
-   "matchesPlayed": 10
   },
   {
    "teamId": "67",
@@ -2861,7 +2861,7 @@
    "teamId": "84",
    "bestLeague": "L3C",
    "topScorer": {
-    "name": "Grósz Bence",
+    "name": "Rieger Ádám",
     "goals": 5
    },
    "seasonsCount": 7,
@@ -2895,7 +2895,7 @@
     "goals": 4
    },
    "seasonsCount": 19,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "196",

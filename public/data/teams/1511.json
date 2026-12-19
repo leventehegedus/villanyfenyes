@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L3D",
    "finished": false,
-   "position": 3,
+   "position": 2,
    "teamsInLeague": 12,
-   "marker": null,
+   "marker": "promotion",
    "totals": {
-    "played": 10,
-    "won": 6,
+    "played": 11,
+    "won": 7,
     "drawn": 2,
     "lost": 2,
-    "goalsFor": 75,
+    "goalsFor": 80,
     "goalsAgainst": 51,
-    "points": 20
+    "points": 23
    }
   }
  ],
@@ -154,6 +154,19 @@
     "goalsAgainst": 1,
     "points": 3
    }
+  },
+  {
+   "teamId": "40",
+   "name": "AS Kóma",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 0,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -187,7 +200,7 @@
  },
  "streaks": {
   "win": {
-   "length": 3,
+   "length": 4,
    "from": {
     "seasonId": 55,
     "league": "L3D",
@@ -200,11 +213,11 @@
    "to": {
     "seasonId": 55,
     "league": "L3D",
-    "matchId": "57515",
-    "kickoff": "2026-12-08T18:00:00.000Z",
-    "opponentId": "196",
+    "matchId": "56856",
+    "kickoff": "2026-12-18T19:00:00.000Z",
+    "opponentId": "40",
     "goalsFor": 5,
-    "goalsAgainst": 1
+    "goalsAgainst": 0
    }
   },
   "unbeaten": {
@@ -212,20 +225,20 @@
    "from": {
     "seasonId": 55,
     "league": "L3D",
-    "matchId": "56768",
-    "kickoff": "2026-09-21T19:00:00.000Z",
-    "opponentId": "52",
-    "goalsFor": 9,
-    "goalsAgainst": 9
+    "matchId": "57404",
+    "kickoff": "2026-11-24T19:00:00.000Z",
+    "opponentId": "194",
+    "goalsFor": 5,
+    "goalsAgainst": 0
    },
    "to": {
     "seasonId": 55,
     "league": "L3D",
-    "matchId": "57103",
-    "kickoff": "2026-10-26T19:00:00.000Z",
-    "opponentId": "39",
+    "matchId": "56856",
+    "kickoff": "2026-12-18T19:00:00.000Z",
+    "opponentId": "40",
     "goalsFor": 5,
-    "goalsAgainst": 5
+    "goalsAgainst": 0
    }
   },
   "loss": {
@@ -250,11 +263,11 @@
    }
   }
  },
- "cleanSheets": 2,
+ "cleanSheets": 3,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Hegyi József Gergely",

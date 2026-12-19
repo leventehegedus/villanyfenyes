@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 6,
-    "drawn": 2,
+    "drawn": 3,
     "lost": 2,
-    "goalsFor": 46,
-    "goalsAgainst": 33,
-    "points": 20
+    "goalsFor": 47,
+    "goalsAgainst": 34,
+    "points": 21
    }
   }
  ],
@@ -154,6 +154,19 @@
     "goalsAgainst": 5,
     "points": 3
    }
+  },
+  {
+   "teamId": "27",
+   "name": "Minden héten háború",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 1,
+    "lost": 0,
+    "goalsFor": 1,
+    "goalsAgainst": 1,
+    "points": 1
+   }
   }
  ],
  "records": {
@@ -208,7 +221,7 @@
    }
   },
   "unbeaten": {
-   "length": 5,
+   "length": 6,
    "from": {
     "seasonId": 55,
     "league": "L3B",
@@ -221,11 +234,11 @@
    "to": {
     "seasonId": 55,
     "league": "L3B",
-    "matchId": "57505",
-    "kickoff": "2026-12-08T18:00:00.000Z",
-    "opponentId": "162",
-    "goalsFor": 9,
-    "goalsAgainst": 5
+    "matchId": "56680",
+    "kickoff": "2026-12-18T20:00:00.000Z",
+    "opponentId": "27",
+    "goalsFor": 1,
+    "goalsAgainst": 1
    }
   },
   "loss": {
@@ -253,8 +266,8 @@
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Zsidai László",
@@ -263,16 +276,16 @@
     "hatTricks": 1
    },
    {
+    "name": "Sörös Balázs",
+    "goals": 9,
+    "matches": 6,
+    "hatTricks": 1
+   },
+   {
     "name": "Dr. Kádár István",
     "goals": 8,
     "matches": 6,
     "hatTricks": 0
-   },
-   {
-    "name": "Sörös Balázs",
-    "goals": 8,
-    "matches": 5,
-    "hatTricks": 1
    },
    {
     "name": "Nagy Krisztián",
