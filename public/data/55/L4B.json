@@ -2467,7 +2467,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-19T00:18:32.945Z"
+   "detailFetchedAt": "2026-12-19T12:06:18.500Z"
   },
   {
    "id": "57583",
@@ -2496,7 +2496,7 @@
      "teamId": "1508"
     }
    ],
-   "detailFetchedAt": "2026-12-19T00:18:32.945Z"
+   "detailFetchedAt": "2026-12-19T12:06:18.500Z"
   },
   {
    "id": "57623",
@@ -2525,7 +2525,7 @@
      "teamId": "141"
     }
    ],
-   "detailFetchedAt": "2026-12-19T00:18:32.945Z"
+   "detailFetchedAt": "2026-12-19T12:06:18.500Z"
   },
   {
    "id": "57620",
@@ -2538,7 +2538,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-19T00:18:32.945Z"
+   "detailFetchedAt": "2026-12-19T12:06:18.500Z"
   },
   {
    "id": "57422",
@@ -2550,8 +2550,24 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-19T00:18:32.945Z"
+   "scorers": [
+    {
+     "name": "Morvai Gábor",
+     "goals": 1,
+     "teamId": "54"
+    },
+    {
+     "name": "Izsak Jeno Adam",
+     "goals": 1,
+     "teamId": "54"
+    },
+    {
+     "name": "Szemes Péter",
+     "goals": 1,
+     "teamId": "54"
+    }
+   ],
+   "detailFetchedAt": "2026-12-19T12:06:18.500Z"
   }
  ],
  "summaries": [
@@ -2659,7 +2675,7 @@
    "teamId": "54",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Turóczi Viktor",
+    "name": "Izsak Jeno Adam",
     "goals": 3
    },
    "seasonsCount": 27,

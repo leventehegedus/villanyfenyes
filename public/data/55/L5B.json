@@ -2477,7 +2477,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-19T00:18:32.945Z"
+   "detailFetchedAt": "2026-12-19T12:06:18.500Z"
   },
   {
    "id": "57631",
@@ -2526,7 +2526,7 @@
      "teamId": "1559"
     }
    ],
-   "detailFetchedAt": "2026-12-19T00:18:32.945Z"
+   "detailFetchedAt": "2026-12-19T12:06:18.500Z"
   },
   {
    "id": "57622",
@@ -2545,7 +2545,7 @@
      "teamId": "228"
     }
    ],
-   "detailFetchedAt": "2026-12-19T00:18:32.945Z"
+   "detailFetchedAt": "2026-12-19T12:06:18.500Z"
   },
   {
    "id": "56698",
@@ -2557,8 +2557,14 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-19T00:18:32.945Z"
+   "scorers": [
+    {
+     "name": "Németh Bence",
+     "goals": 2,
+     "teamId": "58"
+    }
+   ],
+   "detailFetchedAt": "2026-12-19T12:06:18.500Z"
   }
  ],
  "summaries": [
@@ -2656,7 +2662,7 @@
    "teamId": "1559",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Budai Bálint",
+    "name": "Hudi Martin",
     "goals": 3
    },
    "seasonsCount": 1,
@@ -2666,7 +2672,7 @@
    "teamId": "1564",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Mogyorósi Áron",
+    "name": "Biró Tamás",
     "goals": 3
    },
    "seasonsCount": 1,

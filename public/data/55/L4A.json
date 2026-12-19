@@ -2599,7 +2599,7 @@
      "teamId": "1521"
     }
    ],
-   "detailFetchedAt": "2026-12-19T00:18:32.945Z"
+   "detailFetchedAt": "2026-12-19T12:06:18.500Z"
   },
   {
    "id": "57302",
@@ -2611,8 +2611,14 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-19T00:18:32.945Z"
+   "scorers": [
+    {
+     "name": "Bognár Dávid",
+     "goals": 5,
+     "teamId": "34"
+    }
+   ],
+   "detailFetchedAt": "2026-12-19T12:06:18.500Z"
   }
  ],
  "summaries": [
