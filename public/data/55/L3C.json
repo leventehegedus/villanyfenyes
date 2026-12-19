@@ -2399,28 +2399,28 @@
    "scorers": [
     {
      "name": "Szó Bálint",
-     "goals": 4,
-     "teamId": "202"
+     "teamId": "202",
+     "goals": 4
     },
     {
      "name": "Kállai Gábor",
-     "goals": 3,
-     "teamId": "230"
+     "teamId": "230",
+     "goals": 3
     },
     {
      "name": "Veres László Dávid",
-     "goals": 2,
-     "teamId": "230"
+     "teamId": "230",
+     "goals": 2
     },
     {
      "name": "Veres Bence",
-     "goals": 2,
-     "teamId": "230"
+     "teamId": "230",
+     "goals": 2
     },
     {
      "name": "Péntek Levente",
-     "goals": 2,
-     "teamId": "230"
+     "teamId": "230",
+     "goals": 2
     }
    ],
    "detailFetchedAt": "2026-12-19T21:17:44.300Z"
@@ -2436,7 +2436,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-19T21:17:44.300Z"
+   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
   },
   {
    "id": "57591",
@@ -2451,28 +2451,28 @@
    "scorers": [
     {
      "name": "Szilágyi Bálint Zsolt",
-     "goals": 1,
-     "teamId": "110"
+     "teamId": "110",
+     "goals": 1
     },
     {
      "name": "Kőmives Tamás",
-     "goals": 1,
-     "teamId": "110"
+     "teamId": "110",
+     "goals": 1
     },
     {
      "name": "Pieskó Tamás Bendegúz",
-     "goals": 1,
-     "teamId": "110"
+     "teamId": "110",
+     "goals": 1
     },
     {
      "name": "Bátori Péter Máté",
-     "goals": 1,
-     "teamId": "110"
+     "teamId": "110",
+     "goals": 1
     },
     {
      "name": "Veres András",
-     "goals": 1,
-     "teamId": "110"
+     "teamId": "110",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-19T21:17:44.300Z"
@@ -2488,7 +2488,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-19T21:17:44.300Z"
+   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
   }
  ],
  "summaries": [
@@ -2516,7 +2516,7 @@
    "teamId": "192",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Varga Örs",
+    "name": "Könyves László",
     "goals": 6
    },
    "seasonsCount": 5,

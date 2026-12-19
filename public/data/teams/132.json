@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
-    "won": 7,
+    "played": 10,
+    "won": 8,
     "drawn": 0,
     "lost": 2,
-    "goalsFor": 57,
-    "goalsAgainst": 40,
-    "points": 21
+    "goalsFor": 67,
+    "goalsAgainst": 41,
+    "points": 24
    }
   }
  ],
@@ -141,17 +141,30 @@
     "goalsAgainst": 7,
     "points": 0
    }
+  },
+  {
+   "teamId": "1531",
+   "name": "FC Bárkalona",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 10,
+    "goalsAgainst": 1,
+    "points": 3
+   }
   }
  ],
  "records": {
   "biggestWin": {
    "seasonId": 55,
    "league": "L5C",
-   "matchId": "56752",
-   "kickoff": "2026-09-23T18:00:00.000Z",
-   "opponentId": "113",
-   "goalsFor": 7,
-   "goalsAgainst": 0
+   "matchId": "57554",
+   "kickoff": "2026-12-17T20:00:00.000Z",
+   "opponentId": "1531",
+   "goalsFor": 10,
+   "goalsAgainst": 1
   },
   "biggestDefeat": {
    "seasonId": 55,
@@ -240,13 +253,19 @@
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Könye Nátán",
-    "goals": 14,
-    "matches": 9,
+    "goals": 17,
+    "matches": 10,
+    "hatTricks": 2
+   },
+   {
+    "name": "Varga Bálint",
+    "goals": 9,
+    "matches": 6,
     "hatTricks": 1
    },
    {
@@ -268,16 +287,16 @@
     "hatTricks": 1
    },
    {
-    "name": "Varga Bálint",
-    "goals": 8,
-    "matches": 5,
-    "hatTricks": 1
-   },
-   {
     "name": "Surányi László",
     "goals": 5,
     "matches": 4,
     "hatTricks": 0
+   },
+   {
+    "name": "Fátyol Balázs",
+    "goals": 4,
+    "matches": 2,
+    "hatTricks": 1
    },
    {
     "name": "Benkovics István Bendegúz",
@@ -286,9 +305,9 @@
     "hatTricks": 0
    },
    {
-    "name": "Fátyol Balázs",
-    "goals": 1,
-    "matches": 1,
+    "name": "Száller Dániel",
+    "goals": 3,
+    "matches": 2,
     "hatTricks": 0
    },
    {
@@ -298,7 +317,7 @@
     "hatTricks": 0
    },
    {
-    "name": "Száller Dániel",
+    "name": "Papp Levente",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0

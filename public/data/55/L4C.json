@@ -2548,7 +2548,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-19T20:11:38.598Z"
+   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
   },
   {
    "id": "57590",
@@ -2563,23 +2563,23 @@
    "scorers": [
     {
      "name": "Lovas Zoltán",
-     "goals": 5,
-     "teamId": "173"
+     "teamId": "173",
+     "goals": 5
     },
     {
      "name": "Rideg Máté",
-     "goals": 1,
-     "teamId": "173"
+     "teamId": "173",
+     "goals": 1
     },
     {
      "name": "Mongyi Zoltán",
-     "goals": 1,
-     "teamId": "173"
+     "teamId": "173",
+     "goals": 1
     },
     {
      "name": "Wochna Bence",
-     "goals": 3,
-     "teamId": "210"
+     "teamId": "210",
+     "goals": 3
     }
    ],
    "detailFetchedAt": "2026-12-19T21:17:44.300Z"
@@ -2597,26 +2597,26 @@
    "scorers": [
     {
      "name": "Nádasdi Péter",
-     "teamId": "1504",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1504"
     },
     {
      "name": "Bantó Csaba Szabolcs",
-     "teamId": "1504",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1504"
     },
     {
      "name": "Pothóczki Ábel",
-     "teamId": "1504",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1504"
     },
     {
      "name": "Vranik Krisztian",
-     "teamId": "1504",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1504"
     }
    ],
-   "detailFetchedAt": "2026-12-19T20:11:38.598Z"
+   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
   },
   {
    "id": "57609",
@@ -2631,16 +2631,16 @@
    "scorers": [
     {
      "name": "Ürmös Zoltán",
-     "teamId": "153",
-     "goals": 2
+     "goals": 2,
+     "teamId": "153"
     },
     {
      "name": "Kitzinger Tamás",
-     "teamId": "153",
-     "goals": 1
+     "goals": 1,
+     "teamId": "153"
     }
    ],
-   "detailFetchedAt": "2026-12-19T20:11:38.598Z"
+   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
   }
  ],
  "summaries": [

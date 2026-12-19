@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L4A",
    "finished": false,
-   "position": 9,
+   "position": 7,
    "teamsInLeague": 12,
-   "marker": "relegation",
+   "marker": null,
    "totals": {
-    "played": 9,
-    "won": 3,
+    "played": 10,
+    "won": 4,
     "drawn": 0,
     "lost": 6,
-    "goalsFor": 41,
+    "goalsFor": 46,
     "goalsAgainst": 56,
-    "points": 9
+    "points": 12
    }
   }
  ],
@@ -141,6 +141,19 @@
     "goalsAgainst": 2,
     "points": 3
    }
+  },
+  {
+   "teamId": "205",
+   "name": "KFC Light",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 0,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -174,7 +187,7 @@
  },
  "streaks": {
   "win": {
-   "length": 2,
+   "length": 3,
    "from": {
     "seasonId": 55,
     "league": "L4A",
@@ -187,15 +200,15 @@
    "to": {
     "seasonId": 55,
     "league": "L4A",
-    "matchId": "57541",
-    "kickoff": "2026-12-08T20:00:00.000Z",
-    "opponentId": "36",
-    "goalsFor": 9,
-    "goalsAgainst": 2
+    "matchId": "57302",
+    "kickoff": "2026-12-18T20:00:00.000Z",
+    "opponentId": "205",
+    "goalsFor": 5,
+    "goalsAgainst": 0
    }
   },
   "unbeaten": {
-   "length": 2,
+   "length": 3,
    "from": {
     "seasonId": 55,
     "league": "L4A",
@@ -208,11 +221,11 @@
    "to": {
     "seasonId": 55,
     "league": "L4A",
-    "matchId": "57541",
-    "kickoff": "2026-12-08T20:00:00.000Z",
-    "opponentId": "36",
-    "goalsFor": 9,
-    "goalsAgainst": 2
+    "matchId": "57302",
+    "kickoff": "2026-12-18T20:00:00.000Z",
+    "opponentId": "205",
+    "goalsFor": 5,
+    "goalsAgainst": 0
    }
   },
   "loss": {
@@ -237,11 +250,11 @@
    }
   }
  },
- "cleanSheets": 0,
+ "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Mayer Gábor",
@@ -257,9 +270,9 @@
    },
    {
     "name": "Bognár Dávid",
-    "goals": 4,
-    "matches": 3,
-    "hatTricks": 0
+    "goals": 9,
+    "matches": 4,
+    "hatTricks": 1
    },
    {
     "name": "Matzon Csaba",

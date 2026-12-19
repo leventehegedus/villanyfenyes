@@ -2479,16 +2479,16 @@
    "scorers": [
     {
      "name": "Takács Dániel András",
-     "teamId": "57",
-     "goals": 3
+     "goals": 3,
+     "teamId": "57"
     },
     {
      "name": "Tóth Gergely",
-     "teamId": "57",
-     "goals": 2
+     "goals": 2,
+     "teamId": "57"
     }
    ],
-   "detailFetchedAt": "2026-12-19T20:11:38.598Z"
+   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
   },
   {
    "id": "57631",
@@ -2503,41 +2503,41 @@
    "scorers": [
     {
      "name": "Felszner Márk",
-     "teamId": "1533",
-     "goals": 5
+     "goals": 5,
+     "teamId": "1533"
     },
     {
      "name": "Susán Henrik",
-     "teamId": "1533",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1533"
     },
     {
      "name": "Turcsik Szabolcs István",
-     "teamId": "1533",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1533"
     },
     {
      "name": "Szász Gergely Gábor",
-     "teamId": "1533",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1533"
     },
     {
      "name": "Koszorús Dániel",
-     "teamId": "1559",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1559"
     },
     {
      "name": "Vámosi Márk",
-     "teamId": "1559",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1559"
     },
     {
      "name": "Budai Bálint",
-     "teamId": "1559",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1559"
     }
    ],
-   "detailFetchedAt": "2026-12-19T20:11:38.598Z"
+   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
   },
   {
    "id": "57622",
@@ -2552,11 +2552,11 @@
    "scorers": [
     {
      "name": "Váry Ottó",
-     "teamId": "228",
-     "goals": 6
+     "goals": 6,
+     "teamId": "228"
     }
    ],
-   "detailFetchedAt": "2026-12-19T20:11:38.598Z"
+   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
   },
   {
    "id": "56698",
@@ -2571,11 +2571,11 @@
    "scorers": [
     {
      "name": "Németh Bence",
-     "teamId": "58",
-     "goals": 2
+     "goals": 2,
+     "teamId": "58"
     }
    ],
-   "detailFetchedAt": "2026-12-19T20:11:38.598Z"
+   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
   }
  ],
  "summaries": [
@@ -2673,7 +2673,7 @@
    "teamId": "1559",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Hudi Martin",
+    "name": "Loósz Benedek",
     "goals": 3
    },
    "seasonsCount": 1,
@@ -2683,7 +2683,7 @@
    "teamId": "1564",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Biró Tamás",
+    "name": "Mogyorósi Áron",
     "goals": 3
    },
    "seasonsCount": 1,

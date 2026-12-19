@@ -2693,38 +2693,38 @@
    "scorers": [
     {
      "name": "Szilárdi Kristóf",
-     "goals": 2,
-     "teamId": "81"
+     "teamId": "81",
+     "goals": 2
     },
     {
      "name": "Horváth Ákos",
-     "goals": 1,
-     "teamId": "81"
+     "teamId": "81",
+     "goals": 1
     },
     {
      "name": "Biró Botond",
-     "goals": 1,
-     "teamId": "81"
+     "teamId": "81",
+     "goals": 1
     },
     {
      "name": "Kiss Bence",
-     "goals": 1,
-     "teamId": "81"
+     "teamId": "81",
+     "goals": 1
     },
     {
      "name": "Demeter Ádám",
-     "goals": 1,
-     "teamId": "123"
+     "teamId": "123",
+     "goals": 1
     },
     {
      "name": "Albrecht Armand",
-     "goals": 1,
-     "teamId": "123"
+     "teamId": "123",
+     "goals": 1
     },
     {
      "name": "Kecskeméti Róbert Zoltán",
-     "goals": 1,
-     "teamId": "123"
+     "teamId": "123",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-19T21:17:44.300Z"
@@ -2742,11 +2742,11 @@
    "scorers": [
     {
      "name": "Vörös László",
-     "teamId": "220",
-     "goals": 5
+     "goals": 5,
+     "teamId": "220"
     }
    ],
-   "detailFetchedAt": "2026-12-19T20:11:38.598Z"
+   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
   },
   {
    "id": "57612",
@@ -2761,31 +2761,31 @@
    "scorers": [
     {
      "name": "Juhász Csongor",
-     "teamId": "154",
-     "goals": 3
+     "goals": 3,
+     "teamId": "154"
     },
     {
      "name": "Hegedüs Dániel",
-     "teamId": "154",
-     "goals": 2
+     "goals": 2,
+     "teamId": "154"
     },
     {
      "name": "Hornyák Krisztofer",
-     "teamId": "154",
-     "goals": 1
+     "goals": 1,
+     "teamId": "154"
     },
     {
      "name": "Hegedüs Balázs",
-     "teamId": "154",
-     "goals": 1
+     "goals": 1,
+     "teamId": "154"
     },
     {
      "name": "Gergely Juhasz",
-     "teamId": "154",
-     "goals": 1
+     "goals": 1,
+     "teamId": "154"
     }
    ],
-   "detailFetchedAt": "2026-12-19T20:11:38.598Z"
+   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
   },
   {
    "id": "x-55-L2B-202612312100-cefre-town-dzsum-dzsum",
@@ -2856,7 +2856,7 @@
    "teamId": "220",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Lontai Bendegúz",
+    "name": "Bertold Pék",
     "goals": 5
    },
    "seasonsCount": 16,
@@ -2906,7 +2906,7 @@
    "teamId": "31",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Kovács Bence",
+    "name": "Szabó Gergely",
     "goals": 3
    },
    "seasonsCount": 16,

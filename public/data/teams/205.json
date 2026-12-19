@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 2,
     "drawn": 0,
-    "lost": 8,
+    "lost": 9,
     "goalsFor": 23,
-    "goalsAgainst": 51,
+    "goalsAgainst": 56,
     "points": 6
    }
   }
@@ -154,6 +154,19 @@
     "goalsAgainst": 10,
     "points": 0
    }
+  },
+  {
+   "teamId": "34",
+   "name": "Semmi DADDA",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 0,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -229,7 +242,7 @@
    }
   },
   "loss": {
-   "length": 6,
+   "length": 7,
    "from": {
     "seasonId": 55,
     "league": "L4A",
@@ -242,19 +255,19 @@
    "to": {
     "seasonId": 55,
     "league": "L4A",
-    "matchId": "57539",
-    "kickoff": "2026-12-10T20:00:00.000Z",
-    "opponentId": "1521",
-    "goalsFor": 1,
-    "goalsAgainst": 10
+    "matchId": "57302",
+    "kickoff": "2026-12-18T20:00:00.000Z",
+    "opponentId": "34",
+    "goalsFor": 0,
+    "goalsAgainst": 5
    }
   }
  },
  "cleanSheets": 0,
- "failedToScore": 2,
+ "failedToScore": 3,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Mike Dániel János",

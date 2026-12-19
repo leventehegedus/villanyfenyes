@@ -2669,7 +2669,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-19T20:11:38.598Z"
+   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
   },
   {
    "id": "57533",
@@ -2701,7 +2701,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-19T20:11:38.598Z"
+   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
   },
   {
    "id": "57566",
@@ -2714,7 +2714,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-19T20:11:38.598Z"
+   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
   },
   {
    "id": "57636",
@@ -2727,7 +2727,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-19T20:11:38.598Z"
+   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
   },
   {
    "id": "57261",
@@ -2739,8 +2739,19 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-19T20:11:38.598Z"
+   "scorers": [
+    {
+     "name": "Sárán Tamás",
+     "goals": 3,
+     "teamId": "1534"
+    },
+    {
+     "name": "Unyi Dániel",
+     "goals": 1,
+     "teamId": "1534"
+    }
+   ],
+   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
   }
  ],
  "summaries": [
@@ -2788,7 +2799,7 @@
    "teamId": "1488",
    "bestLeague": "L5D",
    "topScorer": {
-    "name": "Márki Levente Zalán",
+    "name": "Dékány Péter",
     "goals": 5
    },
    "seasonsCount": 3,
@@ -2858,7 +2869,7 @@
    "teamId": "1572",
    "bestLeague": "L5G",
    "topScorer": {
-    "name": "Nádudvari Patrik",
+    "name": "Petrik Solt András",
     "goals": 2
    },
    "seasonsCount": 1,

@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 5,
     "drawn": 0,
-    "lost": 5,
-    "goalsFor": 56,
-    "goalsAgainst": 46,
+    "lost": 6,
+    "goalsFor": 57,
+    "goalsAgainst": 56,
     "points": 15
    }
   }
@@ -154,6 +154,19 @@
     "goalsAgainst": 9,
     "points": 0
    }
+  },
+  {
+   "teamId": "132",
+   "name": "Ment Mellé is",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 1,
+    "goalsAgainst": 10,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -169,11 +182,11 @@
   "biggestDefeat": {
    "seasonId": 55,
    "league": "L5C",
-   "matchId": "57333",
-   "kickoff": "2026-11-20T20:00:00.000Z",
-   "opponentId": "1544",
-   "goalsFor": 2,
-   "goalsAgainst": 9
+   "matchId": "57554",
+   "kickoff": "2026-12-17T20:00:00.000Z",
+   "opponentId": "132",
+   "goalsFor": 1,
+   "goalsAgainst": 10
   },
   "highestScoring": {
    "seasonId": 55,
@@ -229,7 +242,7 @@
    }
   },
   "loss": {
-   "length": 2,
+   "length": 3,
    "from": {
     "seasonId": 55,
     "league": "L5C",
@@ -242,19 +255,19 @@
    "to": {
     "seasonId": 55,
     "league": "L5C",
-    "matchId": "57333",
-    "kickoff": "2026-11-20T20:00:00.000Z",
-    "opponentId": "1544",
-    "goalsFor": 2,
-    "goalsAgainst": 9
+    "matchId": "57554",
+    "kickoff": "2026-12-17T20:00:00.000Z",
+    "opponentId": "132",
+    "goalsFor": 1,
+    "goalsAgainst": 10
    }
   }
  },
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Hajnal Ábris",
@@ -270,8 +283,8 @@
    },
    {
     "name": "Haraszti Barnabás Áron",
-    "goals": 8,
-    "matches": 5,
+    "goals": 9,
+    "matches": 6,
     "hatTricks": 1
    },
    {
