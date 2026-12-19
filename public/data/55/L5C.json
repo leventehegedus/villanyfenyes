@@ -2606,7 +2606,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-19T00:18:32.945Z"
+   "detailFetchedAt": "2026-12-19T05:11:51.403Z"
   },
   {
    "id": "57635",
@@ -2621,31 +2621,31 @@
    "scorers": [
     {
      "name": "Varga Bálint",
-     "teamId": "132",
-     "goals": 3
+     "goals": 3,
+     "teamId": "132"
     },
     {
      "name": "Könye Nátán",
-     "teamId": "132",
-     "goals": 1
+     "goals": 1,
+     "teamId": "132"
     },
     {
      "name": "Elekes Dániel",
-     "teamId": "241",
-     "goals": 4
+     "goals": 4,
+     "teamId": "241"
     },
     {
      "name": "Dolánszky Dávid",
-     "teamId": "241",
-     "goals": 2
+     "goals": 2,
+     "teamId": "241"
     },
     {
      "name": "Centgraf András",
-     "teamId": "241",
-     "goals": 1
+     "goals": 1,
+     "teamId": "241"
     }
    ],
-   "detailFetchedAt": "2026-12-18T00:27:34.709Z"
+   "detailFetchedAt": "2026-12-19T05:11:51.403Z"
   },
   {
    "id": "57599",
@@ -2658,7 +2658,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-19T00:18:32.945Z"
+   "detailFetchedAt": "2026-12-19T05:11:51.403Z"
   },
   {
    "id": "57554",
@@ -2697,7 +2697,7 @@
      "teamId": "132"
     }
    ],
-   "detailFetchedAt": "2026-12-19T00:18:32.945Z"
+   "detailFetchedAt": "2026-12-19T05:11:51.403Z"
   }
  ],
  "summaries": [
@@ -2785,7 +2785,7 @@
    "teamId": "1565",
    "bestLeague": "L5C",
    "topScorer": {
-    "name": "Berhes Istvan Botond",
+    "name": "Maradi Bene",
     "goals": 4
    },
    "seasonsCount": 1,
