@@ -2563,26 +2563,26 @@
    "scorers": [
     {
      "name": "Lovas Zoltán",
-     "teamId": "173",
-     "goals": 5
+     "goals": 5,
+     "teamId": "173"
     },
     {
      "name": "Rideg Máté",
-     "teamId": "173",
-     "goals": 1
+     "goals": 1,
+     "teamId": "173"
     },
     {
      "name": "Mongyi Zoltán",
-     "teamId": "173",
-     "goals": 1
+     "goals": 1,
+     "teamId": "173"
     },
     {
      "name": "Wochna Bence",
-     "teamId": "210",
-     "goals": 3
+     "goals": 3,
+     "teamId": "210"
     }
    ],
-   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
+   "detailFetchedAt": "2026-12-19T21:17:44.300Z"
   },
   {
    "id": "57604",
@@ -2597,23 +2597,23 @@
    "scorers": [
     {
      "name": "Nádasdi Péter",
-     "goals": 3,
-     "teamId": "1504"
+     "teamId": "1504",
+     "goals": 3
     },
     {
      "name": "Bantó Csaba Szabolcs",
-     "goals": 2,
-     "teamId": "1504"
+     "teamId": "1504",
+     "goals": 2
     },
     {
      "name": "Pothóczki Ábel",
-     "goals": 1,
-     "teamId": "1504"
+     "teamId": "1504",
+     "goals": 1
     },
     {
      "name": "Vranik Krisztian",
-     "goals": 1,
-     "teamId": "1504"
+     "teamId": "1504",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-19T20:11:38.598Z"
@@ -2631,13 +2631,13 @@
    "scorers": [
     {
      "name": "Ürmös Zoltán",
-     "goals": 2,
-     "teamId": "153"
+     "teamId": "153",
+     "goals": 2
     },
     {
      "name": "Kitzinger Tamás",
-     "goals": 1,
-     "teamId": "153"
+     "teamId": "153",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-19T20:11:38.598Z"
@@ -2708,7 +2708,7 @@
    "teamId": "1512",
    "bestLeague": "L4C",
    "topScorer": {
-    "name": "Tóth Domonkos",
+    "name": "Kis Ádám",
     "goals": 4
    },
    "seasonsCount": 2,

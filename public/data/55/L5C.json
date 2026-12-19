@@ -104,15 +104,17 @@
   {
    "position": 3,
    "teamId": "132",
-   "played": 10,
-   "won": 7,
+   "played": 11,
+   "won": 8,
    "drawn": 0,
    "lost": 3,
-   "goalsFor": 59,
-   "goalsAgainst": 49,
-   "goalDiff": 10,
-   "points": 21,
-   "markers": []
+   "goalsFor": 69,
+   "goalsAgainst": 50,
+   "goalDiff": 19,
+   "points": 24,
+   "markers": [
+    "manyGoals"
+   ]
   },
   {
    "position": 4,
@@ -162,13 +164,13 @@
   {
    "position": 7,
    "teamId": "1531",
-   "played": 10,
+   "played": 11,
    "won": 5,
    "drawn": 0,
-   "lost": 5,
-   "goalsFor": 56,
-   "goalsAgainst": 46,
-   "goalDiff": 10,
+   "lost": 6,
+   "goalsFor": 57,
+   "goalsAgainst": 56,
+   "goalDiff": 1,
    "points": 15,
    "markers": [
     "lossStreak"
@@ -2673,28 +2675,28 @@
    "scorers": [
     {
      "name": "Könye Nátán",
-     "goals": 3,
-     "teamId": "132"
+     "teamId": "132",
+     "goals": 3
     },
     {
      "name": "Fátyol Balázs",
-     "goals": 3,
-     "teamId": "132"
+     "teamId": "132",
+     "goals": 3
     },
     {
      "name": "Száller Dániel",
-     "goals": 2,
-     "teamId": "132"
+     "teamId": "132",
+     "goals": 2
     },
     {
      "name": "Varga Bálint",
-     "goals": 1,
-     "teamId": "132"
+     "teamId": "132",
+     "goals": 1
     },
     {
      "name": "Papp Levente",
-     "goals": 1,
-     "teamId": "132"
+     "teamId": "132",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-19T20:11:38.598Z"
@@ -2729,7 +2731,7 @@
     "goals": 5
    },
    "seasonsCount": 5,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "1509",
@@ -2769,7 +2771,7 @@
     "goals": 6
    },
    "seasonsCount": 2,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "181",

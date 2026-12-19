@@ -2306,28 +2306,28 @@
    "scorers": [
     {
      "name": "Krahling Illés",
-     "goals": 5,
-     "teamId": "232"
+     "teamId": "232",
+     "goals": 5
     },
     {
      "name": "Oláh Máté",
-     "goals": 4,
-     "teamId": "232"
+     "teamId": "232",
+     "goals": 4
     },
     {
      "name": "Farkas Bence",
-     "goals": 3,
-     "teamId": "232"
+     "teamId": "232",
+     "goals": 3
     },
     {
      "name": "Németh Zalán Barnabás",
-     "goals": 2,
-     "teamId": "232"
+     "teamId": "232",
+     "goals": 2
     },
     {
      "name": "Sali Dávid",
-     "goals": 1,
-     "teamId": "232"
+     "teamId": "232",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-19T20:11:38.598Z"
@@ -2345,18 +2345,18 @@
    "scorers": [
     {
      "name": "Nagy Mihály Gyula",
-     "goals": 4,
-     "teamId": "1566"
+     "teamId": "1566",
+     "goals": 4
     },
     {
      "name": "Daróczi Donát",
-     "goals": 3,
-     "teamId": "1566"
+     "teamId": "1566",
+     "goals": 3
     },
     {
      "name": "Fodor Kornél",
-     "goals": 3,
-     "teamId": "1566"
+     "teamId": "1566",
+     "goals": 3
     }
    ],
    "detailFetchedAt": "2026-12-19T20:11:38.598Z"
@@ -2506,7 +2506,7 @@
    "teamId": "225",
    "bestLeague": "L5C",
    "topScorer": {
-    "name": "Lenkei Botond",
+    "name": "Kozma Boldizsár",
     "goals": 2
    },
    "seasonsCount": 4,

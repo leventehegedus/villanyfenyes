@@ -2574,8 +2574,8 @@
    "scorers": [
     {
      "name": "Vatai Dávid",
-     "goals": 2,
-     "teamId": "56"
+     "teamId": "56",
+     "goals": 2
     }
    ],
    "detailFetchedAt": "2026-12-19T20:11:38.598Z"
@@ -2593,18 +2593,18 @@
    "scorers": [
     {
      "name": "Czencz Gábor",
-     "goals": 2,
-     "teamId": "209"
+     "teamId": "209",
+     "goals": 2
     },
     {
      "name": "Pflanzner Ákos",
-     "goals": 2,
-     "teamId": "209"
+     "teamId": "209",
+     "goals": 2
     },
     {
      "name": "Ágoston Tatár",
-     "goals": 1,
-     "teamId": "209"
+     "teamId": "209",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-19T20:11:38.598Z"
@@ -2622,13 +2622,13 @@
    "scorers": [
     {
      "name": "Kelemen Zoltán",
-     "goals": 2,
-     "teamId": "19"
+     "teamId": "19",
+     "goals": 2
     },
     {
      "name": "Kitzinger Tamás",
-     "goals": 1,
-     "teamId": "44"
+     "teamId": "44",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-19T20:11:38.598Z"
@@ -2646,38 +2646,38 @@
    "scorers": [
     {
      "name": "Andor Levente",
-     "goals": 3,
-     "teamId": "1526"
+     "teamId": "1526",
+     "goals": 3
     },
     {
      "name": "Beke Dániel",
-     "goals": 3,
-     "teamId": "1526"
+     "teamId": "1526",
+     "goals": 3
     },
     {
      "name": "Ujfaludi Gábor",
-     "goals": 2,
-     "teamId": "1526"
+     "teamId": "1526",
+     "goals": 2
     },
     {
      "name": "Szakonyi Bence Csongor",
-     "goals": 2,
-     "teamId": "1526"
+     "teamId": "1526",
+     "goals": 2
     },
     {
      "name": "Szakály Máté",
-     "goals": 2,
-     "teamId": "1526"
+     "teamId": "1526",
+     "goals": 2
     },
     {
      "name": "Bónizs Balázs",
-     "goals": 1,
-     "teamId": "1562"
+     "teamId": "1562",
+     "goals": 1
     },
     {
      "name": "Molnár Balázs",
-     "goals": 1,
-     "teamId": "1562"
+     "teamId": "1562",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-19T20:11:38.598Z"

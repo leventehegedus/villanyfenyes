@@ -2520,8 +2520,8 @@
    "scorers": [
     {
      "name": "Ungvári Miklós",
-     "goals": 1,
-     "teamId": "1522"
+     "teamId": "1522",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-19T20:11:38.598Z"
@@ -2638,7 +2638,7 @@
    "teamId": "144",
    "bestLeague": "L3B",
    "topScorer": {
-    "name": "Gégény Bálint",
+    "name": "Deák Gergő",
     "goals": 4
    },
    "seasonsCount": 6,
