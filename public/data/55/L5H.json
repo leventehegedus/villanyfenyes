@@ -2291,7 +2291,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
+   "detailFetchedAt": "2026-12-19T00:18:32.945Z"
   },
   {
    "id": "57634",
@@ -2306,31 +2306,31 @@
    "scorers": [
     {
      "name": "Krahling Illés",
-     "teamId": "232",
-     "goals": 5
+     "goals": 5,
+     "teamId": "232"
     },
     {
      "name": "Oláh Máté",
-     "teamId": "232",
-     "goals": 4
+     "goals": 4,
+     "teamId": "232"
     },
     {
      "name": "Farkas Bence",
-     "teamId": "232",
-     "goals": 3
+     "goals": 3,
+     "teamId": "232"
     },
     {
      "name": "Németh Zalán Barnabás",
-     "teamId": "232",
-     "goals": 2
+     "goals": 2,
+     "teamId": "232"
     },
     {
      "name": "Sali Dávid",
-     "teamId": "232",
-     "goals": 1
+     "goals": 1,
+     "teamId": "232"
     }
    ],
-   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
+   "detailFetchedAt": "2026-12-19T00:18:32.945Z"
   },
   {
    "id": "56530",
@@ -2345,21 +2345,21 @@
    "scorers": [
     {
      "name": "Nagy Mihály Gyula",
-     "teamId": "1566",
-     "goals": 4
+     "goals": 4,
+     "teamId": "1566"
     },
     {
      "name": "Daróczi Donát",
-     "teamId": "1566",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1566"
     },
     {
      "name": "Fodor Kornél",
-     "teamId": "1566",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1566"
     }
    ],
-   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
+   "detailFetchedAt": "2026-12-19T00:18:32.945Z"
   },
   {
    "id": "57584",
@@ -2372,7 +2372,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
+   "detailFetchedAt": "2026-12-19T00:18:32.945Z"
   },
   {
    "id": "57639",
@@ -2385,7 +2385,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
+   "detailFetchedAt": "2026-12-19T00:18:32.945Z"
   },
   {
    "id": "56778",
@@ -2398,7 +2398,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
+   "detailFetchedAt": "2026-12-19T00:18:32.945Z"
   }
  ],
  "summaries": [
@@ -2476,7 +2476,7 @@
    "teamId": "35",
    "bestLeague": "L3C",
    "topScorer": {
-    "name": "Mórocz Bence",
+    "name": "Kész Roland",
     "goals": 6
    },
    "seasonsCount": 6,
@@ -2506,7 +2506,7 @@
    "teamId": "225",
    "bestLeague": "L5C",
    "topScorer": {
-    "name": "Kozma Boldizsár",
+    "name": "Komáromy Áron",
     "goals": 2
    },
    "seasonsCount": 4,

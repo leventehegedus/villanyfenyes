@@ -2606,7 +2606,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
+   "detailFetchedAt": "2026-12-19T00:18:32.945Z"
   },
   {
    "id": "57635",
@@ -2658,7 +2658,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
+   "detailFetchedAt": "2026-12-19T00:18:32.945Z"
   },
   {
    "id": "57554",
@@ -2673,31 +2673,31 @@
    "scorers": [
     {
      "name": "Könye Nátán",
-     "teamId": "132",
-     "goals": 3
+     "goals": 3,
+     "teamId": "132"
     },
     {
      "name": "Fátyol Balázs",
-     "teamId": "132",
-     "goals": 3
+     "goals": 3,
+     "teamId": "132"
     },
     {
      "name": "Száller Dániel",
-     "teamId": "132",
-     "goals": 2
+     "goals": 2,
+     "teamId": "132"
     },
     {
      "name": "Varga Bálint",
-     "teamId": "132",
-     "goals": 1
+     "goals": 1,
+     "teamId": "132"
     },
     {
      "name": "Papp Levente",
-     "teamId": "132",
-     "goals": 1
+     "goals": 1,
+     "teamId": "132"
     }
    ],
-   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
+   "detailFetchedAt": "2026-12-19T00:18:32.945Z"
   }
  ],
  "summaries": [
@@ -2705,7 +2705,7 @@
    "teamId": "241",
    "bestLeague": "L5A",
    "topScorer": {
-    "name": "Krizsan Balazs",
+    "name": "Elekes Dániel",
     "goals": 6
    },
    "seasonsCount": 3,
@@ -2785,7 +2785,7 @@
    "teamId": "1565",
    "bestLeague": "L5C",
    "topScorer": {
-    "name": "Maradi Bene",
+    "name": "Berhes Istvan Botond",
     "goals": 4
    },
    "seasonsCount": 1,
@@ -2795,7 +2795,7 @@
    "teamId": "1473",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Szekeres Kornél",
+    "name": "Tóth Martin",
     "goals": 3
    },
    "seasonsCount": 4,

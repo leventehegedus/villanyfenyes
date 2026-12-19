@@ -2570,40 +2570,40 @@
    "scorers": [
     {
      "name": "Mátyás Szívós",
-     "teamId": "1521",
-     "goals": 7
+     "goals": 7,
+     "teamId": "1521"
     },
     {
      "name": "Némedi Ákos",
-     "teamId": "1521",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1521"
     },
     {
      "name": "Prága Kristóf",
-     "teamId": "1521",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1521"
     },
     {
      "name": "Némedi Balázs",
-     "teamId": "1521",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1521"
     },
     {
      "name": "Pomázi Bálint",
-     "teamId": "1521",
-     "goals": 2
+     "goals": 2,
+     "teamId": "1521"
     },
     {
      "name": "Hasznos Krisztián",
-     "teamId": "1521",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1521"
     }
    ],
-   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
+   "detailFetchedAt": "2026-12-19T00:18:32.945Z"
   },
   {
-   "id": "x-55-L4A-202612182000-semmi-dadda-kfc-light",
-   "siteId": null,
+   "id": "57302",
+   "siteId": 57302,
    "homeTeamId": "34",
    "awayTeamId": "205",
    "kickoff": "2026-12-18T20:00:00.000Z",
@@ -2611,8 +2611,8 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": null,
-   "detailFetchedAt": null
+   "scorers": [],
+   "detailFetchedAt": "2026-12-19T00:18:32.945Z"
   }
  ],
  "summaries": [
@@ -2650,7 +2650,7 @@
    "teamId": "126",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Himics Dávid",
+    "name": "Ádám Zsuga",
     "goals": 6
    },
    "seasonsCount": 10,
@@ -2670,7 +2670,7 @@
    "teamId": "36",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Fazakas Csaba",
+    "name": "Sziráki Tamás",
     "goals": 5
    },
    "seasonsCount": 5,
@@ -2680,7 +2680,7 @@
    "teamId": "1471",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Daróczi Péter",
+    "name": "Szabó Tamás",
     "goals": 3
    },
    "seasonsCount": 4,

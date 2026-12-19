@@ -2573,26 +2573,26 @@
    "scorers": [
     {
      "name": "Bakucz Dániel Attila",
-     "teamId": "43",
-     "goals": 1
+     "goals": 1,
+     "teamId": "43"
     },
     {
      "name": "Theobald Bence",
-     "teamId": "43",
-     "goals": 1
+     "goals": 1,
+     "teamId": "43"
     },
     {
      "name": "Bálint Varga",
-     "teamId": "43",
-     "goals": 1
+     "goals": 1,
+     "teamId": "43"
     },
     {
      "name": "Kovács Áron",
-     "teamId": "43",
-     "goals": 1
+     "goals": 1,
+     "teamId": "43"
     }
    ],
-   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
+   "detailFetchedAt": "2026-12-19T00:18:32.945Z"
   },
   {
    "id": "57633",
@@ -2607,15 +2607,15 @@
    "scorers": [
     {
      "name": "Ruzsovits Máté",
-     "teamId": "30",
-     "goals": 3
+     "goals": 3,
+     "teamId": "30"
     }
    ],
-   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
+   "detailFetchedAt": "2026-12-19T00:18:32.945Z"
   },
   {
-   "id": "x-55-L3B-202612182000-minden-heten-haboru-csibeszek",
-   "siteId": null,
+   "id": "56680",
+   "siteId": 56680,
    "homeTeamId": "27",
    "awayTeamId": "190",
    "kickoff": "2026-12-18T20:00:00.000Z",
@@ -2623,8 +2623,8 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": null,
-   "detailFetchedAt": null
+   "scorers": [],
+   "detailFetchedAt": "2026-12-19T00:18:32.945Z"
   }
  ],
  "summaries": [

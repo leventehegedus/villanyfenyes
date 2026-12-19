@@ -2520,11 +2520,11 @@
    "scorers": [
     {
      "name": "Ungvári Miklós",
-     "teamId": "1522",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1522"
     }
    ],
-   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
+   "detailFetchedAt": "2026-12-19T00:18:32.945Z"
   },
   {
    "id": "57602",
@@ -2537,7 +2537,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
+   "detailFetchedAt": "2026-12-19T00:18:32.945Z"
   },
   {
    "id": "57628",
@@ -2550,7 +2550,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-18T21:03:02.414Z"
+   "detailFetchedAt": "2026-12-19T00:18:32.945Z"
   }
  ],
  "summaries": [
