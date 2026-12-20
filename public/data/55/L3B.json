@@ -2592,7 +2592,7 @@
      "teamId": "43"
     }
    ],
-   "detailFetchedAt": "2026-12-20T12:15:31.227Z"
+   "detailFetchedAt": "2026-12-20T17:22:48.192Z"
   },
   {
    "id": "57633",
@@ -2611,7 +2611,7 @@
      "teamId": "30"
     }
    ],
-   "detailFetchedAt": "2026-12-20T12:15:31.227Z"
+   "detailFetchedAt": "2026-12-20T17:22:48.192Z"
   },
   {
    "id": "56680",
@@ -2626,16 +2626,16 @@
    "scorers": [
     {
      "name": "Tóth Gellért",
-     "teamId": "27",
-     "goals": 1
+     "goals": 1,
+     "teamId": "27"
     },
     {
      "name": "Sörös Balázs",
-     "teamId": "190",
-     "goals": 1
+     "goals": 1,
+     "teamId": "190"
     }
    ],
-   "detailFetchedAt": "2026-12-19T17:04:37.285Z"
+   "detailFetchedAt": "2026-12-20T17:22:48.192Z"
   }
  ],
  "summaries": [
@@ -2653,7 +2653,7 @@
    "teamId": "30",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Méhes Levente",
+    "name": "Stift Máté Kálmán",
     "goals": 4
    },
    "seasonsCount": 20,

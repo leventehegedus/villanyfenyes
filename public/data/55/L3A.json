@@ -2686,8 +2686,19 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-20T12:15:31.227Z"
+   "scorers": [
+    {
+     "name": "Szabó Zente",
+     "goals": 3,
+     "teamId": "161"
+    },
+    {
+     "name": "Vasas Balázs Barna",
+     "goals": 3,
+     "teamId": "161"
+    }
+   ],
+   "detailFetchedAt": "2026-12-20T17:22:48.192Z"
   },
   {
    "id": "48363",
@@ -2700,7 +2711,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-20T12:15:31.227Z"
+   "detailFetchedAt": "2026-12-20T17:22:48.192Z"
   }
  ],
  "summaries": [
@@ -2788,7 +2799,7 @@
    "teamId": "198",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Kovács Dominik",
+    "name": "Tihanyi Márton",
     "goals": 5
    },
    "seasonsCount": 11,
