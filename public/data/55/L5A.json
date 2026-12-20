@@ -2625,16 +2625,16 @@
    "scorers": [
     {
      "name": "Kelemen Zoltán",
-     "teamId": "19",
-     "goals": 2
+     "goals": 2,
+     "teamId": "19"
     },
     {
      "name": "Kitzinger Tamás",
-     "teamId": "44",
-     "goals": 1
+     "goals": 1,
+     "teamId": "44"
     }
    ],
-   "detailFetchedAt": "2026-12-19T20:11:38.598Z"
+   "detailFetchedAt": "2026-12-20T20:31:21.623Z"
   },
   {
    "id": "57594",
@@ -2683,7 +2683,7 @@
      "teamId": "1562"
     }
    ],
-   "detailFetchedAt": "2026-12-20T12:15:31.227Z"
+   "detailFetchedAt": "2026-12-20T20:31:21.623Z"
   }
  ],
  "summaries": [
