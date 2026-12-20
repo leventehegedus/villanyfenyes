@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L4C",
    "finished": false,
-   "position": 4,
+   "position": 3,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
-    "won": 4,
+    "played": 10,
+    "won": 5,
     "drawn": 1,
     "lost": 4,
-    "goalsFor": 51,
+    "goalsFor": 56,
     "goalsAgainst": 51,
-    "points": 13
+    "points": 16
    }
   }
  ],
@@ -141,17 +141,30 @@
     "goalsAgainst": 5,
     "points": 3
    }
+  },
+  {
+   "teamId": "137",
+   "name": "BCE-PhD GoalBreakers",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 0,
+    "points": 3
+   }
   }
  ],
  "records": {
   "biggestWin": {
    "seasonId": 55,
    "league": "L4C",
-   "matchId": "56581",
-   "kickoff": "2026-09-09T18:00:00.000Z",
-   "opponentId": "101",
-   "goalsFor": 9,
-   "goalsAgainst": 5
+   "matchId": "57643",
+   "kickoff": "2026-12-14T17:00:00.000Z",
+   "opponentId": "137",
+   "goalsFor": 5,
+   "goalsAgainst": 0
   },
   "biggestDefeat": {
    "seasonId": 55,
@@ -237,11 +250,11 @@
    }
   }
  },
- "cleanSheets": 0,
+ "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Hajdu Tibor",

@@ -98,6 +98,7 @@
    "markers": [
     "winStreak",
     "manyGoals",
+    "fewConceded",
     "promotion"
    ]
   },
@@ -2600,7 +2601,7 @@
      "teamId": "1521"
     }
    ],
-   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
+   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
   },
   {
    "id": "57302",
@@ -2615,8 +2616,8 @@
    "scorers": [
     {
      "name": "Bognár Dávid",
-     "goals": 5,
-     "teamId": "34"
+     "teamId": "34",
+     "goals": 5
     }
    ],
    "detailFetchedAt": "2026-12-19T23:23:50.112Z"
@@ -2657,7 +2658,7 @@
    "teamId": "126",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Nagy Ádám",
+    "name": "Ádám Zsuga",
     "goals": 6
    },
    "seasonsCount": 10,
@@ -2677,7 +2678,7 @@
    "teamId": "1471",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Oláh Tamás",
+    "name": "Szabó Tamás",
     "goals": 3
    },
    "seasonsCount": 4,
@@ -2687,7 +2688,7 @@
    "teamId": "34",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Bognár Dávid",
+    "name": "Farkas Márton",
     "goals": 5
    },
    "seasonsCount": 13,
@@ -2697,7 +2698,7 @@
    "teamId": "36",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Fazakas Csaba",
+    "name": "Sziráki Tamás",
     "goals": 5
    },
    "seasonsCount": 5,

@@ -974,8 +974,8 @@
    "name": "Szeszpanyol",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 6,
-   "goalsFor": 55
+   "won": 7,
+   "goalsFor": 63
   },
   {
    "teamId": "45",
@@ -983,7 +983,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 6,
-   "goalsFor": 68
+   "goalsFor": 73
   },
   {
    "teamId": "188",
@@ -1038,8 +1038,8 @@
    "name": "A Polgár Jenő",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 10,
-   "goalsFor": 70
+   "won": 11,
+   "goalsFor": 78
   },
   {
    "teamId": "26",
@@ -1095,7 +1095,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 2,
-   "goalsFor": 47
+   "goalsFor": 50
   },
   {
    "teamId": "98",
@@ -1534,8 +1534,8 @@
    "name": "team miller",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 4,
-   "goalsFor": 51
+   "won": 5,
+   "goalsFor": 56
   },
   {
    "teamId": "1513",
@@ -1722,6 +1722,14 @@
    "goalsFor": 64
   },
   {
+   "teamId": "1493",
+   "name": "Keverton Klub",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 5,
+   "goalsFor": 48
+  },
+  {
    "teamId": "1550",
    "name": "Elmarad FC",
    "titles": 0,
@@ -1738,12 +1746,12 @@
    "goalsFor": 45
   },
   {
-   "teamId": "1493",
-   "name": "Keverton Klub",
+   "teamId": "209",
+   "name": "FC SÖR",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 4,
-   "goalsFor": 42
+   "won": 2,
+   "goalsFor": 37
   },
   {
    "teamId": "44",
@@ -1759,7 +1767,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 3,
-   "goalsFor": 40
+   "goalsFor": 42
   },
   {
    "teamId": "1562",
@@ -1770,20 +1778,12 @@
    "goalsFor": 26
   },
   {
-   "teamId": "209",
-   "name": "FC SÖR",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 1,
-   "goalsFor": 32
-  },
-  {
    "teamId": "120",
    "name": "Massive attack",
    "titles": 0,
    "l1Seasons": 0,
    "won": 2,
-   "goalsFor": 27
+   "goalsFor": 29
   },
   {
    "teamId": "169",
@@ -1798,8 +1798,8 @@
    "name": "Sördögök",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 8,
-   "goalsFor": 65
+   "won": 9,
+   "goalsFor": 75
   },
   {
    "teamId": "228",
@@ -1866,12 +1866,20 @@
    "goalsFor": 26
   },
   {
+   "teamId": "57",
+   "name": "Zomboss",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 3,
+   "goalsFor": 34
+  },
+  {
    "teamId": "1559",
    "name": "Alíz Utca FC",
    "titles": 0,
    "l1Seasons": 0,
    "won": 2,
-   "goalsFor": 40
+   "goalsFor": 46
   },
   {
    "teamId": "1564",
@@ -1880,14 +1888,6 @@
    "l1Seasons": 0,
    "won": 2,
    "goalsFor": 45
-  },
-  {
-   "teamId": "57",
-   "name": "Zomboss",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 2,
-   "goalsFor": 29
   },
   {
    "teamId": "241",
@@ -2026,12 +2026,20 @@
    "goalsFor": 33
   },
   {
+   "teamId": "155",
+   "name": "K FC",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 4,
+   "goalsFor": 45
+  },
+  {
    "teamId": "1522",
    "name": "Kókány És Mókány Bt.",
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
-   "goalsFor": 66
+   "goalsFor": 67
   },
   {
    "teamId": "1484",
@@ -2040,14 +2048,6 @@
    "l1Seasons": 0,
    "won": 4,
    "goalsFor": 40
-  },
-  {
-   "teamId": "155",
-   "name": "K FC",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 3,
-   "goalsFor": 42
   },
   {
    "teamId": "144",
@@ -2086,8 +2086,8 @@
    "name": "Oso FC",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 8,
-   "goalsFor": 60
+   "won": 9,
+   "goalsFor": 67
   },
   {
    "teamId": "1569",
@@ -2110,8 +2110,8 @@
    "name": "EKSCHÖN TÍM",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 5,
-   "goalsFor": 48
+   "won": 6,
+   "goalsFor": 59
   },
   {
    "teamId": "21",
@@ -2135,7 +2135,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
-   "goalsFor": 30
+   "goalsFor": 32
   },
   {
    "teamId": "193",
@@ -2151,7 +2151,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
-   "goalsFor": 44
+   "goalsFor": 49
   },
   {
    "teamId": "63",
@@ -2414,8 +2414,8 @@
    "name": "FC Felvidéki Brazilok",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 4,
-   "goalsFor": 28
+   "won": 5,
+   "goalsFor": 43
   },
   {
    "teamId": "1553",
@@ -2439,7 +2439,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 3,
-   "goalsFor": 33
+   "goalsFor": 35
   },
   {
    "teamId": "164",

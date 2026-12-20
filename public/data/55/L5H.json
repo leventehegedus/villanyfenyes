@@ -146,14 +146,14 @@
   {
    "position": 6,
    "teamId": "232",
-   "played": 10,
-   "won": 5,
+   "played": 11,
+   "won": 6,
    "drawn": 0,
    "lost": 5,
-   "goalsFor": 33,
-   "goalsAgainst": 40,
-   "goalDiff": -7,
-   "points": 15,
+   "goalsFor": 48,
+   "goalsAgainst": 42,
+   "goalDiff": 6,
+   "points": 18,
    "markers": [
     "winStreak"
    ]
@@ -189,17 +189,15 @@
   {
    "position": 9,
    "teamId": "227",
-   "played": 9,
+   "played": 10,
    "won": 3,
    "drawn": 0,
-   "lost": 6,
-   "goalsFor": 33,
-   "goalsAgainst": 52,
-   "goalDiff": -19,
+   "lost": 7,
+   "goalsFor": 35,
+   "goalsAgainst": 67,
+   "goalDiff": -32,
    "points": 9,
-   "markers": [
-    "winStreak"
-   ]
+   "markers": []
   },
   {
    "position": 10,
@@ -228,7 +226,8 @@
    "goalDiff": -23,
    "points": 3,
    "markers": [
-    "lossStreak"
+    "lossStreak",
+    "fewConceded"
    ]
   },
   {
@@ -2291,7 +2290,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
+   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
   },
   {
    "id": "57634",
@@ -2300,9 +2299,9 @@
    "awayTeamId": "232",
    "kickoff": "2026-12-14T19:00:00.000Z",
    "venue": "Bogdánfy_2",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 2,
+   "awayGoals": 15,
+   "status": "played",
    "scorers": [
     {
      "name": "Krahling Illés",
@@ -2330,7 +2329,7 @@
      "teamId": "232"
     }
    ],
-   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
+   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
   },
   {
    "id": "56530",
@@ -2359,7 +2358,7 @@
      "teamId": "1566"
     }
    ],
-   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
+   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
   },
   {
    "id": "57584",
@@ -2372,7 +2371,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
+   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
   },
   {
    "id": "57639",
@@ -2385,7 +2384,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
+   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
   },
   {
    "id": "56778",
@@ -2398,7 +2397,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
+   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
   }
  ],
  "summaries": [
@@ -2460,7 +2459,7 @@
     "goals": 5
    },
    "seasonsCount": 4,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "1553",
@@ -2490,7 +2489,7 @@
     "goals": 5
    },
    "seasonsCount": 16,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "164",
@@ -2506,7 +2505,7 @@
    "teamId": "225",
    "bestLeague": "L5C",
    "topScorer": {
-    "name": "Lenkei Botond",
+    "name": "Kozma Boldizsár",
     "goals": 2
    },
    "seasonsCount": 4,

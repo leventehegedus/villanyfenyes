@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
-    "won": 4,
+    "played": 10,
+    "won": 5,
     "drawn": 0,
     "lost": 5,
-    "goalsFor": 28,
-    "goalsAgainst": 36,
-    "points": 12
+    "goalsFor": 43,
+    "goalsAgainst": 38,
+    "points": 15
    }
   }
  ],
@@ -141,17 +141,30 @@
     "goalsAgainst": 2,
     "points": 3
    }
+  },
+  {
+   "teamId": "227",
+   "name": "Villanyfényes Szépség Das Originals.",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 15,
+    "goalsAgainst": 2,
+    "points": 3
+   }
   }
  ],
  "records": {
   "biggestWin": {
    "seasonId": 55,
    "league": "L5H",
-   "matchId": "56715",
-   "kickoff": "2026-09-16T16:00:00.000Z",
-   "opponentId": "164",
-   "goalsFor": 7,
-   "goalsAgainst": 3
+   "matchId": "57634",
+   "kickoff": "2026-12-14T19:00:00.000Z",
+   "opponentId": "227",
+   "goalsFor": 15,
+   "goalsAgainst": 2
   },
   "biggestDefeat": {
    "seasonId": 55,
@@ -165,16 +178,16 @@
   "highestScoring": {
    "seasonId": 55,
    "league": "L5H",
-   "matchId": "56870",
-   "kickoff": "2026-10-02T18:00:00.000Z",
-   "opponentId": "1563",
-   "goalsFor": 4,
-   "goalsAgainst": 6
+   "matchId": "57634",
+   "kickoff": "2026-12-14T19:00:00.000Z",
+   "opponentId": "227",
+   "goalsFor": 15,
+   "goalsAgainst": 2
   }
  },
  "streaks": {
   "win": {
-   "length": 2,
+   "length": 3,
    "from": {
     "seasonId": 55,
     "league": "L5H",
@@ -187,15 +200,15 @@
    "to": {
     "seasonId": 55,
     "league": "L5H",
-    "matchId": "57518",
-    "kickoff": "2026-12-09T18:00:00.000Z",
-    "opponentId": "225",
-    "goalsFor": 4,
+    "matchId": "57634",
+    "kickoff": "2026-12-14T19:00:00.000Z",
+    "opponentId": "227",
+    "goalsFor": 15,
     "goalsAgainst": 2
    }
   },
   "unbeaten": {
-   "length": 2,
+   "length": 3,
    "from": {
     "seasonId": 55,
     "league": "L5H",
@@ -208,10 +221,10 @@
    "to": {
     "seasonId": 55,
     "league": "L5H",
-    "matchId": "57518",
-    "kickoff": "2026-12-09T18:00:00.000Z",
-    "opponentId": "225",
-    "goalsFor": 4,
+    "matchId": "57634",
+    "kickoff": "2026-12-14T19:00:00.000Z",
+    "opponentId": "227",
+    "goalsFor": 15,
     "goalsAgainst": 2
    }
   },
@@ -240,19 +253,25 @@
  "cleanSheets": 0,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Farkas Bence",
+    "goals": 10,
+    "matches": 5,
+    "hatTricks": 2
+   },
+   {
+    "name": "Németh Zalán Barnabás",
     "goals": 7,
     "matches": 4,
     "hatTricks": 1
    },
    {
-    "name": "Németh Zalán Barnabás",
+    "name": "Krahling Illés",
     "goals": 5,
-    "matches": 3,
+    "matches": 1,
     "hatTricks": 1
    },
    {
@@ -268,6 +287,12 @@
     "hatTricks": 0
    },
    {
+    "name": "Oláh Máté",
+    "goals": 4,
+    "matches": 1,
+    "hatTricks": 1
+   },
+   {
     "name": "Németh Bertalan",
     "goals": 2,
     "matches": 2,
@@ -275,8 +300,8 @@
    },
    {
     "name": "Sali Dávid",
-    "goals": 1,
-    "matches": 1,
+    "goals": 2,
+    "matches": 2,
     "hatTricks": 0
    },
    {

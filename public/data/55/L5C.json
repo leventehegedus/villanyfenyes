@@ -2608,7 +2608,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
+   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
   },
   {
    "id": "57635",
@@ -2660,7 +2660,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
+   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
   },
   {
    "id": "57554",
@@ -2675,33 +2675,33 @@
    "scorers": [
     {
      "name": "Könye Nátán",
-     "goals": 3,
-     "teamId": "132"
+     "teamId": "132",
+     "goals": 3
     },
     {
      "name": "Fátyol Balázs",
-     "goals": 3,
-     "teamId": "132"
+     "teamId": "132",
+     "goals": 3
     },
     {
      "name": "Száller Dániel",
-     "goals": 2,
-     "teamId": "132"
+     "teamId": "132",
+     "goals": 2
     },
     {
      "name": "Varga Bálint",
-     "goals": 1,
-     "teamId": "132"
+     "teamId": "132",
+     "goals": 1
     },
     {
      "name": "Papp Levente",
-     "goals": 1,
-     "teamId": "132"
+     "teamId": "132",
+     "goals": 1
     },
     {
      "name": "Haraszti Barnabás Áron",
-     "goals": 1,
-     "teamId": "1531"
+     "teamId": "1531",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-19T23:23:50.112Z"
@@ -2802,7 +2802,7 @@
    "teamId": "1473",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Tóth Martin",
+    "name": "Szekeres Kornél",
     "goals": 3
    },
    "seasonsCount": 4,

@@ -50,6 +50,11 @@
    "name": "Csendes FIFA"
   },
   {
+   "id": "57",
+   "siteId": 57,
+   "name": "Zomboss"
+  },
+  {
    "id": "1559",
    "siteId": 1559,
    "name": "Alíz Utca FC"
@@ -58,25 +63,20 @@
    "id": "1564",
    "siteId": 1564,
    "name": "Husvilla tona klubb"
-  },
-  {
-   "id": "57",
-   "siteId": 57,
-   "name": "Zomboss"
   }
  ],
  "standings": [
   {
    "position": 1,
    "teamId": "1533",
-   "played": 10,
-   "won": 8,
+   "played": 11,
+   "won": 9,
    "drawn": 0,
    "lost": 2,
-   "goalsFor": 65,
-   "goalsAgainst": 42,
-   "goalDiff": 23,
-   "points": 24,
+   "goalsFor": 75,
+   "goalsAgainst": 48,
+   "goalDiff": 27,
+   "points": 27,
    "markers": [
     "winStreak",
     "manyGoals",
@@ -171,7 +171,9 @@
    "goalsAgainst": 40,
    "goalDiff": -8,
    "points": 14,
-   "markers": []
+   "markers": [
+    "fewConceded"
+   ]
   },
   {
    "position": 8,
@@ -189,13 +191,13 @@
   {
    "position": 9,
    "teamId": "215",
-   "played": 9,
+   "played": 10,
    "won": 3,
    "drawn": 1,
-   "lost": 5,
+   "lost": 6,
    "goalsFor": 26,
-   "goalsAgainst": 28,
-   "goalDiff": -2,
+   "goalsAgainst": 33,
+   "goalDiff": -7,
    "points": 10,
    "markers": [
     "fewConceded"
@@ -203,19 +205,34 @@
   },
   {
    "position": 10,
-   "teamId": "1559",
-   "played": 10,
-   "won": 2,
-   "drawn": 2,
-   "lost": 6,
-   "goalsFor": 40,
-   "goalsAgainst": 55,
-   "goalDiff": -15,
-   "points": 8,
+   "teamId": "57",
+   "played": 11,
+   "won": 3,
+   "drawn": 0,
+   "lost": 8,
+   "goalsFor": 34,
+   "goalsAgainst": 62,
+   "goalDiff": -28,
+   "points": 9,
    "markers": []
   },
   {
    "position": 11,
+   "teamId": "1559",
+   "played": 11,
+   "won": 2,
+   "drawn": 2,
+   "lost": 7,
+   "goalsFor": 46,
+   "goalsAgainst": 65,
+   "goalDiff": -19,
+   "points": 8,
+   "markers": [
+    "lossStreak"
+   ]
+  },
+  {
+   "position": 12,
    "teamId": "1564",
    "played": 11,
    "won": 2,
@@ -225,21 +242,6 @@
    "goalsAgainst": 55,
    "goalDiff": -10,
    "points": 7,
-   "markers": [
-    "lossStreak"
-   ]
-  },
-  {
-   "position": 12,
-   "teamId": "57",
-   "played": 10,
-   "won": 2,
-   "drawn": 0,
-   "lost": 8,
-   "goalsFor": 29,
-   "goalsAgainst": 62,
-   "goalDiff": -33,
-   "points": 6,
    "markers": [
     "lossStreak"
    ]
@@ -2473,9 +2475,9 @@
    "awayTeamId": "215",
    "kickoff": "2026-12-14T19:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 5,
+   "awayGoals": 0,
+   "status": "played",
    "scorers": [
     {
      "name": "Takács Dániel András",
@@ -2488,7 +2490,7 @@
      "teamId": "57"
     }
    ],
-   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
+   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
   },
   {
    "id": "57631",
@@ -2497,9 +2499,9 @@
    "awayTeamId": "1559",
    "kickoff": "2026-12-14T20:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 10,
+   "awayGoals": 6,
+   "status": "played",
    "scorers": [
     {
      "name": "Felszner Márk",
@@ -2537,7 +2539,7 @@
      "teamId": "1559"
     }
    ],
-   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
+   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
   },
   {
    "id": "57622",
@@ -2556,7 +2558,7 @@
      "teamId": "228"
     }
    ],
-   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
+   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
   },
   {
    "id": "56698",
@@ -2575,7 +2577,7 @@
      "teamId": "58"
     }
    ],
-   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
+   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
   }
  ],
  "summaries": [
@@ -2587,7 +2589,7 @@
     "goals": 6
    },
    "seasonsCount": 2,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "228",
@@ -2667,17 +2669,27 @@
     "goals": 3
    },
    "seasonsCount": 30,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
+  },
+  {
+   "teamId": "57",
+   "bestLeague": "L4B",
+   "topScorer": {
+    "name": "Takács Dániel András",
+    "goals": 4
+   },
+   "seasonsCount": 23,
+   "matchesPlayed": 11
   },
   {
    "teamId": "1559",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Loósz Benedek",
+    "name": "Budai Bálint",
     "goals": 3
    },
    "seasonsCount": 1,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "1564",
@@ -2688,16 +2700,6 @@
    },
    "seasonsCount": 1,
    "matchesPlayed": 11
-  },
-  {
-   "teamId": "57",
-   "bestLeague": "L4B",
-   "topScorer": {
-    "name": "Takács Dániel András",
-    "goals": 4
-   },
-   "seasonsCount": 23,
-   "matchesPlayed": 10
   }
  ]
 }

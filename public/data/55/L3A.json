@@ -69,14 +69,14 @@
   {
    "position": 1,
    "teamId": "1480",
-   "played": 10,
-   "won": 10,
+   "played": 11,
+   "won": 11,
    "drawn": 0,
    "lost": 0,
-   "goalsFor": 70,
-   "goalsAgainst": 32,
-   "goalDiff": 38,
-   "points": 30,
+   "goalsFor": 78,
+   "goalsAgainst": 35,
+   "goalDiff": 43,
+   "points": 33,
    "markers": [
     "winStreak",
     "manyGoals",
@@ -130,8 +130,7 @@
    "goalDiff": 9,
    "points": 18,
    "markers": [
-    "lossStreak",
-    "manyGoals"
+    "lossStreak"
    ]
   },
   {
@@ -239,13 +238,13 @@
   {
    "position": 12,
    "teamId": "208",
-   "played": 10,
+   "played": 11,
    "won": 2,
    "drawn": 0,
-   "lost": 8,
-   "goalsFor": 51,
-   "goalsAgainst": 67,
-   "goalDiff": -16,
+   "lost": 9,
+   "goalsFor": 54,
+   "goalsAgainst": 75,
+   "goalDiff": -21,
    "points": 6,
    "markers": [
     "relegation"
@@ -2616,9 +2615,9 @@
    "awayTeamId": "1480",
    "kickoff": "2026-12-14T20:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 3,
+   "awayGoals": 8,
+   "status": "played",
    "scorers": [
     {
      "name": "Popucza Mihály",
@@ -2641,7 +2640,7 @@
      "teamId": "1480"
     }
    ],
-   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
+   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
   },
   {
    "id": "57605",
@@ -2688,7 +2687,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
+   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
   },
   {
    "id": "48363",
@@ -2701,7 +2700,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
+   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
   }
  ],
  "summaries": [
@@ -2713,7 +2712,7 @@
     "goals": 15
    },
    "seasonsCount": 3,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "26",
@@ -2823,7 +2822,7 @@
     "goals": 6
    },
    "seasonsCount": 24,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   }
  ]
 }

@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
-    "won": 5,
+    "played": 11,
+    "won": 6,
     "drawn": 2,
     "lost": 3,
-    "goalsFor": 48,
-    "goalsAgainst": 40,
-    "points": 17
+    "goalsFor": 59,
+    "goalsAgainst": 45,
+    "points": 20
    }
   }
  ],
@@ -154,17 +154,30 @@
     "goalsAgainst": 3,
     "points": 3
    }
+  },
+  {
+   "teamId": "1532",
+   "name": "Team 5",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 11,
+    "goalsAgainst": 5,
+    "points": 3
+   }
   }
  ],
  "records": {
   "biggestWin": {
    "seasonId": 55,
    "league": "L5E",
-   "matchId": "56978",
-   "kickoff": "2026-10-12T18:00:00.000Z",
-   "opponentId": "1571",
-   "goalsFor": 4,
-   "goalsAgainst": 0
+   "matchId": "57644",
+   "kickoff": "2026-12-14T20:00:00.000Z",
+   "opponentId": "1532",
+   "goalsFor": 11,
+   "goalsAgainst": 5
   },
   "biggestDefeat": {
    "seasonId": 55,
@@ -178,11 +191,11 @@
   "highestScoring": {
    "seasonId": 55,
    "league": "L5E",
-   "matchId": "57264",
-   "kickoff": "2026-11-09T19:00:00.000Z",
-   "opponentId": "163",
-   "goalsFor": 5,
-   "goalsAgainst": 8
+   "matchId": "57644",
+   "kickoff": "2026-12-14T20:00:00.000Z",
+   "opponentId": "1532",
+   "goalsFor": 11,
+   "goalsAgainst": 5
   }
  },
  "streaks": {
@@ -191,20 +204,20 @@
    "from": {
     "seasonId": 55,
     "league": "L5E",
-    "matchId": "56978",
-    "kickoff": "2026-10-12T18:00:00.000Z",
-    "opponentId": "1571",
-    "goalsFor": 4,
-    "goalsAgainst": 0
+    "matchId": "57507",
+    "kickoff": "2026-12-07T18:00:00.000Z",
+    "opponentId": "193",
+    "goalsFor": 6,
+    "goalsAgainst": 3
    },
    "to": {
     "seasonId": 55,
     "league": "L5E",
-    "matchId": "57088",
-    "kickoff": "2026-10-28T18:00:00.000Z",
-    "opponentId": "63",
-    "goalsFor": 4,
-    "goalsAgainst": 1
+    "matchId": "57644",
+    "kickoff": "2026-12-14T20:00:00.000Z",
+    "opponentId": "1532",
+    "goalsFor": 11,
+    "goalsAgainst": 5
    }
   },
   "unbeaten": {
@@ -253,25 +266,37 @@
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Le Ngoc Thai",
-    "goals": 11,
-    "matches": 6,
+    "goals": 13,
+    "matches": 7,
     "hatTricks": 2
    },
    {
     "name": "Kányádi Richárd",
-    "goals": 10,
-    "matches": 5,
+    "goals": 11,
+    "matches": 6,
     "hatTricks": 1
    },
    {
     "name": "Katus Dávid Márk",
-    "goals": 6,
-    "matches": 4,
+    "goals": 7,
+    "matches": 5,
+    "hatTricks": 0
+   },
+   {
+    "name": "Tasi Zsombor",
+    "goals": 5,
+    "matches": 3,
+    "hatTricks": 0
+   },
+   {
+    "name": "Biró Bence",
+    "goals": 4,
+    "matches": 3,
     "hatTricks": 0
    },
    {
@@ -281,14 +306,8 @@
     "hatTricks": 0
    },
    {
-    "name": "Tasi Zsombor",
+    "name": "Aradi Péter István",
     "goals": 3,
-    "matches": 2,
-    "hatTricks": 0
-   },
-   {
-    "name": "Biró Bence",
-    "goals": 2,
     "matches": 2,
     "hatTricks": 0
    },
@@ -307,12 +326,6 @@
    {
     "name": "Scholtz Bálint András",
     "goals": 2,
-    "matches": 1,
-    "hatTricks": 0
-   },
-   {
-    "name": "Aradi Péter István",
-    "goals": 1,
     "matches": 1,
     "hatTricks": 0
    },

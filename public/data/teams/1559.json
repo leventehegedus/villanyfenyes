@@ -10,16 +10,16 @@
    "label": "2026 - Ősz",
    "league": "L5B",
    "finished": false,
-   "position": 10,
+   "position": 11,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 2,
     "drawn": 2,
-    "lost": 6,
-    "goalsFor": 40,
-    "goalsAgainst": 55,
+    "lost": 7,
+    "goalsFor": 46,
+    "goalsAgainst": 65,
     "points": 8
    }
   }
@@ -154,6 +154,19 @@
     "goalsAgainst": 8,
     "points": 0
    }
+  },
+  {
+   "teamId": "1533",
+   "name": "Sördögök",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 6,
+    "goalsAgainst": 10,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -253,9 +266,15 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
+   {
+    "name": "Budai Bálint",
+    "goals": 10,
+    "matches": 6,
+    "hatTricks": 1
+   },
    {
     "name": "Hudi Martin",
     "goals": 9,
@@ -263,16 +282,16 @@
     "hatTricks": 1
    },
    {
-    "name": "Budai Bálint",
-    "goals": 8,
-    "matches": 5,
-    "hatTricks": 1
+    "name": "Vámosi Márk",
+    "goals": 9,
+    "matches": 4,
+    "hatTricks": 2
    },
    {
-    "name": "Vámosi Márk",
-    "goals": 7,
-    "matches": 3,
-    "hatTricks": 2
+    "name": "Koszorús Dániel",
+    "goals": 3,
+    "matches": 1,
+    "hatTricks": 1
    },
    {
     "name": "Loósz Benedek",

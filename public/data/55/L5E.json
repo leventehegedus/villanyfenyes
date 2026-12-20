@@ -69,14 +69,14 @@
   {
    "position": 1,
    "teamId": "1486",
-   "played": 10,
-   "won": 9,
+   "played": 11,
+   "won": 10,
    "drawn": 0,
    "lost": 1,
-   "goalsFor": 65,
-   "goalsAgainst": 24,
-   "goalDiff": 41,
-   "points": 27,
+   "goalsFor": 72,
+   "goalsAgainst": 26,
+   "goalDiff": 46,
+   "points": 30,
    "markers": [
     "manyGoals",
     "fewConceded",
@@ -119,15 +119,17 @@
   {
    "position": 4,
    "teamId": "171",
-   "played": 10,
-   "won": 5,
+   "played": 11,
+   "won": 6,
    "drawn": 2,
    "lost": 3,
-   "goalsFor": 48,
-   "goalsAgainst": 40,
-   "goalDiff": 8,
-   "points": 17,
-   "markers": []
+   "goalsFor": 59,
+   "goalsAgainst": 45,
+   "goalDiff": 14,
+   "points": 20,
+   "markers": [
+    "winStreak"
+   ]
   },
   {
    "position": 5,
@@ -162,13 +164,13 @@
   {
    "position": 7,
    "teamId": "1571",
-   "played": 10,
+   "played": 11,
    "won": 5,
    "drawn": 0,
-   "lost": 5,
-   "goalsFor": 34,
-   "goalsAgainst": 41,
-   "goalDiff": -7,
+   "lost": 6,
+   "goalsFor": 36,
+   "goalsAgainst": 48,
+   "goalDiff": -12,
    "points": 15,
    "markers": [
     "lossStreak"
@@ -190,13 +192,13 @@
   {
    "position": 9,
    "teamId": "1532",
-   "played": 10,
+   "played": 11,
    "won": 4,
    "drawn": 1,
-   "lost": 5,
-   "goalsFor": 46,
-   "goalsAgainst": 60,
-   "goalDiff": -14,
+   "lost": 6,
+   "goalsFor": 51,
+   "goalsAgainst": 71,
+   "goalDiff": -20,
    "points": 13,
    "markers": []
   },
@@ -2477,9 +2479,9 @@
    "awayTeamId": "1571",
    "kickoff": "2026-12-14T19:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 7,
+   "awayGoals": 2,
+   "status": "played",
    "scorers": [
     {
      "name": "Hanyecz Péter",
@@ -2517,7 +2519,7 @@
      "teamId": "1571"
     }
    ],
-   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
+   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
   },
   {
    "id": "57644",
@@ -2526,9 +2528,9 @@
    "awayTeamId": "1532",
    "kickoff": "2026-12-14T20:00:00.000Z",
    "venue": "Bogdánfy_2",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 11,
+   "awayGoals": 5,
+   "status": "played",
    "scorers": [
     {
      "name": "Aradi Péter István",
@@ -2561,7 +2563,7 @@
      "teamId": "171"
     }
    ],
-   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
+   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
   },
   {
    "id": "57608",
@@ -2595,7 +2597,7 @@
      "teamId": "21"
     }
    ],
-   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
+   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
   },
   {
    "id": "57601",
@@ -2624,7 +2626,7 @@
      "teamId": "63"
     }
    ],
-   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
+   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
   },
   {
    "id": "57615",
@@ -2663,7 +2665,7 @@
      "teamId": "163"
     }
    ],
-   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
+   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
   }
  ],
  "summaries": [
@@ -2675,7 +2677,7 @@
     "goals": 6
    },
    "seasonsCount": 3,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "1569",
@@ -2705,7 +2707,7 @@
     "goals": 5
    },
    "seasonsCount": 10,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "21",
@@ -2731,11 +2733,11 @@
    "teamId": "1571",
    "bestLeague": "L5E",
    "topScorer": {
-    "name": "Németh Keve Marcell",
+    "name": "Benczik-Hrncsár Áron",
     "goals": 2
    },
    "seasonsCount": 1,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "193",
@@ -2755,7 +2757,7 @@
     "goals": 3
    },
    "seasonsCount": 2,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "63",

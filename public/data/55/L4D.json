@@ -97,6 +97,7 @@
    "markers": [
     "winStreak",
     "manyGoals",
+    "fewConceded",
     "promotion"
    ]
   },
@@ -112,7 +113,8 @@
    "goalDiff": 23,
    "points": 18,
    "markers": [
-    "manyGoals"
+    "manyGoals",
+    "fewConceded"
    ]
   },
   {
@@ -2800,7 +2802,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
+   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
   },
   {
    "id": "57642",

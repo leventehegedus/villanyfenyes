@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": "promotion",
    "totals": {
-    "played": 10,
-    "won": 10,
+    "played": 11,
+    "won": 11,
     "drawn": 0,
     "lost": 0,
-    "goalsFor": 70,
-    "goalsAgainst": 32,
-    "points": 30
+    "goalsFor": 78,
+    "goalsAgainst": 35,
+    "points": 33
    }
   }
  ],
@@ -154,6 +154,19 @@
     "goalsAgainst": 2,
     "points": 3
    }
+  },
+  {
+   "teamId": "208",
+   "name": "PÉNISZ LAND",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 8,
+    "goalsAgainst": 3,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -179,7 +192,7 @@
  },
  "streaks": {
   "win": {
-   "length": 10,
+   "length": 11,
    "from": {
     "seasonId": 55,
     "league": "L3A",
@@ -192,15 +205,15 @@
    "to": {
     "seasonId": 55,
     "league": "L3A",
-    "matchId": "57519",
-    "kickoff": "2026-12-07T18:00:00.000Z",
-    "opponentId": "82",
-    "goalsFor": 5,
-    "goalsAgainst": 2
+    "matchId": "57632",
+    "kickoff": "2026-12-14T20:00:00.000Z",
+    "opponentId": "208",
+    "goalsFor": 8,
+    "goalsAgainst": 3
    }
   },
   "unbeaten": {
-   "length": 10,
+   "length": 11,
    "from": {
     "seasonId": 55,
     "league": "L3A",
@@ -213,11 +226,11 @@
    "to": {
     "seasonId": 55,
     "league": "L3A",
-    "matchId": "57519",
-    "kickoff": "2026-12-07T18:00:00.000Z",
-    "opponentId": "82",
-    "goalsFor": 5,
-    "goalsAgainst": 2
+    "matchId": "57632",
+    "kickoff": "2026-12-14T20:00:00.000Z",
+    "opponentId": "208",
+    "goalsFor": 8,
+    "goalsAgainst": 3
    }
   },
   "loss": null
@@ -225,8 +238,8 @@
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Vizkeleti Alex",
@@ -236,14 +249,20 @@
    },
    {
     "name": "Molnár Martin",
-    "goals": 13,
-    "matches": 8,
+    "goals": 15,
+    "matches": 9,
+    "hatTricks": 1
+   },
+   {
+    "name": "Popucza Mihály",
+    "goals": 10,
+    "matches": 6,
     "hatTricks": 1
    },
    {
     "name": "Nagy Patrik",
-    "goals": 8,
-    "matches": 6,
+    "goals": 9,
+    "matches": 7,
     "hatTricks": 0
    },
    {
@@ -259,12 +278,6 @@
     "hatTricks": 1
    },
    {
-    "name": "Popucza Mihály",
-    "goals": 6,
-    "matches": 5,
-    "hatTricks": 0
-   },
-   {
     "name": "Varga Roland",
     "goals": 5,
     "matches": 5,
@@ -272,8 +285,8 @@
    },
    {
     "name": "Dudaszeg Tamás",
-    "goals": 1,
-    "matches": 1,
+    "goals": 2,
+    "matches": 2,
     "hatTricks": 0
    },
    {

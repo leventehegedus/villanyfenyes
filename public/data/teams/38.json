@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L2A",
    "finished": false,
-   "position": 3,
+   "position": 2,
    "teamsInLeague": 12,
-   "marker": null,
+   "marker": "promotion",
    "totals": {
-    "played": 7,
-    "won": 6,
+    "played": 8,
+    "won": 7,
     "drawn": 0,
     "lost": 1,
-    "goalsFor": 55,
-    "goalsAgainst": 27,
-    "points": 18
+    "goalsFor": 63,
+    "goalsAgainst": 32,
+    "points": 21
    }
   }
  ],
@@ -113,6 +113,19 @@
     "lost": 0,
     "goalsFor": 5,
     "goalsAgainst": 4,
+    "points": 3
+   }
+  },
+  {
+   "teamId": "45",
+   "name": "National Sechs",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 8,
+    "goalsAgainst": 5,
     "points": 3
    }
   }
@@ -214,25 +227,25 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
+  "playedMatches": 8,
+  "coveredMatches": 8,
   "rows": [
    {
     "name": "Erdei Krisztián",
-    "goals": 15,
-    "matches": 7,
-    "hatTricks": 1
+    "goals": 18,
+    "matches": 8,
+    "hatTricks": 2
    },
    {
     "name": "Lakatos István Levente",
-    "goals": 13,
-    "matches": 7,
+    "goals": 14,
+    "matches": 8,
     "hatTricks": 2
    },
    {
     "name": "Tálas Artúr",
-    "goals": 8,
-    "matches": 6,
+    "goals": 10,
+    "matches": 7,
     "hatTricks": 0
    },
    {
@@ -249,14 +262,14 @@
    },
    {
     "name": "Pesti Ádám",
-    "goals": 3,
-    "matches": 3,
+    "goals": 4,
+    "matches": 4,
     "hatTricks": 0
    },
    {
     "name": "Hajas Ádám",
-    "goals": 2,
-    "matches": 2,
+    "goals": 3,
+    "matches": 3,
     "hatTricks": 0
    },
    {

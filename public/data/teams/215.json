@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 3,
     "drawn": 1,
-    "lost": 5,
+    "lost": 6,
     "goalsFor": 26,
-    "goalsAgainst": 28,
+    "goalsAgainst": 33,
     "points": 10
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 1,
     "points": 3
    }
+  },
+  {
+   "teamId": "57",
+   "name": "Zomboss",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 0,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -156,10 +169,10 @@
   "biggestDefeat": {
    "seasonId": 55,
    "league": "L5B",
-   "matchId": "57232",
-   "kickoff": "2026-11-11T18:00:00.000Z",
-   "opponentId": "125",
-   "goalsFor": 2,
+   "matchId": "56674",
+   "kickoff": "2026-12-14T19:00:00.000Z",
+   "opponentId": "57",
+   "goalsFor": 0,
    "goalsAgainst": 5
   },
   "highestScoring": {
@@ -238,10 +251,10 @@
   }
  },
  "cleanSheets": 0,
- "failedToScore": 0,
+ "failedToScore": 1,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Matyi Bálint",

@@ -15,14 +15,14 @@
    "name": "Squadra"
   },
   {
-   "id": "153",
-   "siteId": 153,
-   "name": "Selecao"
-  },
-  {
    "id": "47",
    "siteId": 47,
    "name": "team miller"
+  },
+  {
+   "id": "153",
+   "siteId": 153,
+   "name": "Selecao"
   },
   {
    "id": "1513",
@@ -102,6 +102,22 @@
   },
   {
    "position": 3,
+   "teamId": "47",
+   "played": 11,
+   "won": 6,
+   "drawn": 1,
+   "lost": 4,
+   "goalsFor": 62,
+   "goalsAgainst": 55,
+   "goalDiff": 7,
+   "points": 19,
+   "markers": [
+    "winStreak",
+    "manyGoals"
+   ]
+  },
+  {
+   "position": 4,
    "teamId": "153",
    "played": 10,
    "won": 6,
@@ -111,20 +127,9 @@
    "goalsAgainst": 40,
    "goalDiff": 17,
    "points": 18,
-   "markers": []
-  },
-  {
-   "position": 4,
-   "teamId": "47",
-   "played": 10,
-   "won": 5,
-   "drawn": 1,
-   "lost": 4,
-   "goalsFor": 57,
-   "goalsAgainst": 55,
-   "goalDiff": 2,
-   "points": 16,
-   "markers": []
+   "markers": [
+    "fewConceded"
+   ]
   },
   {
    "position": 5,
@@ -199,6 +204,7 @@
    "goalDiff": -8,
    "points": 13,
    "markers": [
+    "fewConceded",
     "relegation"
    ]
   },
@@ -236,13 +242,13 @@
   {
    "position": 12,
    "teamId": "137",
-   "played": 10,
+   "played": 11,
    "won": 0,
    "drawn": 0,
-   "lost": 10,
+   "lost": 11,
    "goalsFor": 24,
-   "goalsAgainst": 59,
-   "goalDiff": -35,
+   "goalsAgainst": 64,
+   "goalDiff": -40,
    "points": 0,
    "markers": [
     "lossStreak",
@@ -2544,11 +2550,11 @@
    "awayTeamId": "137",
    "kickoff": "2026-12-14T17:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 5,
+   "awayGoals": 0,
+   "status": "played",
    "scorers": [],
-   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
+   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
   },
   {
    "id": "57590",
@@ -2616,7 +2622,7 @@
      "teamId": "1504"
     }
    ],
-   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
+   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
   },
   {
    "id": "57609",
@@ -2640,7 +2646,7 @@
      "teamId": "153"
     }
    ],
-   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
+   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
   }
  ],
  "summaries": [
@@ -2665,16 +2671,6 @@
    "matchesPlayed": 11
   },
   {
-   "teamId": "153",
-   "bestLeague": null,
-   "topScorer": {
-    "name": "Ürmös Zoltán",
-    "goals": 4
-   },
-   "seasonsCount": 35,
-   "matchesPlayed": 10
-  },
-  {
    "teamId": "47",
    "bestLeague": "L3A",
    "topScorer": {
@@ -2682,6 +2678,16 @@
     "goals": 5
    },
    "seasonsCount": 26,
+   "matchesPlayed": 11
+  },
+  {
+   "teamId": "153",
+   "bestLeague": null,
+   "topScorer": {
+    "name": "Ürmös Zoltán",
+    "goals": 4
+   },
+   "seasonsCount": 35,
    "matchesPlayed": 10
   },
   {
@@ -2762,7 +2768,7 @@
     "goals": 5
    },
    "seasonsCount": 7,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   }
  ]
 }

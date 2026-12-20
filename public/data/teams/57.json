@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L5B",
    "finished": false,
-   "position": 12,
+   "position": 10,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
-    "won": 2,
+    "played": 11,
+    "won": 3,
     "drawn": 0,
     "lost": 8,
-    "goalsFor": 29,
+    "goalsFor": 34,
     "goalsAgainst": 62,
-    "points": 6
+    "points": 9
    }
   }
  ],
@@ -154,17 +154,30 @@
     "goalsAgainst": 4,
     "points": 0
    }
+  },
+  {
+   "teamId": "215",
+   "name": "Csendes FIFA",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 0,
+    "points": 3
+   }
   }
  ],
  "records": {
   "biggestWin": {
    "seasonId": 55,
    "league": "L5B",
-   "matchId": "56646",
-   "kickoff": "2026-09-11T18:00:00.000Z",
-   "opponentId": "1564",
+   "matchId": "56674",
+   "kickoff": "2026-12-14T19:00:00.000Z",
+   "opponentId": "215",
    "goalsFor": 5,
-   "goalsAgainst": 4
+   "goalsAgainst": 0
   },
   "biggestDefeat": {
    "seasonId": 55,
@@ -191,20 +204,20 @@
    "from": {
     "seasonId": 55,
     "league": "L5B",
-    "matchId": "56646",
-    "kickoff": "2026-09-11T18:00:00.000Z",
-    "opponentId": "1564",
+    "matchId": "56674",
+    "kickoff": "2026-12-14T19:00:00.000Z",
+    "opponentId": "215",
     "goalsFor": 5,
-    "goalsAgainst": 4
+    "goalsAgainst": 0
    },
    "to": {
     "seasonId": 55,
     "league": "L5B",
-    "matchId": "56646",
-    "kickoff": "2026-09-11T18:00:00.000Z",
-    "opponentId": "1564",
+    "matchId": "56674",
+    "kickoff": "2026-12-14T19:00:00.000Z",
+    "opponentId": "215",
     "goalsFor": 5,
-    "goalsAgainst": 4
+    "goalsAgainst": 0
    }
   },
   "unbeaten": {
@@ -212,20 +225,20 @@
    "from": {
     "seasonId": 55,
     "league": "L5B",
-    "matchId": "56646",
-    "kickoff": "2026-09-11T18:00:00.000Z",
-    "opponentId": "1564",
+    "matchId": "56674",
+    "kickoff": "2026-12-14T19:00:00.000Z",
+    "opponentId": "215",
     "goalsFor": 5,
-    "goalsAgainst": 4
+    "goalsAgainst": 0
    },
    "to": {
     "seasonId": 55,
     "league": "L5B",
-    "matchId": "56646",
-    "kickoff": "2026-09-11T18:00:00.000Z",
-    "opponentId": "1564",
+    "matchId": "56674",
+    "kickoff": "2026-12-14T19:00:00.000Z",
+    "opponentId": "215",
     "goalsFor": 5,
-    "goalsAgainst": 4
+    "goalsAgainst": 0
    }
   },
   "loss": {
@@ -250,12 +263,18 @@
    }
   }
  },
- "cleanSheets": 0,
+ "cleanSheets": 1,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
+   {
+    "name": "Tóth Gergely",
+    "goals": 6,
+    "matches": 4,
+    "hatTricks": 0
+   },
    {
     "name": "Lakatos Márk",
     "goals": 4,
@@ -263,10 +282,10 @@
     "hatTricks": 0
    },
    {
-    "name": "Tóth Gergely",
+    "name": "Takács Dániel András",
     "goals": 4,
-    "matches": 3,
-    "hatTricks": 0
+    "matches": 2,
+    "hatTricks": 1
    },
    {
     "name": "Burkovits András",
@@ -276,12 +295,6 @@
    },
    {
     "name": "Kovacsics Gábor",
-    "goals": 1,
-    "matches": 1,
-    "hatTricks": 0
-   },
-   {
-    "name": "Takács Dániel András",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0

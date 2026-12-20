@@ -10,14 +10,14 @@
    "name": "FC Gyulai Kolbászok powered by Vácszentlászló SC"
   },
   {
-   "id": "139",
-   "siteId": 139,
-   "name": "Inteam CF"
-  },
-  {
    "id": "38",
    "siteId": 38,
    "name": "Szeszpanyol"
+  },
+  {
+   "id": "139",
+   "siteId": 139,
+   "name": "Inteam CF"
   },
   {
    "id": "45",
@@ -84,6 +84,24 @@
   },
   {
    "position": 2,
+   "teamId": "38",
+   "played": 9,
+   "won": 8,
+   "drawn": 0,
+   "lost": 1,
+   "goalsFor": 76,
+   "goalsAgainst": 36,
+   "goalDiff": 40,
+   "points": 24,
+   "markers": [
+    "winStreak",
+    "manyGoals",
+    "fewConceded",
+    "promotion"
+   ]
+  },
+  {
+   "position": 3,
    "teamId": "139",
    "played": 10,
    "won": 8,
@@ -95,37 +113,19 @@
    "points": 24,
    "markers": [
     "winStreak",
-    "manyGoals",
-    "promotion"
-   ]
-  },
-  {
-   "position": 3,
-   "teamId": "38",
-   "played": 8,
-   "won": 7,
-   "drawn": 0,
-   "lost": 1,
-   "goalsFor": 68,
-   "goalsAgainst": 31,
-   "goalDiff": 37,
-   "points": 21,
-   "markers": [
-    "winStreak",
-    "manyGoals",
-    "fewConceded"
+    "manyGoals"
    ]
   },
   {
    "position": 4,
    "teamId": "45",
-   "played": 10,
+   "played": 11,
    "won": 6,
    "drawn": 1,
-   "lost": 3,
-   "goalsFor": 68,
-   "goalsAgainst": 46,
-   "goalDiff": 22,
+   "lost": 4,
+   "goalsFor": 73,
+   "goalsAgainst": 54,
+   "goalDiff": 19,
    "points": 19,
    "markers": [
     "lossStreak",
@@ -2424,9 +2424,9 @@
    "awayTeamId": "45",
    "kickoff": "2026-12-14T18:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 8,
+   "awayGoals": 5,
+   "status": "played",
    "scorers": [
     {
      "name": "Erdei Krisztián",
@@ -2454,7 +2454,7 @@
      "teamId": "38"
     }
    ],
-   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
+   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
   },
   {
    "id": "57618",
@@ -2467,7 +2467,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
+   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
   },
   {
    "id": "57624",
@@ -2480,7 +2480,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
+   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
   },
   {
    "id": "57587",
@@ -2514,7 +2514,7 @@
      "teamId": "170"
     }
    ],
-   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
+   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
   },
   {
    "id": "57646",
@@ -2527,7 +2527,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
+   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
   },
   {
    "id": "57600",
@@ -2556,7 +2556,7 @@
      "teamId": "38"
     }
    ],
-   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
+   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
   }
  ],
  "summaries": [
@@ -2571,6 +2571,16 @@
    "matchesPlayed": 10
   },
   {
+   "teamId": "38",
+   "bestLeague": "L2A",
+   "topScorer": {
+    "name": "Erdei Krisztián",
+    "goals": 7
+   },
+   "seasonsCount": 13,
+   "matchesPlayed": 9
+  },
+  {
    "teamId": "139",
    "bestLeague": "L1",
    "topScorer": {
@@ -2581,16 +2591,6 @@
    "matchesPlayed": 10
   },
   {
-   "teamId": "38",
-   "bestLeague": "L2A",
-   "topScorer": {
-    "name": "Erdei Krisztián",
-    "goals": 7
-   },
-   "seasonsCount": 13,
-   "matchesPlayed": 8
-  },
-  {
    "teamId": "45",
    "bestLeague": "L2A",
    "topScorer": {
@@ -2598,7 +2598,7 @@
     "goals": 6
    },
    "seasonsCount": 19,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "115",

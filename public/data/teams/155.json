@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L5D",
    "finished": false,
-   "position": 8,
+   "position": 6,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
-    "won": 3,
+    "played": 11,
+    "won": 4,
     "drawn": 2,
     "lost": 5,
-    "goalsFor": 42,
-    "goalsAgainst": 65,
-    "points": 11
+    "goalsFor": 45,
+    "goalsAgainst": 66,
+    "points": 14
    }
   }
  ],
@@ -154,6 +154,19 @@
     "goalsAgainst": 0,
     "points": 3
    }
+  },
+  {
+   "teamId": "1522",
+   "name": "Kókány És Mókány Bt.",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 3,
+    "goalsAgainst": 1,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -187,7 +200,7 @@
  },
  "streaks": {
   "win": {
-   "length": 1,
+   "length": 2,
    "from": {
     "seasonId": 55,
     "league": "L5D",
@@ -200,15 +213,15 @@
    "to": {
     "seasonId": 55,
     "league": "L5D",
-    "matchId": "57548",
-    "kickoff": "2026-12-08T17:00:00.000Z",
-    "opponentId": "1484",
-    "goalsFor": 5,
-    "goalsAgainst": 0
+    "matchId": "57588",
+    "kickoff": "2026-12-14T18:00:00.000Z",
+    "opponentId": "1522",
+    "goalsFor": 3,
+    "goalsAgainst": 1
    }
   },
   "unbeaten": {
-   "length": 2,
+   "length": 3,
    "from": {
     "seasonId": 55,
     "league": "L5D",
@@ -221,11 +234,11 @@
    "to": {
     "seasonId": 55,
     "league": "L5D",
-    "matchId": "57548",
-    "kickoff": "2026-12-08T17:00:00.000Z",
-    "opponentId": "1484",
-    "goalsFor": 5,
-    "goalsAgainst": 0
+    "matchId": "57588",
+    "kickoff": "2026-12-14T18:00:00.000Z",
+    "opponentId": "1522",
+    "goalsFor": 3,
+    "goalsAgainst": 1
    }
   },
   "loss": {
@@ -253,8 +266,8 @@
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Fehér Bálint",

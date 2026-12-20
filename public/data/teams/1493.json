@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L5A",
    "finished": false,
-   "position": 6,
+   "position": 4,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 7,
-    "won": 4,
+    "played": 8,
+    "won": 5,
     "drawn": 0,
     "lost": 3,
-    "goalsFor": 42,
-    "goalsAgainst": 32,
-    "points": 12
+    "goalsFor": 48,
+    "goalsAgainst": 34,
+    "points": 15
    }
   }
  ],
@@ -113,6 +113,19 @@
     "lost": 0,
     "goalsFor": 9,
     "goalsAgainst": 6,
+    "points": 3
+   }
+  },
+  {
+   "teamId": "56",
+   "name": "ZártOsztály",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 6,
+    "goalsAgainst": 2,
     "points": 3
    }
   }
@@ -214,8 +227,8 @@
  "cleanSheets": 0,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
+  "playedMatches": 8,
+  "coveredMatches": 8,
   "rows": [
    {
     "name": "Ragó Vince",

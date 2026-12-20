@@ -10,16 +10,16 @@
    "label": "2026 - Ősz",
    "league": "L5D",
    "finished": false,
-   "position": 6,
+   "position": 7,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 4,
     "drawn": 1,
-    "lost": 5,
-    "goalsFor": 66,
-    "goalsAgainst": 77,
+    "lost": 6,
+    "goalsFor": 67,
+    "goalsAgainst": 80,
     "points": 13
    }
   }
@@ -154,6 +154,19 @@
     "goalsAgainst": 7,
     "points": 1
    }
+  },
+  {
+   "teamId": "155",
+   "name": "K FC",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 1,
+    "goalsAgainst": 3,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -253,8 +266,8 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Kardos Kristóf",
@@ -276,8 +289,8 @@
    },
    {
     "name": "Ungvári Miklós",
-    "goals": 3,
-    "matches": 3,
+    "goals": 4,
+    "matches": 4,
     "hatTricks": 0
    },
    {

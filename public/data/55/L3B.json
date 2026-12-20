@@ -127,7 +127,8 @@
    "goalDiff": 16,
    "points": 18,
    "markers": [
-    "lossStreak"
+    "lossStreak",
+    "fewConceded"
    ]
   },
   {
@@ -199,7 +200,9 @@
    "goalsAgainst": 40,
    "goalDiff": -9,
    "points": 12,
-   "markers": []
+   "markers": [
+    "fewConceded"
+   ]
   },
   {
    "position": 10,
@@ -2589,7 +2592,7 @@
      "teamId": "43"
     }
    ],
-   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
+   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
   },
   {
    "id": "57633",
@@ -2608,7 +2611,7 @@
      "teamId": "30"
     }
    ],
-   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
+   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
   },
   {
    "id": "56680",
@@ -2740,7 +2743,7 @@
    "teamId": "72",
    "bestLeague": "L3B",
    "topScorer": {
-    "name": "Stirling Balázs",
+    "name": "Zsinka László István",
     "goals": 5
    },
    "seasonsCount": 4,

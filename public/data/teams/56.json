@@ -10,16 +10,16 @@
    "label": "2026 - Ősz",
    "league": "L5A",
    "finished": false,
-   "position": 8,
+   "position": 9,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 3,
     "drawn": 1,
-    "lost": 5,
-    "goalsFor": 40,
-    "goalsAgainst": 46,
+    "lost": 6,
+    "goalsFor": 42,
+    "goalsAgainst": 52,
     "points": 10
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 3,
     "points": 3
    }
+  },
+  {
+   "teamId": "1493",
+   "name": "Keverton Klub",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 2,
+    "goalsAgainst": 6,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -240,13 +253,13 @@
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Vatai Dávid",
-    "goals": 16,
-    "matches": 7,
+    "goals": 18,
+    "matches": 8,
     "hatTricks": 2
    },
    {

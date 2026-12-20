@@ -127,7 +127,8 @@
    "goalDiff": 5,
    "points": 20,
    "markers": [
-    "winStreak"
+    "winStreak",
+    "fewConceded"
    ]
   },
   {
@@ -2678,7 +2679,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-19T20:11:38.598Z"
+   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
   },
   {
    "id": "57551",

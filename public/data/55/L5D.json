@@ -30,6 +30,11 @@
    "name": "AttacKing"
   },
   {
+   "id": "155",
+   "siteId": 155,
+   "name": "K FC"
+  },
+  {
    "id": "1522",
    "siteId": 1522,
    "name": "Kókány És Mókány Bt."
@@ -38,11 +43,6 @@
    "id": "1484",
    "siteId": 1484,
    "name": "Lábazati hibák"
-  },
-  {
-   "id": "155",
-   "siteId": 155,
-   "name": "K FC"
   },
   {
    "id": "144",
@@ -115,7 +115,6 @@
    "points": 24,
    "markers": [
     "lossStreak",
-    "manyGoals",
     "fewConceded"
    ]
   },
@@ -147,21 +146,36 @@
   },
   {
    "position": 6,
+   "teamId": "155",
+   "played": 11,
+   "won": 4,
+   "drawn": 2,
+   "lost": 5,
+   "goalsFor": 45,
+   "goalsAgainst": 66,
+   "goalDiff": -21,
+   "points": 14,
+   "markers": [
+    "winStreak"
+   ]
+  },
+  {
+   "position": 7,
    "teamId": "1522",
-   "played": 10,
+   "played": 11,
    "won": 4,
    "drawn": 1,
-   "lost": 5,
-   "goalsFor": 66,
-   "goalsAgainst": 77,
-   "goalDiff": -11,
+   "lost": 6,
+   "goalsFor": 67,
+   "goalsAgainst": 80,
+   "goalDiff": -13,
    "points": 13,
    "markers": [
     "manyGoals"
    ]
   },
   {
-   "position": 7,
+   "position": 8,
    "teamId": "1484",
    "played": 10,
    "won": 4,
@@ -175,19 +189,6 @@
     "lossStreak",
     "fewConceded"
    ]
-  },
-  {
-   "position": 8,
-   "teamId": "155",
-   "played": 10,
-   "won": 3,
-   "drawn": 2,
-   "lost": 5,
-   "goalsFor": 42,
-   "goalsAgainst": 65,
-   "goalDiff": -23,
-   "points": 11,
-   "markers": []
   },
   {
    "position": 9,
@@ -2514,9 +2515,9 @@
    "awayTeamId": "1522",
    "kickoff": "2026-12-14T18:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 3,
+   "awayGoals": 1,
+   "status": "played",
    "scorers": [
     {
      "name": "Ungvári Miklós",
@@ -2524,7 +2525,7 @@
      "teamId": "1522"
     }
    ],
-   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
+   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
   },
   {
    "id": "57602",
@@ -2537,7 +2538,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
+   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
   },
   {
    "id": "57628",
@@ -2550,7 +2551,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-19T23:23:50.112Z"
+   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
   }
  ],
  "summaries": [
@@ -2605,6 +2606,16 @@
    "matchesPlayed": 11
   },
   {
+   "teamId": "155",
+   "bestLeague": "L5B",
+   "topScorer": {
+    "name": "Szabó Tamás",
+    "goals": 6
+   },
+   "seasonsCount": 4,
+   "matchesPlayed": 11
+  },
+  {
    "teamId": "1522",
    "bestLeague": "L3A",
    "topScorer": {
@@ -2612,7 +2623,7 @@
     "goals": 8
    },
    "seasonsCount": 3,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "1484",
@@ -2622,16 +2633,6 @@
     "goals": 14
    },
    "seasonsCount": 3,
-   "matchesPlayed": 10
-  },
-  {
-   "teamId": "155",
-   "bestLeague": "L5B",
-   "topScorer": {
-    "name": "Szabó Tamás",
-    "goals": 6
-   },
-   "seasonsCount": 4,
    "matchesPlayed": 10
   },
   {
@@ -2668,7 +2669,7 @@
    "teamId": "1495",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Szücs Máté",
+    "name": "Tóth Ábel Csongor",
     "goals": 2
    },
    "seasonsCount": 3,
