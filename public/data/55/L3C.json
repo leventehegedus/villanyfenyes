@@ -2436,7 +2436,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-20T21:36:45.540Z"
+   "detailFetchedAt": "2026-12-20T23:47:52.027Z"
   },
   {
    "id": "57591",
@@ -2451,28 +2451,28 @@
    "scorers": [
     {
      "name": "Szilágyi Bálint Zsolt",
-     "goals": 1,
-     "teamId": "110"
+     "teamId": "110",
+     "goals": 1
     },
     {
      "name": "Kőmives Tamás",
-     "goals": 1,
-     "teamId": "110"
+     "teamId": "110",
+     "goals": 1
     },
     {
      "name": "Pieskó Tamás Bendegúz",
-     "goals": 1,
-     "teamId": "110"
+     "teamId": "110",
+     "goals": 1
     },
     {
      "name": "Bátori Péter Máté",
-     "goals": 1,
-     "teamId": "110"
+     "teamId": "110",
+     "goals": 1
     },
     {
      "name": "Veres András",
-     "goals": 1,
-     "teamId": "110"
+     "teamId": "110",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-20T21:36:45.540Z"
@@ -2488,7 +2488,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-20T21:36:45.540Z"
+   "detailFetchedAt": "2026-12-20T23:47:52.027Z"
   }
  ],
  "summaries": [
