@@ -2608,7 +2608,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
+   "detailFetchedAt": "2026-12-20T12:15:31.227Z"
   },
   {
    "id": "57635",
@@ -2623,31 +2623,31 @@
    "scorers": [
     {
      "name": "Varga Bálint",
-     "teamId": "132",
-     "goals": 3
+     "goals": 3,
+     "teamId": "132"
     },
     {
      "name": "Könye Nátán",
-     "teamId": "132",
-     "goals": 1
+     "goals": 1,
+     "teamId": "132"
     },
     {
      "name": "Elekes Dániel",
-     "teamId": "241",
-     "goals": 4
+     "goals": 4,
+     "teamId": "241"
     },
     {
      "name": "Dolánszky Dávid",
-     "teamId": "241",
-     "goals": 2
+     "goals": 2,
+     "teamId": "241"
     },
     {
      "name": "Centgraf András",
-     "teamId": "241",
-     "goals": 1
+     "goals": 1,
+     "teamId": "241"
     }
    ],
-   "detailFetchedAt": "2026-12-19T05:11:51.403Z"
+   "detailFetchedAt": "2026-12-20T12:15:31.227Z"
   },
   {
    "id": "57599",
@@ -2660,7 +2660,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
+   "detailFetchedAt": "2026-12-20T12:15:31.227Z"
   },
   {
    "id": "57554",
@@ -2802,7 +2802,7 @@
    "teamId": "1473",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Szekeres Kornél",
+    "name": "Tóth Martin",
     "goals": 3
    },
    "seasonsCount": 4,

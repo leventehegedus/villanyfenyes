@@ -2577,8 +2577,8 @@
    "scorers": [
     {
      "name": "Vatai Dávid",
-     "goals": 2,
-     "teamId": "56"
+     "teamId": "56",
+     "goals": 2
     }
    ],
    "detailFetchedAt": "2026-12-20T04:59:33.516Z"
@@ -2596,18 +2596,18 @@
    "scorers": [
     {
      "name": "Czencz Gábor",
-     "goals": 2,
-     "teamId": "209"
+     "teamId": "209",
+     "goals": 2
     },
     {
      "name": "Pflanzner Ákos",
-     "goals": 2,
-     "teamId": "209"
+     "teamId": "209",
+     "goals": 2
     },
     {
      "name": "Ágoston Tatár",
-     "goals": 1,
-     "teamId": "209"
+     "teamId": "209",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-20T04:59:33.516Z"
@@ -2683,7 +2683,7 @@
      "teamId": "1562"
     }
    ],
-   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
+   "detailFetchedAt": "2026-12-20T12:15:31.227Z"
   }
  ],
  "summaries": [

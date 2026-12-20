@@ -2621,23 +2621,23 @@
    "scorers": [
     {
      "name": "Popucza Mihály",
-     "goals": 4,
-     "teamId": "1480"
+     "teamId": "1480",
+     "goals": 4
     },
     {
      "name": "Molnár Martin",
-     "goals": 2,
-     "teamId": "1480"
+     "teamId": "1480",
+     "goals": 2
     },
     {
      "name": "Nagy Patrik",
-     "goals": 1,
-     "teamId": "1480"
+     "teamId": "1480",
+     "goals": 1
     },
     {
      "name": "Dudaszeg Tamás",
-     "goals": 1,
-     "teamId": "1480"
+     "teamId": "1480",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-20T04:59:33.516Z"
@@ -2687,7 +2687,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
+   "detailFetchedAt": "2026-12-20T12:15:31.227Z"
   },
   {
    "id": "48363",
@@ -2700,7 +2700,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
+   "detailFetchedAt": "2026-12-20T12:15:31.227Z"
   }
  ],
  "summaries": [
@@ -2718,7 +2718,7 @@
    "teamId": "26",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Orosz Dávid",
+    "name": "Zsoldos Áron",
     "goals": 5
    },
    "seasonsCount": 9,
@@ -2788,7 +2788,7 @@
    "teamId": "198",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Tihanyi Márton",
+    "name": "Kovács Dominik",
     "goals": 5
    },
    "seasonsCount": 11,

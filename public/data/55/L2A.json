@@ -2430,28 +2430,28 @@
    "scorers": [
     {
      "name": "Erdei Krisztián",
-     "goals": 3,
-     "teamId": "38"
+     "teamId": "38",
+     "goals": 3
     },
     {
      "name": "Tálas Artúr",
-     "goals": 2,
-     "teamId": "38"
+     "teamId": "38",
+     "goals": 2
     },
     {
      "name": "Pesti Ádám",
-     "goals": 1,
-     "teamId": "38"
+     "teamId": "38",
+     "goals": 1
     },
     {
      "name": "Hajas Ádám",
-     "goals": 1,
-     "teamId": "38"
+     "teamId": "38",
+     "goals": 1
     },
     {
      "name": "Lakatos István Levente",
-     "goals": 1,
-     "teamId": "38"
+     "teamId": "38",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-20T04:59:33.516Z"
@@ -2467,7 +2467,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
+   "detailFetchedAt": "2026-12-20T12:15:31.227Z"
   },
   {
    "id": "57624",
@@ -2480,7 +2480,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
+   "detailFetchedAt": "2026-12-20T12:15:31.227Z"
   },
   {
    "id": "57587",
@@ -2514,7 +2514,7 @@
      "teamId": "170"
     }
    ],
-   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
+   "detailFetchedAt": "2026-12-20T12:15:31.227Z"
   },
   {
    "id": "57646",
@@ -2527,7 +2527,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
+   "detailFetchedAt": "2026-12-20T12:15:31.227Z"
   },
   {
    "id": "57600",
@@ -2556,7 +2556,7 @@
      "teamId": "38"
     }
    ],
-   "detailFetchedAt": "2026-12-20T04:59:33.516Z"
+   "detailFetchedAt": "2026-12-20T12:15:31.227Z"
   }
  ],
  "summaries": [
@@ -2674,7 +2674,7 @@
    "teamId": "70",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Schütz Ádám",
+    "name": "Markóczy Márk",
     "goals": 6
    },
    "seasonsCount": 5,
