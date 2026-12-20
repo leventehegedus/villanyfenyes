@@ -2603,23 +2603,23 @@
    "scorers": [
     {
      "name": "Nádasdi Péter",
-     "goals": 3,
-     "teamId": "1504"
+     "teamId": "1504",
+     "goals": 3
     },
     {
      "name": "Bantó Csaba Szabolcs",
-     "goals": 2,
-     "teamId": "1504"
+     "teamId": "1504",
+     "goals": 2
     },
     {
      "name": "Pothóczki Ábel",
-     "goals": 1,
-     "teamId": "1504"
+     "teamId": "1504",
+     "goals": 1
     },
     {
      "name": "Vranik Krisztian",
-     "goals": 1,
-     "teamId": "1504"
+     "teamId": "1504",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-20T20:31:21.623Z"
@@ -2637,13 +2637,13 @@
    "scorers": [
     {
      "name": "Ürmös Zoltán",
-     "goals": 2,
-     "teamId": "153"
+     "teamId": "153",
+     "goals": 2
     },
     {
      "name": "Kitzinger Tamás",
-     "goals": 1,
-     "teamId": "153"
+     "teamId": "153",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-20T20:31:21.623Z"

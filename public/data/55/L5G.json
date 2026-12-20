@@ -2742,13 +2742,13 @@
    "scorers": [
     {
      "name": "Sárán Tamás",
-     "goals": 3,
-     "teamId": "1534"
+     "teamId": "1534",
+     "goals": 3
     },
     {
      "name": "Unyi Dániel",
-     "goals": 1,
-     "teamId": "1534"
+     "teamId": "1534",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-20T20:31:21.623Z"
@@ -2799,7 +2799,7 @@
    "teamId": "1488",
    "bestLeague": "L5D",
    "topScorer": {
-    "name": "Márki Levente Zalán",
+    "name": "Dékány Péter",
     "goals": 5
    },
    "seasonsCount": 3,
@@ -2839,7 +2839,7 @@
    "teamId": "212",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Balogh Marcell János",
+    "name": "Hámori Miklós",
     "goals": 4
    },
    "seasonsCount": 8,
@@ -2869,7 +2869,7 @@
    "teamId": "1572",
    "bestLeague": "L5G",
    "topScorer": {
-    "name": "Nádudvari Patrik",
+    "name": "Sabáli Soma",
     "goals": 2
    },
    "seasonsCount": 1,

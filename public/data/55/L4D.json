@@ -2890,33 +2890,33 @@
    "scorers": [
     {
      "name": "Stranyóczky László",
-     "goals": 3,
-     "teamId": "33"
+     "teamId": "33",
+     "goals": 3
     },
     {
      "name": "Csávás Bálint",
-     "goals": 1,
-     "teamId": "33"
+     "teamId": "33",
+     "goals": 1
     },
     {
      "name": "Marosi Marcell",
-     "goals": 1,
-     "teamId": "33"
+     "teamId": "33",
+     "goals": 1
     },
     {
      "name": "Bangó-Fi Domonkos",
-     "goals": 2,
-     "teamId": "221"
+     "teamId": "221",
+     "goals": 2
     },
     {
      "name": "Almer Benedek",
-     "goals": 1,
-     "teamId": "221"
+     "teamId": "221",
+     "goals": 1
     },
     {
      "name": "Nickl Ákos Dániel",
-     "goals": 1,
-     "teamId": "221"
+     "teamId": "221",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-20T20:31:21.623Z"
@@ -2937,7 +2937,7 @@
    "teamId": "1515",
    "bestLeague": "L4D",
    "topScorer": {
-    "name": "Makkos Gergely",
+    "name": "Scheibert Márton",
     "goals": 5
    },
    "seasonsCount": 2,
@@ -3017,7 +3017,7 @@
    "teamId": "221",
    "bestLeague": "L4D",
    "topScorer": {
-    "name": "Marton Lázár",
+    "name": "Bangó-Fi Domonkos",
     "goals": 6
    },
    "seasonsCount": 4,
@@ -3037,7 +3037,7 @@
    "teamId": "1537",
    "bestLeague": "L4D",
    "topScorer": {
-    "name": "Lukács Gergő",
+    "name": "Bátori Péter Máté",
     "goals": 5
    },
    "seasonsCount": 2,

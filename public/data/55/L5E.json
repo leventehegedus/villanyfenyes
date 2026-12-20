@@ -2578,23 +2578,23 @@
    "scorers": [
     {
      "name": "Pákozdi Máté Márk",
-     "goals": 3,
-     "teamId": "21"
+     "teamId": "21",
+     "goals": 3
     },
     {
      "name": "Veréb Balázs",
-     "goals": 3,
-     "teamId": "21"
+     "teamId": "21",
+     "goals": 3
     },
     {
      "name": "Szomolai Bálint Tibor",
-     "goals": 1,
-     "teamId": "21"
+     "teamId": "21",
+     "goals": 1
     },
     {
      "name": "Feczkó Botond",
-     "goals": 1,
-     "teamId": "21"
+     "teamId": "21",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-20T20:31:21.623Z"
@@ -2612,18 +2612,18 @@
    "scorers": [
     {
      "name": "Hompot Bálint",
-     "goals": 2,
-     "teamId": "63"
+     "teamId": "63",
+     "goals": 2
     },
     {
      "name": "Madár Ákos",
-     "goals": 2,
-     "teamId": "63"
+     "teamId": "63",
+     "goals": 2
     },
     {
      "name": "Karajz Iván",
-     "goals": 1,
-     "teamId": "63"
+     "teamId": "63",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-20T20:31:21.623Z"
@@ -2641,28 +2641,28 @@
    "scorers": [
     {
      "name": "Novák Milán",
-     "goals": 2,
-     "teamId": "163"
+     "teamId": "163",
+     "goals": 2
     },
     {
      "name": "Hamburger Tamás",
-     "goals": 2,
-     "teamId": "163"
+     "teamId": "163",
+     "goals": 2
     },
     {
      "name": "Papdi Tamás",
-     "goals": 1,
-     "teamId": "163"
+     "teamId": "163",
+     "goals": 1
     },
     {
      "name": "László Péter Miklós",
-     "goals": 1,
-     "teamId": "163"
+     "teamId": "163",
+     "goals": 1
     },
     {
      "name": "Viliam Kovács",
-     "goals": 1,
-     "teamId": "163"
+     "teamId": "163",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-20T20:31:21.623Z"
@@ -2673,7 +2673,7 @@
    "teamId": "1486",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Farkas Zsombor",
+    "name": "Juth Benedek",
     "goals": 6
    },
    "seasonsCount": 3,
@@ -2723,7 +2723,7 @@
    "teamId": "1476",
    "bestLeague": "L5C",
    "topScorer": {
-    "name": "Simon Brúnó",
+    "name": "Vitényi Dávid",
     "goals": 4
    },
    "seasonsCount": 2,
@@ -2753,7 +2753,7 @@
    "teamId": "1532",
    "bestLeague": "L5A",
    "topScorer": {
-    "name": "Czibula Márk Milán",
+    "name": "Kalapos Titusz",
     "goals": 3
    },
    "seasonsCount": 2,
@@ -2773,7 +2773,7 @@
    "teamId": "1561",
    "bestLeague": "L5E",
    "topScorer": {
-    "name": "Kozák Márton",
+    "name": "Gergely Szilárd",
     "goals": 3
    },
    "seasonsCount": 1,
