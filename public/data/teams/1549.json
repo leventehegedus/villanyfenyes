@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 2,
     "drawn": 1,
-    "lost": 7,
+    "lost": 8,
     "goalsFor": 33,
-    "goalsAgainst": 57,
+    "goalsAgainst": 62,
     "points": 7
    }
   }
@@ -154,6 +154,19 @@
     "goalsAgainst": 4,
     "points": 3
    }
+  },
+  {
+   "teamId": "89",
+   "name": "Big bulls fc",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 0,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -251,10 +264,10 @@
   }
  },
  "cleanSheets": 0,
- "failedToScore": 3,
+ "failedToScore": 4,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Pál Mihály",

@@ -69,14 +69,14 @@
   {
    "position": 1,
    "teamId": "1566",
-   "played": 9,
-   "won": 9,
+   "played": 10,
+   "won": 10,
    "drawn": 0,
    "lost": 0,
-   "goalsFor": 84,
-   "goalsAgainst": 22,
-   "goalDiff": 62,
-   "points": 27,
+   "goalsFor": 94,
+   "goalsAgainst": 26,
+   "goalDiff": 68,
+   "points": 30,
    "markers": [
     "winStreak",
     "manyGoals",
@@ -189,15 +189,17 @@
   {
    "position": 9,
    "teamId": "227",
-   "played": 10,
+   "played": 11,
    "won": 3,
    "drawn": 0,
-   "lost": 7,
-   "goalsFor": 35,
-   "goalsAgainst": 67,
-   "goalDiff": -32,
+   "lost": 8,
+   "goalsFor": 39,
+   "goalsAgainst": 77,
+   "goalDiff": -38,
    "points": 9,
-   "markers": []
+   "markers": [
+    "lossStreak"
+   ]
   },
   {
    "position": 10,
@@ -2290,7 +2292,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-20T23:47:52.027Z"
+   "detailFetchedAt": "2026-12-21T05:40:19.861Z"
   },
   {
    "id": "57634",
@@ -2338,9 +2340,9 @@
    "awayTeamId": "1566",
    "kickoff": "2026-12-15T20:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 4,
+   "awayGoals": 10,
+   "status": "played",
    "scorers": [
     {
      "name": "Karvázy Ábel",
@@ -2373,7 +2375,7 @@
      "teamId": "1566"
     }
    ],
-   "detailFetchedAt": "2026-12-20T23:47:52.027Z"
+   "detailFetchedAt": "2026-12-21T05:40:19.861Z"
   },
   {
    "id": "57584",
@@ -2397,7 +2399,7 @@
      "teamId": "1577"
     }
    ],
-   "detailFetchedAt": "2026-12-20T23:47:52.027Z"
+   "detailFetchedAt": "2026-12-21T05:40:19.861Z"
   },
   {
    "id": "57639",
@@ -2410,7 +2412,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-20T23:47:52.027Z"
+   "detailFetchedAt": "2026-12-21T05:40:19.861Z"
   },
   {
    "id": "56778",
@@ -2423,7 +2425,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-20T23:47:52.027Z"
+   "detailFetchedAt": "2026-12-21T05:40:19.861Z"
   }
  ],
  "summaries": [
@@ -2435,7 +2437,7 @@
     "goals": 8
    },
    "seasonsCount": 1,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "1556",
@@ -2501,7 +2503,7 @@
    "teamId": "35",
    "bestLeague": "L3C",
    "topScorer": {
-    "name": "Kész Roland",
+    "name": "Mórocz Bence",
     "goals": 6
    },
    "seasonsCount": 6,
@@ -2515,7 +2517,7 @@
     "goals": 5
    },
    "seasonsCount": 16,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "164",
@@ -2531,7 +2533,7 @@
    "teamId": "225",
    "bestLeague": "L5C",
    "topScorer": {
-    "name": "Komáromy Áron",
+    "name": "Lenkei Botond",
     "goals": 2
    },
    "seasonsCount": 4,

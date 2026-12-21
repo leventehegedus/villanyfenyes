@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 5,
     "drawn": 0,
-    "lost": 4,
+    "lost": 5,
     "goalsFor": 39,
-    "goalsAgainst": 39,
+    "goalsAgainst": 44,
     "points": 15
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 0,
     "points": 3
    }
+  },
+  {
+   "teamId": "1509",
+   "name": "PINATINAIKOS",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 0,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -156,11 +169,11 @@
   "biggestDefeat": {
    "seasonId": 55,
    "league": "L5C",
-   "matchId": "57387",
-   "kickoff": "2026-11-27T19:00:00.000Z",
-   "opponentId": "1544",
-   "goalsFor": 1,
-   "goalsAgainst": 6
+   "matchId": "57630",
+   "kickoff": "2026-12-15T18:00:00.000Z",
+   "opponentId": "1509",
+   "goalsFor": 0,
+   "goalsAgainst": 5
   },
   "highestScoring": {
    "seasonId": 55,
@@ -238,10 +251,10 @@
   }
  },
  "cleanSheets": 1,
- "failedToScore": 0,
+ "failedToScore": 1,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Viktor Szabó",

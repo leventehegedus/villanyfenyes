@@ -998,8 +998,8 @@
    "name": "Leverpool",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 2,
-   "goalsFor": 33
+   "won": 3,
+   "goalsFor": 36
   },
   {
    "teamId": "70",
@@ -1130,20 +1130,20 @@
    "goalsFor": 56
   },
   {
+   "teamId": "43",
+   "name": "FE-C FC",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 5,
+   "goalsFor": 44
+  },
+  {
    "teamId": "146",
    "name": "Lokomotív Akadémia",
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
    "goalsFor": 56
-  },
-  {
-   "teamId": "43",
-   "name": "FE-C FC",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 4,
-   "goalsFor": 40
   },
   {
    "teamId": "233",
@@ -1167,7 +1167,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
-   "goalsFor": 44
+   "goalsFor": 47
   },
   {
    "teamId": "72",
@@ -1918,8 +1918,8 @@
    "name": "PINATINAIKOS",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 7,
-   "goalsFor": 71
+   "won": 8,
+   "goalsFor": 76
   },
   {
    "teamId": "240",
@@ -2118,8 +2118,8 @@
    "name": "Mégnemveszíthetek",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 5,
-   "goalsFor": 56
+   "won": 6,
+   "goalsFor": 64
   },
   {
    "teamId": "1476",
@@ -2138,12 +2138,20 @@
    "goalsFor": 32
   },
   {
+   "teamId": "63",
+   "name": "Balo FC",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 4,
+   "goalsFor": 47
+  },
+  {
    "teamId": "193",
    "name": "Boccs-boccs",
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
-   "goalsFor": 46
+   "goalsFor": 49
   },
   {
    "teamId": "1532",
@@ -2154,20 +2162,12 @@
    "goalsFor": 49
   },
   {
-   "teamId": "63",
-   "name": "Balo FC",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 3,
-   "goalsFor": 42
-  },
-  {
    "teamId": "1561",
    "name": "Team Red",
    "titles": 0,
    "l1Seasons": 0,
    "won": 1,
-   "goalsFor": 31
+   "goalsFor": 34
   },
   {
    "teamId": "1536",
@@ -2194,20 +2194,20 @@
    "goalsFor": 52
   },
   {
+   "teamId": "89",
+   "name": "Big bulls fc",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 6,
+   "goalsFor": 38
+  },
+  {
    "teamId": "157",
    "name": "Ekho",
    "titles": 0,
    "l1Seasons": 0,
    "won": 5,
    "goalsFor": 43
-  },
-  {
-   "teamId": "89",
-   "name": "Big bulls fc",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 5,
-   "goalsFor": 33
   },
   {
    "teamId": "178",
@@ -2374,8 +2374,8 @@
    "name": "Busquets serege",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 9,
-   "goalsFor": 84
+   "won": 10,
+   "goalsFor": 94
   },
   {
    "teamId": "1556",
@@ -2439,7 +2439,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 3,
-   "goalsFor": 35
+   "goalsFor": 39
   },
   {
    "teamId": "164",

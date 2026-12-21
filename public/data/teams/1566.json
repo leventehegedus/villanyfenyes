@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": "promotion",
    "totals": {
-    "played": 9,
-    "won": 9,
+    "played": 10,
+    "won": 10,
     "drawn": 0,
     "lost": 0,
-    "goalsFor": 84,
-    "goalsAgainst": 22,
-    "points": 27
+    "goalsFor": 94,
+    "goalsAgainst": 26,
+    "points": 30
    }
   }
  ],
@@ -141,6 +141,19 @@
     "goalsAgainst": 3,
     "points": 3
    }
+  },
+  {
+   "teamId": "227",
+   "name": "Villanyfényes Szépség Das Originals.",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 10,
+    "goalsAgainst": 4,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -166,7 +179,7 @@
  },
  "streaks": {
   "win": {
-   "length": 9,
+   "length": 10,
    "from": {
     "seasonId": 55,
     "league": "L5H",
@@ -179,15 +192,15 @@
    "to": {
     "seasonId": 55,
     "league": "L5H",
-    "matchId": "57358",
-    "kickoff": "2026-11-24T20:00:00.000Z",
-    "opponentId": "1577",
-    "goalsFor": 7,
-    "goalsAgainst": 3
+    "matchId": "56530",
+    "kickoff": "2026-12-15T20:00:00.000Z",
+    "opponentId": "227",
+    "goalsFor": 10,
+    "goalsAgainst": 4
    }
   },
   "unbeaten": {
-   "length": 9,
+   "length": 10,
    "from": {
     "seasonId": 55,
     "league": "L5H",
@@ -200,11 +213,11 @@
    "to": {
     "seasonId": 55,
     "league": "L5H",
-    "matchId": "57358",
-    "kickoff": "2026-11-24T20:00:00.000Z",
-    "opponentId": "1577",
-    "goalsFor": 7,
-    "goalsAgainst": 3
+    "matchId": "56530",
+    "kickoff": "2026-12-15T20:00:00.000Z",
+    "opponentId": "227",
+    "goalsFor": 10,
+    "goalsAgainst": 4
    }
   },
   "loss": null
@@ -212,26 +225,26 @@
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Nagy Mihály Gyula",
-    "goals": 21,
-    "matches": 6,
-    "hatTricks": 4
+    "goals": 25,
+    "matches": 7,
+    "hatTricks": 5
    },
    {
     "name": "Fodor Kornél",
-    "goals": 18,
-    "matches": 7,
-    "hatTricks": 3
+    "goals": 21,
+    "matches": 8,
+    "hatTricks": 4
    },
    {
     "name": "Daróczi Donát",
-    "goals": 16,
-    "matches": 6,
-    "hatTricks": 2
+    "goals": 19,
+    "matches": 7,
+    "hatTricks": 3
    },
    {
     "name": "Jordán Bertalan",

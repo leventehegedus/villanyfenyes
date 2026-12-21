@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
-    "won": 5,
+    "played": 11,
+    "won": 6,
     "drawn": 2,
     "lost": 3,
-    "goalsFor": 56,
-    "goalsAgainst": 55,
-    "points": 17
+    "goalsFor": 64,
+    "goalsAgainst": 58,
+    "points": 20
    }
   }
  ],
@@ -154,6 +154,19 @@
     "goalsAgainst": 6,
     "points": 3
    }
+  },
+  {
+   "teamId": "1561",
+   "name": "Team Red",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 8,
+    "goalsAgainst": 3,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -187,7 +200,7 @@
  },
  "streaks": {
   "win": {
-   "length": 3,
+   "length": 4,
    "from": {
     "seasonId": 55,
     "league": "L5E",
@@ -200,15 +213,15 @@
    "to": {
     "seasonId": 55,
     "league": "L5E",
-    "matchId": "57240",
-    "kickoff": "2026-12-10T19:00:00.000Z",
-    "opponentId": "1486",
-    "goalsFor": 7,
-    "goalsAgainst": 6
+    "matchId": "57608",
+    "kickoff": "2026-12-15T18:00:00.000Z",
+    "opponentId": "1561",
+    "goalsFor": 8,
+    "goalsAgainst": 3
    }
   },
   "unbeaten": {
-   "length": 4,
+   "length": 5,
    "from": {
     "seasonId": 55,
     "league": "L5E",
@@ -221,11 +234,11 @@
    "to": {
     "seasonId": 55,
     "league": "L5E",
-    "matchId": "57240",
-    "kickoff": "2026-12-10T19:00:00.000Z",
-    "opponentId": "1486",
-    "goalsFor": 7,
-    "goalsAgainst": 6
+    "matchId": "57608",
+    "kickoff": "2026-12-15T18:00:00.000Z",
+    "opponentId": "1561",
+    "goalsFor": 8,
+    "goalsAgainst": 3
    }
   },
   "loss": {
@@ -253,14 +266,20 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Veréb Balázs",
-    "goals": 19,
+    "goals": 22,
+    "matches": 7,
+    "hatTricks": 5
+   },
+   {
+    "name": "Pákozdi Máté Márk",
+    "goals": 9,
     "matches": 6,
-    "hatTricks": 4
+    "hatTricks": 1
    },
    {
     "name": "Gedeon András",
@@ -275,9 +294,9 @@
     "hatTricks": 0
    },
    {
-    "name": "Pákozdi Máté Márk",
-    "goals": 6,
-    "matches": 5,
+    "name": "Szomolai Bálint Tibor",
+    "goals": 4,
+    "matches": 3,
     "hatTricks": 0
    },
    {
@@ -287,15 +306,9 @@
     "hatTricks": 0
    },
    {
-    "name": "Szomolai Bálint Tibor",
-    "goals": 3,
-    "matches": 2,
-    "hatTricks": 0
-   },
-   {
     "name": "Feczkó Botond",
-    "goals": 1,
-    "matches": 1,
+    "goals": 2,
+    "matches": 2,
     "hatTricks": 0
    },
    {

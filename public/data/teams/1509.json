@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
-    "won": 7,
+    "played": 11,
+    "won": 8,
     "drawn": 0,
     "lost": 3,
-    "goalsFor": 71,
+    "goalsFor": 76,
     "goalsAgainst": 34,
-    "points": 21
+    "points": 24
    }
   }
  ],
@@ -154,6 +154,19 @@
     "goalsAgainst": 0,
     "points": 3
    }
+  },
+  {
+   "teamId": "240",
+   "name": "DEG(eneráltak)",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 0,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -191,20 +204,20 @@
    "from": {
     "seasonId": 55,
     "league": "L5C",
-    "matchId": "56953",
-    "kickoff": "2026-10-13T19:00:00.000Z",
-    "opponentId": "1473",
-    "goalsFor": 15,
-    "goalsAgainst": 6
+    "matchId": "57446",
+    "kickoff": "2026-12-02T20:00:00.000Z",
+    "opponentId": "181",
+    "goalsFor": 5,
+    "goalsAgainst": 2
    },
    "to": {
     "seasonId": 55,
     "league": "L5C",
-    "matchId": "57218",
-    "kickoff": "2026-11-12T18:00:00.000Z",
-    "opponentId": "1531",
+    "matchId": "57630",
+    "kickoff": "2026-12-15T18:00:00.000Z",
+    "opponentId": "240",
     "goalsFor": 5,
-    "goalsAgainst": 4
+    "goalsAgainst": 0
    }
   },
   "unbeaten": {
@@ -212,20 +225,20 @@
    "from": {
     "seasonId": 55,
     "league": "L5C",
-    "matchId": "56953",
-    "kickoff": "2026-10-13T19:00:00.000Z",
-    "opponentId": "1473",
-    "goalsFor": 15,
-    "goalsAgainst": 6
+    "matchId": "57446",
+    "kickoff": "2026-12-02T20:00:00.000Z",
+    "opponentId": "181",
+    "goalsFor": 5,
+    "goalsAgainst": 2
    },
    "to": {
     "seasonId": 55,
     "league": "L5C",
-    "matchId": "57218",
-    "kickoff": "2026-11-12T18:00:00.000Z",
-    "opponentId": "1531",
+    "matchId": "57630",
+    "kickoff": "2026-12-15T18:00:00.000Z",
+    "opponentId": "240",
     "goalsFor": 5,
-    "goalsAgainst": 4
+    "goalsAgainst": 0
    }
   },
   "loss": {
@@ -250,11 +263,11 @@
    }
   }
  },
- "cleanSheets": 2,
+ "cleanSheets": 3,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Teklits Vince",

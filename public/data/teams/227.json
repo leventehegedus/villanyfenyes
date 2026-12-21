@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 3,
     "drawn": 0,
-    "lost": 6,
-    "goalsFor": 35,
-    "goalsAgainst": 61,
+    "lost": 7,
+    "goalsFor": 39,
+    "goalsAgainst": 71,
     "points": 9
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 15,
     "points": 0
    }
+  },
+  {
+   "teamId": "1566",
+   "name": "Busquets serege",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 4,
+    "goalsAgainst": 10,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -240,13 +253,13 @@
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Karvázy Ábel",
-    "goals": 11,
-    "matches": 5,
+    "goals": 12,
+    "matches": 6,
     "hatTricks": 1
    },
    {
@@ -263,8 +276,8 @@
    },
    {
     "name": "Vadas Gellért",
-    "goals": 4,
-    "matches": 3,
+    "goals": 5,
+    "matches": 4,
     "hatTricks": 0
    },
    {
@@ -276,6 +289,12 @@
    {
     "name": "Barcsák Bálint Ágoston",
     "goals": 2,
+    "matches": 1,
+    "hatTricks": 0
+   },
+   {
+    "name": "Karvazy Zsombor",
+    "goals": 1,
     "matches": 1,
     "hatTricks": 0
    }

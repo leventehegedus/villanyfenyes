@@ -25,14 +25,14 @@
    "name": "Egri Különítmény"
   },
   {
-   "id": "146",
-   "siteId": 146,
-   "name": "Lokomotív Akadémia"
-  },
-  {
    "id": "43",
    "siteId": 43,
    "name": "FE-C FC"
+  },
+  {
+   "id": "146",
+   "siteId": 146,
+   "name": "Lokomotív Akadémia"
   },
   {
    "id": "64",
@@ -133,6 +133,21 @@
   },
   {
    "position": 5,
+   "teamId": "43",
+   "played": 11,
+   "won": 6,
+   "drawn": 0,
+   "lost": 5,
+   "goalsFor": 56,
+   "goalsAgainst": 60,
+   "goalDiff": -4,
+   "points": 18,
+   "markers": [
+    "winStreak"
+   ]
+  },
+  {
+   "position": 6,
    "teamId": "146",
    "played": 11,
    "won": 5,
@@ -145,19 +160,6 @@
    "markers": [
     "manyGoals"
    ]
-  },
-  {
-   "position": 6,
-   "teamId": "43",
-   "played": 10,
-   "won": 5,
-   "drawn": 0,
-   "lost": 5,
-   "goalsFor": 52,
-   "goalsAgainst": 57,
-   "goalDiff": -5,
-   "points": 15,
-   "markers": []
   },
   {
    "position": 7,
@@ -207,13 +209,13 @@
   {
    "position": 10,
    "teamId": "162",
-   "played": 10,
+   "played": 11,
    "won": 4,
    "drawn": 0,
-   "lost": 6,
-   "goalsFor": 44,
-   "goalsAgainst": 56,
-   "goalDiff": -12,
+   "lost": 7,
+   "goalsFor": 47,
+   "goalsAgainst": 60,
+   "goalDiff": -13,
    "points": 12,
    "markers": [
     "lossStreak"
@@ -2567,9 +2569,9 @@
    "awayTeamId": "162",
    "kickoff": "2026-12-15T19:00:00.000Z",
    "venue": "Bogdánfy_2",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 4,
+   "awayGoals": 3,
+   "status": "played",
    "scorers": [
     {
      "name": "Bakucz Dániel Attila",
@@ -2592,7 +2594,7 @@
      "teamId": "43"
     }
    ],
-   "detailFetchedAt": "2026-12-20T23:47:52.027Z"
+   "detailFetchedAt": "2026-12-21T05:40:19.861Z"
   },
   {
    "id": "57633",
@@ -2611,7 +2613,7 @@
      "teamId": "30"
     }
    ],
-   "detailFetchedAt": "2026-12-20T23:47:52.027Z"
+   "detailFetchedAt": "2026-12-21T05:40:19.861Z"
   },
   {
    "id": "56680",
@@ -2680,6 +2682,16 @@
    "matchesPlayed": 11
   },
   {
+   "teamId": "43",
+   "bestLeague": "L3B",
+   "topScorer": {
+    "name": "Theobald Bence",
+    "goals": 5
+   },
+   "seasonsCount": 13,
+   "matchesPlayed": 11
+  },
+  {
    "teamId": "146",
    "bestLeague": "L2A",
    "topScorer": {
@@ -2688,16 +2700,6 @@
    },
    "seasonsCount": 12,
    "matchesPlayed": 11
-  },
-  {
-   "teamId": "43",
-   "bestLeague": "L3B",
-   "topScorer": {
-    "name": "Theobald Bence",
-    "goals": 5
-   },
-   "seasonsCount": 13,
-   "matchesPlayed": 10
   },
   {
    "teamId": "64",
@@ -2737,7 +2739,7 @@
     "goals": 4
    },
    "seasonsCount": 23,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "72",

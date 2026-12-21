@@ -50,14 +50,14 @@
    "name": "Al Dubai"
   },
   {
-   "id": "179",
-   "siteId": 179,
-   "name": "Drink Team"
-  },
-  {
    "id": "136",
    "siteId": 136,
    "name": "Leverpool"
+  },
+  {
+   "id": "179",
+   "siteId": 179,
+   "name": "Drink Team"
   },
   {
    "id": "70",
@@ -135,17 +135,15 @@
   {
    "position": 5,
    "teamId": "115",
-   "played": 10,
+   "played": 11,
    "won": 5,
    "drawn": 0,
-   "lost": 5,
+   "lost": 6,
    "goalsFor": 38,
-   "goalsAgainst": 51,
-   "goalDiff": -13,
+   "goalsAgainst": 54,
+   "goalDiff": -16,
    "points": 15,
-   "markers": [
-    "winStreak"
-   ]
+   "markers": []
   },
   {
    "position": 6,
@@ -208,6 +206,21 @@
   },
   {
    "position": 10,
+   "teamId": "136",
+   "played": 10,
+   "won": 3,
+   "drawn": 0,
+   "lost": 7,
+   "goalsFor": 40,
+   "goalsAgainst": 65,
+   "goalDiff": -25,
+   "points": 9,
+   "markers": [
+    "relegation"
+   ]
+  },
+  {
+   "position": 11,
    "teamId": "179",
    "played": 9,
    "won": 2,
@@ -217,22 +230,6 @@
    "goalsAgainst": 52,
    "goalDiff": -17,
    "points": 7,
-   "markers": [
-    "lossStreak",
-    "relegation"
-   ]
-  },
-  {
-   "position": 11,
-   "teamId": "136",
-   "played": 9,
-   "won": 2,
-   "drawn": 0,
-   "lost": 7,
-   "goalsFor": 37,
-   "goalsAgainst": 65,
-   "goalDiff": -28,
-   "points": 6,
    "markers": [
     "lossStreak",
     "relegation"
@@ -2463,11 +2460,11 @@
    "awayTeamId": "136",
    "kickoff": "2026-12-15T19:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 0,
+   "awayGoals": 3,
+   "status": "played",
    "scorers": [],
-   "detailFetchedAt": "2026-12-20T23:47:52.027Z"
+   "detailFetchedAt": "2026-12-21T05:40:19.861Z"
   },
   {
    "id": "57624",
@@ -2480,7 +2477,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-20T23:47:52.027Z"
+   "detailFetchedAt": "2026-12-21T05:40:19.861Z"
   },
   {
    "id": "57587",
@@ -2514,7 +2511,7 @@
      "teamId": "170"
     }
    ],
-   "detailFetchedAt": "2026-12-20T23:47:52.027Z"
+   "detailFetchedAt": "2026-12-21T05:40:19.861Z"
   },
   {
    "id": "57646",
@@ -2527,7 +2524,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-20T23:47:52.027Z"
+   "detailFetchedAt": "2026-12-21T05:40:19.861Z"
   },
   {
    "id": "57600",
@@ -2556,7 +2553,7 @@
      "teamId": "38"
     }
    ],
-   "detailFetchedAt": "2026-12-20T23:47:52.027Z"
+   "detailFetchedAt": "2026-12-21T05:40:19.861Z"
   }
  ],
  "summaries": [
@@ -2604,11 +2601,11 @@
    "teamId": "115",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Vigh Balázs",
+    "name": "Tüttő Olivér",
     "goals": 4
    },
    "seasonsCount": 8,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "109",
@@ -2651,6 +2648,16 @@
    "matchesPlayed": 9
   },
   {
+   "teamId": "136",
+   "bestLeague": "L2A",
+   "topScorer": {
+    "name": "Kiss Dániel",
+    "goals": 8
+   },
+   "seasonsCount": 4,
+   "matchesPlayed": 10
+  },
+  {
    "teamId": "179",
    "bestLeague": "L1",
    "topScorer": {
@@ -2661,20 +2668,10 @@
    "matchesPlayed": 9
   },
   {
-   "teamId": "136",
-   "bestLeague": "L2A",
-   "topScorer": {
-    "name": "Kiss Dániel",
-    "goals": 8
-   },
-   "seasonsCount": 4,
-   "matchesPlayed": 9
-  },
-  {
    "teamId": "70",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Schütz Ádám",
+    "name": "Markóczy Márk",
     "goals": 6
    },
    "seasonsCount": 5,

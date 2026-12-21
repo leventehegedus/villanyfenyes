@@ -15,14 +15,14 @@
    "name": "Football Fanatix"
   },
   {
-   "id": "157",
-   "siteId": 157,
-   "name": "Ekho"
-  },
-  {
    "id": "89",
    "siteId": 89,
    "name": "Big bulls fc"
+  },
+  {
+   "id": "157",
+   "siteId": 157,
+   "name": "Ekho"
   },
   {
    "id": "178",
@@ -103,6 +103,22 @@
   },
   {
    "position": 3,
+   "teamId": "89",
+   "played": 9,
+   "won": 6,
+   "drawn": 1,
+   "lost": 2,
+   "goalsFor": 38,
+   "goalsAgainst": 27,
+   "goalDiff": 11,
+   "points": 19,
+   "markers": [
+    "winStreak",
+    "fewConceded"
+   ]
+  },
+  {
+   "position": 4,
    "teamId": "157",
    "played": 9,
    "won": 5,
@@ -113,22 +129,6 @@
    "goalDiff": 18,
    "points": 16,
    "markers": [
-    "fewConceded"
-   ]
-  },
-  {
-   "position": 4,
-   "teamId": "89",
-   "played": 8,
-   "won": 5,
-   "drawn": 1,
-   "lost": 2,
-   "goalsFor": 33,
-   "goalsAgainst": 27,
-   "goalDiff": 6,
-   "points": 16,
-   "markers": [
-    "winStreak",
     "fewConceded"
    ]
   },
@@ -224,13 +224,13 @@
   {
    "position": 11,
    "teamId": "1549",
-   "played": 10,
+   "played": 11,
    "won": 2,
    "drawn": 1,
-   "lost": 7,
+   "lost": 8,
    "goalsFor": 33,
-   "goalsAgainst": 57,
-   "goalDiff": -24,
+   "goalsAgainst": 62,
+   "goalDiff": -29,
    "points": 7,
    "markers": []
   },
@@ -2057,7 +2057,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-20T23:47:52.027Z"
+   "detailFetchedAt": "2026-12-21T05:40:19.861Z"
   },
   {
    "id": "57621",
@@ -2066,11 +2066,11 @@
    "awayTeamId": "1549",
    "kickoff": "2026-12-15T20:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 5,
+   "awayGoals": 0,
+   "status": "played",
    "scorers": [],
-   "detailFetchedAt": "2026-12-20T23:47:52.027Z"
+   "detailFetchedAt": "2026-12-21T05:40:19.861Z"
   },
   {
    "id": "57585",
@@ -2109,7 +2109,7 @@
      "teamId": "55"
     }
    ],
-   "detailFetchedAt": "2026-12-20T23:47:52.027Z"
+   "detailFetchedAt": "2026-12-21T05:40:19.861Z"
   }
  ],
  "summaries": [
@@ -2127,11 +2127,21 @@
    "teamId": "1552",
    "bestLeague": "L5F",
    "topScorer": {
-    "name": "Varga Bálint",
+    "name": "Kocsis Mátyás",
     "goals": 4
    },
    "seasonsCount": 1,
    "matchesPlayed": 11
+  },
+  {
+   "teamId": "89",
+   "bestLeague": "L4A",
+   "topScorer": {
+    "name": "Holló Balázs",
+    "goals": 6
+   },
+   "seasonsCount": 23,
+   "matchesPlayed": 9
   },
   {
    "teamId": "157",
@@ -2142,16 +2152,6 @@
    },
    "seasonsCount": 22,
    "matchesPlayed": 9
-  },
-  {
-   "teamId": "89",
-   "bestLeague": "L4A",
-   "topScorer": {
-    "name": "Holló Balázs",
-    "goals": 6
-   },
-   "seasonsCount": 23,
-   "matchesPlayed": 8
   },
   {
    "teamId": "178",
@@ -2218,7 +2218,7 @@
     "goals": 5
    },
    "seasonsCount": 1,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "122",

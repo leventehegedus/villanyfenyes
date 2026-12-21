@@ -119,14 +119,14 @@
   {
    "position": 4,
    "teamId": "1509",
-   "played": 10,
-   "won": 7,
+   "played": 11,
+   "won": 8,
    "drawn": 0,
    "lost": 3,
-   "goalsFor": 71,
+   "goalsFor": 76,
    "goalsAgainst": 34,
-   "goalDiff": 37,
-   "points": 21,
+   "goalDiff": 42,
+   "points": 24,
    "markers": [
     "winStreak",
     "manyGoals",
@@ -136,13 +136,13 @@
   {
    "position": 5,
    "teamId": "240",
-   "played": 10,
+   "played": 11,
    "won": 6,
    "drawn": 0,
-   "lost": 4,
+   "lost": 5,
    "goalsFor": 47,
-   "goalsAgainst": 43,
-   "goalDiff": 4,
+   "goalsAgainst": 48,
+   "goalDiff": -1,
    "points": 18,
    "markers": []
   },
@@ -2604,11 +2604,11 @@
    "awayTeamId": "1509",
    "kickoff": "2026-12-15T18:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 0,
+   "awayGoals": 5,
+   "status": "played",
    "scorers": [],
-   "detailFetchedAt": "2026-12-20T23:47:52.027Z"
+   "detailFetchedAt": "2026-12-21T05:40:19.861Z"
   },
   {
    "id": "57635",
@@ -2660,7 +2660,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-20T23:47:52.027Z"
+   "detailFetchedAt": "2026-12-21T05:40:19.861Z"
   },
   {
    "id": "57554",
@@ -2675,33 +2675,33 @@
    "scorers": [
     {
      "name": "Könye Nátán",
-     "goals": 3,
-     "teamId": "132"
+     "teamId": "132",
+     "goals": 3
     },
     {
      "name": "Fátyol Balázs",
-     "goals": 3,
-     "teamId": "132"
+     "teamId": "132",
+     "goals": 3
     },
     {
      "name": "Száller Dániel",
-     "goals": 2,
-     "teamId": "132"
+     "teamId": "132",
+     "goals": 2
     },
     {
      "name": "Varga Bálint",
-     "goals": 1,
-     "teamId": "132"
+     "teamId": "132",
+     "goals": 1
     },
     {
      "name": "Papp Levente",
-     "goals": 1,
-     "teamId": "132"
+     "teamId": "132",
+     "goals": 1
     },
     {
      "name": "Haraszti Barnabás Áron",
-     "goals": 1,
-     "teamId": "1531"
+     "teamId": "1531",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-20T23:47:52.027Z"
@@ -2746,7 +2746,7 @@
     "goals": 6
    },
    "seasonsCount": 2,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "240",
@@ -2756,7 +2756,7 @@
     "goals": 8
    },
    "seasonsCount": 3,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "216",

@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L5F",
    "finished": false,
-   "position": 4,
+   "position": 3,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 7,
-    "won": 5,
+    "played": 8,
+    "won": 6,
     "drawn": 1,
     "lost": 1,
-    "goalsFor": 33,
+    "goalsFor": 38,
     "goalsAgainst": 22,
-    "points": 16
+    "points": 19
    }
   }
  ],
@@ -115,6 +115,19 @@
     "goalsAgainst": 0,
     "points": 3
    }
+  },
+  {
+   "teamId": "1549",
+   "name": "Kecsap",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 0,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -148,7 +161,7 @@
  },
  "streaks": {
   "win": {
-   "length": 2,
+   "length": 3,
    "from": {
     "seasonId": 55,
     "league": "L5F",
@@ -161,15 +174,15 @@
    "to": {
     "seasonId": 55,
     "league": "L5F",
-    "matchId": "57523",
-    "kickoff": "2026-12-10T18:00:00.000Z",
-    "opponentId": "99",
+    "matchId": "57621",
+    "kickoff": "2026-12-15T20:00:00.000Z",
+    "opponentId": "1549",
     "goalsFor": 5,
     "goalsAgainst": 0
    }
   },
   "unbeaten": {
-   "length": 5,
+   "length": 6,
    "from": {
     "seasonId": 55,
     "league": "L5F",
@@ -182,9 +195,9 @@
    "to": {
     "seasonId": 55,
     "league": "L5F",
-    "matchId": "57523",
-    "kickoff": "2026-12-10T18:00:00.000Z",
-    "opponentId": "99",
+    "matchId": "57621",
+    "kickoff": "2026-12-15T20:00:00.000Z",
+    "opponentId": "1549",
     "goalsFor": 5,
     "goalsAgainst": 0
    }
@@ -211,11 +224,11 @@
    }
   }
  },
- "cleanSheets": 2,
+ "cleanSheets": 3,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 7,
-  "coveredMatches": 7,
+  "playedMatches": 8,
+  "coveredMatches": 8,
   "rows": [
    {
     "name": "Holló Balázs",
