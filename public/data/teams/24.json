@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L5B",
    "finished": false,
-   "position": 3,
+   "position": 2,
    "teamsInLeague": 12,
-   "marker": null,
+   "marker": "promotion",
    "totals": {
-    "played": 10,
-    "won": 7,
+    "played": 11,
+    "won": 8,
     "drawn": 1,
     "lost": 2,
-    "goalsFor": 61,
-    "goalsAgainst": 49,
-    "points": 22
+    "goalsFor": 66,
+    "goalsAgainst": 51,
+    "points": 25
    }
   }
  ],
@@ -154,6 +154,19 @@
     "goalsAgainst": 4,
     "points": 3
    }
+  },
+  {
+   "teamId": "58",
+   "name": "Jó az X",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 2,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -253,25 +266,25 @@
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Morvai Gábor",
-    "goals": 22,
-    "matches": 7,
+    "goals": 24,
+    "matches": 8,
     "hatTricks": 5
    },
    {
     "name": "Szemes Péter",
-    "goals": 14,
-    "matches": 6,
+    "goals": 16,
+    "matches": 7,
     "hatTricks": 3
    },
    {
     "name": "Beleznai Kornél",
-    "goals": 12,
-    "matches": 6,
+    "goals": 13,
+    "matches": 7,
     "hatTricks": 2
    }
   ]

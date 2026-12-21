@@ -2543,21 +2543,21 @@
    "scorers": [
     {
      "name": "Oláh Tamás",
-     "teamId": "1471",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1471"
     },
     {
      "name": "Papp Zsombor István",
-     "teamId": "1471",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1471"
     },
     {
      "name": "Jánosi Imre Hunor",
-     "teamId": "1523",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1523"
     }
    ],
-   "detailFetchedAt": "2026-12-20T20:31:21.623Z"
+   "detailFetchedAt": "2026-12-21T23:30:30.948Z"
   },
   {
    "id": "57595",
@@ -2601,7 +2601,7 @@
      "teamId": "1521"
     }
    ],
-   "detailFetchedAt": "2026-12-21T15:19:36.310Z"
+   "detailFetchedAt": "2026-12-21T23:30:30.948Z"
   },
   {
    "id": "57302",
@@ -2658,7 +2658,7 @@
    "teamId": "126",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Ádám Zsuga",
+    "name": "Himics Dávid",
     "goals": 6
    },
    "seasonsCount": 10,
@@ -2678,7 +2678,7 @@
    "teamId": "1471",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Vámosi Marcell",
+    "name": "Papp Zsombor István",
     "goals": 3
    },
    "seasonsCount": 4,
@@ -2698,7 +2698,7 @@
    "teamId": "36",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Sziráki Tamás",
+    "name": "Fazakas Csaba",
     "goals": 5
    },
    "seasonsCount": 5,

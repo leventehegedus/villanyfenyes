@@ -2679,7 +2679,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-21T15:19:36.310Z"
+   "detailFetchedAt": "2026-12-21T23:30:30.948Z"
   },
   {
    "id": "57551",
@@ -2767,28 +2767,28 @@
    "scorers": [
     {
      "name": "Bányay Csongor",
-     "goals": 1,
-     "teamId": "39"
+     "teamId": "39",
+     "goals": 1
     },
     {
      "name": "Budai Bence",
-     "goals": 1,
-     "teamId": "39"
+     "teamId": "39",
+     "goals": 1
     },
     {
      "name": "Sörös Balázs",
-     "goals": 1,
-     "teamId": "67"
+     "teamId": "67",
+     "goals": 1
     },
     {
      "name": "Szalai Ádám",
-     "goals": 1,
-     "teamId": "67"
+     "teamId": "67",
+     "goals": 1
     },
     {
      "name": "Baranya Gábor",
-     "goals": 1,
-     "teamId": "67"
+     "teamId": "67",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-21T15:19:36.310Z"
@@ -2804,7 +2804,7 @@
    "awayGoals": 5,
    "status": "played",
    "scorers": [],
-   "detailFetchedAt": "2026-12-20T17:22:48.192Z"
+   "detailFetchedAt": "2026-12-21T23:30:30.948Z"
   }
  ],
  "summaries": [
@@ -2832,7 +2832,7 @@
    "teamId": "85",
    "bestLeague": "L3B",
    "topScorer": {
-    "name": "Novozánszki Zsombor",
+    "name": "Horváth Péter",
     "goals": 6
    },
    "seasonsCount": 14,
@@ -2862,7 +2862,7 @@
    "teamId": "84",
    "bestLeague": "L3C",
    "topScorer": {
-    "name": "Grósz Bence",
+    "name": "Tóth Artúr Benedek",
     "goals": 5
    },
    "seasonsCount": 7,

@@ -10,14 +10,14 @@
    "name": "Sördögök"
   },
   {
-   "id": "228",
-   "siteId": 228,
-   "name": "Energeng"
-  },
-  {
    "id": "24",
    "siteId": 24,
    "name": "A jó, a rossz és a dagadt"
+  },
+  {
+   "id": "228",
+   "siteId": 228,
+   "name": "Energeng"
   },
   {
    "id": "125",
@@ -85,6 +85,23 @@
   },
   {
    "position": 2,
+   "teamId": "24",
+   "played": 11,
+   "won": 8,
+   "drawn": 1,
+   "lost": 2,
+   "goalsFor": 66,
+   "goalsAgainst": 51,
+   "goalDiff": 15,
+   "points": 25,
+   "markers": [
+    "winStreak",
+    "manyGoals",
+    "promotion"
+   ]
+  },
+  {
+   "position": 3,
    "teamId": "228",
    "played": 10,
    "won": 8,
@@ -96,24 +113,7 @@
    "points": 24,
    "markers": [
     "winStreak",
-    "fewConceded",
-    "promotion"
-   ]
-  },
-  {
-   "position": 3,
-   "teamId": "24",
-   "played": 10,
-   "won": 7,
-   "drawn": 1,
-   "lost": 2,
-   "goalsFor": 61,
-   "goalsAgainst": 49,
-   "goalDiff": 12,
-   "points": 22,
-   "markers": [
-    "winStreak",
-    "manyGoals"
+    "fewConceded"
    ]
   },
   {
@@ -178,13 +178,13 @@
   {
    "position": 8,
    "teamId": "58",
-   "played": 10,
+   "played": 11,
    "won": 3,
    "drawn": 3,
-   "lost": 4,
-   "goalsFor": 35,
-   "goalsAgainst": 41,
-   "goalDiff": -6,
+   "lost": 5,
+   "goalsFor": 37,
+   "goalsAgainst": 46,
+   "goalDiff": -9,
    "points": 12,
    "markers": []
   },
@@ -2558,7 +2558,7 @@
      "teamId": "228"
     }
    ],
-   "detailFetchedAt": "2026-12-21T15:19:36.310Z"
+   "detailFetchedAt": "2026-12-21T23:30:30.948Z"
   },
   {
    "id": "56698",
@@ -2567,17 +2567,32 @@
    "awayTeamId": "58",
    "kickoff": "2026-12-18T17:00:00.000Z",
    "venue": "Bogdánfy_2",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 5,
+   "awayGoals": 2,
+   "status": "played",
    "scorers": [
+    {
+     "name": "Morvai Gábor",
+     "goals": 2,
+     "teamId": "24"
+    },
+    {
+     "name": "Szemes Péter",
+     "goals": 2,
+     "teamId": "24"
+    },
+    {
+     "name": "Beleznai Kornél",
+     "goals": 1,
+     "teamId": "24"
+    },
     {
      "name": "Németh Bence",
      "goals": 2,
      "teamId": "58"
     }
    ],
-   "detailFetchedAt": "2026-12-21T15:19:36.310Z"
+   "detailFetchedAt": "2026-12-21T23:30:30.948Z"
   }
  ],
  "summaries": [
@@ -2592,16 +2607,6 @@
    "matchesPlayed": 11
   },
   {
-   "teamId": "228",
-   "bestLeague": "L3B",
-   "topScorer": {
-    "name": "Balogh Ádám Imre",
-    "goals": 11
-   },
-   "seasonsCount": 33,
-   "matchesPlayed": 10
-  },
-  {
    "teamId": "24",
    "bestLeague": "L3B",
    "topScorer": {
@@ -2609,6 +2614,16 @@
     "goals": 5
    },
    "seasonsCount": 23,
+   "matchesPlayed": 11
+  },
+  {
+   "teamId": "228",
+   "bestLeague": "L3B",
+   "topScorer": {
+    "name": "Balogh Ádám Imre",
+    "goals": 11
+   },
+   "seasonsCount": 33,
    "matchesPlayed": 10
   },
   {
@@ -2659,7 +2674,7 @@
     "goals": 6
    },
    "seasonsCount": 22,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "215",
@@ -2685,7 +2700,7 @@
    "teamId": "1559",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Loósz Benedek",
+    "name": "Budai Bálint",
     "goals": 3
    },
    "seasonsCount": 1,
