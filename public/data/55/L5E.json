@@ -2646,28 +2646,28 @@
    "scorers": [
     {
      "name": "Novák Milán",
-     "goals": 2,
-     "teamId": "163"
+     "teamId": "163",
+     "goals": 2
     },
     {
      "name": "Hamburger Tamás",
-     "goals": 2,
-     "teamId": "163"
+     "teamId": "163",
+     "goals": 2
     },
     {
      "name": "Papdi Tamás",
-     "goals": 1,
-     "teamId": "163"
+     "teamId": "163",
+     "goals": 1
     },
     {
      "name": "László Péter Miklós",
-     "goals": 1,
-     "teamId": "163"
+     "teamId": "163",
+     "goals": 1
     },
     {
      "name": "Viliam Kovács",
-     "goals": 1,
-     "teamId": "163"
+     "teamId": "163",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-21T23:30:30.948Z"
@@ -2738,7 +2738,7 @@
    "teamId": "1571",
    "bestLeague": "L5E",
    "topScorer": {
-    "name": "Németh Keve Marcell",
+    "name": "Benczik-Hrncsár Áron",
     "goals": 2
    },
    "seasonsCount": 1,

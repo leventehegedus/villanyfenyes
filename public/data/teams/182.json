@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 1,
     "drawn": 1,
-    "lost": 8,
+    "lost": 9,
     "goalsFor": 24,
-    "goalsAgainst": 52,
+    "goalsAgainst": 57,
     "points": 4
    }
   },
@@ -302,6 +302,19 @@
     "goalsAgainst": 5,
     "points": 0
    }
+  },
+  {
+   "teamId": "220",
+   "name": "Jó lövés bedobás",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 0,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -379,30 +392,30 @@
   "loss": {
    "length": 6,
    "from": {
-    "seasonId": 52,
-    "league": "L1",
-    "matchId": "46049",
-    "kickoff": "2025-11-06T19:00:00.000Z",
-    "opponentId": "230",
-    "goalsFor": 3,
-    "goalsAgainst": 5
+    "seasonId": 55,
+    "league": "L2B",
+    "matchId": "57151",
+    "kickoff": "2026-11-03T20:00:00.000Z",
+    "opponentId": "28",
+    "goalsFor": 2,
+    "goalsAgainst": 15
    },
    "to": {
     "seasonId": 55,
     "league": "L2B",
-    "matchId": "56490",
-    "kickoff": "2026-09-03T19:00:00.000Z",
-    "opponentId": "37",
-    "goalsFor": 3,
-    "goalsAgainst": 10
+    "matchId": "57598",
+    "kickoff": "2026-12-16T17:00:00.000Z",
+    "opponentId": "220",
+    "goalsFor": 0,
+    "goalsAgainst": 5
    }
   }
  },
  "cleanSheets": 1,
- "failedToScore": 2,
+ "failedToScore": 3,
  "scorers": {
-  "playedMatches": 21,
-  "coveredMatches": 21,
+  "playedMatches": 22,
+  "coveredMatches": 22,
   "rows": [
    {
     "name": "Dányi Péter",

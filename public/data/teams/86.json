@@ -10,16 +10,16 @@
    "label": "2026 - Ősz",
    "league": "L4C",
    "finished": false,
-   "position": 6,
+   "position": 7,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 6,
     "drawn": 0,
-    "lost": 3,
-    "goalsFor": 46,
-    "goalsAgainst": 39,
+    "lost": 4,
+    "goalsFor": 52,
+    "goalsAgainst": 46,
     "points": 18
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 6,
     "points": 0
    }
+  },
+  {
+   "teamId": "1504",
+   "name": "Fényév FC",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 6,
+    "goalsAgainst": 7,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -216,7 +229,7 @@
    }
   },
   "loss": {
-   "length": 1,
+   "length": 2,
    "from": {
     "seasonId": 55,
     "league": "L4C",
@@ -229,19 +242,19 @@
    "to": {
     "seasonId": 55,
     "league": "L4C",
-    "matchId": "57504",
-    "kickoff": "2026-12-09T19:00:00.000Z",
-    "opponentId": "173",
-    "goalsFor": 5,
-    "goalsAgainst": 6
+    "matchId": "57604",
+    "kickoff": "2026-12-16T18:00:00.000Z",
+    "opponentId": "1504",
+    "goalsFor": 6,
+    "goalsAgainst": 7
    }
   }
  },
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Váradi Vince",

@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
-    "won": 7,
+    "played": 11,
+    "won": 8,
     "drawn": 0,
     "lost": 3,
-    "goalsFor": 53,
+    "goalsFor": 58,
     "goalsAgainst": 41,
-    "points": 21
+    "points": 24
    }
   }
  ],
@@ -154,6 +154,19 @@
     "goalsAgainst": 7,
     "points": 0
    }
+  },
+  {
+   "teamId": "91",
+   "name": "Dorsum",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 5,
+    "goalsAgainst": 0,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -250,17 +263,17 @@
    }
   }
  },
- "cleanSheets": 1,
+ "cleanSheets": 2,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Koller Aron",
-    "goals": 23,
-    "matches": 8,
-    "hatTricks": 4
+    "goals": 27,
+    "matches": 9,
+    "hatTricks": 5
    },
    {
     "name": "Antalffy-Zsiros Attila",
@@ -295,6 +308,12 @@
    {
     "name": "Sárosi Gábor Zsolt",
     "goals": 2,
+    "matches": 1,
+    "hatTricks": 0
+   },
+   {
+    "name": "Koller Noel",
+    "goals": 1,
     "matches": 1,
     "hatTricks": 0
    },

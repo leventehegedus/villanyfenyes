@@ -105,26 +105,26 @@
   {
    "position": 3,
    "teamId": "1577",
-   "played": 10,
-   "won": 7,
+   "played": 11,
+   "won": 8,
    "drawn": 0,
    "lost": 3,
-   "goalsFor": 53,
+   "goalsFor": 58,
    "goalsAgainst": 41,
-   "goalDiff": 12,
-   "points": 21,
+   "goalDiff": 17,
+   "points": 24,
    "markers": []
   },
   {
    "position": 4,
    "teamId": "91",
-   "played": 10,
+   "played": 11,
    "won": 6,
    "drawn": 2,
-   "lost": 2,
+   "lost": 3,
    "goalsFor": 73,
-   "goalsAgainst": 51,
-   "goalDiff": 22,
+   "goalsAgainst": 56,
+   "goalDiff": 17,
    "points": 20,
    "markers": [
     "manyGoals"
@@ -2292,7 +2292,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-21T15:19:36.310Z"
+   "detailFetchedAt": "2026-12-22T00:35:08.244Z"
   },
   {
    "id": "57634",
@@ -2384,9 +2384,9 @@
    "awayTeamId": "1577",
    "kickoff": "2026-12-16T19:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 0,
+   "awayGoals": 5,
+   "status": "played",
    "scorers": [
     {
      "name": "Koller Aron",
@@ -2399,7 +2399,7 @@
      "teamId": "1577"
     }
    ],
-   "detailFetchedAt": "2026-12-21T15:19:36.310Z"
+   "detailFetchedAt": "2026-12-22T00:35:08.244Z"
   },
   {
    "id": "57639",
@@ -2428,7 +2428,7 @@
      "teamId": "1566"
     }
    ],
-   "detailFetchedAt": "2026-12-21T15:19:36.310Z"
+   "detailFetchedAt": "2026-12-22T00:35:08.244Z"
   },
   {
    "id": "56778",
@@ -2462,7 +2462,7 @@
      "teamId": "1524"
     }
    ],
-   "detailFetchedAt": "2026-12-21T15:19:36.310Z"
+   "detailFetchedAt": "2026-12-22T00:35:08.244Z"
   }
  ],
  "summaries": [
@@ -2494,7 +2494,7 @@
     "goals": 6
    },
    "seasonsCount": 1,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "91",
@@ -2504,7 +2504,7 @@
     "goals": 8
    },
    "seasonsCount": 4,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "1563",
@@ -2570,7 +2570,7 @@
    "teamId": "225",
    "bestLeague": "L5C",
    "topScorer": {
-    "name": "Kozma Boldizsár",
+    "name": "Lenkei Botond",
     "goals": 2
    },
    "seasonsCount": 4,

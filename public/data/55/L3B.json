@@ -5,14 +5,14 @@
  "sourceUrl": "https://villanyfenyesbajnoksag.hu/tabella?selected_season=55&league=L3B",
  "teams": [
   {
-   "id": "98",
-   "siteId": 98,
-   "name": "Calcio Budarossa"
-  },
-  {
    "id": "30",
    "siteId": 30,
    "name": "no czuczor no party"
+  },
+  {
+   "id": "98",
+   "siteId": 98,
+   "name": "Calcio Budarossa"
   },
   {
    "id": "190",
@@ -68,6 +68,23 @@
  "standings": [
   {
    "position": 1,
+   "teamId": "30",
+   "played": 11,
+   "won": 9,
+   "drawn": 1,
+   "lost": 1,
+   "goalsFor": 61,
+   "goalsAgainst": 39,
+   "goalDiff": 22,
+   "points": 28,
+   "markers": [
+    "winStreak",
+    "fewConceded",
+    "promotion"
+   ]
+  },
+  {
+   "position": 2,
    "teamId": "98",
    "played": 11,
    "won": 9,
@@ -80,23 +97,6 @@
    "markers": [
     "winStreak",
     "manyGoals",
-    "promotion"
-   ]
-  },
-  {
-   "position": 2,
-   "teamId": "30",
-   "played": 10,
-   "won": 8,
-   "drawn": 1,
-   "lost": 1,
-   "goalsFor": 58,
-   "goalsAgainst": 39,
-   "goalDiff": 19,
-   "points": 25,
-   "markers": [
-    "winStreak",
-    "fewConceded",
     "promotion"
    ]
   },
@@ -164,17 +164,15 @@
   {
    "position": 7,
    "teamId": "64",
-   "played": 10,
+   "played": 11,
    "won": 5,
    "drawn": 0,
-   "lost": 5,
+   "lost": 6,
    "goalsFor": 35,
-   "goalsAgainst": 41,
-   "goalDiff": -6,
+   "goalsAgainst": 44,
+   "goalDiff": -9,
    "points": 15,
-   "markers": [
-    "winStreak"
-   ]
+   "markers": []
   },
   {
    "position": 8,
@@ -2609,8 +2607,8 @@
    "scorers": [
     {
      "name": "Ruzsovits Máté",
-     "goals": 3,
-     "teamId": "30"
+     "teamId": "30",
+     "goals": 3
     }
    ],
    "detailFetchedAt": "2026-12-21T23:30:30.948Z"
@@ -2628,19 +2626,29 @@
    "scorers": [
     {
      "name": "Tóth Gellért",
-     "goals": 1,
-     "teamId": "27"
+     "teamId": "27",
+     "goals": 1
     },
     {
      "name": "Sörös Balázs",
-     "goals": 1,
-     "teamId": "190"
+     "teamId": "190",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-21T23:30:30.948Z"
   }
  ],
  "summaries": [
+  {
+   "teamId": "30",
+   "bestLeague": "L2A",
+   "topScorer": {
+    "name": "Stift Máté Kálmán",
+    "goals": 4
+   },
+   "seasonsCount": 20,
+   "matchesPlayed": 11
+  },
   {
    "teamId": "98",
    "bestLeague": "L3B",
@@ -2650,16 +2658,6 @@
    },
    "seasonsCount": 4,
    "matchesPlayed": 11
-  },
-  {
-   "teamId": "30",
-   "bestLeague": "L2A",
-   "topScorer": {
-    "name": "Stift Máté Kálmán",
-    "goals": 4
-   },
-   "seasonsCount": 20,
-   "matchesPlayed": 10
   },
   {
    "teamId": "190",
@@ -2695,7 +2693,7 @@
    "teamId": "146",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Mándi Ferenc",
+    "name": "Alács Mihály",
     "goals": 5
    },
    "seasonsCount": 12,
@@ -2709,7 +2707,7 @@
     "goals": 4
    },
    "seasonsCount": 18,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "233",
@@ -2745,7 +2743,7 @@
    "teamId": "72",
    "bestLeague": "L3B",
    "topScorer": {
-    "name": "Schütz Ádám",
+    "name": "Zsinka László István",
     "goals": 5
    },
    "seasonsCount": 4,

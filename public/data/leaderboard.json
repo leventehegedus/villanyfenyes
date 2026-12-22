@@ -103,7 +103,7 @@
    "titles": 0,
    "l1Seasons": 1,
    "won": 10,
-   "goalsFor": 119
+   "goalsFor": 121
   },
   {
    "teamId": "1266",
@@ -622,8 +622,8 @@
    "name": "FC Gyulai Kolbászok powered by Vácszentlászló SC",
    "titles": 0,
    "l1Seasons": 5,
-   "won": 27,
-   "goalsFor": 267
+   "won": 28,
+   "goalsFor": 273
   },
   {
    "teamId": "179",
@@ -759,7 +759,7 @@
    "titles": 1,
    "l1Seasons": 4,
    "won": 31,
-   "goalsFor": 254
+   "goalsFor": 259
   },
   {
    "teamId": "88",
@@ -902,8 +902,8 @@
    "name": "Cefre Town",
    "titles": 0,
    "l1Seasons": 1,
-   "won": 7,
-   "goalsFor": 67
+   "won": 8,
+   "goalsFor": 75
   },
   {
    "teamId": "115",
@@ -918,8 +918,8 @@
    "name": "Jó lövés bedobás",
    "titles": 0,
    "l1Seasons": 1,
-   "won": 7,
-   "goalsFor": 77
+   "won": 8,
+   "goalsFor": 82
   },
   {
    "teamId": "41",
@@ -943,7 +943,7 @@
    "titles": 0,
    "l1Seasons": 1,
    "won": 4,
-   "goalsFor": 55
+   "goalsFor": 59
   },
   {
    "teamId": "238",
@@ -974,8 +974,8 @@
    "name": "Szeszpanyol",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 7,
-   "goalsFor": 63
+   "won": 8,
+   "goalsFor": 70
   },
   {
    "teamId": "45",
@@ -1098,20 +1098,20 @@
    "goalsFor": 50
   },
   {
-   "teamId": "98",
-   "name": "Calcio Budarossa",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 8,
-   "goalsFor": 67
-  },
-  {
    "teamId": "30",
    "name": "no czuczor no party",
    "titles": 0,
    "l1Seasons": 0,
    "won": 8,
    "goalsFor": 58
+  },
+  {
+   "teamId": "98",
+   "name": "Calcio Budarossa",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 8,
+   "goalsFor": 67
   },
   {
    "teamId": "190",
@@ -1434,14 +1434,6 @@
    "goalsFor": 54
   },
   {
-   "teamId": "1507",
-   "name": "Twisters",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 7,
-   "goalsFor": 59
-  },
-  {
    "teamId": "141",
    "name": "Asztalon Villa",
    "titles": 0,
@@ -1456,6 +1448,14 @@
    "l1Seasons": 0,
    "won": 7,
    "goalsFor": 58
+  },
+  {
+   "teamId": "1507",
+   "name": "Twisters",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 7,
+   "goalsFor": 59
   },
   {
    "teamId": "62",
@@ -1546,12 +1546,20 @@
    "goalsFor": 64
   },
   {
+   "teamId": "1504",
+   "name": "Fényév FC",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 5,
+   "goalsFor": 50
+  },
+  {
    "teamId": "86",
    "name": "Sörfoci",
    "titles": 0,
    "l1Seasons": 0,
    "won": 6,
-   "goalsFor": 46
+   "goalsFor": 52
   },
   {
    "teamId": "1512",
@@ -1562,14 +1570,6 @@
    "goalsFor": 40
   },
   {
-   "teamId": "1504",
-   "name": "Fényév FC",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 4,
-   "goalsFor": 43
-  },
-  {
    "teamId": "131",
    "name": "Roby Bácsi Bűnbandája",
    "titles": 0,
@@ -1578,20 +1578,20 @@
    "goalsFor": 24
   },
   {
-   "teamId": "210",
-   "name": "PITE FC",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 3,
-   "goalsFor": 32
-  },
-  {
    "teamId": "173",
    "name": "Tipszmiksz",
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
    "goalsFor": 41
+  },
+  {
+   "teamId": "210",
+   "name": "PITE FC",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 3,
+   "goalsFor": 32
   },
   {
    "teamId": "137",
@@ -1706,20 +1706,20 @@
    "goalsFor": 45
   },
   {
-   "teamId": "42",
-   "name": "Gépgólyák",
+   "teamId": "1526",
+   "name": "FC MENNYIVANMÉG",
    "titles": 0,
    "l1Seasons": 0,
    "won": 9,
    "goalsFor": 76
   },
   {
-   "teamId": "1526",
-   "name": "FC MENNYIVANMÉG",
+   "teamId": "42",
+   "name": "Gépgólyák",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 8,
-   "goalsFor": 64
+   "won": 9,
+   "goalsFor": 76
   },
   {
    "teamId": "1493",
@@ -1775,7 +1775,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 1,
-   "goalsFor": 26
+   "goalsFor": 29
   },
   {
    "teamId": "120",
@@ -2390,8 +2390,8 @@
    "name": "Rosario Juniors",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 7,
-   "goalsFor": 53
+   "won": 8,
+   "goalsFor": 58
   },
   {
    "teamId": "91",

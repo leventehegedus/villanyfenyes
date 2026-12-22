@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L5A",
    "finished": false,
-   "position": 3,
+   "position": 2,
    "teamsInLeague": 12,
-   "marker": null,
+   "marker": "promotion",
    "totals": {
-    "played": 9,
-    "won": 8,
+    "played": 10,
+    "won": 9,
     "drawn": 0,
     "lost": 1,
-    "goalsFor": 64,
-    "goalsAgainst": 33,
-    "points": 24
+    "goalsFor": 76,
+    "goalsAgainst": 36,
+    "points": 27
    }
   }
  ],
@@ -141,6 +141,19 @@
     "goalsAgainst": 6,
     "points": 3
    }
+  },
+  {
+   "teamId": "1562",
+   "name": "CF Calma",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 12,
+    "goalsAgainst": 3,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -165,11 +178,11 @@
   "highestScoring": {
    "seasonId": 55,
    "league": "L5A",
-   "matchId": "57407",
-   "kickoff": "2026-11-24T19:00:00.000Z",
-   "opponentId": "151",
-   "goalsFor": 9,
-   "goalsAgainst": 6
+   "matchId": "57594",
+   "kickoff": "2026-12-16T19:00:00.000Z",
+   "opponentId": "1562",
+   "goalsFor": 12,
+   "goalsAgainst": 3
   }
  },
  "streaks": {
@@ -240,37 +253,37 @@
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
-    "name": "Szakály Máté",
-    "goals": 13,
+    "name": "Andor Levente",
+    "goals": 15,
     "matches": 6,
-    "hatTricks": 2
+    "hatTricks": 4
    },
    {
-    "name": "Ujfaludi Gábor",
-    "goals": 13,
+    "name": "Szakály Máté",
+    "goals": 15,
     "matches": 7,
     "hatTricks": 2
    },
    {
-    "name": "Andor Levente",
-    "goals": 12,
-    "matches": 5,
-    "hatTricks": 3
-   },
-   {
-    "name": "Szakonyi Bence Csongor",
-    "goals": 9,
-    "matches": 6,
-    "hatTricks": 0
+    "name": "Ujfaludi Gábor",
+    "goals": 15,
+    "matches": 8,
+    "hatTricks": 2
    },
    {
     "name": "Beke Dániel",
-    "goals": 8,
-    "matches": 5,
+    "goals": 11,
+    "matches": 6,
+    "hatTricks": 1
+   },
+   {
+    "name": "Szakonyi Bence Csongor",
+    "goals": 11,
+    "matches": 7,
     "hatTricks": 0
    },
    {

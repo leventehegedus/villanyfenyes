@@ -201,9 +201,7 @@
    "goalsAgainst": 69,
    "goalDiff": -8,
    "points": 12,
-   "markers": [
-    "manyGoals"
-   ]
+   "markers": []
   },
   {
    "position": 10,
@@ -2689,13 +2687,13 @@
    "scorers": [
     {
      "name": "Szabó Zente",
-     "goals": 3,
-     "teamId": "161"
+     "teamId": "161",
+     "goals": 3
     },
     {
      "name": "Vasas Balázs Barna",
-     "goals": 3,
-     "teamId": "161"
+     "teamId": "161",
+     "goals": 3
     }
    ],
    "detailFetchedAt": "2026-12-21T23:30:30.948Z"
@@ -2729,7 +2727,7 @@
    "teamId": "26",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Zsoldos Áron",
+    "name": "Dávid Bence",
     "goals": 5
    },
    "seasonsCount": 9,
@@ -2799,7 +2797,7 @@
    "teamId": "198",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Tihanyi Márton",
+    "name": "Stift Máté Kálmán",
     "goals": 5
    },
    "seasonsCount": 11,

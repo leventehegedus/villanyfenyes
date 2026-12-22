@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 4,
     "drawn": 0,
-    "lost": 5,
-    "goalsFor": 53,
-    "goalsAgainst": 47,
+    "lost": 6,
+    "goalsFor": 58,
+    "goalsAgainst": 53,
     "points": 12
    }
   },
@@ -270,12 +270,12 @@
    "teamId": "170",
    "name": "FC Gyulai Kolbászok powered by Vácszentlászló SC",
    "totals": {
-    "played": 3,
+    "played": 4,
     "won": 1,
     "drawn": 1,
-    "lost": 1,
-    "goalsFor": 12,
-    "goalsAgainst": 12,
+    "lost": 2,
+    "goalsFor": 17,
+    "goalsAgainst": 18,
     "points": 4
    }
   },
@@ -585,8 +585,8 @@
  "cleanSheets": 4,
  "failedToScore": 2,
  "scorers": {
-  "playedMatches": 53,
-  "coveredMatches": 53,
+  "playedMatches": 54,
+  "coveredMatches": 54,
   "rows": [
    {
     "name": "Varga Levente",

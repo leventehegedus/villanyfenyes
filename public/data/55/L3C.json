@@ -25,6 +25,11 @@
    "name": "Tröger Fc"
   },
   {
+   "id": "133",
+   "siteId": 133,
+   "name": "Crooks"
+  },
+  {
    "id": "41",
    "siteId": 41,
    "name": "Sonkástojás"
@@ -33,11 +38,6 @@
    "id": "230",
    "siteId": 230,
    "name": "EjakuLazio"
-  },
-  {
-   "id": "133",
-   "siteId": 133,
-   "name": "Crooks"
   },
   {
    "id": "118",
@@ -120,13 +120,13 @@
   {
    "position": 4,
    "teamId": "1496",
-   "played": 10,
+   "played": 11,
    "won": 6,
    "drawn": 1,
-   "lost": 3,
+   "lost": 4,
    "goalsFor": 40,
-   "goalsAgainst": 32,
-   "goalDiff": 8,
+   "goalsAgainst": 35,
+   "goalDiff": 5,
    "points": 19,
    "markers": [
     "fewConceded"
@@ -134,6 +134,21 @@
   },
   {
    "position": 5,
+   "teamId": "133",
+   "played": 11,
+   "won": 6,
+   "drawn": 0,
+   "lost": 5,
+   "goalsFor": 39,
+   "goalsAgainst": 45,
+   "goalDiff": -6,
+   "points": 18,
+   "markers": [
+    "winStreak"
+   ]
+  },
+  {
+   "position": 6,
    "teamId": "41",
    "played": 10,
    "won": 5,
@@ -148,7 +163,7 @@
    ]
   },
   {
-   "position": 6,
+   "position": 7,
    "teamId": "230",
    "played": 11,
    "won": 5,
@@ -159,21 +174,6 @@
    "goalDiff": -7,
    "points": 15,
    "markers": []
-  },
-  {
-   "position": 7,
-   "teamId": "133",
-   "played": 10,
-   "won": 5,
-   "drawn": 0,
-   "lost": 5,
-   "goalsFor": 36,
-   "goalsAgainst": 45,
-   "goalDiff": -9,
-   "points": 15,
-   "markers": [
-    "winStreak"
-   ]
   },
   {
    "position": 8,
@@ -2490,23 +2490,23 @@
    "scorers": [
     {
      "name": "Szabó Fülöp",
-     "goals": 7,
-     "teamId": "118"
+     "teamId": "118",
+     "goals": 7
     },
     {
      "name": "Molnár Levente",
-     "goals": 3,
-     "teamId": "118"
+     "teamId": "118",
+     "goals": 3
     },
     {
      "name": "Tóth Gergő",
-     "goals": 2,
-     "teamId": "118"
+     "teamId": "118",
+     "goals": 2
     },
     {
      "name": "Balogh Ádám József",
-     "goals": 2,
-     "teamId": "118"
+     "teamId": "118",
+     "goals": 2
     }
    ],
    "detailFetchedAt": "2026-12-21T23:30:30.948Z"
@@ -2551,7 +2551,17 @@
     "goals": 12
    },
    "seasonsCount": 3,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
+  },
+  {
+   "teamId": "133",
+   "bestLeague": "L3A",
+   "topScorer": {
+    "name": "Petrik Áron",
+    "goals": 7
+   },
+   "seasonsCount": 11,
+   "matchesPlayed": 11
   },
   {
    "teamId": "41",
@@ -2572,16 +2582,6 @@
    },
    "seasonsCount": 37,
    "matchesPlayed": 11
-  },
-  {
-   "teamId": "133",
-   "bestLeague": "L3A",
-   "topScorer": {
-    "name": "Petrik Áron",
-    "goals": 7
-   },
-   "seasonsCount": 11,
-   "matchesPlayed": 10
   },
   {
    "teamId": "118",

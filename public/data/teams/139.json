@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 8,
     "drawn": 0,
-    "lost": 1,
-    "goalsFor": 78,
-    "goalsAgainst": 42,
+    "lost": 2,
+    "goalsFor": 80,
+    "goalsAgainst": 49,
     "points": 24
    }
   },
@@ -302,6 +302,19 @@
     "goalsAgainst": 3,
     "points": 3
    }
+  },
+  {
+   "teamId": "38",
+   "name": "Szeszpanyol",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 2,
+    "goalsAgainst": 7,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -401,8 +414,8 @@
  "cleanSheets": 1,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 20,
-  "coveredMatches": 20,
+  "playedMatches": 21,
+  "coveredMatches": 21,
   "rows": [
    {
     "name": "Békefi Bálint",
@@ -415,6 +428,12 @@
     "goals": 8,
     "matches": 4,
     "hatTricks": 2
+   },
+   {
+    "name": "Szőke István",
+    "goals": 8,
+    "matches": 5,
+    "hatTricks": 0
    },
    {
     "name": "Rimóczi Gergő",
@@ -430,12 +449,6 @@
    },
    {
     "name": "Kelemen Mátyás",
-    "goals": 6,
-    "matches": 4,
-    "hatTricks": 0
-   },
-   {
-    "name": "Szőke István",
     "goals": 6,
     "matches": 4,
     "hatTricks": 0

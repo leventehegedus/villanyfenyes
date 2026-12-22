@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L4C",
    "finished": false,
-   "position": 8,
+   "position": 6,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
-    "won": 4,
+    "played": 11,
+    "won": 5,
     "drawn": 1,
     "lost": 5,
-    "goalsFor": 43,
-    "goalsAgainst": 50,
-    "points": 13
+    "goalsFor": 50,
+    "goalsAgainst": 56,
+    "points": 16
    }
   }
  ],
@@ -154,6 +154,19 @@
     "goalsAgainst": 5,
     "points": 0
    }
+  },
+  {
+   "teamId": "86",
+   "name": "Sörfoci",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 7,
+    "goalsAgainst": 6,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -253,14 +266,14 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Nádasdi Péter",
-    "goals": 12,
-    "matches": 6,
-    "hatTricks": 1
+    "goals": 15,
+    "matches": 7,
+    "hatTricks": 2
    },
    {
     "name": "Purosz Leonidasz",
@@ -269,21 +282,27 @@
     "hatTricks": 2
    },
    {
-    "name": "Vranik Krisztian",
-    "goals": 6,
-    "matches": 5,
+    "name": "Bantó Csaba Szabolcs",
+    "goals": 7,
+    "matches": 4,
     "hatTricks": 0
    },
    {
-    "name": "Bantó Csaba Szabolcs",
-    "goals": 5,
-    "matches": 3,
+    "name": "Vranik Krisztian",
+    "goals": 7,
+    "matches": 6,
     "hatTricks": 0
    },
    {
     "name": "Demény Zoltán",
     "goals": 5,
     "matches": 4,
+    "hatTricks": 0
+   },
+   {
+    "name": "Pothóczki Ábel",
+    "goals": 3,
+    "matches": 3,
     "hatTricks": 0
    },
    {
@@ -294,12 +313,6 @@
    },
    {
     "name": "Gecse Miklós",
-    "goals": 2,
-    "matches": 2,
-    "hatTricks": 0
-   },
-   {
-    "name": "Pothóczki Ábel",
     "goals": 2,
     "matches": 2,
     "hatTricks": 0

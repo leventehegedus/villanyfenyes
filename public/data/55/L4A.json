@@ -2543,18 +2543,18 @@
    "scorers": [
     {
      "name": "Oláh Tamás",
-     "goals": 3,
-     "teamId": "1471"
+     "teamId": "1471",
+     "goals": 3
     },
     {
      "name": "Papp Zsombor István",
-     "goals": 1,
-     "teamId": "1471"
+     "teamId": "1471",
+     "goals": 1
     },
     {
      "name": "Jánosi Imre Hunor",
-     "goals": 3,
-     "teamId": "1523"
+     "teamId": "1523",
+     "goals": 3
     }
    ],
    "detailFetchedAt": "2026-12-21T23:30:30.948Z"
@@ -2572,33 +2572,33 @@
    "scorers": [
     {
      "name": "Mátyás Szívós",
-     "goals": 7,
-     "teamId": "1521"
+     "teamId": "1521",
+     "goals": 7
     },
     {
      "name": "Némedi Ákos",
-     "goals": 3,
-     "teamId": "1521"
+     "teamId": "1521",
+     "goals": 3
     },
     {
      "name": "Prága Kristóf",
-     "goals": 3,
-     "teamId": "1521"
+     "teamId": "1521",
+     "goals": 3
     },
     {
      "name": "Némedi Balázs",
-     "goals": 2,
-     "teamId": "1521"
+     "teamId": "1521",
+     "goals": 2
     },
     {
      "name": "Pomázi Bálint",
-     "goals": 2,
-     "teamId": "1521"
+     "teamId": "1521",
+     "goals": 2
     },
     {
      "name": "Hasznos Krisztián",
-     "goals": 1,
-     "teamId": "1521"
+     "teamId": "1521",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-21T23:30:30.948Z"
@@ -2616,11 +2616,11 @@
    "scorers": [
     {
      "name": "Bognár Dávid",
-     "teamId": "34",
-     "goals": 5
+     "goals": 5,
+     "teamId": "34"
     }
    ],
-   "detailFetchedAt": "2026-12-20T23:47:52.027Z"
+   "detailFetchedAt": "2026-12-22T00:35:08.244Z"
   }
  ],
  "summaries": [
@@ -2678,7 +2678,7 @@
    "teamId": "1471",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Papp Zsombor István",
+    "name": "Oláh Tamás",
     "goals": 3
    },
    "seasonsCount": 4,
@@ -2688,7 +2688,7 @@
    "teamId": "34",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Farkas Márton",
+    "name": "Rajnai Gábor",
     "goals": 5
    },
    "seasonsCount": 13,

@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 6,
     "drawn": 2,
-    "lost": 2,
+    "lost": 3,
     "goalsFor": 73,
-    "goalsAgainst": 51,
+    "goalsAgainst": 56,
     "points": 20
    }
   }
@@ -154,6 +154,19 @@
     "goalsAgainst": 1,
     "points": 3
    }
+  },
+  {
+   "teamId": "1577",
+   "name": "Rosario Juniors",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 0,
+    "goalsAgainst": 5,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -233,28 +246,28 @@
    "from": {
     "seasonId": 55,
     "league": "L5H",
-    "matchId": "57298",
-    "kickoff": "2026-11-19T17:00:00.000Z",
-    "opponentId": "1566",
-    "goalsFor": 4,
-    "goalsAgainst": 17
+    "matchId": "57584",
+    "kickoff": "2026-12-16T19:00:00.000Z",
+    "opponentId": "1577",
+    "goalsFor": 0,
+    "goalsAgainst": 5
    },
    "to": {
     "seasonId": 55,
     "league": "L5H",
-    "matchId": "57298",
-    "kickoff": "2026-11-19T17:00:00.000Z",
-    "opponentId": "1566",
-    "goalsFor": 4,
-    "goalsAgainst": 17
+    "matchId": "57584",
+    "kickoff": "2026-12-16T19:00:00.000Z",
+    "opponentId": "1577",
+    "goalsFor": 0,
+    "goalsAgainst": 5
    }
   }
  },
  "cleanSheets": 0,
- "failedToScore": 0,
+ "failedToScore": 1,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Horváth Kristóf",

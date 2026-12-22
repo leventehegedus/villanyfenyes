@@ -69,15 +69,16 @@
   {
    "position": 1,
    "teamId": "170",
-   "played": 10,
-   "won": 8,
+   "played": 11,
+   "won": 9,
    "drawn": 1,
    "lost": 1,
-   "goalsFor": 48,
-   "goalsAgainst": 25,
-   "goalDiff": 23,
-   "points": 25,
+   "goalsFor": 54,
+   "goalsAgainst": 30,
+   "goalDiff": 24,
+   "points": 28,
    "markers": [
+    "winStreak",
     "fewConceded",
     "promotion"
    ]
@@ -85,14 +86,14 @@
   {
    "position": 2,
    "teamId": "38",
-   "played": 9,
-   "won": 8,
+   "played": 10,
+   "won": 9,
    "drawn": 0,
    "lost": 1,
-   "goalsFor": 76,
-   "goalsAgainst": 36,
-   "goalDiff": 40,
-   "points": 24,
+   "goalsFor": 83,
+   "goalsAgainst": 38,
+   "goalDiff": 45,
+   "points": 27,
    "markers": [
     "winStreak",
     "manyGoals",
@@ -103,16 +104,15 @@
   {
    "position": 3,
    "teamId": "139",
-   "played": 10,
+   "played": 11,
    "won": 8,
    "drawn": 0,
-   "lost": 2,
-   "goalsFor": 81,
-   "goalsAgainst": 53,
-   "goalDiff": 28,
+   "lost": 3,
+   "goalsFor": 83,
+   "goalsAgainst": 60,
+   "goalDiff": 23,
    "points": 24,
    "markers": [
-    "winStreak",
     "manyGoals"
    ]
   },
@@ -176,13 +176,13 @@
   {
    "position": 8,
    "teamId": "48",
-   "played": 10,
+   "played": 11,
    "won": 4,
    "drawn": 0,
-   "lost": 6,
-   "goalsFor": 56,
-   "goalsAgainst": 52,
-   "goalDiff": 4,
+   "lost": 7,
+   "goalsFor": 61,
+   "goalsAgainst": 58,
+   "goalDiff": 3,
    "points": 12,
    "markers": [
     "lossStreak"
@@ -2477,7 +2477,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-21T15:19:36.310Z"
+   "detailFetchedAt": "2026-12-22T00:35:08.244Z"
   },
   {
    "id": "57587",
@@ -2486,9 +2486,9 @@
    "awayTeamId": "170",
    "kickoff": "2026-12-16T18:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 5,
+   "awayGoals": 6,
+   "status": "played",
    "scorers": [
     {
      "name": "Fertig Dávid",
@@ -2511,7 +2511,7 @@
      "teamId": "170"
     }
    ],
-   "detailFetchedAt": "2026-12-21T15:19:36.310Z"
+   "detailFetchedAt": "2026-12-22T00:35:08.244Z"
   },
   {
    "id": "57646",
@@ -2524,7 +2524,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-21T15:19:36.310Z"
+   "detailFetchedAt": "2026-12-22T00:35:08.244Z"
   },
   {
    "id": "57600",
@@ -2533,9 +2533,9 @@
    "awayTeamId": "139",
    "kickoff": "2026-12-17T20:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 7,
+   "awayGoals": 2,
+   "status": "played",
    "scorers": [
     {
      "name": "Lakatos István Levente",
@@ -2551,9 +2551,14 @@
      "name": "Tálas Artúr",
      "goals": 1,
      "teamId": "38"
+    },
+    {
+     "name": "Szőke István",
+     "goals": 2,
+     "teamId": "139"
     }
    ],
-   "detailFetchedAt": "2026-12-21T15:19:36.310Z"
+   "detailFetchedAt": "2026-12-22T00:35:08.244Z"
   }
  ],
  "summaries": [
@@ -2565,7 +2570,7 @@
     "goals": 5
    },
    "seasonsCount": 23,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "38",
@@ -2575,7 +2580,7 @@
     "goals": 7
    },
    "seasonsCount": 13,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "139",
@@ -2585,7 +2590,7 @@
     "goals": 8
    },
    "seasonsCount": 13,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "45",
@@ -2635,7 +2640,7 @@
     "goals": 4
    },
    "seasonsCount": 16,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "188",

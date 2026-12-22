@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 1,
     "drawn": 4,
-    "lost": 4,
-    "goalsFor": 26,
-    "goalsAgainst": 46,
+    "lost": 5,
+    "goalsFor": 29,
+    "goalsAgainst": 58,
     "points": 7
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 2,
     "points": 1
    }
+  },
+  {
+   "teamId": "1526",
+   "name": "FC MENNYIVANMÉG",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 3,
+    "goalsAgainst": 12,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -165,11 +178,11 @@
   "highestScoring": {
    "seasonId": 55,
    "league": "L5A",
-   "matchId": "56792",
-   "kickoff": "2026-09-25T19:00:00.000Z",
-   "opponentId": "1493",
-   "goalsFor": 1,
-   "goalsAgainst": 13
+   "matchId": "57594",
+   "kickoff": "2026-12-16T19:00:00.000Z",
+   "opponentId": "1526",
+   "goalsFor": 3,
+   "goalsAgainst": 12
   }
  },
  "streaks": {
@@ -240,8 +253,8 @@
  "cleanSheets": 0,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Draviczky Ádám",
@@ -268,21 +281,21 @@
     "hatTricks": 0
    },
    {
-    "name": "Bodri Bánk",
-    "goals": 2,
-    "matches": 1,
-    "hatTricks": 0
-   },
-   {
     "name": "Bónizs Balázs",
-    "goals": 2,
-    "matches": 2,
+    "goals": 3,
+    "matches": 3,
     "hatTricks": 0
    },
    {
     "name": "Molnár Balázs",
+    "goals": 3,
+    "matches": 3,
+    "hatTricks": 0
+   },
+   {
+    "name": "Bodri Bánk",
     "goals": 2,
-    "matches": 2,
+    "matches": 1,
     "hatTricks": 0
    },
    {

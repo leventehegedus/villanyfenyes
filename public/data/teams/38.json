@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": "promotion",
    "totals": {
-    "played": 8,
-    "won": 7,
+    "played": 9,
+    "won": 8,
     "drawn": 0,
     "lost": 1,
-    "goalsFor": 63,
-    "goalsAgainst": 32,
-    "points": 21
+    "goalsFor": 70,
+    "goalsAgainst": 34,
+    "points": 24
    }
   }
  ],
@@ -128,6 +128,19 @@
     "goalsAgainst": 5,
     "points": 3
    }
+  },
+  {
+   "teamId": "139",
+   "name": "Inteam CF",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 7,
+    "goalsAgainst": 2,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -165,20 +178,20 @@
    "from": {
     "seasonId": 55,
     "league": "L2A",
-    "matchId": "56679",
-    "kickoff": "2026-09-16T19:00:00.000Z",
-    "opponentId": "48",
-    "goalsFor": 5,
-    "goalsAgainst": 4
+    "matchId": "57380",
+    "kickoff": "2026-11-23T19:00:00.000Z",
+    "opponentId": "170",
+    "goalsFor": 9,
+    "goalsAgainst": 2
    },
    "to": {
     "seasonId": 55,
     "league": "L2A",
-    "matchId": "56543",
-    "kickoff": "2026-10-21T17:00:00.000Z",
-    "opponentId": "70",
+    "matchId": "57600",
+    "kickoff": "2026-12-17T20:00:00.000Z",
+    "opponentId": "139",
     "goalsFor": 7,
-    "goalsAgainst": 5
+    "goalsAgainst": 2
    }
   },
   "unbeaten": {
@@ -186,20 +199,20 @@
    "from": {
     "seasonId": 55,
     "league": "L2A",
-    "matchId": "56679",
-    "kickoff": "2026-09-16T19:00:00.000Z",
-    "opponentId": "48",
-    "goalsFor": 5,
-    "goalsAgainst": 4
+    "matchId": "57380",
+    "kickoff": "2026-11-23T19:00:00.000Z",
+    "opponentId": "170",
+    "goalsFor": 9,
+    "goalsAgainst": 2
    },
    "to": {
     "seasonId": 55,
     "league": "L2A",
-    "matchId": "56543",
-    "kickoff": "2026-10-21T17:00:00.000Z",
-    "opponentId": "70",
+    "matchId": "57600",
+    "kickoff": "2026-12-17T20:00:00.000Z",
+    "opponentId": "139",
     "goalsFor": 7,
-    "goalsAgainst": 5
+    "goalsAgainst": 2
    }
   },
   "loss": {
@@ -227,25 +240,25 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 8,
-  "coveredMatches": 8,
+  "playedMatches": 9,
+  "coveredMatches": 9,
   "rows": [
    {
     "name": "Erdei Krisztián",
-    "goals": 18,
-    "matches": 8,
+    "goals": 20,
+    "matches": 9,
     "hatTricks": 2
    },
    {
     "name": "Lakatos István Levente",
-    "goals": 14,
-    "matches": 8,
-    "hatTricks": 2
+    "goals": 18,
+    "matches": 9,
+    "hatTricks": 3
    },
    {
     "name": "Tálas Artúr",
-    "goals": 10,
-    "matches": 7,
+    "goals": 11,
+    "matches": 8,
     "hatTricks": 0
    },
    {
