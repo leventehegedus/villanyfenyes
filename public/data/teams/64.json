@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 8,
+    "played": 9,
     "won": 4,
     "drawn": 0,
-    "lost": 4,
+    "lost": 5,
     "goalsFor": 24,
-    "goalsAgainst": 31,
+    "goalsAgainst": 34,
     "points": 12
    }
   },
@@ -276,6 +276,19 @@
     "goalsAgainst": 2,
     "points": 0
    }
+  },
+  {
+   "teamId": "30",
+   "name": "no czuczor no party",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 0,
+    "goalsAgainst": 3,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -373,10 +386,10 @@
   }
  },
  "cleanSheets": 0,
- "failedToScore": 2,
+ "failedToScore": 3,
  "scorers": {
-  "playedMatches": 18,
-  "coveredMatches": 18,
+  "playedMatches": 19,
+  "coveredMatches": 19,
   "rows": [
    {
     "name": "Cservenák Csaba",

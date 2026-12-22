@@ -2432,11 +2432,11 @@
    "awayTeamId": "1496",
    "kickoff": "2026-12-16T17:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 3,
+   "awayGoals": 0,
+   "status": "played",
    "scorers": [],
-   "detailFetchedAt": "2026-12-21T23:30:30.948Z"
+   "detailFetchedAt": "2026-12-22T10:12:56.322Z"
   },
   {
    "id": "57591",
@@ -2490,26 +2490,26 @@
    "scorers": [
     {
      "name": "Szabó Fülöp",
-     "teamId": "118",
-     "goals": 7
+     "goals": 7,
+     "teamId": "118"
     },
     {
      "name": "Molnár Levente",
-     "teamId": "118",
-     "goals": 3
+     "goals": 3,
+     "teamId": "118"
     },
     {
      "name": "Tóth Gergő",
-     "teamId": "118",
-     "goals": 2
+     "goals": 2,
+     "teamId": "118"
     },
     {
      "name": "Balogh Ádám József",
-     "teamId": "118",
-     "goals": 2
+     "goals": 2,
+     "teamId": "118"
     }
    ],
-   "detailFetchedAt": "2026-12-21T23:30:30.948Z"
+   "detailFetchedAt": "2026-12-22T10:12:56.322Z"
   }
  ],
  "summaries": [

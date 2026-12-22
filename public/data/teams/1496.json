@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 6,
     "drawn": 1,
-    "lost": 3,
+    "lost": 4,
     "goalsFor": 40,
-    "goalsAgainst": 32,
+    "goalsAgainst": 35,
     "points": 19
    }
   }
@@ -154,6 +154,19 @@
     "goalsAgainst": 0,
     "points": 3
    }
+  },
+  {
+   "teamId": "133",
+   "name": "Crooks",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 0,
+    "goalsAgainst": 3,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -251,10 +264,10 @@
   }
  },
  "cleanSheets": 2,
- "failedToScore": 2,
+ "failedToScore": 3,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Moharos Péter",

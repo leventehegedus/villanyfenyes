@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
-    "won": 7,
+    "played": 11,
+    "won": 8,
     "drawn": 1,
     "lost": 2,
-    "goalsFor": 58,
-    "goalsAgainst": 41,
-    "points": 22
+    "goalsFor": 66,
+    "goalsAgainst": 47,
+    "points": 25
    }
   }
  ],
@@ -154,6 +154,19 @@
     "goalsAgainst": 2,
     "points": 3
    }
+  },
+  {
+   "teamId": "1507",
+   "name": "Twisters",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 8,
+    "goalsAgainst": 6,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -191,24 +204,24 @@
    "from": {
     "seasonId": 55,
     "league": "L4B",
-    "matchId": "56746",
-    "kickoff": "2026-09-24T18:00:00.000Z",
-    "opponentId": "62",
-    "goalsFor": 7,
-    "goalsAgainst": 3
+    "matchId": "57396",
+    "kickoff": "2026-11-25T20:00:00.000Z",
+    "opponentId": "80",
+    "goalsFor": 3,
+    "goalsAgainst": 1
    },
    "to": {
     "seasonId": 55,
     "league": "L4B",
-    "matchId": "57055",
-    "kickoff": "2026-10-19T18:00:00.000Z",
-    "opponentId": "102",
-    "goalsFor": 6,
-    "goalsAgainst": 3
+    "matchId": "57583",
+    "kickoff": "2026-12-16T20:00:00.000Z",
+    "opponentId": "1507",
+    "goalsFor": 8,
+    "goalsAgainst": 6
    }
   },
   "unbeaten": {
-   "length": 4,
+   "length": 5,
    "from": {
     "seasonId": 55,
     "league": "L4B",
@@ -221,11 +234,11 @@
    "to": {
     "seasonId": 55,
     "league": "L4B",
-    "matchId": "57516",
-    "kickoff": "2026-12-07T19:00:00.000Z",
-    "opponentId": "54",
-    "goalsFor": 5,
-    "goalsAgainst": 2
+    "matchId": "57583",
+    "kickoff": "2026-12-16T20:00:00.000Z",
+    "opponentId": "1507",
+    "goalsFor": 8,
+    "goalsAgainst": 6
    }
   },
   "loss": {
@@ -253,14 +266,14 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Olgyay Benjámin",
-    "goals": 24,
-    "matches": 9,
-    "hatTricks": 4
+    "goals": 28,
+    "matches": 10,
+    "hatTricks": 5
    },
    {
     "name": "Szegedi Levente",
@@ -282,9 +295,15 @@
    },
    {
     "name": "Mocsári Zétény",
-    "goals": 4,
-    "matches": 4,
+    "goals": 5,
+    "matches": 5,
     "hatTricks": 0
+   },
+   {
+    "name": "Labancz Zoltán",
+    "goals": 3,
+    "matches": 1,
+    "hatTricks": 1
    },
    {
     "name": "Olgyay Barnabás",

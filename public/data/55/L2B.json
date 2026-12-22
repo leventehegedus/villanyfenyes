@@ -2742,8 +2742,8 @@
    "scorers": [
     {
      "name": "Vörös László",
-     "goals": 5,
-     "teamId": "220"
+     "teamId": "220",
+     "goals": 5
     }
    ],
    "detailFetchedAt": "2026-12-22T00:35:08.244Z"
@@ -2761,28 +2761,28 @@
    "scorers": [
     {
      "name": "Juhász Csongor",
-     "goals": 3,
-     "teamId": "154"
+     "teamId": "154",
+     "goals": 3
     },
     {
      "name": "Hegedüs Dániel",
-     "goals": 2,
-     "teamId": "154"
+     "teamId": "154",
+     "goals": 2
     },
     {
      "name": "Hornyák Krisztofer",
-     "goals": 1,
-     "teamId": "154"
+     "teamId": "154",
+     "goals": 1
     },
     {
      "name": "Hegedüs Balázs",
-     "goals": 1,
-     "teamId": "154"
+     "teamId": "154",
+     "goals": 1
     },
     {
      "name": "Gergely Juhasz",
-     "goals": 1,
-     "teamId": "154"
+     "teamId": "154",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-22T00:35:08.244Z"
@@ -2906,7 +2906,7 @@
    "teamId": "31",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Szabó Gergely",
+    "name": "Kovács Bence",
     "goals": 3
    },
    "seasonsCount": 16,

@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 2,
     "drawn": 0,
-    "lost": 7,
-    "goalsFor": 34,
-    "goalsAgainst": 66,
+    "lost": 8,
+    "goalsFor": 36,
+    "goalsAgainst": 70,
     "points": 6
    }
   },
@@ -359,6 +359,19 @@
     "goalsAgainst": 10,
     "points": 0
    }
+  },
+  {
+   "teamId": "141",
+   "name": "Asztalon Villa",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 2,
+    "goalsAgainst": 4,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -458,8 +471,8 @@
  "cleanSheets": 9,
  "failedToScore": 9,
  "scorers": {
-  "playedMatches": 29,
-  "coveredMatches": 29,
+  "playedMatches": 30,
+  "coveredMatches": 30,
   "rows": [
    {
     "name": "Iván Efraim Balázs",

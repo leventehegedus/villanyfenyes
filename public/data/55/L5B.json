@@ -2554,11 +2554,11 @@
    "scorers": [
     {
      "name": "Váry Ottó",
-     "teamId": "228",
-     "goals": 6
+     "goals": 6,
+     "teamId": "228"
     }
    ],
-   "detailFetchedAt": "2026-12-21T23:30:30.948Z"
+   "detailFetchedAt": "2026-12-22T10:12:56.322Z"
   },
   {
    "id": "56698",
@@ -2700,7 +2700,7 @@
    "teamId": "1559",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Hudi Martin",
+    "name": "Koszorús Dániel",
     "goals": 3
    },
    "seasonsCount": 1,
@@ -2710,7 +2710,7 @@
    "teamId": "1564",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Biró Tamás",
+    "name": "Hodánics Márton Péter",
     "goals": 3
    },
    "seasonsCount": 1,

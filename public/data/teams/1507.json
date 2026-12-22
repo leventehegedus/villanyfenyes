@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 7,
     "drawn": 1,
-    "lost": 1,
-    "goalsFor": 59,
-    "goalsAgainst": 28,
+    "lost": 2,
+    "goalsFor": 65,
+    "goalsAgainst": 36,
     "points": 22
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 1,
     "points": 3
    }
+  },
+  {
+   "teamId": "1508",
+   "name": "Haver FC",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 6,
+    "goalsAgainst": 8,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -156,11 +169,11 @@
   "biggestDefeat": {
    "seasonId": 55,
    "league": "L4B",
-   "matchId": "57293",
-   "kickoff": "2026-10-01T17:00:00.000Z",
-   "opponentId": "62",
-   "goalsFor": 3,
-   "goalsAgainst": 5
+   "matchId": "57583",
+   "kickoff": "2026-12-16T20:00:00.000Z",
+   "opponentId": "1508",
+   "goalsFor": 6,
+   "goalsAgainst": 8
   },
   "highestScoring": {
    "seasonId": 55,
@@ -220,28 +233,28 @@
    "from": {
     "seasonId": 55,
     "league": "L4B",
-    "matchId": "57293",
-    "kickoff": "2026-10-01T17:00:00.000Z",
-    "opponentId": "62",
-    "goalsFor": 3,
-    "goalsAgainst": 5
+    "matchId": "57583",
+    "kickoff": "2026-12-16T20:00:00.000Z",
+    "opponentId": "1508",
+    "goalsFor": 6,
+    "goalsAgainst": 8
    },
    "to": {
     "seasonId": 55,
     "league": "L4B",
-    "matchId": "57293",
-    "kickoff": "2026-10-01T17:00:00.000Z",
-    "opponentId": "62",
-    "goalsFor": 3,
-    "goalsAgainst": 5
+    "matchId": "57583",
+    "kickoff": "2026-12-16T20:00:00.000Z",
+    "opponentId": "1508",
+    "goalsFor": 6,
+    "goalsAgainst": 8
    }
   }
  },
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Nagy Dominik Zoltán",

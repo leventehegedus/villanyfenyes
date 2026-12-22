@@ -2601,23 +2601,23 @@
    "scorers": [
     {
      "name": "Nádasdi Péter",
-     "goals": 3,
-     "teamId": "1504"
+     "teamId": "1504",
+     "goals": 3
     },
     {
      "name": "Bantó Csaba Szabolcs",
-     "goals": 2,
-     "teamId": "1504"
+     "teamId": "1504",
+     "goals": 2
     },
     {
      "name": "Pothóczki Ábel",
-     "goals": 1,
-     "teamId": "1504"
+     "teamId": "1504",
+     "goals": 1
     },
     {
      "name": "Vranik Krisztian",
-     "goals": 1,
-     "teamId": "1504"
+     "teamId": "1504",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-22T00:35:08.244Z"
@@ -2644,7 +2644,7 @@
      "teamId": "153"
     }
    ],
-   "detailFetchedAt": "2026-12-22T00:35:08.244Z"
+   "detailFetchedAt": "2026-12-22T10:12:56.322Z"
   }
  ],
  "summaries": [
@@ -2722,7 +2722,7 @@
    "teamId": "1512",
    "bestLeague": "L4C",
    "topScorer": {
-    "name": "Kis Ádám",
+    "name": "Péter Adrián",
     "goals": 4
    },
    "seasonsCount": 2,

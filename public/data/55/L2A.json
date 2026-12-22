@@ -2477,7 +2477,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-22T00:35:08.244Z"
+   "detailFetchedAt": "2026-12-22T10:12:56.322Z"
   },
   {
    "id": "57587",
@@ -2492,23 +2492,23 @@
    "scorers": [
     {
      "name": "Fertig Dávid",
-     "goals": 3,
-     "teamId": "170"
+     "teamId": "170",
+     "goals": 3
     },
     {
      "name": "Sebestény János",
-     "goals": 1,
-     "teamId": "170"
+     "teamId": "170",
+     "goals": 1
     },
     {
      "name": "Kiss Szabolcs",
-     "goals": 1,
-     "teamId": "170"
+     "teamId": "170",
+     "goals": 1
     },
     {
      "name": "Nagy Dániel",
-     "goals": 1,
-     "teamId": "170"
+     "teamId": "170",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-22T00:35:08.244Z"
@@ -2524,7 +2524,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-22T00:35:08.244Z"
+   "detailFetchedAt": "2026-12-22T10:12:56.322Z"
   },
   {
    "id": "57600",
@@ -2539,23 +2539,23 @@
    "scorers": [
     {
      "name": "Lakatos István Levente",
-     "goals": 4,
-     "teamId": "38"
+     "teamId": "38",
+     "goals": 4
     },
     {
      "name": "Erdei Krisztián",
-     "goals": 2,
-     "teamId": "38"
+     "teamId": "38",
+     "goals": 2
     },
     {
      "name": "Tálas Artúr",
-     "goals": 1,
-     "teamId": "38"
+     "teamId": "38",
+     "goals": 1
     },
     {
      "name": "Szőke István",
-     "goals": 2,
-     "teamId": "139"
+     "teamId": "139",
+     "goals": 2
     }
    ],
    "detailFetchedAt": "2026-12-22T00:35:08.244Z"
@@ -2606,7 +2606,7 @@
    "teamId": "115",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Vigh Balázs",
+    "name": "Tüttő Olivér",
     "goals": 4
    },
    "seasonsCount": 8,
@@ -2676,7 +2676,7 @@
    "teamId": "70",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Schütz Ádám",
+    "name": "Markóczy Márk",
     "goals": 6
    },
    "seasonsCount": 5,

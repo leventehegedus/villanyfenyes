@@ -2467,7 +2467,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-21T23:30:30.948Z"
+   "detailFetchedAt": "2026-12-22T10:12:56.322Z"
   },
   {
    "id": "57623",
@@ -2476,27 +2476,27 @@
    "awayTeamId": "141",
    "kickoff": "2026-12-16T20:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 2,
+   "awayGoals": 4,
+   "status": "played",
    "scorers": [
     {
      "name": "Takács Gábor",
-     "teamId": "141",
-     "goals": 2
+     "goals": 2,
+     "teamId": "141"
     },
     {
      "name": "Vizi Zsolt",
-     "teamId": "141",
-     "goals": 1
+     "goals": 1,
+     "teamId": "141"
     },
     {
      "name": "Kovács Balázs",
-     "teamId": "141",
-     "goals": 1
+     "goals": 1,
+     "teamId": "141"
     }
    ],
-   "detailFetchedAt": "2026-12-21T23:30:30.948Z"
+   "detailFetchedAt": "2026-12-22T10:12:56.322Z"
   },
   {
    "id": "57583",
@@ -2505,27 +2505,27 @@
    "awayTeamId": "1508",
    "kickoff": "2026-12-16T20:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 6,
+   "awayGoals": 8,
+   "status": "played",
    "scorers": [
     {
      "name": "Olgyay Benjámin",
-     "teamId": "1508",
-     "goals": 4
+     "goals": 4,
+     "teamId": "1508"
     },
     {
      "name": "Labancz Zoltán",
-     "teamId": "1508",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1508"
     },
     {
      "name": "Mocsári Zétény",
-     "teamId": "1508",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1508"
     }
    ],
-   "detailFetchedAt": "2026-12-21T23:30:30.948Z"
+   "detailFetchedAt": "2026-12-22T10:12:56.322Z"
   },
   {
    "id": "57620",
@@ -2538,7 +2538,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-21T23:30:30.948Z"
+   "detailFetchedAt": "2026-12-22T10:12:56.322Z"
   },
   {
    "id": "57422",
@@ -2553,21 +2553,21 @@
    "scorers": [
     {
      "name": "Morvai Gábor",
-     "teamId": "54",
-     "goals": 1
+     "goals": 1,
+     "teamId": "54"
     },
     {
      "name": "Izsak Jeno Adam",
-     "teamId": "54",
-     "goals": 1
+     "goals": 1,
+     "teamId": "54"
     },
     {
      "name": "Szemes Péter",
-     "teamId": "54",
-     "goals": 1
+     "goals": 1,
+     "teamId": "54"
     }
    ],
-   "detailFetchedAt": "2026-12-21T23:30:30.948Z"
+   "detailFetchedAt": "2026-12-22T10:12:56.322Z"
   }
  ],
  "summaries": [

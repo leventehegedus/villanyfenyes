@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": "promotion",
    "totals": {
-    "played": 10,
-    "won": 8,
+    "played": 11,
+    "won": 9,
     "drawn": 1,
     "lost": 1,
-    "goalsFor": 58,
+    "goalsFor": 61,
     "goalsAgainst": 39,
-    "points": 25
+    "points": 28
    }
   }
  ],
@@ -154,6 +154,19 @@
     "goalsAgainst": 2,
     "points": 3
    }
+  },
+  {
+   "teamId": "64",
+   "name": "Vizes Zsömle",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 3,
+    "goalsAgainst": 0,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -208,7 +221,7 @@
    }
   },
   "unbeaten": {
-   "length": 7,
+   "length": 8,
    "from": {
     "seasonId": 55,
     "league": "L3B",
@@ -221,11 +234,11 @@
    "to": {
     "seasonId": 55,
     "league": "L3B",
-    "matchId": "57528",
-    "kickoff": "2026-12-07T20:00:00.000Z",
-    "opponentId": "72",
-    "goalsFor": 7,
-    "goalsAgainst": 2
+    "matchId": "57633",
+    "kickoff": "2026-12-16T20:00:00.000Z",
+    "opponentId": "64",
+    "goalsFor": 3,
+    "goalsAgainst": 0
    }
   },
   "loss": {
@@ -250,11 +263,11 @@
    }
   }
  },
- "cleanSheets": 0,
+ "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Stift Máté Kálmán",
@@ -269,6 +282,12 @@
     "hatTricks": 0
    },
    {
+    "name": "Ruzsovits Máté",
+    "goals": 4,
+    "matches": 2,
+    "hatTricks": 1
+   },
+   {
     "name": "Xeravits Domonkos",
     "goals": 4,
     "matches": 3,
@@ -278,12 +297,6 @@
     "name": "Dányi Gellért",
     "goals": 3,
     "matches": 2,
-    "hatTricks": 0
-   },
-   {
-    "name": "Ruzsovits Máté",
-    "goals": 1,
-    "matches": 1,
     "hatTricks": 0
    },
    {
