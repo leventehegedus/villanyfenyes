@@ -2477,7 +2477,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-23T09:58:52.065Z"
+   "detailFetchedAt": "2026-12-23T18:59:15.259Z"
   },
   {
    "id": "57587",
@@ -2523,8 +2523,24 @@
    "homeGoals": null,
    "awayGoals": null,
    "status": "unknown",
-   "scorers": [],
-   "detailFetchedAt": "2026-12-23T09:58:52.065Z"
+   "scorers": [
+    {
+     "name": "Horváth Barnabás",
+     "goals": 7,
+     "teamId": "109"
+    },
+    {
+     "name": "Kandó Zsombor",
+     "goals": 2,
+     "teamId": "109"
+    },
+    {
+     "name": "Peter Salamon",
+     "goals": 2,
+     "teamId": "109"
+    }
+   ],
+   "detailFetchedAt": "2026-12-23T18:59:15.259Z"
   },
   {
    "id": "57600",
@@ -2606,7 +2622,7 @@
    "teamId": "115",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Tüttő Olivér",
+    "name": "Vigh Balázs",
     "goals": 4
    },
    "seasonsCount": 8,
@@ -2617,7 +2633,7 @@
    "bestLeague": null,
    "topScorer": {
     "name": "Horváth Barnabás",
-    "goals": 6
+    "goals": 7
    },
    "seasonsCount": 40,
    "matchesPlayed": 10
@@ -2676,7 +2692,7 @@
    "teamId": "70",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Markóczy Márk",
+    "name": "Schütz Ádám",
     "goals": 6
    },
    "seasonsCount": 5,
