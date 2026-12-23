@@ -2573,33 +2573,33 @@
    "scorers": [
     {
      "name": "Mátyás Szívós",
-     "goals": 7,
-     "teamId": "1521"
+     "teamId": "1521",
+     "goals": 7
     },
     {
      "name": "Némedi Ákos",
-     "goals": 3,
-     "teamId": "1521"
+     "teamId": "1521",
+     "goals": 3
     },
     {
      "name": "Prága Kristóf",
-     "goals": 3,
-     "teamId": "1521"
+     "teamId": "1521",
+     "goals": 3
     },
     {
      "name": "Némedi Balázs",
-     "goals": 2,
-     "teamId": "1521"
+     "teamId": "1521",
+     "goals": 2
     },
     {
      "name": "Pomázi Bálint",
-     "goals": 2,
-     "teamId": "1521"
+     "teamId": "1521",
+     "goals": 2
     },
     {
      "name": "Hasznos Krisztián",
-     "goals": 1,
-     "teamId": "1521"
+     "teamId": "1521",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-23T01:24:26.882Z"
@@ -2617,8 +2617,8 @@
    "scorers": [
     {
      "name": "Bognár Dávid",
-     "goals": 5,
-     "teamId": "34"
+     "teamId": "34",
+     "goals": 5
     }
    ],
    "detailFetchedAt": "2026-12-23T01:24:26.882Z"

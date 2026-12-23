@@ -2492,23 +2492,23 @@
    "scorers": [
     {
      "name": "Szabó Fülöp",
-     "goals": 7,
-     "teamId": "118"
+     "teamId": "118",
+     "goals": 7
     },
     {
      "name": "Molnár Levente",
-     "goals": 3,
-     "teamId": "118"
+     "teamId": "118",
+     "goals": 3
     },
     {
      "name": "Tóth Gergő",
-     "goals": 2,
-     "teamId": "118"
+     "teamId": "118",
+     "goals": 2
     },
     {
      "name": "Balogh Ádám József",
-     "goals": 2,
-     "teamId": "118"
+     "teamId": "118",
+     "goals": 2
     }
    ],
    "detailFetchedAt": "2026-12-23T01:24:26.882Z"
@@ -2539,7 +2539,7 @@
    "teamId": "192",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Varga Örs",
+    "name": "Könyves László",
     "goals": 6
    },
    "seasonsCount": 5,

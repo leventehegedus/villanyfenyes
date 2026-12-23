@@ -2555,8 +2555,8 @@
    "scorers": [
     {
      "name": "Váry Ottó",
-     "goals": 6,
-     "teamId": "228"
+     "teamId": "228",
+     "goals": 6
     }
    ],
    "detailFetchedAt": "2026-12-23T01:24:26.882Z"
@@ -2574,23 +2574,23 @@
    "scorers": [
     {
      "name": "Morvai Gábor",
-     "goals": 2,
-     "teamId": "24"
+     "teamId": "24",
+     "goals": 2
     },
     {
      "name": "Szemes Péter",
-     "goals": 2,
-     "teamId": "24"
+     "teamId": "24",
+     "goals": 2
     },
     {
      "name": "Beleznai Kornél",
-     "goals": 1,
-     "teamId": "24"
+     "teamId": "24",
+     "goals": 1
     },
     {
      "name": "Németh Bence",
-     "goals": 2,
-     "teamId": "58"
+     "teamId": "58",
+     "goals": 2
     }
    ],
    "detailFetchedAt": "2026-12-23T01:24:26.882Z"
@@ -2701,7 +2701,7 @@
    "teamId": "1559",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Budai Bálint",
+    "name": "Loósz Benedek",
     "goals": 3
    },
    "seasonsCount": 1,
