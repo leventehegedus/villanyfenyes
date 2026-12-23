@@ -2669,7 +2669,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-23T01:24:26.882Z"
+   "detailFetchedAt": "2026-12-23T09:58:52.065Z"
   },
   {
    "id": "57533",
@@ -2701,7 +2701,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-23T01:24:26.882Z"
+   "detailFetchedAt": "2026-12-23T09:58:52.065Z"
   },
   {
    "id": "57566",
@@ -2714,7 +2714,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-23T01:24:26.882Z"
+   "detailFetchedAt": "2026-12-23T09:58:52.065Z"
   },
   {
    "id": "57636",
@@ -2727,7 +2727,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-23T01:24:26.882Z"
+   "detailFetchedAt": "2026-12-23T09:58:52.065Z"
   },
   {
    "id": "57261",
@@ -2742,16 +2742,16 @@
    "scorers": [
     {
      "name": "Sárán Tamás",
-     "teamId": "1534",
-     "goals": 3
+     "goals": 3,
+     "teamId": "1534"
     },
     {
      "name": "Unyi Dániel",
-     "teamId": "1534",
-     "goals": 1
+     "goals": 1,
+     "teamId": "1534"
     }
    ],
-   "detailFetchedAt": "2026-12-23T01:24:26.882Z"
+   "detailFetchedAt": "2026-12-23T09:58:52.065Z"
   }
  ],
  "summaries": [
@@ -2839,7 +2839,7 @@
    "teamId": "212",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Balogh Marcell János",
+    "name": "Gecsei Bendegúz István",
     "goals": 4
    },
    "seasonsCount": 8,
@@ -2849,7 +2849,7 @@
    "teamId": "1518",
    "bestLeague": "L5G",
    "topScorer": {
-    "name": "Hegedűs András",
+    "name": "Székács Kristóf",
     "goals": 4
    },
    "seasonsCount": 2,

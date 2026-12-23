@@ -2469,7 +2469,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-23T01:24:26.882Z"
+   "detailFetchedAt": "2026-12-23T09:58:52.065Z"
   },
   {
    "id": "57623",
@@ -2540,7 +2540,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-23T01:24:26.882Z"
+   "detailFetchedAt": "2026-12-23T09:58:52.065Z"
   },
   {
    "id": "57422",
@@ -2555,21 +2555,21 @@
    "scorers": [
     {
      "name": "Morvai Gábor",
-     "teamId": "54",
-     "goals": 1
+     "goals": 1,
+     "teamId": "54"
     },
     {
      "name": "Izsak Jeno Adam",
-     "teamId": "54",
-     "goals": 1
+     "goals": 1,
+     "teamId": "54"
     },
     {
      "name": "Szemes Péter",
-     "teamId": "54",
-     "goals": 1
+     "goals": 1,
+     "teamId": "54"
     }
    ],
-   "detailFetchedAt": "2026-12-23T01:24:26.882Z"
+   "detailFetchedAt": "2026-12-23T09:58:52.065Z"
   }
  ],
  "summaries": [
