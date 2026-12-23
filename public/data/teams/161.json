@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L3A",
    "finished": false,
-   "position": 7,
+   "position": 6,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 3,
-    "drawn": 1,
+    "drawn": 2,
     "lost": 5,
-    "goalsFor": 51,
-    "goalsAgainst": 53,
-    "points": 10
+    "goalsFor": 57,
+    "goalsAgainst": 59,
+    "points": 11
    }
   },
   {
@@ -429,6 +429,19 @@
     "goalsAgainst": 8,
     "points": 0
    }
+  },
+  {
+   "teamId": "26",
+   "name": "Kópészelet",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 1,
+    "lost": 0,
+    "goalsFor": 6,
+    "goalsAgainst": 6,
+    "points": 1
+   }
   }
  ],
  "records": {
@@ -528,8 +541,8 @@
  "cleanSheets": 1,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 41,
-  "coveredMatches": 41,
+  "playedMatches": 42,
+  "coveredMatches": 42,
   "rows": [
    {
     "name": "Kovács Kristóf",
@@ -562,16 +575,22 @@
     "hatTricks": 1
    },
    {
+    "name": "Vasas Balázs Barna",
+    "goals": 4,
+    "matches": 2,
+    "hatTricks": 1
+   },
+   {
     "name": "Zimányi Huba",
     "goals": 4,
     "matches": 3,
     "hatTricks": 0
    },
    {
-    "name": "Vasas Balázs Barna",
-    "goals": 1,
+    "name": "Szabó Zente",
+    "goals": 3,
     "matches": 1,
-    "hatTricks": 0
+    "hatTricks": 1
    }
   ]
  }

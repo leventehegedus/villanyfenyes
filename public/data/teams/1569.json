@@ -10,16 +10,16 @@
    "label": "2026 - Ősz",
    "league": "L5E",
    "finished": false,
-   "position": 2,
+   "position": 3,
    "teamsInLeague": 12,
-   "marker": "promotion",
+   "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 7,
     "drawn": 1,
-    "lost": 1,
-    "goalsFor": 59,
-    "goalsAgainst": 26,
+    "lost": 2,
+    "goalsFor": 65,
+    "goalsAgainst": 34,
     "points": 22
    }
   }
@@ -141,6 +141,19 @@
     "goalsAgainst": 3,
     "points": 3
    }
+  },
+  {
+   "teamId": "163",
+   "name": "Lángoló traktorok",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 6,
+    "goalsAgainst": 8,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -220,28 +233,28 @@
    "from": {
     "seasonId": 55,
     "league": "L5E",
-    "matchId": "56606",
-    "kickoff": "2026-09-09T18:00:00.000Z",
-    "opponentId": "1486",
-    "goalsFor": 1,
-    "goalsAgainst": 4
+    "matchId": "57615",
+    "kickoff": "2026-12-17T18:00:00.000Z",
+    "opponentId": "163",
+    "goalsFor": 6,
+    "goalsAgainst": 8
    },
    "to": {
     "seasonId": 55,
     "league": "L5E",
-    "matchId": "56606",
-    "kickoff": "2026-09-09T18:00:00.000Z",
-    "opponentId": "1486",
-    "goalsFor": 1,
-    "goalsAgainst": 4
+    "matchId": "57615",
+    "kickoff": "2026-12-17T18:00:00.000Z",
+    "opponentId": "163",
+    "goalsFor": 6,
+    "goalsAgainst": 8
    }
   }
  },
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Kemény András",

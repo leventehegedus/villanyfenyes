@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 1,
     "drawn": 1,
-    "lost": 8,
-    "goalsFor": 28,
-    "goalsAgainst": 55,
+    "lost": 9,
+    "goalsFor": 31,
+    "goalsAgainst": 69,
     "points": 4
    }
   }
@@ -154,6 +154,19 @@
     "goalsAgainst": 6,
     "points": 0
    }
+  },
+  {
+   "teamId": "118",
+   "name": "Atletico Vasutas SE",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 3,
+    "goalsAgainst": 14,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -169,20 +182,20 @@
   "biggestDefeat": {
    "seasonId": 55,
    "league": "L3C",
-   "matchId": "56732",
-   "kickoff": "2026-09-23T18:00:00.000Z",
-   "opponentId": "110",
-   "goalsFor": 2,
-   "goalsAgainst": 8
+   "matchId": "57607",
+   "kickoff": "2026-12-17T19:00:00.000Z",
+   "opponentId": "118",
+   "goalsFor": 3,
+   "goalsAgainst": 14
   },
   "highestScoring": {
    "seasonId": 55,
    "league": "L3C",
-   "matchId": "56515",
-   "kickoff": "2026-09-01T18:00:00.000Z",
-   "opponentId": "192",
-   "goalsFor": 4,
-   "goalsAgainst": 7
+   "matchId": "57607",
+   "kickoff": "2026-12-17T19:00:00.000Z",
+   "opponentId": "118",
+   "goalsFor": 3,
+   "goalsAgainst": 14
   }
  },
  "streaks": {
@@ -229,7 +242,7 @@
    }
   },
   "loss": {
-   "length": 4,
+   "length": 5,
    "from": {
     "seasonId": 55,
     "league": "L3C",
@@ -242,19 +255,19 @@
    "to": {
     "seasonId": 55,
     "league": "L3C",
-    "matchId": "57558",
-    "kickoff": "2026-12-09T20:00:00.000Z",
-    "opponentId": "124",
-    "goalsFor": 1,
-    "goalsAgainst": 6
+    "matchId": "57607",
+    "kickoff": "2026-12-17T19:00:00.000Z",
+    "opponentId": "118",
+    "goalsFor": 3,
+    "goalsAgainst": 14
    }
   }
  },
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": []
  }
 }

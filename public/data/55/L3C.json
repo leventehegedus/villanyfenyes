@@ -35,14 +35,14 @@
    "name": "Sonkástojás"
   },
   {
-   "id": "230",
-   "siteId": 230,
-   "name": "EjakuLazio"
-  },
-  {
    "id": "118",
    "siteId": 118,
    "name": "Atletico Vasutas SE"
+  },
+  {
+   "id": "230",
+   "siteId": 230,
+   "name": "EjakuLazio"
   },
   {
    "id": "124",
@@ -164,6 +164,21 @@
   },
   {
    "position": 7,
+   "teamId": "118",
+   "played": 11,
+   "won": 4,
+   "drawn": 3,
+   "lost": 4,
+   "goalsFor": 64,
+   "goalsAgainst": 58,
+   "goalDiff": 6,
+   "points": 15,
+   "markers": [
+    "manyGoals"
+   ]
+  },
+  {
+   "position": 8,
    "teamId": "230",
    "played": 11,
    "won": 5,
@@ -173,19 +188,6 @@
    "goalsAgainst": 48,
    "goalDiff": -7,
    "points": 15,
-   "markers": []
-  },
-  {
-   "position": 8,
-   "teamId": "118",
-   "played": 10,
-   "won": 3,
-   "drawn": 3,
-   "lost": 4,
-   "goalsFor": 50,
-   "goalsAgainst": 55,
-   "goalDiff": -5,
-   "points": 12,
    "markers": []
   },
   {
@@ -233,13 +235,13 @@
   {
    "position": 12,
    "teamId": "159",
-   "played": 10,
+   "played": 11,
    "won": 1,
    "drawn": 1,
-   "lost": 8,
-   "goalsFor": 28,
-   "goalsAgainst": 55,
-   "goalDiff": -27,
+   "lost": 9,
+   "goalsFor": 31,
+   "goalsAgainst": 69,
+   "goalDiff": -38,
    "points": 4,
    "markers": [
     "lossStreak",
@@ -2484,9 +2486,9 @@
    "awayTeamId": "159",
    "kickoff": "2026-12-17T19:00:00.000Z",
    "venue": "Bogdánfy_2",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 14,
+   "awayGoals": 3,
+   "status": "played",
    "scorers": [
     {
      "name": "Szabó Fülöp",
@@ -2509,7 +2511,7 @@
      "teamId": "118"
     }
    ],
-   "detailFetchedAt": "2026-12-22T10:12:56.322Z"
+   "detailFetchedAt": "2026-12-23T01:24:26.882Z"
   }
  ],
  "summaries": [
@@ -2574,6 +2576,16 @@
    "matchesPlayed": 10
   },
   {
+   "teamId": "118",
+   "bestLeague": "L3C",
+   "topScorer": {
+    "name": "Zámbó Bence",
+    "goals": 8
+   },
+   "seasonsCount": 8,
+   "matchesPlayed": 11
+  },
+  {
    "teamId": "230",
    "bestLeague": "L1",
    "topScorer": {
@@ -2582,16 +2594,6 @@
    },
    "seasonsCount": 37,
    "matchesPlayed": 11
-  },
-  {
-   "teamId": "118",
-   "bestLeague": "L3C",
-   "topScorer": {
-    "name": "Zámbó Bence",
-    "goals": 8
-   },
-   "seasonsCount": 8,
-   "matchesPlayed": 10
   },
   {
    "teamId": "124",
@@ -2631,7 +2633,7 @@
     "goals": 4
    },
    "seasonsCount": 37,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   }
  ]
 }

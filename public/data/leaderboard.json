@@ -447,7 +447,7 @@
    "titles": 0,
    "l1Seasons": 1,
    "won": 6,
-   "goalsFor": 67
+   "goalsFor": 70
   },
   {
    "teamId": "526",
@@ -711,7 +711,7 @@
    "titles": 0,
    "l1Seasons": 3,
    "won": 16,
-   "goalsFor": 172
+   "goalsFor": 178
   },
   {
    "teamId": "197",
@@ -1047,7 +1047,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 7,
-   "goalsFor": 62
+   "goalsFor": 68
   },
   {
    "teamId": "165",
@@ -1230,8 +1230,8 @@
    "name": "Atletico Vasutas SE",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 3,
-   "goalsFor": 50
+   "won": 4,
+   "goalsFor": 64
   },
   {
    "teamId": "202",
@@ -1247,7 +1247,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 1,
-   "goalsFor": 28
+   "goalsFor": 31
   },
   {
    "teamId": "1489",
@@ -1342,8 +1342,8 @@
    "name": "JSE",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 8,
-   "goalsFor": 75
+   "won": 9,
+   "goalsFor": 93
   },
   {
    "teamId": "121",
@@ -1407,7 +1407,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 3,
-   "goalsFor": 28
+   "goalsFor": 31
   },
   {
    "teamId": "205",
@@ -1554,6 +1554,14 @@
    "goalsFor": 50
   },
   {
+   "teamId": "131",
+   "name": "Roby Bácsi Bűnbandája",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 3,
+   "goalsFor": 31
+  },
+  {
    "teamId": "86",
    "name": "Sörfoci",
    "titles": 0,
@@ -1568,14 +1576,6 @@
    "l1Seasons": 0,
    "won": 4,
    "goalsFor": 40
-  },
-  {
-   "teamId": "131",
-   "name": "Roby Bácsi Bűnbandája",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 2,
-   "goalsFor": 24
   },
   {
    "teamId": "173",
@@ -1802,20 +1802,20 @@
    "goalsFor": 75
   },
   {
+   "teamId": "228",
+   "name": "Energeng",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 9,
+   "goalsFor": 52
+  },
+  {
    "teamId": "24",
    "name": "A jó, a rossz és a dagadt",
    "titles": 0,
    "l1Seasons": 0,
    "won": 8,
    "goalsFor": 66
-  },
-  {
-   "teamId": "228",
-   "name": "Energeng",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 8,
-   "goalsFor": 46
   },
   {
    "teamId": "125",
@@ -1863,7 +1863,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 3,
-   "goalsFor": 26
+   "goalsFor": 30
   },
   {
    "teamId": "57",
@@ -2090,20 +2090,20 @@
    "goalsFor": 67
   },
   {
+   "teamId": "163",
+   "name": "Lángoló traktorok",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 8,
+   "goalsFor": 78
+  },
+  {
    "teamId": "1569",
    "name": "Stoplis tilos",
    "titles": 0,
    "l1Seasons": 0,
    "won": 7,
-   "goalsFor": 59
-  },
-  {
-   "teamId": "163",
-   "name": "Lángoló traktorok",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 7,
-   "goalsFor": 70
+   "goalsFor": 65
   },
   {
    "teamId": "171",
@@ -2202,6 +2202,14 @@
    "goalsFor": 38
   },
   {
+   "teamId": "55",
+   "name": "Droidhadsereg",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 5,
+   "goalsFor": 44
+  },
+  {
    "teamId": "157",
    "name": "Ekho",
    "titles": 0,
@@ -2215,7 +2223,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 5,
-   "goalsFor": 44
+   "goalsFor": 47
   },
   {
    "teamId": "1568",
@@ -2224,14 +2232,6 @@
    "l1Seasons": 0,
    "won": 3,
    "goalsFor": 25
-  },
-  {
-   "teamId": "55",
-   "name": "Droidhadsereg",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 4,
-   "goalsFor": 35
   },
   {
    "teamId": "99",

@@ -30,11 +30,6 @@
    "name": "100-as odds"
   },
   {
-   "id": "176",
-   "siteId": 176,
-   "name": "KrumpliVanEladó"
-  },
-  {
    "id": "161",
    "siteId": 161,
    "name": "more czuczor more party"
@@ -43,6 +38,11 @@
    "id": "18",
    "siteId": 18,
    "name": "Stabilizátorok"
+  },
+  {
+   "id": "176",
+   "siteId": 176,
+   "name": "KrumpliVanEladó"
   },
   {
    "id": "198",
@@ -87,16 +87,15 @@
   {
    "position": 2,
    "teamId": "26",
-   "played": 10,
+   "played": 11,
    "won": 8,
-   "drawn": 0,
+   "drawn": 1,
    "lost": 2,
-   "goalsFor": 68,
-   "goalsAgainst": 35,
+   "goalsFor": 74,
+   "goalsAgainst": 41,
    "goalDiff": 33,
-   "points": 24,
+   "points": 25,
    "markers": [
-    "winStreak",
     "manyGoals",
     "fewConceded",
     "promotion"
@@ -148,6 +147,34 @@
   },
   {
    "position": 6,
+   "teamId": "161",
+   "played": 11,
+   "won": 4,
+   "drawn": 2,
+   "lost": 5,
+   "goalsFor": 70,
+   "goalsAgainst": 68,
+   "goalDiff": 2,
+   "points": 14,
+   "markers": [
+    "manyGoals"
+   ]
+  },
+  {
+   "position": 7,
+   "teamId": "18",
+   "played": 10,
+   "won": 4,
+   "drawn": 1,
+   "lost": 5,
+   "goalsFor": 47,
+   "goalsAgainst": 43,
+   "goalDiff": 4,
+   "points": 13,
+   "markers": []
+  },
+  {
+   "position": 8,
    "teamId": "176",
    "played": 11,
    "won": 4,
@@ -160,35 +187,6 @@
    "markers": [
     "winStreak"
    ]
-  },
-  {
-   "position": 7,
-   "teamId": "161",
-   "played": 10,
-   "won": 4,
-   "drawn": 1,
-   "lost": 5,
-   "goalsFor": 64,
-   "goalsAgainst": 62,
-   "goalDiff": 2,
-   "points": 13,
-   "markers": [
-    "lossStreak",
-    "manyGoals"
-   ]
-  },
-  {
-   "position": 8,
-   "teamId": "18",
-   "played": 10,
-   "won": 4,
-   "drawn": 1,
-   "lost": 5,
-   "goalsFor": 47,
-   "goalsAgainst": 43,
-   "goalDiff": 4,
-   "points": 13,
-   "markers": []
   },
   {
    "position": 9,
@@ -2681,9 +2679,9 @@
    "awayTeamId": "161",
    "kickoff": "2026-12-17T17:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 6,
+   "awayGoals": 6,
+   "status": "played",
    "scorers": [
     {
      "name": "Szabó Zente",
@@ -2696,7 +2694,7 @@
      "teamId": "161"
     }
    ],
-   "detailFetchedAt": "2026-12-22T21:52:09.264Z"
+   "detailFetchedAt": "2026-12-23T01:24:26.882Z"
   },
   {
    "id": "48363",
@@ -2709,7 +2707,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-22T21:52:09.264Z"
+   "detailFetchedAt": "2026-12-23T01:24:26.882Z"
   }
  ],
  "summaries": [
@@ -2727,11 +2725,11 @@
    "teamId": "26",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Dávid Bence",
+    "name": "Zsoldos Áron",
     "goals": 5
    },
    "seasonsCount": 9,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "60",
@@ -2764,16 +2762,6 @@
    "matchesPlayed": 11
   },
   {
-   "teamId": "176",
-   "bestLeague": "L2A",
-   "topScorer": {
-    "name": "Holka Szilárd",
-    "goals": 5
-   },
-   "seasonsCount": 25,
-   "matchesPlayed": 11
-  },
-  {
    "teamId": "161",
    "bestLeague": "L1",
    "topScorer": {
@@ -2781,7 +2769,7 @@
     "goals": 7
    },
    "seasonsCount": 18,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "18",
@@ -2794,10 +2782,20 @@
    "matchesPlayed": 10
   },
   {
+   "teamId": "176",
+   "bestLeague": "L2A",
+   "topScorer": {
+    "name": "Holka Szilárd",
+    "goals": 5
+   },
+   "seasonsCount": 25,
+   "matchesPlayed": 11
+  },
+  {
    "teamId": "198",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Stift Máté Kálmán",
+    "name": "Kovács Dominik",
     "goals": 5
    },
    "seasonsCount": 11,

@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L5E",
    "finished": false,
-   "position": 3,
+   "position": 2,
    "teamsInLeague": 12,
-   "marker": null,
+   "marker": "promotion",
    "totals": {
-    "played": 10,
-    "won": 7,
+    "played": 11,
+    "won": 8,
     "drawn": 0,
     "lost": 3,
-    "goalsFor": 70,
-    "goalsAgainst": 34,
-    "points": 21
+    "goalsFor": 78,
+    "goalsAgainst": 40,
+    "points": 24
    }
   }
  ],
@@ -154,6 +154,19 @@
     "goalsAgainst": 0,
     "points": 3
    }
+  },
+  {
+   "teamId": "1569",
+   "name": "Stoplis tilos",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 8,
+    "goalsAgainst": 6,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -253,25 +266,31 @@
  "cleanSheets": 1,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Novák Milán",
-    "goals": 16,
-    "matches": 5,
+    "goals": 18,
+    "matches": 6,
     "hatTricks": 3
    },
    {
     "name": "Viliam Kovács",
-    "goals": 14,
-    "matches": 6,
+    "goals": 15,
+    "matches": 7,
     "hatTricks": 2
    },
    {
+    "name": "Hamburger Tamás",
+    "goals": 8,
+    "matches": 4,
+    "hatTricks": 1
+   },
+   {
     "name": "Papdi Tamás",
-    "goals": 7,
-    "matches": 2,
+    "goals": 8,
+    "matches": 3,
     "hatTricks": 2
    },
    {
@@ -279,12 +298,6 @@
     "goals": 6,
     "matches": 4,
     "hatTricks": 0
-   },
-   {
-    "name": "Hamburger Tamás",
-    "goals": 6,
-    "matches": 3,
-    "hatTricks": 1
    },
    {
     "name": "Walton Mihály",
@@ -312,8 +325,8 @@
    },
    {
     "name": "László Péter Miklós",
-    "goals": 1,
-    "matches": 1,
+    "goals": 2,
+    "matches": 2,
     "hatTricks": 0
    }
   ]

@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L3C",
    "finished": false,
-   "position": 8,
+   "position": 7,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
-    "won": 3,
+    "played": 11,
+    "won": 4,
     "drawn": 3,
     "lost": 4,
-    "goalsFor": 50,
-    "goalsAgainst": 55,
-    "points": 12
+    "goalsFor": 64,
+    "goalsAgainst": 58,
+    "points": 15
    }
   }
  ],
@@ -154,17 +154,30 @@
     "goalsAgainst": 4,
     "points": 1
    }
+  },
+  {
+   "teamId": "159",
+   "name": "DÉVCS",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 14,
+    "goalsAgainst": 3,
+    "points": 3
+   }
   }
  ],
  "records": {
   "biggestWin": {
    "seasonId": 55,
    "league": "L3C",
-   "matchId": "56710",
-   "kickoff": "2026-09-24T16:00:00.000Z",
-   "opponentId": "202",
-   "goalsFor": 10,
-   "goalsAgainst": 5
+   "matchId": "57607",
+   "kickoff": "2026-12-17T19:00:00.000Z",
+   "opponentId": "159",
+   "goalsFor": 14,
+   "goalsAgainst": 3
   },
   "biggestDefeat": {
    "seasonId": 55,
@@ -178,11 +191,11 @@
   "highestScoring": {
    "seasonId": 55,
    "league": "L3C",
-   "matchId": "56710",
-   "kickoff": "2026-09-24T16:00:00.000Z",
-   "opponentId": "202",
-   "goalsFor": 10,
-   "goalsAgainst": 5
+   "matchId": "57607",
+   "kickoff": "2026-12-17T19:00:00.000Z",
+   "opponentId": "159",
+   "goalsFor": 14,
+   "goalsAgainst": 3
   }
  },
  "streaks": {
@@ -208,7 +221,7 @@
    }
   },
   "unbeaten": {
-   "length": 3,
+   "length": 4,
    "from": {
     "seasonId": 55,
     "league": "L3C",
@@ -221,11 +234,11 @@
    "to": {
     "seasonId": 55,
     "league": "L3C",
-    "matchId": "57560",
-    "kickoff": "2026-12-09T17:00:00.000Z",
-    "opponentId": "77",
-    "goalsFor": 4,
-    "goalsAgainst": 4
+    "matchId": "57607",
+    "kickoff": "2026-12-17T19:00:00.000Z",
+    "opponentId": "159",
+    "goalsFor": 14,
+    "goalsAgainst": 3
    }
   },
   "loss": {
@@ -253,14 +266,14 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Szabó Fülöp",
-    "goals": 10,
-    "matches": 5,
-    "hatTricks": 2
+    "goals": 17,
+    "matches": 6,
+    "hatTricks": 3
    },
    {
     "name": "Szabó Árpád",
@@ -269,27 +282,27 @@
     "hatTricks": 1
    },
    {
+    "name": "Tóth Gergő",
+    "goals": 9,
+    "matches": 7,
+    "hatTricks": 0
+   },
+   {
     "name": "Fehér András",
     "goals": 8,
     "matches": 4,
     "hatTricks": 1
    },
    {
-    "name": "Tóth Gergő",
-    "goals": 7,
-    "matches": 6,
-    "hatTricks": 0
-   },
-   {
     "name": "Molnár Levente",
-    "goals": 5,
-    "matches": 4,
-    "hatTricks": 0
+    "goals": 8,
+    "matches": 5,
+    "hatTricks": 1
    },
    {
     "name": "Balogh Ádám József",
-    "goals": 4,
-    "matches": 4,
+    "goals": 6,
+    "matches": 5,
     "hatTricks": 0
    },
    {

@@ -10,14 +10,14 @@
    "name": "Oso FC"
   },
   {
-   "id": "1569",
-   "siteId": 1569,
-   "name": "Stoplis tilos"
-  },
-  {
    "id": "163",
    "siteId": 163,
    "name": "Lángoló traktorok"
+  },
+  {
+   "id": "1569",
+   "siteId": 1569,
+   "name": "Stoplis tilos"
   },
   {
    "id": "171",
@@ -85,32 +85,33 @@
   },
   {
    "position": 2,
-   "teamId": "1569",
-   "played": 10,
-   "won": 7,
-   "drawn": 1,
-   "lost": 2,
-   "goalsFor": 59,
-   "goalsAgainst": 31,
-   "goalDiff": 28,
-   "points": 22,
+   "teamId": "163",
+   "played": 11,
+   "won": 8,
+   "drawn": 0,
+   "lost": 3,
+   "goalsFor": 78,
+   "goalsAgainst": 40,
+   "goalDiff": 38,
+   "points": 24,
    "markers": [
     "winStreak",
+    "manyGoals",
     "fewConceded",
     "promotion"
    ]
   },
   {
    "position": 3,
-   "teamId": "163",
-   "played": 10,
+   "teamId": "1569",
+   "played": 11,
    "won": 7,
-   "drawn": 0,
+   "drawn": 1,
    "lost": 3,
-   "goalsFor": 70,
-   "goalsAgainst": 34,
-   "goalDiff": 36,
-   "points": 21,
+   "goalsFor": 65,
+   "goalsAgainst": 39,
+   "goalDiff": 26,
+   "points": 22,
    "markers": [
     "manyGoals",
     "fewConceded"
@@ -2640,9 +2641,9 @@
    "awayTeamId": "1569",
    "kickoff": "2026-12-17T18:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 8,
+   "awayGoals": 6,
+   "status": "played",
    "scorers": [
     {
      "name": "Novák Milán",
@@ -2670,7 +2671,7 @@
      "teamId": "163"
     }
    ],
-   "detailFetchedAt": "2026-12-22T21:52:09.264Z"
+   "detailFetchedAt": "2026-12-23T01:24:26.882Z"
   }
  ],
  "summaries": [
@@ -2678,10 +2679,20 @@
    "teamId": "1486",
    "bestLeague": "L5B",
    "topScorer": {
-    "name": "Farkas Zsombor",
+    "name": "Juth Benedek",
     "goals": 6
    },
    "seasonsCount": 3,
+   "matchesPlayed": 11
+  },
+  {
+   "teamId": "163",
+   "bestLeague": "L3D",
+   "topScorer": {
+    "name": "Walton Mihály",
+    "goals": 6
+   },
+   "seasonsCount": 26,
    "matchesPlayed": 11
   },
   {
@@ -2692,17 +2703,7 @@
     "goals": 4
    },
    "seasonsCount": 1,
-   "matchesPlayed": 10
-  },
-  {
-   "teamId": "163",
-   "bestLeague": "L3D",
-   "topScorer": {
-    "name": "Walton Mihály",
-    "goals": 6
-   },
-   "seasonsCount": 26,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "171",
@@ -2728,7 +2729,7 @@
    "teamId": "1476",
    "bestLeague": "L5C",
    "topScorer": {
-    "name": "Vitényi Dávid",
+    "name": "Simon Brúnó",
     "goals": 4
    },
    "seasonsCount": 2,
@@ -2768,7 +2769,7 @@
    "teamId": "1532",
    "bestLeague": "L5A",
    "topScorer": {
-    "name": "Kalapos Titusz",
+    "name": "Czibula Márk Milán",
     "goals": 3
    },
    "seasonsCount": 2,
@@ -2778,7 +2779,7 @@
    "teamId": "1561",
    "bestLeague": "L5E",
    "topScorer": {
-    "name": "Gergely Szilárd",
+    "name": "Kozák Márton",
     "goals": 3
    },
    "seasonsCount": 1,

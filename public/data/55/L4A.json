@@ -87,18 +87,17 @@
   {
    "position": 2,
    "teamId": "1521",
-   "played": 10,
-   "won": 8,
+   "played": 11,
+   "won": 9,
    "drawn": 0,
    "lost": 2,
-   "goalsFor": 75,
-   "goalsAgainst": 40,
-   "goalDiff": 35,
-   "points": 24,
+   "goalsFor": 93,
+   "goalsAgainst": 43,
+   "goalDiff": 50,
+   "points": 27,
    "markers": [
     "winStreak",
     "manyGoals",
-    "fewConceded",
     "promotion"
    ]
   },
@@ -184,7 +183,9 @@
    "goalsAgainst": 41,
    "goalDiff": -9,
    "points": 15,
-   "markers": []
+   "markers": [
+    "fewConceded"
+   ]
   },
   {
    "position": 9,
@@ -204,13 +205,13 @@
   {
    "position": 10,
    "teamId": "20",
-   "played": 10,
+   "played": 11,
    "won": 3,
    "drawn": 1,
-   "lost": 6,
-   "goalsFor": 28,
-   "goalsAgainst": 46,
-   "goalDiff": -18,
+   "lost": 7,
+   "goalsFor": 31,
+   "goalsAgainst": 64,
+   "goalDiff": -33,
    "points": 10,
    "markers": [
     "relegation"
@@ -2566,9 +2567,9 @@
    "awayTeamId": "1521",
    "kickoff": "2026-12-17T19:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 3,
+   "awayGoals": 18,
+   "status": "played",
    "scorers": [
     {
      "name": "Mátyás Szívós",
@@ -2601,7 +2602,7 @@
      "teamId": "1521"
     }
    ],
-   "detailFetchedAt": "2026-12-22T19:19:34.670Z"
+   "detailFetchedAt": "2026-12-23T01:24:26.882Z"
   },
   {
    "id": "57302",
@@ -2616,11 +2617,11 @@
    "scorers": [
     {
      "name": "Bognár Dávid",
-     "teamId": "34",
-     "goals": 5
+     "goals": 5,
+     "teamId": "34"
     }
    ],
-   "detailFetchedAt": "2026-12-22T00:35:08.244Z"
+   "detailFetchedAt": "2026-12-23T01:24:26.882Z"
   }
  ],
  "summaries": [
@@ -2642,7 +2643,7 @@
     "goals": 10
    },
    "seasonsCount": 3,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "121",
@@ -2678,7 +2679,7 @@
    "teamId": "1471",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Vámosi Marcell",
+    "name": "Szabó Tamás",
     "goals": 3
    },
    "seasonsCount": 4,
@@ -2722,7 +2723,7 @@
     "goals": 6
    },
    "seasonsCount": 25,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "205",

@@ -158,7 +158,9 @@
    "goalsAgainst": 41,
    "goalDiff": -4,
    "points": 14,
-   "markers": []
+   "markers": [
+    "fewConceded"
+   ]
   },
   {
    "position": 7,
@@ -2467,7 +2469,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-22T21:52:09.264Z"
+   "detailFetchedAt": "2026-12-23T01:24:26.882Z"
   },
   {
    "id": "57623",
@@ -2538,7 +2540,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-22T21:52:09.264Z"
+   "detailFetchedAt": "2026-12-23T01:24:26.882Z"
   },
   {
    "id": "57422",
@@ -2567,7 +2569,7 @@
      "teamId": "54"
     }
    ],
-   "detailFetchedAt": "2026-12-22T21:52:09.264Z"
+   "detailFetchedAt": "2026-12-23T01:24:26.882Z"
   }
  ],
  "summaries": [
@@ -2615,7 +2617,7 @@
    "teamId": "62",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Rafael Moreira de Souza",
+    "name": "Pusztai Bertalan",
     "goals": 5
    },
    "seasonsCount": 5,

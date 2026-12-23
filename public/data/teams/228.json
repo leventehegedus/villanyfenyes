@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L5B",
    "finished": false,
-   "position": 3,
+   "position": 2,
    "teamsInLeague": 12,
-   "marker": null,
+   "marker": "promotion",
    "totals": {
-    "played": 10,
-    "won": 8,
+    "played": 11,
+    "won": 9,
     "drawn": 0,
     "lost": 2,
-    "goalsFor": 46,
-    "goalsAgainst": 29,
-    "points": 24
+    "goalsFor": 52,
+    "goalsAgainst": 33,
+    "points": 27
    }
   }
  ],
@@ -154,6 +154,19 @@
     "goalsAgainst": 2,
     "points": 3
    }
+  },
+  {
+   "teamId": "215",
+   "name": "Csendes FIFA",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 6,
+    "goalsAgainst": 4,
+    "points": 3
+   }
   }
  ],
  "records": {
@@ -253,12 +266,18 @@
  "cleanSheets": 0,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Simon Péter",
     "goals": 11,
+    "matches": 2,
+    "hatTricks": 2
+   },
+   {
+    "name": "Váry Ottó",
+    "goals": 10,
     "matches": 2,
     "hatTricks": 2
    },
@@ -290,12 +309,6 @@
     "name": "Hoós Marcell",
     "goals": 5,
     "matches": 2,
-    "hatTricks": 1
-   },
-   {
-    "name": "Váry Ottó",
-    "goals": 4,
-    "matches": 1,
     "hatTricks": 1
    }
   ]

@@ -14,13 +14,13 @@
    "teamsInLeague": 12,
    "marker": "promotion",
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 7,
-    "drawn": 0,
+    "drawn": 1,
     "lost": 2,
-    "goalsFor": 62,
-    "goalsAgainst": 31,
-    "points": 21
+    "goalsFor": 68,
+    "goalsAgainst": 37,
+    "points": 22
    }
   }
  ],
@@ -141,6 +141,19 @@
     "goalsAgainst": 2,
     "points": 3
    }
+  },
+  {
+   "teamId": "161",
+   "name": "more czuczor more party",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 1,
+    "lost": 0,
+    "goalsFor": 6,
+    "goalsAgainst": 6,
+    "points": 1
+   }
   }
  ],
  "records": {
@@ -199,20 +212,20 @@
    "from": {
     "seasonId": 55,
     "league": "L3A",
-    "matchId": "56619",
-    "kickoff": "2026-09-11T18:00:00.000Z",
-    "opponentId": "82",
-    "goalsFor": 6,
-    "goalsAgainst": 4
+    "matchId": "57243",
+    "kickoff": "2026-11-10T20:00:00.000Z",
+    "opponentId": "1479",
+    "goalsFor": 5,
+    "goalsAgainst": 0
    },
    "to": {
     "seasonId": 55,
     "league": "L3A",
-    "matchId": "56840",
-    "kickoff": "2026-09-29T17:00:00.000Z",
-    "opponentId": "165",
-    "goalsFor": 7,
-    "goalsAgainst": 1
+    "matchId": "57637",
+    "kickoff": "2026-12-17T17:00:00.000Z",
+    "opponentId": "161",
+    "goalsFor": 6,
+    "goalsAgainst": 6
    }
   },
   "loss": {
@@ -240,8 +253,8 @@
  "cleanSheets": 2,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
    {
     "name": "Orosz Dávid",

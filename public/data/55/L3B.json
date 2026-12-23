@@ -2626,16 +2626,16 @@
    "scorers": [
     {
      "name": "Tóth Gellért",
-     "teamId": "27",
-     "goals": 1
+     "goals": 1,
+     "teamId": "27"
     },
     {
      "name": "Sörös Balázs",
-     "teamId": "190",
-     "goals": 1
+     "goals": 1,
+     "teamId": "190"
     }
    ],
-   "detailFetchedAt": "2026-12-21T23:30:30.948Z"
+   "detailFetchedAt": "2026-12-23T01:24:26.882Z"
   }
  ],
  "summaries": [
@@ -2743,7 +2743,7 @@
    "teamId": "72",
    "bestLeague": "L3B",
    "topScorer": {
-    "name": "Zsinka László István",
+    "name": "Stirling Balázs",
     "goals": 5
    },
    "seasonsCount": 4,

@@ -20,6 +20,11 @@
    "name": "Big bulls fc"
   },
   {
+   "id": "55",
+   "siteId": 55,
+   "name": "Droidhadsereg"
+  },
+  {
    "id": "157",
    "siteId": 157,
    "name": "Ekho"
@@ -33,11 +38,6 @@
    "id": "1568",
    "siteId": 1568,
    "name": "el KM Hyundai Football Club"
-  },
-  {
-   "id": "55",
-   "siteId": 55,
-   "name": "Droidhadsereg"
   },
   {
    "id": "99",
@@ -119,6 +119,21 @@
   },
   {
    "position": 4,
+   "teamId": "55",
+   "played": 11,
+   "won": 5,
+   "drawn": 1,
+   "lost": 5,
+   "goalsFor": 44,
+   "goalsAgainst": 40,
+   "goalDiff": 4,
+   "points": 16,
+   "markers": [
+    "fewConceded"
+   ]
+  },
+  {
+   "position": 5,
    "teamId": "157",
    "played": 9,
    "won": 5,
@@ -133,23 +148,22 @@
    ]
   },
   {
-   "position": 5,
+   "position": 6,
    "teamId": "178",
-   "played": 9,
+   "played": 10,
    "won": 5,
    "drawn": 0,
-   "lost": 4,
-   "goalsFor": 44,
-   "goalsAgainst": 36,
-   "goalDiff": 8,
+   "lost": 5,
+   "goalsFor": 47,
+   "goalsAgainst": 45,
+   "goalDiff": 2,
    "points": 15,
    "markers": [
-    "lossStreak",
-    "fewConceded"
+    "lossStreak"
    ]
   },
   {
-   "position": 6,
+   "position": 7,
    "teamId": "1568",
    "played": 11,
    "won": 4,
@@ -160,21 +174,6 @@
    "goalDiff": -12,
    "points": 13,
    "markers": []
-  },
-  {
-   "position": 7,
-   "teamId": "55",
-   "played": 10,
-   "won": 4,
-   "drawn": 1,
-   "lost": 5,
-   "goalsFor": 35,
-   "goalsAgainst": 37,
-   "goalDiff": -2,
-   "points": 13,
-   "markers": [
-    "fewConceded"
-   ]
   },
   {
    "position": 8,
@@ -246,7 +245,8 @@
    "goalDiff": -18,
    "points": 7,
    "markers": [
-    "lossStreak"
+    "lossStreak",
+    "fewConceded"
    ]
   }
  ],
@@ -2057,7 +2057,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-22T21:52:09.264Z"
+   "detailFetchedAt": "2026-12-23T01:24:26.882Z"
   },
   {
    "id": "57621",
@@ -2079,9 +2079,9 @@
    "awayTeamId": "178",
    "kickoff": "2026-12-17T20:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 9,
+   "awayGoals": 3,
+   "status": "played",
    "scorers": [
     {
      "name": "Fábián András",
@@ -2109,7 +2109,7 @@
      "teamId": "55"
     }
    ],
-   "detailFetchedAt": "2026-12-22T21:52:09.264Z"
+   "detailFetchedAt": "2026-12-23T01:24:26.882Z"
   }
  ],
  "summaries": [
@@ -2127,7 +2127,7 @@
    "teamId": "1552",
    "bestLeague": "L5F",
    "topScorer": {
-    "name": "Kocsis Mátyás",
+    "name": "Varga Bálint",
     "goals": 4
    },
    "seasonsCount": 1,
@@ -2142,6 +2142,16 @@
    },
    "seasonsCount": 23,
    "matchesPlayed": 9
+  },
+  {
+   "teamId": "55",
+   "bestLeague": "L4C",
+   "topScorer": {
+    "name": "Leidal Gábor",
+    "goals": 5
+   },
+   "seasonsCount": 10,
+   "matchesPlayed": 11
   },
   {
    "teamId": "157",
@@ -2161,7 +2171,7 @@
     "goals": 6
    },
    "seasonsCount": 4,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "1568",
@@ -2172,16 +2182,6 @@
    },
    "seasonsCount": 1,
    "matchesPlayed": 11
-  },
-  {
-   "teamId": "55",
-   "bestLeague": "L4C",
-   "topScorer": {
-    "name": "Leidal Gábor",
-    "goals": 5
-   },
-   "seasonsCount": 10,
-   "matchesPlayed": 10
   },
   {
    "teamId": "99",

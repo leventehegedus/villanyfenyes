@@ -35,6 +35,11 @@
    "name": "Fényév FC"
   },
   {
+   "id": "131",
+   "siteId": 131,
+   "name": "Roby Bácsi Bűnbandája"
+  },
+  {
    "id": "86",
    "siteId": 86,
    "name": "Sörfoci"
@@ -43,11 +48,6 @@
    "id": "1512",
    "siteId": 1512,
    "name": "Los Magos"
-  },
-  {
-   "id": "131",
-   "siteId": 131,
-   "name": "Roby Bácsi Bűnbandája"
   },
   {
    "id": "173",
@@ -97,6 +97,7 @@
    "markers": [
     "winStreak",
     "manyGoals",
+    "fewConceded",
     "promotion"
    ]
   },
@@ -119,16 +120,16 @@
   {
    "position": 4,
    "teamId": "153",
-   "played": 10,
+   "played": 11,
    "won": 6,
    "drawn": 0,
-   "lost": 4,
-   "goalsFor": 57,
-   "goalsAgainst": 40,
-   "goalDiff": 17,
+   "lost": 5,
+   "goalsFor": 60,
+   "goalsAgainst": 47,
+   "goalDiff": 13,
    "points": 18,
    "markers": [
-    "fewConceded"
+    "lossStreak"
    ]
   },
   {
@@ -162,6 +163,19 @@
   },
   {
    "position": 7,
+   "teamId": "131",
+   "played": 11,
+   "won": 5,
+   "drawn": 1,
+   "lost": 5,
+   "goalsFor": 39,
+   "goalsAgainst": 43,
+   "goalDiff": -4,
+   "points": 16,
+   "markers": []
+  },
+  {
+   "position": 8,
    "teamId": "86",
    "played": 11,
    "won": 5,
@@ -176,7 +190,7 @@
    ]
   },
   {
-   "position": 8,
+   "position": 9,
    "teamId": "1512",
    "played": 11,
    "won": 4,
@@ -187,22 +201,7 @@
    "goalDiff": -6,
    "points": 13,
    "markers": [
-    "lossStreak"
-   ]
-  },
-  {
-   "position": 9,
-   "teamId": "131",
-   "played": 10,
-   "won": 4,
-   "drawn": 1,
-   "lost": 5,
-   "goalsFor": 32,
-   "goalsAgainst": 40,
-   "goalDiff": -8,
-   "points": 13,
-   "markers": [
-    "fewConceded",
+    "lossStreak",
     "relegation"
    ]
   },
@@ -2629,9 +2628,9 @@
    "awayTeamId": "153",
    "kickoff": "2026-12-17T18:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 7,
+   "awayGoals": 3,
+   "status": "played",
    "scorers": [
     {
      "name": "Ürmös Zoltán",
@@ -2644,7 +2643,7 @@
      "teamId": "153"
     }
    ],
-   "detailFetchedAt": "2026-12-22T21:52:09.264Z"
+   "detailFetchedAt": "2026-12-23T01:24:26.882Z"
   }
  ],
  "summaries": [
@@ -2686,7 +2685,7 @@
     "goals": 4
    },
    "seasonsCount": 35,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "1513",
@@ -2709,6 +2708,16 @@
    "matchesPlayed": 11
   },
   {
+   "teamId": "131",
+   "bestLeague": "L4A",
+   "topScorer": {
+    "name": "Lukács Gergely",
+    "goals": 8
+   },
+   "seasonsCount": 14,
+   "matchesPlayed": 11
+  },
+  {
    "teamId": "86",
    "bestLeague": "L3A",
    "topScorer": {
@@ -2727,16 +2736,6 @@
    },
    "seasonsCount": 2,
    "matchesPlayed": 11
-  },
-  {
-   "teamId": "131",
-   "bestLeague": "L4A",
-   "topScorer": {
-    "name": "Lukács Gergely",
-    "goals": 8
-   },
-   "seasonsCount": 14,
-   "matchesPlayed": 10
   },
   {
    "teamId": "173",

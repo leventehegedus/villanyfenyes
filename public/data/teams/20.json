@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 3,
     "drawn": 1,
-    "lost": 6,
-    "goalsFor": 28,
-    "goalsAgainst": 46,
+    "lost": 7,
+    "goalsFor": 31,
+    "goalsAgainst": 64,
     "points": 10
    }
   }
@@ -154,6 +154,19 @@
     "goalsAgainst": 0,
     "points": 3
    }
+  },
+  {
+   "teamId": "1521",
+   "name": "JSE",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 3,
+    "goalsAgainst": 18,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -169,20 +182,20 @@
   "biggestDefeat": {
    "seasonId": 55,
    "league": "L4A",
-   "matchId": "57265",
-   "kickoff": "2026-11-10T20:00:00.000Z",
-   "opponentId": "1520",
-   "goalsFor": 0,
-   "goalsAgainst": 9
+   "matchId": "57595",
+   "kickoff": "2026-12-17T19:00:00.000Z",
+   "opponentId": "1521",
+   "goalsFor": 3,
+   "goalsAgainst": 18
   },
   "highestScoring": {
    "seasonId": 55,
    "league": "L4A",
-   "matchId": "56902",
-   "kickoff": "2026-10-06T19:00:00.000Z",
-   "opponentId": "126",
-   "goalsFor": 4,
-   "goalsAgainst": 6
+   "matchId": "57595",
+   "kickoff": "2026-12-17T19:00:00.000Z",
+   "opponentId": "1521",
+   "goalsFor": 3,
+   "goalsAgainst": 18
   }
  },
  "streaks": {
@@ -253,8 +266,8 @@
  "cleanSheets": 1,
  "failedToScore": 2,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Beke Gábor",

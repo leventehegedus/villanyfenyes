@@ -113,7 +113,9 @@
    "goalsAgainst": 41,
    "goalDiff": 17,
    "points": 24,
-   "markers": []
+   "markers": [
+    "fewConceded"
+   ]
   },
   {
    "position": 4,
@@ -2292,7 +2294,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-22T21:52:09.264Z"
+   "detailFetchedAt": "2026-12-23T01:24:26.882Z"
   },
   {
    "id": "57634",
@@ -2428,7 +2430,7 @@
      "teamId": "1566"
     }
    ],
-   "detailFetchedAt": "2026-12-22T21:52:09.264Z"
+   "detailFetchedAt": "2026-12-23T01:24:26.882Z"
   },
   {
    "id": "56778",
@@ -2462,7 +2464,7 @@
      "teamId": "1524"
     }
    ],
-   "detailFetchedAt": "2026-12-22T21:52:09.264Z"
+   "detailFetchedAt": "2026-12-23T01:24:26.882Z"
   }
  ],
  "summaries": [
@@ -2540,7 +2542,7 @@
    "teamId": "35",
    "bestLeague": "L3C",
    "topScorer": {
-    "name": "Mórocz Bence",
+    "name": "Kész Roland",
     "goals": 6
    },
    "seasonsCount": 6,
@@ -2570,7 +2572,7 @@
    "teamId": "225",
    "bestLeague": "L5C",
    "topScorer": {
-    "name": "Lenkei Botond",
+    "name": "Komáromy Áron",
     "goals": 2
    },
    "seasonsCount": 4,

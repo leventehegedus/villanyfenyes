@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 5,
     "drawn": 0,
-    "lost": 4,
-    "goalsFor": 47,
-    "goalsAgainst": 38,
+    "lost": 5,
+    "goalsFor": 50,
+    "goalsAgainst": 45,
     "points": 15
    }
   },
@@ -302,6 +302,19 @@
     "goalsAgainst": 4,
     "points": 0
    }
+  },
+  {
+   "teamId": "131",
+   "name": "Roby Bácsi Bűnbandája",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 3,
+    "goalsAgainst": 7,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -401,13 +414,13 @@
  "cleanSheets": 0,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 20,
-  "coveredMatches": 20,
+  "playedMatches": 21,
+  "coveredMatches": 21,
   "rows": [
    {
     "name": "Ürmös Zoltán",
-    "goals": 8,
-    "matches": 5,
+    "goals": 10,
+    "matches": 6,
     "hatTricks": 0
    },
    {
@@ -460,8 +473,8 @@
    },
    {
     "name": "Kitzinger Tamás",
-    "goals": 1,
-    "matches": 1,
+    "goals": 2,
+    "matches": 2,
     "hatTricks": 0
    },
    {

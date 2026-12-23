@@ -113,7 +113,8 @@
    "points": 22,
    "markers": [
     "lossStreak",
-    "manyGoals"
+    "manyGoals",
+    "fewConceded"
    ]
   },
   {
@@ -2846,7 +2847,7 @@
    "teamId": "220",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Dudás Zoltán",
+    "name": "Bertold Pék",
     "goals": 5
    },
    "seasonsCount": 16,
@@ -2906,7 +2907,7 @@
    "teamId": "31",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Szabó Gergely",
+    "name": "Husznai Albert József",
     "goals": 3
    },
    "seasonsCount": 16,
