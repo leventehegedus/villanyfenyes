@@ -25,14 +25,14 @@
    "name": "National Sechs"
   },
   {
-   "id": "115",
-   "siteId": 115,
-   "name": "Botladozó Fiúk"
-  },
-  {
    "id": "109",
    "siteId": 109,
    "name": "Absinthe FC"
+  },
+  {
+   "id": "115",
+   "siteId": 115,
+   "name": "Botladozó Fiúk"
   },
   {
    "id": "23",
@@ -134,6 +134,21 @@
   },
   {
    "position": 5,
+   "teamId": "109",
+   "played": 11,
+   "won": 5,
+   "drawn": 2,
+   "lost": 4,
+   "goalsFor": 53,
+   "goalsAgainst": 62,
+   "goalDiff": -9,
+   "points": 17,
+   "markers": [
+    "winStreak"
+   ]
+  },
+  {
+   "position": 6,
    "teamId": "115",
    "played": 11,
    "won": 5,
@@ -144,21 +159,6 @@
    "goalDiff": -16,
    "points": 15,
    "markers": []
-  },
-  {
-   "position": 6,
-   "teamId": "109",
-   "played": 10,
-   "won": 4,
-   "drawn": 2,
-   "lost": 4,
-   "goalsFor": 42,
-   "goalsAgainst": 57,
-   "goalDiff": -15,
-   "points": 14,
-   "markers": [
-    "winStreak"
-   ]
   },
   {
    "position": 7,
@@ -222,13 +222,13 @@
   {
    "position": 11,
    "teamId": "179",
-   "played": 9,
+   "played": 10,
    "won": 2,
    "drawn": 1,
-   "lost": 6,
-   "goalsFor": 35,
-   "goalsAgainst": 52,
-   "goalDiff": -17,
+   "lost": 7,
+   "goalsFor": 40,
+   "goalsAgainst": 63,
+   "goalDiff": -23,
    "points": 7,
    "markers": [
     "lossStreak",
@@ -2477,7 +2477,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-23T18:59:15.259Z"
+   "detailFetchedAt": "2026-12-24T01:28:47.856Z"
   },
   {
    "id": "57587",
@@ -2520,9 +2520,9 @@
    "awayTeamId": "179",
    "kickoff": "2026-12-17T17:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 11,
+   "awayGoals": 5,
+   "status": "played",
    "scorers": [
     {
      "name": "Horváth Barnabás",
@@ -2540,7 +2540,7 @@
      "teamId": "109"
     }
    ],
-   "detailFetchedAt": "2026-12-23T18:59:15.259Z"
+   "detailFetchedAt": "2026-12-24T01:28:47.856Z"
   },
   {
    "id": "57600",
@@ -2619,16 +2619,6 @@
    "matchesPlayed": 11
   },
   {
-   "teamId": "115",
-   "bestLeague": "L1",
-   "topScorer": {
-    "name": "Vigh Balázs",
-    "goals": 4
-   },
-   "seasonsCount": 8,
-   "matchesPlayed": 11
-  },
-  {
    "teamId": "109",
    "bestLeague": null,
    "topScorer": {
@@ -2636,7 +2626,17 @@
     "goals": 7
    },
    "seasonsCount": 40,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
+  },
+  {
+   "teamId": "115",
+   "bestLeague": "L1",
+   "topScorer": {
+    "name": "Tüttő Olivér",
+    "goals": 4
+   },
+   "seasonsCount": 8,
+   "matchesPlayed": 11
   },
   {
    "teamId": "23",
@@ -2686,13 +2686,13 @@
     "goals": 4
    },
    "seasonsCount": 26,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "70",
    "bestLeague": "L2A",
    "topScorer": {
-    "name": "Schütz Ádám",
+    "name": "Markóczy Márk",
     "goals": 6
    },
    "seasonsCount": 5,

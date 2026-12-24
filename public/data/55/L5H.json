@@ -55,28 +55,28 @@
    "name": "Tokmindegy"
   },
   {
-   "id": "225",
-   "siteId": 225,
-   "name": "Vakok és gyengénjátszók"
-  },
-  {
    "id": "1524",
    "siteId": 1524,
    "name": "Futball Pisták"
+  },
+  {
+   "id": "225",
+   "siteId": 225,
+   "name": "Vakok és gyengénjátszók"
   }
  ],
  "standings": [
   {
    "position": 1,
    "teamId": "1566",
-   "played": 10,
-   "won": 10,
+   "played": 11,
+   "won": 11,
    "drawn": 0,
    "lost": 0,
-   "goalsFor": 94,
-   "goalsAgainst": 26,
-   "goalDiff": 68,
-   "points": 30,
+   "goalsFor": 105,
+   "goalsAgainst": 27,
+   "goalDiff": 78,
+   "points": 33,
    "markers": [
     "winStreak",
     "manyGoals",
@@ -135,13 +135,13 @@
   {
    "position": 5,
    "teamId": "1563",
-   "played": 10,
+   "played": 11,
    "won": 6,
    "drawn": 0,
-   "lost": 4,
-   "goalsFor": 50,
-   "goalsAgainst": 61,
-   "goalDiff": -11,
+   "lost": 5,
+   "goalsFor": 58,
+   "goalsAgainst": 77,
+   "goalDiff": -19,
    "points": 18,
    "markers": []
   },
@@ -220,31 +220,28 @@
   },
   {
    "position": 11,
-   "teamId": "225",
-   "played": 8,
+   "teamId": "1524",
+   "played": 11,
    "won": 1,
-   "drawn": 0,
-   "lost": 7,
-   "goalsFor": 17,
-   "goalsAgainst": 40,
-   "goalDiff": -23,
-   "points": 3,
-   "markers": [
-    "lossStreak",
-    "fewConceded"
-   ]
+   "drawn": 1,
+   "lost": 9,
+   "goalsFor": 42,
+   "goalsAgainst": 61,
+   "goalDiff": -19,
+   "points": 4,
+   "markers": []
   },
   {
    "position": 12,
-   "teamId": "1524",
-   "played": 10,
-   "won": 0,
-   "drawn": 1,
-   "lost": 9,
-   "goalsFor": 26,
-   "goalsAgainst": 53,
-   "goalDiff": -27,
-   "points": 1,
+   "teamId": "225",
+   "played": 9,
+   "won": 1,
+   "drawn": 0,
+   "lost": 8,
+   "goalsFor": 18,
+   "goalsAgainst": 51,
+   "goalDiff": -33,
+   "points": 3,
    "markers": [
     "lossStreak"
    ]
@@ -2294,7 +2291,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-23T21:53:08.639Z"
+   "detailFetchedAt": "2026-12-24T01:28:47.856Z"
   },
   {
    "id": "57634",
@@ -2410,9 +2407,9 @@
    "awayTeamId": "1566",
    "kickoff": "2026-12-18T17:00:00.000Z",
    "venue": "Bogdánfy_4",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 1,
+   "awayGoals": 11,
+   "status": "played",
    "scorers": [
     {
      "name": "Daróczi Donát",
@@ -2430,7 +2427,7 @@
      "teamId": "1566"
     }
    ],
-   "detailFetchedAt": "2026-12-23T21:53:08.639Z"
+   "detailFetchedAt": "2026-12-24T01:28:47.856Z"
   },
   {
    "id": "56778",
@@ -2439,9 +2436,9 @@
    "awayTeamId": "1563",
    "kickoff": "2026-12-18T19:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 16,
+   "awayGoals": 8,
+   "status": "played",
    "scorers": [
     {
      "name": "Barczikay Dániel",
@@ -2464,7 +2461,7 @@
      "teamId": "1524"
     }
    ],
-   "detailFetchedAt": "2026-12-23T21:53:08.639Z"
+   "detailFetchedAt": "2026-12-24T01:28:47.856Z"
   }
  ],
  "summaries": [
@@ -2476,7 +2473,7 @@
     "goals": 8
    },
    "seasonsCount": 1,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "1556",
@@ -2516,7 +2513,7 @@
     "goals": 6
    },
    "seasonsCount": 1,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "232",
@@ -2569,16 +2566,6 @@
    "matchesPlayed": 9
   },
   {
-   "teamId": "225",
-   "bestLeague": "L5C",
-   "topScorer": {
-    "name": "Komáromy Áron",
-    "goals": 2
-   },
-   "seasonsCount": 4,
-   "matchesPlayed": 8
-  },
-  {
    "teamId": "1524",
    "bestLeague": "L5A",
    "topScorer": {
@@ -2586,7 +2573,17 @@
     "goals": 5
    },
    "seasonsCount": 2,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
+  },
+  {
+   "teamId": "225",
+   "bestLeague": "L5C",
+   "topScorer": {
+    "name": "Komáromy Áron",
+    "goals": 2
+   },
+   "seasonsCount": 4,
+   "matchesPlayed": 9
   }
  ]
 }

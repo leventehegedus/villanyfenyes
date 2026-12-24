@@ -334,8 +334,8 @@
    "name": "Absinthe FC",
    "titles": 0,
    "l1Seasons": 4,
-   "won": 19,
-   "goalsFor": 234
+   "won": 20,
+   "goalsFor": 245
   },
   {
    "teamId": "230",
@@ -631,7 +631,7 @@
    "titles": 1,
    "l1Seasons": 7,
    "won": 44,
-   "goalsFor": 384
+   "goalsFor": 389
   },
   {
    "teamId": "620",
@@ -1479,7 +1479,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 4,
-   "goalsFor": 36
+   "goalsFor": 39
   },
   {
    "teamId": "106",
@@ -1503,7 +1503,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 0,
-   "goalsFor": 23
+   "goalsFor": 26
   },
   {
    "teamId": "217",
@@ -2279,7 +2279,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 9,
-   "goalsFor": 82
+   "goalsFor": 86
   },
   {
    "teamId": "1567",
@@ -2302,8 +2302,8 @@
    "name": "Footbalekok",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 6,
-   "goalsFor": 47
+   "won": 7,
+   "goalsFor": 53
   },
   {
    "teamId": "1488",
@@ -2374,8 +2374,8 @@
    "name": "Busquets serege",
    "titles": 0,
    "l1Seasons": 0,
-   "won": 10,
-   "goalsFor": 94
+   "won": 11,
+   "goalsFor": 105
   },
   {
    "teamId": "1556",
@@ -2407,7 +2407,7 @@
    "titles": 0,
    "l1Seasons": 0,
    "won": 6,
-   "goalsFor": 50
+   "goalsFor": 58
   },
   {
    "teamId": "232",
@@ -2450,20 +2450,20 @@
    "goalsFor": 42
   },
   {
+   "teamId": "1524",
+   "name": "Futball Pisták",
+   "titles": 0,
+   "l1Seasons": 0,
+   "won": 1,
+   "goalsFor": 38
+  },
+  {
    "teamId": "225",
    "name": "Vakok és gyengénjátszók",
    "titles": 0,
    "l1Seasons": 0,
    "won": 1,
-   "goalsFor": 17
-  },
-  {
-   "teamId": "1524",
-   "name": "Futball Pisták",
-   "titles": 0,
-   "l1Seasons": 0,
-   "won": 0,
-   "goalsFor": 22
+   "goalsFor": 18
   }
  ]
 }

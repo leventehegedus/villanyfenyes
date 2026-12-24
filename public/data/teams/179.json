@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": "relegation",
    "totals": {
-    "played": 8,
+    "played": 9,
     "won": 2,
     "drawn": 0,
-    "lost": 6,
-    "goalsFor": 35,
-    "goalsAgainst": 52,
+    "lost": 7,
+    "goalsFor": 40,
+    "goalsAgainst": 63,
     "points": 6
    }
   },
@@ -683,6 +683,19 @@
     "goalsAgainst": 6,
     "points": 0
    }
+  },
+  {
+   "teamId": "109",
+   "name": "Absinthe FC",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 5,
+    "goalsAgainst": 11,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -758,7 +771,7 @@
    }
   },
   "loss": {
-   "length": 6,
+   "length": 7,
    "from": {
     "seasonId": 55,
     "league": "L2A",
@@ -771,19 +784,19 @@
    "to": {
     "seasonId": 55,
     "league": "L2A",
-    "matchId": "57521",
-    "kickoff": "2026-12-10T20:00:00.000Z",
-    "opponentId": "170",
-    "goalsFor": 1,
-    "goalsAgainst": 4
+    "matchId": "57646",
+    "kickoff": "2026-12-17T17:00:00.000Z",
+    "opponentId": "109",
+    "goalsFor": 5,
+    "goalsAgainst": 11
    }
   }
  },
  "cleanSheets": 5,
  "failedToScore": 2,
  "scorers": {
-  "playedMatches": 85,
-  "coveredMatches": 85,
+  "playedMatches": 86,
+  "coveredMatches": 86,
   "rows": [
    {
     "name": "Nagy Kristóf",

@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L2A",
    "finished": false,
-   "position": 6,
+   "position": 5,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
-    "won": 4,
+    "played": 11,
+    "won": 5,
     "drawn": 2,
     "lost": 4,
-    "goalsFor": 42,
-    "goalsAgainst": 57,
-    "points": 14
+    "goalsFor": 53,
+    "goalsAgainst": 62,
+    "points": 17
    }
   },
   {
@@ -577,17 +577,30 @@
     "goalsAgainst": 3,
     "points": 3
    }
+  },
+  {
+   "teamId": "179",
+   "name": "Drink Team",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 11,
+    "goalsAgainst": 5,
+    "points": 3
+   }
   }
  ],
  "records": {
   "biggestWin": {
    "seasonId": 55,
    "league": "L2A",
-   "matchId": "57124",
-   "kickoff": "2026-10-27T20:00:00.000Z",
-   "opponentId": "188",
-   "goalsFor": 5,
-   "goalsAgainst": 0
+   "matchId": "57646",
+   "kickoff": "2026-12-17T17:00:00.000Z",
+   "opponentId": "179",
+   "goalsFor": 11,
+   "goalsAgainst": 5
   },
   "biggestDefeat": {
    "seasonId": 34,
@@ -610,7 +623,7 @@
  },
  "streaks": {
   "win": {
-   "length": 3,
+   "length": 4,
    "from": {
     "seasonId": 55,
     "league": "L2A",
@@ -623,15 +636,15 @@
    "to": {
     "seasonId": 55,
     "league": "L2A",
-    "matchId": "57411",
-    "kickoff": "2026-11-24T17:00:00.000Z",
-    "opponentId": "136",
-    "goalsFor": 4,
-    "goalsAgainst": 3
+    "matchId": "57646",
+    "kickoff": "2026-12-17T17:00:00.000Z",
+    "opponentId": "179",
+    "goalsFor": 11,
+    "goalsAgainst": 5
    }
   },
   "unbeaten": {
-   "length": 3,
+   "length": 4,
    "from": {
     "seasonId": 55,
     "league": "L2A",
@@ -644,11 +657,11 @@
    "to": {
     "seasonId": 55,
     "league": "L2A",
-    "matchId": "57411",
-    "kickoff": "2026-11-24T17:00:00.000Z",
-    "opponentId": "136",
-    "goalsFor": 4,
-    "goalsAgainst": 3
+    "matchId": "57646",
+    "kickoff": "2026-12-17T17:00:00.000Z",
+    "opponentId": "179",
+    "goalsFor": 11,
+    "goalsAgainst": 5
    }
   },
   "loss": {
@@ -676,9 +689,15 @@
  "cleanSheets": 2,
  "failedToScore": 2,
  "scorers": {
-  "playedMatches": 53,
-  "coveredMatches": 53,
+  "playedMatches": 54,
+  "coveredMatches": 54,
   "rows": [
+   {
+    "name": "Horváth Barnabás",
+    "goals": 12,
+    "matches": 5,
+    "hatTricks": 1
+   },
    {
     "name": "Szabó Roland",
     "goals": 9,
@@ -692,9 +711,9 @@
     "hatTricks": 0
    },
    {
-    "name": "Horváth Barnabás",
-    "goals": 5,
-    "matches": 4,
+    "name": "Peter Salamon",
+    "goals": 4,
+    "matches": 2,
     "hatTricks": 0
    },
    {
@@ -722,15 +741,15 @@
     "hatTricks": 0
    },
    {
-    "name": "Máté Márton",
+    "name": "Kandó Zsombor",
     "goals": 2,
-    "matches": 2,
+    "matches": 1,
     "hatTricks": 0
    },
    {
-    "name": "Peter Salamon",
+    "name": "Máté Márton",
     "goals": 2,
-    "matches": 1,
+    "matches": 2,
     "hatTricks": 0
    }
   ]

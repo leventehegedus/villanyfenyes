@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 10,
+    "played": 11,
     "won": 6,
     "drawn": 0,
-    "lost": 4,
-    "goalsFor": 50,
-    "goalsAgainst": 61,
+    "lost": 5,
+    "goalsFor": 58,
+    "goalsAgainst": 77,
     "points": 18
    }
   }
@@ -154,6 +154,19 @@
     "goalsAgainst": 5,
     "points": 3
    }
+  },
+  {
+   "teamId": "1524",
+   "name": "Futball Pisták",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 8,
+    "goalsAgainst": 16,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -178,11 +191,11 @@
   "highestScoring": {
    "seasonId": 55,
    "league": "L5H",
-   "matchId": "57654",
-   "kickoff": "2026-11-09T19:00:00.000Z",
-   "opponentId": "91",
-   "goalsFor": 2,
-   "goalsAgainst": 19
+   "matchId": "56778",
+   "kickoff": "2026-12-18T19:00:00.000Z",
+   "opponentId": "1524",
+   "goalsFor": 8,
+   "goalsAgainst": 16
   }
  },
  "streaks": {
@@ -253,8 +266,8 @@
  "cleanSheets": 1,
  "failedToScore": 1,
  "scorers": {
-  "playedMatches": 10,
-  "coveredMatches": 10,
+  "playedMatches": 11,
+  "coveredMatches": 11,
   "rows": [
    {
     "name": "Tóbiás Marcell",

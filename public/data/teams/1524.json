@@ -10,17 +10,17 @@
    "label": "2026 - Ősz",
    "league": "L5H",
    "finished": false,
-   "position": 12,
+   "position": 11,
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
-    "won": 0,
+    "played": 10,
+    "won": 1,
     "drawn": 1,
     "lost": 8,
-    "goalsFor": 22,
-    "goalsAgainst": 48,
-    "points": 1
+    "goalsFor": 38,
+    "goalsAgainst": 56,
+    "points": 4
    }
   }
  ],
@@ -141,10 +141,31 @@
     "goalsAgainst": 5,
     "points": 0
    }
+  },
+  {
+   "teamId": "1563",
+   "name": "Móricz All Stars",
+   "totals": {
+    "played": 1,
+    "won": 1,
+    "drawn": 0,
+    "lost": 0,
+    "goalsFor": 16,
+    "goalsAgainst": 8,
+    "points": 3
+   }
   }
  ],
  "records": {
-  "biggestWin": null,
+  "biggestWin": {
+   "seasonId": 55,
+   "league": "L5H",
+   "matchId": "56778",
+   "kickoff": "2026-12-18T19:00:00.000Z",
+   "opponentId": "1563",
+   "goalsFor": 16,
+   "goalsAgainst": 8
+  },
   "biggestDefeat": {
    "seasonId": 55,
    "league": "L5H",
@@ -157,34 +178,54 @@
   "highestScoring": {
    "seasonId": 55,
    "league": "L5H",
-   "matchId": "57401",
-   "kickoff": "2026-11-25T17:00:00.000Z",
-   "opponentId": "1553",
-   "goalsFor": 5,
-   "goalsAgainst": 7
+   "matchId": "56778",
+   "kickoff": "2026-12-18T19:00:00.000Z",
+   "opponentId": "1563",
+   "goalsFor": 16,
+   "goalsAgainst": 8
   }
  },
  "streaks": {
-  "win": null,
+  "win": {
+   "length": 1,
+   "from": {
+    "seasonId": 55,
+    "league": "L5H",
+    "matchId": "56778",
+    "kickoff": "2026-12-18T19:00:00.000Z",
+    "opponentId": "1563",
+    "goalsFor": 16,
+    "goalsAgainst": 8
+   },
+   "to": {
+    "seasonId": 55,
+    "league": "L5H",
+    "matchId": "56778",
+    "kickoff": "2026-12-18T19:00:00.000Z",
+    "opponentId": "1563",
+    "goalsFor": 16,
+    "goalsAgainst": 8
+   }
+  },
   "unbeaten": {
    "length": 1,
    "from": {
     "seasonId": 55,
     "league": "L5H",
-    "matchId": "56511",
-    "kickoff": "2026-10-27T21:00:00.000Z",
-    "opponentId": "164",
-    "goalsFor": 3,
-    "goalsAgainst": 3
+    "matchId": "56778",
+    "kickoff": "2026-12-18T19:00:00.000Z",
+    "opponentId": "1563",
+    "goalsFor": 16,
+    "goalsAgainst": 8
    },
    "to": {
     "seasonId": 55,
     "league": "L5H",
-    "matchId": "56511",
-    "kickoff": "2026-10-27T21:00:00.000Z",
-    "opponentId": "164",
-    "goalsFor": 3,
-    "goalsAgainst": 3
+    "matchId": "56778",
+    "kickoff": "2026-12-18T19:00:00.000Z",
+    "opponentId": "1563",
+    "goalsFor": 16,
+    "goalsAgainst": 8
    }
   },
   "loss": {
@@ -212,9 +253,21 @@
  "cleanSheets": 0,
  "failedToScore": 0,
  "scorers": {
-  "playedMatches": 9,
-  "coveredMatches": 9,
+  "playedMatches": 10,
+  "coveredMatches": 10,
   "rows": [
+   {
+    "name": "Barczikay Dániel",
+    "goals": 5,
+    "matches": 2,
+    "hatTricks": 1
+   },
+   {
+    "name": "Kákóczki Ádám",
+    "goals": 5,
+    "matches": 2,
+    "hatTricks": 1
+   },
    {
     "name": "Nádasdi Péter",
     "goals": 5,
@@ -222,25 +275,19 @@
     "hatTricks": 0
    },
    {
-    "name": "Barczikay Dániel",
-    "goals": 1,
-    "matches": 1,
-    "hatTricks": 0
+    "name": "Szabó Simon",
+    "goals": 5,
+    "matches": 2,
+    "hatTricks": 1
    },
    {
-    "name": "Kákóczki Ádám",
-    "goals": 1,
+    "name": "Marangon Alessio Oscar",
+    "goals": 4,
     "matches": 1,
-    "hatTricks": 0
+    "hatTricks": 1
    },
    {
     "name": "Schäffer Máté Ferenc",
-    "goals": 1,
-    "matches": 1,
-    "hatTricks": 0
-   },
-   {
-    "name": "Szabó Simon",
     "goals": 1,
     "matches": 1,
     "hatTricks": 0

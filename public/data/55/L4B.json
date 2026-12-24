@@ -165,17 +165,15 @@
   {
    "position": 7,
    "teamId": "32",
-   "played": 10,
+   "played": 11,
    "won": 4,
-   "drawn": 0,
+   "drawn": 1,
    "lost": 6,
-   "goalsFor": 36,
-   "goalsAgainst": 46,
+   "goalsFor": 39,
+   "goalsAgainst": 49,
    "goalDiff": -10,
-   "points": 12,
-   "markers": [
-    "lossStreak"
-   ]
+   "points": 13,
+   "markers": []
   },
   {
    "position": 8,
@@ -227,16 +225,15 @@
   {
    "position": 11,
    "teamId": "54",
-   "played": 10,
+   "played": 11,
    "won": 1,
-   "drawn": 1,
+   "drawn": 2,
    "lost": 8,
-   "goalsFor": 43,
-   "goalsAgainst": 49,
+   "goalsFor": 46,
+   "goalsAgainst": 52,
    "goalDiff": -6,
-   "points": 4,
+   "points": 5,
    "markers": [
-    "lossStreak",
     "relegation"
    ]
   },
@@ -2469,7 +2466,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-23T09:58:52.065Z"
+   "detailFetchedAt": "2026-12-24T01:28:47.856Z"
   },
   {
    "id": "57623",
@@ -2540,7 +2537,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-23T09:58:52.065Z"
+   "detailFetchedAt": "2026-12-24T01:28:47.856Z"
   },
   {
    "id": "57422",
@@ -2549,9 +2546,9 @@
    "awayTeamId": "54",
    "kickoff": "2026-12-18T18:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 3,
+   "awayGoals": 3,
+   "status": "played",
    "scorers": [
     {
      "name": "Morvai Gábor",
@@ -2569,7 +2566,7 @@
      "teamId": "54"
     }
    ],
-   "detailFetchedAt": "2026-12-23T09:58:52.065Z"
+   "detailFetchedAt": "2026-12-24T01:28:47.856Z"
   }
  ],
  "summaries": [
@@ -2641,7 +2638,7 @@
     "goals": 6
    },
    "seasonsCount": 8,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "106",
@@ -2681,7 +2678,7 @@
     "goals": 3
    },
    "seasonsCount": 27,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "217",

@@ -69,16 +69,15 @@
   {
    "position": 1,
    "teamId": "1534",
-   "played": 10,
+   "played": 11,
    "won": 10,
    "drawn": 0,
-   "lost": 0,
-   "goalsFor": 90,
-   "goalsAgainst": 20,
-   "goalDiff": 70,
+   "lost": 1,
+   "goalsFor": 94,
+   "goalsAgainst": 26,
+   "goalDiff": 68,
    "points": 30,
    "markers": [
-    "winStreak",
     "manyGoals",
     "fewConceded",
     "promotion"
@@ -120,17 +119,15 @@
   {
    "position": 4,
    "teamId": "1557",
-   "played": 9,
-   "won": 6,
+   "played": 10,
+   "won": 7,
    "drawn": 0,
    "lost": 3,
-   "goalsFor": 47,
-   "goalsAgainst": 38,
-   "goalDiff": 9,
-   "points": 18,
-   "markers": [
-    "fewConceded"
-   ]
+   "goalsFor": 53,
+   "goalsAgainst": 42,
+   "goalDiff": 11,
+   "points": 21,
+   "markers": []
   },
   {
    "position": 5,
@@ -2714,7 +2711,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-23T21:53:08.639Z"
+   "detailFetchedAt": "2026-12-24T01:28:47.856Z"
   },
   {
    "id": "57636",
@@ -2727,7 +2724,7 @@
    "awayGoals": null,
    "status": "unknown",
    "scorers": [],
-   "detailFetchedAt": "2026-12-23T21:53:08.639Z"
+   "detailFetchedAt": "2026-12-24T01:28:47.856Z"
   },
   {
    "id": "57261",
@@ -2736,9 +2733,9 @@
    "awayTeamId": "1557",
    "kickoff": "2026-12-18T17:00:00.000Z",
    "venue": "Bogdánfy_3",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
+   "homeGoals": 4,
+   "awayGoals": 6,
+   "status": "played",
    "scorers": [
     {
      "name": "Sárán Tamás",
@@ -2751,7 +2748,7 @@
      "teamId": "1534"
     }
    ],
-   "detailFetchedAt": "2026-12-23T21:53:08.639Z"
+   "detailFetchedAt": "2026-12-24T01:28:47.856Z"
   }
  ],
  "summaries": [
@@ -2763,7 +2760,7 @@
     "goals": 7
    },
    "seasonsCount": 2,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "1567",
@@ -2789,17 +2786,17 @@
    "teamId": "1557",
    "bestLeague": "L5G",
    "topScorer": {
-    "name": "Barnabás Baczynski",
+    "name": "Meixner Sándor Ferenc",
     "goals": 3
    },
    "seasonsCount": 1,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "1488",
    "bestLeague": "L5D",
    "topScorer": {
-    "name": "Márki Levente Zalán",
+    "name": "Dékány Péter",
     "goals": 5
    },
    "seasonsCount": 3,
@@ -2869,7 +2866,7 @@
    "teamId": "1572",
    "bestLeague": "L5G",
    "topScorer": {
-    "name": "Nádudvari Patrik",
+    "name": "Petrik Solt András",
     "goals": 2
    },
    "seasonsCount": 1,
