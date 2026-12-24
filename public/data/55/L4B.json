@@ -2552,18 +2552,18 @@
    "scorers": [
     {
      "name": "Morvai Gábor",
-     "goals": 1,
-     "teamId": "54"
+     "teamId": "54",
+     "goals": 1
     },
     {
      "name": "Izsak Jeno Adam",
-     "goals": 1,
-     "teamId": "54"
+     "teamId": "54",
+     "goals": 1
     },
     {
      "name": "Szemes Péter",
-     "goals": 1,
-     "teamId": "54"
+     "teamId": "54",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-24T01:28:47.856Z"
@@ -2614,7 +2614,7 @@
    "teamId": "62",
    "bestLeague": "L4A",
    "topScorer": {
-    "name": "Pusztai Bertalan",
+    "name": "Rafael Moreira de Souza",
     "goals": 5
    },
    "seasonsCount": 5,

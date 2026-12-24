@@ -2413,18 +2413,18 @@
    "scorers": [
     {
      "name": "Daróczi Donát",
-     "goals": 4,
-     "teamId": "1566"
+     "teamId": "1566",
+     "goals": 4
     },
     {
      "name": "Fodor Kornél",
-     "goals": 4,
-     "teamId": "1566"
+     "teamId": "1566",
+     "goals": 4
     },
     {
      "name": "Biró Barnabás",
-     "goals": 3,
-     "teamId": "1566"
+     "teamId": "1566",
+     "goals": 3
     }
    ],
    "detailFetchedAt": "2026-12-24T01:28:47.856Z"
@@ -2442,23 +2442,23 @@
    "scorers": [
     {
      "name": "Barczikay Dániel",
-     "goals": 4,
-     "teamId": "1524"
+     "teamId": "1524",
+     "goals": 4
     },
     {
      "name": "Szabó Simon",
-     "goals": 4,
-     "teamId": "1524"
+     "teamId": "1524",
+     "goals": 4
     },
     {
      "name": "Marangon Alessio Oscar",
-     "goals": 4,
-     "teamId": "1524"
+     "teamId": "1524",
+     "goals": 4
     },
     {
      "name": "Kákóczki Ádám",
-     "goals": 4,
-     "teamId": "1524"
+     "teamId": "1524",
+     "goals": 4
     }
    ],
    "detailFetchedAt": "2026-12-24T01:28:47.856Z"
@@ -2539,7 +2539,7 @@
    "teamId": "35",
    "bestLeague": "L3C",
    "topScorer": {
-    "name": "Kész Roland",
+    "name": "Mórocz Bence",
     "goals": 6
    },
    "seasonsCount": 6,
@@ -2579,7 +2579,7 @@
    "teamId": "225",
    "bestLeague": "L5C",
    "topScorer": {
-    "name": "Komáromy Áron",
+    "name": "Lenkei Botond",
     "goals": 2
    },
    "seasonsCount": 4,

@@ -2739,13 +2739,13 @@
    "scorers": [
     {
      "name": "Sárán Tamás",
-     "goals": 3,
-     "teamId": "1534"
+     "teamId": "1534",
+     "goals": 3
     },
     {
      "name": "Unyi Dániel",
-     "goals": 1,
-     "teamId": "1534"
+     "teamId": "1534",
+     "goals": 1
     }
    ],
    "detailFetchedAt": "2026-12-24T01:28:47.856Z"
@@ -2786,7 +2786,7 @@
    "teamId": "1557",
    "bestLeague": "L5G",
    "topScorer": {
-    "name": "Meixner Sándor Ferenc",
+    "name": "Barnabás Baczynski",
     "goals": 3
    },
    "seasonsCount": 1,
