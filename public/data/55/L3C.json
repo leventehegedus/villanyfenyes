@@ -5,14 +5,14 @@
  "sourceUrl": "https://villanyfenyesbajnoksag.hu/tabella?selected_season=55&league=L3C",
  "teams": [
   {
-   "id": "110",
-   "siteId": 110,
-   "name": "Közhely FC"
-  },
-  {
    "id": "219",
    "siteId": 219,
    "name": "SÜSÜ FC"
+  },
+  {
+   "id": "110",
+   "siteId": 110,
+   "name": "Közhely FC"
   },
   {
    "id": "192",
@@ -68,6 +68,24 @@
  "standings": [
   {
    "position": 1,
+   "teamId": "219",
+   "played": 11,
+   "won": 9,
+   "drawn": 0,
+   "lost": 2,
+   "goalsFor": 73,
+   "goalsAgainst": 32,
+   "goalDiff": 41,
+   "points": 27,
+   "markers": [
+    "winStreak",
+    "manyGoals",
+    "fewConceded",
+    "promotion"
+   ]
+  },
+  {
+   "position": 2,
    "teamId": "110",
    "played": 11,
    "won": 8,
@@ -80,24 +98,6 @@
    "markers": [
     "winStreak",
     "manyGoals",
-    "promotion"
-   ]
-  },
-  {
-   "position": 2,
-   "teamId": "219",
-   "played": 10,
-   "won": 8,
-   "drawn": 0,
-   "lost": 2,
-   "goalsFor": 63,
-   "goalsAgainst": 29,
-   "goalDiff": 34,
-   "points": 24,
-   "markers": [
-    "winStreak",
-    "manyGoals",
-    "fewConceded",
     "promotion"
    ]
   },
@@ -150,17 +150,15 @@
   {
    "position": 6,
    "teamId": "41",
-   "played": 10,
+   "played": 11,
    "won": 5,
    "drawn": 1,
-   "lost": 4,
-   "goalsFor": 43,
-   "goalsAgainst": 42,
-   "goalDiff": 1,
+   "lost": 5,
+   "goalsFor": 46,
+   "goalsAgainst": 52,
+   "goalDiff": -6,
    "points": 16,
-   "markers": [
-    "winStreak"
-   ]
+   "markers": []
   },
   {
    "position": 7,
@@ -2516,6 +2514,16 @@
  ],
  "summaries": [
   {
+   "teamId": "219",
+   "bestLeague": "L3C",
+   "topScorer": {
+    "name": "Németh Konrád János",
+    "goals": 6
+   },
+   "seasonsCount": 4,
+   "matchesPlayed": 11
+  },
+  {
    "teamId": "110",
    "bestLeague": "L3A",
    "topScorer": {
@@ -2526,20 +2534,10 @@
    "matchesPlayed": 11
   },
   {
-   "teamId": "219",
-   "bestLeague": "L3C",
-   "topScorer": {
-    "name": "Németh Konrád János",
-    "goals": 6
-   },
-   "seasonsCount": 4,
-   "matchesPlayed": 10
-  },
-  {
    "teamId": "192",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Könyves László",
+    "name": "Varga Örs",
     "goals": 6
    },
    "seasonsCount": 5,
@@ -2573,7 +2571,7 @@
     "goals": 5
    },
    "seasonsCount": 22,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "118",
