@@ -14,12 +14,12 @@
    "teamsInLeague": 12,
    "marker": null,
    "totals": {
-    "played": 9,
+    "played": 10,
     "won": 6,
     "drawn": 0,
-    "lost": 3,
-    "goalsFor": 51,
-    "goalsAgainst": 53,
+    "lost": 4,
+    "goalsFor": 53,
+    "goalsAgainst": 57,
     "points": 18
    }
   },
@@ -302,6 +302,19 @@
     "goalsAgainst": 4,
     "points": 3
    }
+  },
+  {
+   "teamId": "123",
+   "name": "Dzsum Dzsum",
+   "totals": {
+    "played": 1,
+    "won": 0,
+    "drawn": 0,
+    "lost": 1,
+    "goalsFor": 2,
+    "goalsAgainst": 4,
+    "points": 0
+   }
   }
  ],
  "records": {
@@ -401,8 +414,8 @@
  "cleanSheets": 0,
  "failedToScore": 4,
  "scorers": {
-  "playedMatches": 20,
-  "coveredMatches": 20,
+  "playedMatches": 21,
+  "coveredMatches": 21,
   "rows": [
    {
     "name": "Juhász Csongor",

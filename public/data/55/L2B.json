@@ -2789,17 +2789,17 @@
    "detailFetchedAt": "2026-12-22T00:35:08.244Z"
   },
   {
-   "id": "x-55-L2B-202612312100-cefre-town-dzsum-dzsum",
-   "siteId": null,
+   "id": "57662",
+   "siteId": 57662,
    "homeTeamId": "154",
    "awayTeamId": "123",
    "kickoff": "2026-12-31T21:00:00.000Z",
    "venue": "Bogdánfy_1",
-   "homeGoals": null,
-   "awayGoals": null,
-   "status": "unknown",
-   "scorers": null,
-   "detailFetchedAt": null
+   "homeGoals": 2,
+   "awayGoals": 4,
+   "status": "played",
+   "scorers": [],
+   "detailFetchedAt": "2026-12-31T23:36:39.453Z"
   }
  ],
  "summaries": [
@@ -2847,7 +2847,7 @@
    "teamId": "220",
    "bestLeague": "L1",
    "topScorer": {
-    "name": "Lontai Bendegúz",
+    "name": "Bertold Pék",
     "goals": 5
    },
    "seasonsCount": 16,
@@ -2907,7 +2907,7 @@
    "teamId": "31",
    "bestLeague": "L2B",
    "topScorer": {
-    "name": "Hencsei Zsombor",
+    "name": "Szabó Gergely",
     "goals": 3
    },
    "seasonsCount": 16,
