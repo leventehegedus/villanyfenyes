@@ -40,6 +40,11 @@
    "name": "Szakik"
   },
   {
+   "id": "59",
+   "siteId": 59,
+   "name": "BeCsúszók"
+  },
+  {
    "id": "1570",
    "siteId": 1570,
    "name": "Gugugaga gang"
@@ -53,11 +58,6 @@
    "id": "1518",
    "siteId": 1518,
    "name": "Oso Academy"
-  },
-  {
-   "id": "59",
-   "siteId": 59,
-   "name": "BeCsúszók"
   },
   {
    "id": "1572",
@@ -147,15 +147,17 @@
   {
    "position": 6,
    "teamId": "1529",
-   "played": 9,
+   "played": 10,
    "won": 4,
    "drawn": 1,
-   "lost": 4,
+   "lost": 5,
    "goalsFor": 46,
-   "goalsAgainst": 67,
-   "goalDiff": -21,
+   "goalsAgainst": 72,
+   "goalDiff": -26,
    "points": 13,
-   "markers": []
+   "markers": [
+    "lossStreak"
+   ]
   },
   {
    "position": 7,
@@ -172,6 +174,19 @@
   },
   {
    "position": 8,
+   "teamId": "59",
+   "played": 11,
+   "won": 3,
+   "drawn": 2,
+   "lost": 6,
+   "goalsFor": 44,
+   "goalsAgainst": 72,
+   "goalDiff": -28,
+   "points": 11,
+   "markers": []
+  },
+  {
+   "position": 9,
    "teamId": "1570",
    "played": 10,
    "won": 3,
@@ -184,7 +199,7 @@
    "markers": []
   },
   {
-   "position": 9,
+   "position": 10,
    "teamId": "212",
    "played": 11,
    "won": 3,
@@ -199,7 +214,7 @@
    ]
   },
   {
-   "position": 10,
+   "position": 11,
    "teamId": "1518",
    "played": 10,
    "won": 3,
@@ -210,21 +225,6 @@
    "goalDiff": -8,
    "points": 10,
    "markers": []
-  },
-  {
-   "position": 11,
-   "teamId": "59",
-   "played": 10,
-   "won": 2,
-   "drawn": 2,
-   "lost": 6,
-   "goalsFor": 39,
-   "goalsAgainst": 72,
-   "goalDiff": -33,
-   "points": 8,
-   "markers": [
-    "lossStreak"
-   ]
   },
   {
    "position": 12,
@@ -2796,7 +2796,7 @@
    "teamId": "1488",
    "bestLeague": "L5D",
    "topScorer": {
-    "name": "Dékány Péter",
+    "name": "Márki Levente Zalán",
     "goals": 5
    },
    "seasonsCount": 3,
@@ -2810,7 +2810,7 @@
     "goals": 11
    },
    "seasonsCount": 2,
-   "matchesPlayed": 9
+   "matchesPlayed": 10
   },
   {
    "teamId": "135",
@@ -2821,6 +2821,16 @@
    },
    "seasonsCount": 7,
    "matchesPlayed": 10
+  },
+  {
+   "teamId": "59",
+   "bestLeague": "L3B",
+   "topScorer": {
+    "name": "Kakas Norbert",
+    "goals": 4
+   },
+   "seasonsCount": 6,
+   "matchesPlayed": 11
   },
   {
    "teamId": "1570",
@@ -2836,7 +2846,7 @@
    "teamId": "212",
    "bestLeague": "L3A",
    "topScorer": {
-    "name": "Hámori Miklós",
+    "name": "Gecsei Bendegúz István",
     "goals": 4
    },
    "seasonsCount": 8,
@@ -2846,27 +2856,17 @@
    "teamId": "1518",
    "bestLeague": "L5G",
    "topScorer": {
-    "name": "Hegedűs András",
+    "name": "Székács Kristóf",
     "goals": 4
    },
    "seasonsCount": 2,
    "matchesPlayed": 10
   },
   {
-   "teamId": "59",
-   "bestLeague": "L3B",
-   "topScorer": {
-    "name": "Kakas Norbert",
-    "goals": 4
-   },
-   "seasonsCount": 6,
-   "matchesPlayed": 10
-  },
-  {
    "teamId": "1572",
    "bestLeague": "L5G",
    "topScorer": {
-    "name": "Sabáli Soma",
+    "name": "Nádudvari Patrik",
     "goals": 2
    },
    "seasonsCount": 1,
