@@ -5,14 +5,14 @@
  "sourceUrl": "https://villanyfenyesbajnoksag.hu/tabella?selected_season=55&league=L2A",
  "teams": [
   {
-   "id": "170",
-   "siteId": 170,
-   "name": "FC Gyulai Kolbászok powered by Vácszentlászló SC"
-  },
-  {
    "id": "38",
    "siteId": 38,
    "name": "Szeszpanyol"
+  },
+  {
+   "id": "170",
+   "siteId": 170,
+   "name": "FC Gyulai Kolbászok powered by Vácszentlászló SC"
   },
   {
    "id": "139",
@@ -68,6 +68,24 @@
  "standings": [
   {
    "position": 1,
+   "teamId": "38",
+   "played": 11,
+   "won": 10,
+   "drawn": 0,
+   "lost": 1,
+   "goalsFor": 88,
+   "goalsAgainst": 38,
+   "goalDiff": 50,
+   "points": 30,
+   "markers": [
+    "winStreak",
+    "manyGoals",
+    "fewConceded",
+    "promotion"
+   ]
+  },
+  {
+   "position": 2,
    "teamId": "170",
    "played": 11,
    "won": 9,
@@ -79,24 +97,6 @@
    "points": 28,
    "markers": [
     "winStreak",
-    "fewConceded",
-    "promotion"
-   ]
-  },
-  {
-   "position": 2,
-   "teamId": "38",
-   "played": 10,
-   "won": 9,
-   "drawn": 0,
-   "lost": 1,
-   "goalsFor": 83,
-   "goalsAgainst": 38,
-   "goalDiff": 45,
-   "points": 27,
-   "markers": [
-    "winStreak",
-    "manyGoals",
     "fewConceded",
     "promotion"
    ]
@@ -222,13 +222,13 @@
   {
    "position": 11,
    "teamId": "179",
-   "played": 10,
+   "played": 11,
    "won": 2,
    "drawn": 1,
-   "lost": 7,
+   "lost": 8,
    "goalsFor": 40,
-   "goalsAgainst": 63,
-   "goalDiff": -23,
+   "goalsAgainst": 68,
+   "goalDiff": -28,
    "points": 7,
    "markers": [
     "lossStreak",
@@ -2579,6 +2579,16 @@
  ],
  "summaries": [
   {
+   "teamId": "38",
+   "bestLeague": "L2A",
+   "topScorer": {
+    "name": "Erdei Krisztián",
+    "goals": 7
+   },
+   "seasonsCount": 13,
+   "matchesPlayed": 11
+  },
+  {
    "teamId": "170",
    "bestLeague": "L1",
    "topScorer": {
@@ -2587,16 +2597,6 @@
    },
    "seasonsCount": 23,
    "matchesPlayed": 11
-  },
-  {
-   "teamId": "38",
-   "bestLeague": "L2A",
-   "topScorer": {
-    "name": "Erdei Krisztián",
-    "goals": 7
-   },
-   "seasonsCount": 13,
-   "matchesPlayed": 10
   },
   {
    "teamId": "139",
@@ -2686,7 +2686,7 @@
     "goals": 4
    },
    "seasonsCount": 26,
-   "matchesPlayed": 10
+   "matchesPlayed": 11
   },
   {
    "teamId": "70",
